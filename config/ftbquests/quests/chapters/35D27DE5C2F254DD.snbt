@@ -113,5 +113,27 @@
 			x: 6.0d
 			y: 0.0d
 		}
+		{
+			dependencies: ["7B158CF06FDACB1B"]
+			id: "7C0327D288D226AF"
+			tasks: [{
+				id: "661E668A29547022"
+				item: { count: 1, id: "minecraft:stone_pickaxe" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7C0327D288D226AF"]
+			id: "096F6D59B35FA67D"
+			tasks: [{
+				id: "7FCBEB3C0FC54FBE"
+				item: { count: 1, id: "minecraft:raw_copper" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: 0.0d
+		}
 	]
 }

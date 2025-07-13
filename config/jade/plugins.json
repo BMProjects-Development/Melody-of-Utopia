@@ -127,5 +127,8 @@
     "preservation_chamber": true,
     "milk_jar": true,
     "toaster": true
+  },
+  "modular_machinery_reborn": {
+    "machine_component_provider": true
   }
 }
