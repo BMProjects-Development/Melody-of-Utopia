@@ -10,8 +10,8 @@
     "animal_owner": true,
     "harvest_tool.effective_tool": true,
     "energy_storage.style": "PROGRESS_BAR",
-    "item_storage.normal_amount": 9,
     "item_storage": true,
+    "item_storage.normal_amount": 9,
     "harvest_tool": true,
     "armor_stand": true,
     "fluid_storage.detailed": false,
@@ -91,15 +91,35 @@
   "apotheosis": {
     "adventure": true
   },
-  "balm": {
-    "jade": true
-  },
   "apothic_enchanting": {
     "ench": true
+  },
+  "balm": {
+    "jade": true
   },
   "functionalstorage": {
     "armory": true,
     "drawer": true
+  },
+  "ae2": {
+    "part_icon": true,
+    "charger": true,
+    "debug": true,
+    "part_tooltip": true,
+    "grid_node_state": true,
+    "pattern_provider": true,
+    "part_mod_name": true,
+    "power_storage": true,
+    "crafting_monitor": true,
+    "part_name": true
+  },
+  "modularrouters": {
+    "router": true
+  },
+  "nautec": {
+    "aquatic_catalyst": true,
+    "laser_junction": true,
+    "mixer": true
   },
   "jadeaddons": {
     "equipment_requirement": ""
@@ -111,11 +131,11 @@
   "jadeaddons.lootr": {
     "info": true
   },
-  "supplementaries": {
-    "hat_stand": true
-  },
   "productivemetalworks": {
     "casting": true
+  },
+  "supplementaries": {
+    "hat_stand": true
   },
   "waystones": {
     "waystone": true

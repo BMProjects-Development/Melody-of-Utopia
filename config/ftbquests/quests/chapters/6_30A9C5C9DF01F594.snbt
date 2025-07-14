@@ -1,0 +1,13 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "6_30A9C5C9DF01F594"
+	group: "653EBAFA7691976A"
+	icon: {
+		id: "caupona:stew_pot"
+	}
+	id: "30A9C5C9DF01F594"
+	order_index: 1
+	quest_links: [ ]
+	quests: [ ]
+}
