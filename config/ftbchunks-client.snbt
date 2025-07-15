@@ -133,61 +133,61 @@
 		# Default: true
 		entity_heads: true
 		entity_icon: {
-			"minecraft:pig": true
-			"livingthings:crab": true
-			"irons_spellbooks:necromancer": true
-			"minecraft:cow": true
-			"alshanex_familiars:druid_pet": true
+			"biomeswevegone:oddion": true
+			"minecraft:wandering_trader": true
+			"minecraft:skeleton": true
+			"livingthings:seahorse": true
+			"minecraft:dolphin": true
 			"aquaculture:gar": false
-			"minecraft:axolotl": true
+			"minecraft:cow": true
+			"minecraft:spider": true
+			"aquaculture:perch": false
+			"aquaculture:bluegill": false
+			"minecraft:chicken": true
+			"artifacts:mimic": true
+			"minecraft:creeper": true
+			"minecraft:phantom": true
+			"alshanex_familiars:hunter_pet": true
+			"livingthings:crab": true
+			"minecraft:bee": true
+			"alshanex_familiars:druid_pet": true
 			"aquaculture:muskellunge": false
 			"livingthings:flamingo": true
-			"minecraft:cave_spider": true
-			"minecraft:turtle": true
-			"artifacts:mimic": true
-			"aquaculture:bluegill": false
-			"aquaculture:smallmouth_bass": false
-			"minecraft:enderman": true
-			"minecraft:glow_squid": true
 			"minecraft:pillager": true
-			"minecraft:bee": true
-			"minecraft:skeleton": true
-			"aquaculture:brown_trout": false
-			"aquaculture:jellyfish": false
-			"minecraft:dolphin": true
-			"minecraft:creeper": true
-			"aquaculture:atlantic_halibut": false
-			"minecraft:bat": true
-			"minecraft:cod": false
-			"minecraft:sheep": true
-			"minecraft:squid": true
-			"minecraft:skeleton_horse": true
-			"minecraft:zombie": true
-			"livingthings:seahorse": true
-			"forbidden_arcanus:lost_soul": true
-			"creeperoverhaul:beach_creeper": true
-			"minecraft:phantom": true
-			"minecraft:spider": true
+			"minecraft:axolotl": true
+			"minecraft:zombie_villager": true
 			"minecraft:drowned": true
+			"minecraft:horse": true
+			"aquaculture:red_grouper": false
+			"minecraft:zombie": true
+			"creeperoverhaul:beach_creeper": true
+			"aquaculture:brown_trout": false
+			"aquaculture:atlantic_halibut": false
+			"minecraft:sheep": true
+			"minecraft:enderman": true
 			"aquaculture:carp": false
 			"aquaculture:atlantic_herring": false
-			"livingthings:shark": true
-			"minecraft:wandering_trader": true
-			"minecraft:chicken": true
-			"minecraft:guardian": true
-			"aquaculture:minnow": false
-			"creeperoverhaul:cave_creeper": true
-			"minecraft:horse": true
-			"minecraft:zombie_villager": true
 			"minecraft:trader_llama": true
+			"aquaculture:jellyfish": false
 			"livingthings:mantaray": true
 			"minecraft:slime": true
-			"alshanex_familiars:hunter_pet": true
-			"minecraft:witch": true
-			"aquaculture:red_grouper": false
-			"biomeswevegone:oddion": true
-			"aquaculture:perch": false
+			"aquaculture:minnow": false
+			"minecraft:guardian": true
+			"forbidden_arcanus:lost_soul": true
+			"minecraft:cod": false
 			"aquaculture:tuna": false
+			"creeperoverhaul:cave_creeper": true
+			"minecraft:skeleton_horse": true
+			"minecraft:cave_spider": true
+			"livingthings:shark": true
+			"minecraft:pig": true
+			"minecraft:bat": true
+			"minecraft:witch": true
+			"minecraft:turtle": true
+			"aquaculture:smallmouth_bass": false
+			"minecraft:squid": true
+			"irons_spellbooks:necromancer": true
+			"minecraft:glow_squid": true
 		}
 		
 		# Minimap font scaling (values not a multiple of 0.5 may look bad)
