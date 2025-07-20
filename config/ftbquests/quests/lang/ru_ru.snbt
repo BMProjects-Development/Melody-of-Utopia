@@ -2,6 +2,7 @@
 	chapter.172C6D6DB07AD1BC.title: "&6Археология"
 	chapter.1BF78A743D5C65D7.title: "&6Трофейный путь"
 	chapter.240FA241E2D5AFA6.title: "&bВступление"
+	chapter.2F7E23BEECBD27DA.title: "&6Электрический век"
 	chapter.30A9C5C9DF01F594.title: "&6Кулинария"
 	chapter.35D27DE5C2F254DD.title: "&6Первые шаги"
 	chapter.7A043F0617D9DA14.title: "&6Мелодичность"
@@ -15,5 +16,6 @@
 	task.2455AD0912B80CAF.title: "Начало"
 	task.2B6B8126EAB79E49.title: "Помощь!"
 	task.526F2A65CA0FB968.title: "Any #c:rods/wooden"
+	task.5859CD062C27D853.title: "Any #c:ingots/steel"
 	task.769BB7AED8FCD30B.title: "Any #minecraft:planks"
 }

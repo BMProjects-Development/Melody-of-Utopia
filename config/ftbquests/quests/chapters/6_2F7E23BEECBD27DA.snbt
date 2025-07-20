@@ -1,0 +1,61 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "6_2F7E23BEECBD27DA"
+	group: "54CCFF10D3A78C5A"
+	icon: {
+		id: "oritech:magnetic_coil"
+	}
+	id: "2F7E23BEECBD27DA"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["295366864C3A8BF1"]
+			id: "67BD6A73E50D5E6B"
+			tasks: [{
+				id: "0135CDA677437F09"
+				item: { count: 1, id: "oritech:magnetic_coil" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["67BD6A73E50D5E6B"]
+			id: "0C6C92B9F1704873"
+			tasks: [
+				{
+					id: "6637CCA2F925FF68"
+					item: { count: 1, id: "oritech:basic_generator_block" }
+					type: "item"
+				}
+				{
+					id: "73CDBF0EDD5D5BBD"
+					item: { count: 1, id: "oritech:energy_pipe" }
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0C6C92B9F1704873"]
+			id: "624EFA49A151AA4F"
+			tasks: [
+				{
+					id: "52A3D6A3C264ED7A"
+					item: { count: 1, id: "oritech:foundry_block" }
+					type: "item"
+				}
+				{
+					id: "690A1BF5EAABF363"
+					item: { count: 1, id: "oritech:machine_core_1" }
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 0.0d
+		}
+	]
+}
