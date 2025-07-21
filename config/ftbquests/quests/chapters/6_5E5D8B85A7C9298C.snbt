@@ -1,0 +1,54 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "6_5E5D8B85A7C9298C"
+	group: "54CCFF10D3A78C5A"
+	icon: {
+		id: "nautec:aquatic_catalyst"
+	}
+	id: "5E5D8B85A7C9298C"
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["4FA5EB532B5A268B"]
+			id: "7EE070002E9F18CF"
+			tasks: [{
+				id: "2901844B8CCAB107"
+				item: { count: 1, id: "nautec:polished_prismarine" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7EE070002E9F18CF"]
+			id: "347255E5B6B39D8A"
+			tasks: [
+				{
+					id: "00388DE807FF3C20"
+					item: { count: 1, id: "nautec:aquatic_catalyst" }
+					type: "item"
+				}
+				{
+					id: "4C8B7C1B58B54C5D"
+					item: { count: 1, id: "nautec:prismarine_laser_relay" }
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["347255E5B6B39D8A"]
+			id: "3D0EEBD8542F4415"
+			tasks: [{
+				id: "280919214599E896"
+				item: { count: 1, id: "nautec:aquarine_steel_ingot" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+	]
+}

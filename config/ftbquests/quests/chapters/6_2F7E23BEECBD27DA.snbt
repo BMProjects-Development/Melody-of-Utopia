@@ -36,8 +36,8 @@
 					type: "item"
 				}
 			]
-			x: 1.5d
-			y: 0.0d
+			x: 0.5d
+			y: -1.5d
 		}
 		{
 			dependencies: ["0C6C92B9F1704873"]
@@ -54,7 +54,215 @@
 					type: "item"
 				}
 			]
-			x: 3.0d
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["624EFA49A151AA4F"]
+			id: "2C79D90125FF1BCA"
+			tasks: [{
+				id: "1AD0452D2F2224CD"
+				item: { count: 1, id: "oritech:adamant_ingot" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2C79D90125FF1BCA"]
+			id: "3756B701E85AFD43"
+			tasks: [{
+				id: "7798D20A29307281"
+				item: { count: 1, id: "oritech:assembler_block" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3756B701E85AFD43"]
+			id: "60203BD5A024FF45"
+			tasks: [{
+				id: "594A3348084230F7"
+				item: { count: 1, id: "oritech:processing_unit" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["60203BD5A024FF45"]
+			id: "4B18E1227807C4D5"
+			tasks: [{
+				id: "4650BD67A8DAF839"
+				item: { count: 1, id: "oritech:centrifuge_block" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["4B18E1227807C4D5"]
+			id: "4D04C9BB4520FC99"
+			tasks: [{
+				id: "3B79EAF2C9DCDCB3"
+				item: { count: 1, id: "oritech:raw_biopolymer" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4D04C9BB4520FC99"]
+			id: "5DF685388B6C811A"
+			tasks: [{
+				id: "3B50207D805EC1B2"
+				item: { count: 1, id: "oritech:biosteel_ingot" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5DF685388B6C811A"]
+			id: "65FA1A46DFAEAF51"
+			tasks: [{
+				id: "4E3A4F5199CC0CD6"
+				item: { count: 1, id: "enchanted:witch_oven" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["65FA1A46DFAEAF51"]
+			id: "1DCE3BE041FCB333"
+			tasks: [
+				{
+					id: "3066A158F950F4D7"
+					item: { count: 1, id: "enchanted:whiff_of_magic" }
+					type: "item"
+				}
+				{
+					id: "503A30DFE1A27909"
+					item: { count: 1, id: "enchanted:attuned_stone" }
+					type: "item"
+				}
+			]
+			x: 11.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["1DCE3BE041FCB333"]
+			id: "5535D3641C565621"
+			tasks: [{
+				id: "43A1E9C74EAD1706"
+				item: { count: 1, id: "enchanted:distillery" }
+				type: "item"
+			}]
+			x: 12.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5535D3641C565621"]
+			id: "237F16FE92665A23"
+			tasks: [{
+				id: "1BD07402EB20AC57"
+				item: { count: 1, id: "enchanted:tear_of_the_goddess" }
+				type: "item"
+			}]
+			x: 13.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["5535D3641C565621"]
+			id: "65E4C3D6E3D338D7"
+			tasks: [{
+				id: "438C83971590AB02"
+				item: { count: 1, id: "enchanted:gypsum" }
+				type: "item"
+			}]
+			x: 13.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"237F16FE92665A23"
+				"65E4C3D6E3D338D7"
+			]
+			id: "16A954157B56BFAC"
+			tasks: [{
+				id: "4FB105B7974489A6"
+				item: { count: 1, id: "enchanted:ritual_chalk" }
+				type: "item"
+			}]
+			x: 14.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["16A954157B56BFAC"]
+			id: "57B9E5A5801788D4"
+			tasks: [{
+				id: "558A75E6DE43CEFE"
+				item: { count: 1, id: "enchanted:golden_chalk" }
+				type: "item"
+			}]
+			x: 15.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["57B9E5A5801788D4"]
+			id: "693853BAF768F27F"
+			tasks: [{
+				id: "5F8A62A3B0E651CE"
+				item: { count: 1, id: "enchanted:attuned_stone_charged" }
+				type: "item"
+			}]
+			x: 17.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["693853BAF768F27F"]
+			id: "4BD18509B2B40F84"
+			tasks: [{
+				id: "6CD74BB145B56E8A"
+				item: { count: 1, id: "malum:crude_scythe" }
+				type: "item"
+			}]
+			x: 17.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["693853BAF768F27F"]
+			id: "4052F04C1F764A3B"
+			tasks: [{
+				id: "150B329D85EDA0B8"
+				item: { count: 1, id: "malum:spirit_altar" }
+				type: "item"
+			}]
+			x: 17.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["4052F04C1F764A3B"]
+			id: "7D59D8CE0744BCE9"
+			tasks: [{
+				id: "33C92B32AA2B6BB2"
+				item: { count: 1, id: "malum:hex_ash" }
+				type: "item"
+			}]
+			x: 18.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7D59D8CE0744BCE9"]
+			id: "4FA5EB532B5A268B"
+			tasks: [{
+				id: "66DA834A3C5CA806"
+				item: { count: 1, id: "malum:runewood_totem_base" }
+				type: "item"
+			}]
+			x: 20.0d
 			y: 0.0d
 		}
 	]
