@@ -133,98 +133,99 @@
 		# Default: true
 		entity_heads: true
 		entity_icon: {
-			"minecraft:phantom": true
-			"irons_spellbooks:necromancer": true
-			"aquaculture:tambaqui": false
-			"aquaculture:red_grouper": false
-			"livingthings:crab": true
-			"livingthings:flamingo": true
-			"minecraft:pillager": true
-			"minecraft:vindicator": true
-			"minecraft:horse": true
-			"livingthings:snail": true
-			"irons_spellbooks:cryomancer": true
-			"aquaculture:atlantic_herring": false
-			"minecraft:salmon": false
-			"aquaculture:piranha": false
-			"livingthings:koala": true
-			"minecraft:enderman": true
-			"minecraft:wolf": true
-			"minecraft:trader_llama": true
-			"minecraft:creeper": true
-			"irons_spellbooks:archevoker": true
-			"minecraft:drowned": true
-			"minecraft:skeleton": true
-			"minecraft:bee": true
-			"irons_spellbooks:pyromancer": true
-			"alshanex_familiars:hunter_pet": true
-			"aquaculture:tuna": false
-			"minecraft:turtle": true
-			"livingthings:seahorse": true
-			"alshanex_familiars:druid_pet": true
-			"creeperoverhaul:cave_creeper": true
-			"aquaculture:arrau_turtle": false
-			"irons_spellbooks:priest": true
-			"minecraft:tropical_fish": false
-			"minecraft:guardian": true
-			"livingthings:shark": true
-			"creeperoverhaul:jungle_creeper": true
-			"minecraft:glow_squid": true
-			"roots:owl": true
-			"minecraft:pufferfish": false
-			"minecraft:dolphin": true
-			"minecraft:wandering_trader": true
-			"aquaculture:arapaima": true
-			"livingthings:mantaray": true
-			"forbidden_arcanus:lost_soul": true
-			"creeperoverhaul:beach_creeper": true
-			"aquaculture:rainbow_trout": false
-			"minecraft:chicken": true
-			"aquaculture:perch": false
-			"minecraft:axolotl": true
-			"minecraft:iron_golem": true
-			"minecraft:sheep": true
-			"biomeswevegone:man_o_war": true
-			"minecraft:zombie": true
-			"livingthings:peacock": true
-			"aquaculture:brown_trout": false
-			"minecraft:cat": true
-			"minecraft:zombie_villager": true
-			"minecraft:rabbit": true
-			"aquaculture:atlantic_halibut": false
-			"aquaculture:jellyfish": false
-			"roots:purple_sprout": true
 			"creeperoverhaul:ocean_creeper": true
-			"minecraft:villager": true
-			"minecraft:fox": true
-			"aquaculture:muskellunge": false
-			"aquaculture:catfish": false
-			"minecraft:skeleton_horse": true
-			"minecraft:squid": true
-			"minecraft:bat": true
-			"artifacts:mimic": true
-			"minecraft:cow": true
-			"minecraft:stray": true
-			"minecraft:cod": false
-			"aquaculture:minnow": false
-			"bosses_of_mass_destruction:lich": true
-			"livingthings:raccoon": true
-			"roots:deer": true
+			"aquaculture:arrau_turtle": false
+			"aquaculture:rainbow_trout": false
+			"alshanex_familiars:mage_pet": true
 			"biomeswevegone:oddion": true
-			"minecraft:spider": true
-			"minecraft:cave_spider": true
+			"aquaculture:brown_trout": false
 			"aquaculture:carp": false
-			"roots:beetle": true
-			"aquaculture:bluegill": false
-			"minecraft:ravager": true
-			"livingthings:penguin": true
-			"minecraft:parrot": true
+			"minecraft:axolotl": true
+			"livingthings:raccoon": true
+			"minecraft:wolf": true
+			"minecraft:iron_golem": true
+			"aquaculture:atlantic_halibut": false
+			"livingthings:shark": true
+			"minecraft:bee": true
+			"creeperoverhaul:jungle_creeper": true
+			"minecraft:wandering_trader": true
+			"minecraft:zombie": true
+			"minecraft:enderman": true
+			"livingthings:koala": true
+			"forbidden_arcanus:lost_soul": true
+			"roots:owl": true
+			"minecraft:rabbit": true
+			"aquaculture:minnow": false
 			"creeperoverhaul:bamboo_creeper": true
 			"aquaculture:gar": false
-			"aquaculture:smallmouth_bass": false
-			"minecraft:slime": true
-			"minecraft:pig": true
+			"aquaculture:red_grouper": false
+			"minecraft:horse": true
 			"minecraft:witch": true
+			"minecraft:villager": true
+			"alshanex_familiars:hunter_pet": true
+			"aquaculture:piranha": false
+			"biomeswevegone:man_o_war": true
+			"minecraft:squid": true
+			"minecraft:trader_llama": true
+			"minecraft:skeleton": true
+			"aquaculture:tuna": false
+			"minecraft:cat": true
+			"creeperoverhaul:beach_creeper": true
+			"minecraft:phantom": true
+			"roots:beetle": true
+			"minecraft:stray": true
+			"minecraft:pillager": true
+			"minecraft:vindicator": true
+			"minecraft:sheep": true
+			"irons_spellbooks:priest": true
+			"livingthings:penguin": true
+			"livingthings:peacock": true
+			"minecraft:skeleton_horse": true
+			"minecraft:spider": true
+			"aquaculture:smallmouth_bass": false
+			"minecraft:pig": true
+			"irons_spellbooks:archevoker": true
+			"aquaculture:tambaqui": false
+			"minecraft:ravager": true
+			"minecraft:cave_spider": true
+			"minecraft:salmon": false
+			"livingthings:flamingo": true
+			"aquaculture:jellyfish": false
+			"livingthings:mantaray": true
+			"minecraft:glow_squid": true
+			"aquaculture:bluegill": false
+			"irons_spellbooks:pyromancer": true
+			"roots:deer": true
+			"minecraft:dolphin": true
+			"minecraft:drowned": true
+			"aquaculture:muskellunge": false
+			"minecraft:bat": true
+			"minecraft:cow": true
+			"minecraft:chicken": true
+			"bosses_of_mass_destruction:lich": true
+			"minecraft:slime": true
+			"minecraft:zombie_villager": true
+			"alshanex_familiars:druid_pet": true
+			"livingthings:crab": true
+			"livingthings:snail": true
+			"minecraft:creeper": true
+			"artifacts:mimic": true
+			"irons_spellbooks:necromancer": true
+			"minecraft:turtle": true
+			"aquaculture:perch": false
+			"minecraft:parrot": true
+			"irons_spellbooks:cryomancer": true
+			"aquaculture:atlantic_herring": false
+			"minecraft:guardian": true
+			"livingthings:seahorse": true
+			"creeperoverhaul:cave_creeper": true
+			"minecraft:fox": true
+			"aquaculture:arapaima": true
+			"aquaculture:catfish": false
+			"minecraft:pufferfish": false
+			"roots:purple_sprout": true
+			"minecraft:tropical_fish": false
+			"minecraft:cod": false
 		}
 		
 		# Minimap font scaling (values not a multiple of 0.5 may look bad)
@@ -251,6 +252,7 @@
 			"ftbchunks:game_time"
 			"ftbchunks:real_time"
 			"ftbchunks:debug"
+			"ftbchunks:season"
 		]
 		info_settings: { }
 		

@@ -34,15 +34,15 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["3CC615CC88E197B9"]
+			dependencies: ["417463D48E12DACB"]
 			id: "63991A9E3FE569BD"
 			tasks: [{
 				id: "0F2F7F9F11D39AA6"
 				item: { count: 1, id: "minecraft:crafting_table" }
 				type: "item"
 			}]
-			x: 0.5d
-			y: 1.0d
+			x: 5.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["78B779581AD7F88A"]
@@ -52,19 +52,26 @@
 				item: { count: 1, id: "minecraft:wooden_pickaxe" }
 				type: "item"
 			}]
-			x: 2.0d
-			y: 0.0d
+			x: 1.5d
+			y: 1.0d
 		}
 		{
-			dependencies: ["074E94714B8207EA"]
+			dependencies: ["2CFDCE14A89CF8E6"]
 			id: "30104B579AC5C4E5"
-			tasks: [{
-				id: "45E7A58FAEB0ED9D"
-				item: { count: 1, id: "minecraft:coal" }
-				type: "item"
-			}]
-			x: 2.5d
-			y: -1.5d
+			tasks: [
+				{
+					id: "45E7A58FAEB0ED9D"
+					item: { count: 1, id: "minecraft:coal" }
+					type: "item"
+				}
+				{
+					id: "3F8AD2B27CA69743"
+					item: { count: 1, id: "minecraft:raw_iron" }
+					type: "item"
+				}
+			]
+			x: 3.5d
+			y: -1.0d
 		}
 		{
 			dependencies: ["30104B579AC5C4E5"]
@@ -75,18 +82,25 @@
 				type: "item"
 			}]
 			x: 3.5d
-			y: -1.5d
+			y: -2.5d
 		}
 		{
 			dependencies: ["074E94714B8207EA"]
 			id: "7B58E118F79AC42C"
-			tasks: [{
-				id: "6B31C6673A2038CD"
-				item: { count: 1, id: "minecraft:cobblestone" }
-				type: "item"
-			}]
-			x: 3.0d
-			y: 0.5d
+			tasks: [
+				{
+					id: "6B31C6673A2038CD"
+					item: { count: 1, id: "minecraft:cobblestone" }
+					type: "item"
+				}
+				{
+					id: "6DA75E95D10F595E"
+					item: { count: 1, id: "minecraft:flint" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["751AD3579AF3E0FC"]
@@ -96,21 +110,18 @@
 				item: { count: 1, id: "minecraft:stone" }
 				type: "item"
 			}]
-			x: 5.5d
+			x: 8.0d
 			y: -0.5d
 		}
 		{
-			dependencies: [
-				"0CEC9DBAD16BC8F1"
-				"7B58E118F79AC42C"
-			]
+			dependencies: ["63991A9E3FE569BD"]
 			id: "751AD3579AF3E0FC"
 			tasks: [{
 				id: "7FC30AC71B8C91E1"
 				item: { count: 1, id: "minecraft:furnace" }
 				type: "item"
 			}]
-			x: 4.0d
+			x: 7.0d
 			y: 0.0d
 		}
 		{
@@ -121,7 +132,7 @@
 				item: { count: 1, id: "minecraft:stone_pickaxe" }
 				type: "item"
 			}]
-			x: 6.0d
+			x: 8.5d
 			y: -2.0d
 		}
 		{
@@ -139,8 +150,8 @@
 					type: "item"
 				}
 			]
-			x: 7.5d
-			y: -2.0d
+			x: 10.0d
+			y: -1.5d
 		}
 		{
 			dependencies: ["751AD3579AF3E0FC"]
@@ -157,7 +168,7 @@
 					type: "item"
 				}
 			]
-			x: 5.5d
+			x: 8.0d
 			y: 0.5d
 		}
 		{
@@ -168,7 +179,7 @@
 				item: { count: 1, id: "productivemetalworks:black_fire_bricks" }
 				type: "item"
 			}]
-			x: 6.0d
+			x: 8.5d
 			y: 2.0d
 		}
 		{
@@ -201,8 +212,8 @@
 					type: "item"
 				}
 			]
-			x: 7.5d
-			y: 2.0d
+			x: 10.0d
+			y: 1.5d
 		}
 		{
 			dependencies: [
@@ -215,29 +226,8 @@
 				item: { count: 1, id: "productivemetalworks:liquid_heating_coil" }
 				type: "item"
 			}]
-			x: 8.0d
+			x: 10.5d
 			y: 0.0d
-		}
-		{
-			dependencies: ["07608567D3861BC4"]
-			id: "3462E56215626EBE"
-			tasks: [{
-				id: "0963B296BD5BBBBC"
-				type: "checkmark"
-			}]
-			x: 9.5d
-			y: 0.0d
-		}
-		{
-			dependencies: ["3462E56215626EBE"]
-			id: "39061C0CA29BF636"
-			tasks: [{
-				id: "535157E9539ECA45"
-				item: { count: 1, id: "minecraft:iron_ingot" }
-				type: "item"
-			}]
-			x: 10.0d
-			y: 1.5d
 		}
 		{
 			dependencies: ["0A40F39FA68CB9C5"]
@@ -247,11 +237,11 @@
 				item: { count: 1, id: "productivemetalworks:casting_basin" }
 				type: "item"
 			}]
-			x: 7.5d
-			y: 3.5d
+			x: 10.0d
+			y: 3.0d
 		}
 		{
-			dependencies: ["63991A9E3FE569BD"]
+			dependencies: ["3CC615CC88E197B9"]
 			id: "78B779581AD7F88A"
 			tasks: [
 				{
@@ -270,19 +260,19 @@
 					type: "item"
 				}
 			]
-			x: 1.5d
+			x: 0.5d
 			y: 1.0d
 		}
 		{
-			dependencies: ["39061C0CA29BF636"]
+			dependencies: ["2DCD3296AAF4518E"]
 			id: "4A67E1707E7FECFE"
 			tasks: [{
 				id: "1D1470293ED20999"
 				item: { count: 1, id: "minecraft:iron_pickaxe" }
 				type: "item"
 			}]
-			x: 11.0d
-			y: 1.5d
+			x: 13.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["4A67E1707E7FECFE"]
@@ -299,7 +289,7 @@
 					type: "item"
 				}
 			]
-			x: 11.5d
+			x: 14.0d
 			y: 0.0d
 		}
 		{
@@ -310,7 +300,7 @@
 				item: { count: 1, id: "refurbished_furniture:workbench" }
 				type: "item"
 			}]
-			x: 12.0d
+			x: 14.5d
 			y: -1.0d
 		}
 		{
@@ -328,7 +318,7 @@
 					type: "item"
 				}
 			]
-			x: 12.0d
+			x: 14.5d
 			y: 1.0d
 		}
 		{
@@ -346,7 +336,7 @@
 					type: "item"
 				}
 			]
-			x: 14.5d
+			x: 17.0d
 			y: -0.5d
 		}
 		{
@@ -360,7 +350,7 @@
 				item: { count: 1, id: "roots:runestone" }
 				type: "item"
 			}]
-			x: 13.0d
+			x: 15.5d
 			y: 0.0d
 		}
 		{
@@ -383,13 +373,13 @@
 					type: "item"
 				}
 			]
-			x: 14.5d
+			x: 17.0d
 			y: 0.5d
 		}
 		{
 			dependencies: [
-				"245EC0E01AAF5762"
-				"182CFFC1754A58F3"
+				"11A98FF1161FD3E6"
+				"395B230280832D54"
 			]
 			id: "3A1E72B503BE9789"
 			tasks: [{
@@ -397,7 +387,7 @@
 				item: { count: 1, id: "modular_machinery_reborn:modularium" }
 				type: "item"
 			}]
-			x: 16.0d
+			x: 21.0d
 			y: 0.0d
 		}
 		{
@@ -435,7 +425,7 @@
 					type: "item"
 				}
 			]
-			x: 17.5d
+			x: 22.5d
 			y: 0.0d
 		}
 		{
@@ -446,7 +436,98 @@
 				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:ingots/steel)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			x: 19.0d
+			x: 24.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["299D7F9988EEAB1A"]
+			id: "48748F16856615D1"
+			tasks: [{
+				dimension: "eternal_starlight:starlight"
+				id: "3821374CF16D872B"
+				type: "dimension"
+			}]
+			x: 20.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"245EC0E01AAF5762"
+				"182CFFC1754A58F3"
+			]
+			id: "299D7F9988EEAB1A"
+			tasks: [{
+				id: "6B7296D46E18B108"
+				type: "checkmark"
+			}]
+			x: 18.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["48748F16856615D1"]
+			id: "11A98FF1161FD3E6"
+			tasks: [{
+				id: "5EB6AC0BF27CEC78"
+				item: { count: 1, id: "eternal_starlight:thermal_springstone_ingot" }
+				type: "item"
+			}]
+			x: 20.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["48748F16856615D1"]
+			id: "395B230280832D54"
+			tasks: [{
+				id: "010D8073C531A097"
+				item: { count: 1, id: "eternal_starlight:aureate_flower" }
+				type: "item"
+			}]
+			x: 20.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["7B58E118F79AC42C"]
+			id: "2CFDCE14A89CF8E6"
+			tasks: [
+				{
+					id: "6A8C2B52394392DD"
+					type: "checkmark"
+				}
+				{
+					id: "08D92EDFACCC9420"
+					item: { count: 1, id: "minecraft:stone_pickaxe" }
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["30104B579AC5C4E5"]
+			id: "417463D48E12DACB"
+			tasks: [
+				{
+					id: "2A65DE5E455B79A9"
+					item: { count: 1, id: "minecraft:iron_ingot" }
+					type: "item"
+				}
+				{
+					id: "6AE83A2F5959852F"
+					item: { count: 1, id: "minecraft:iron_block" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["07608567D3861BC4"]
+			id: "2DCD3296AAF4518E"
+			tasks: [{
+				id: "37FBD2641E4F2C69"
+				type: "checkmark"
+			}]
+			x: 11.5d
 			y: 0.0d
 		}
 	]
