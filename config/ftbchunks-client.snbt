@@ -133,100 +133,100 @@
 		# Default: true
 		entity_heads: true
 		entity_icon: {
-			"livingthings:seahorse": true
-			"aquaculture:minnow": false
-			"livingthings:peacock": true
-			"minecraft:axolotl": true
-			"minecraft:vindicator": true
-			"creeperoverhaul:bamboo_creeper": true
+			"creeperoverhaul:beach_creeper": true
+			"livingthings:koala": true
+			"roots:deer": true
+			"aquaculture:brown_trout": false
 			"livingthings:penguin": true
-			"irons_spellbooks:pyromancer": true
-			"aquaculture:gar": false
-			"minecraft:salmon": false
-			"minecraft:horse": true
+			"minecraft:trader_llama": true
+			"minecraft:zombie": true
 			"minecraft:drowned": true
-			"minecraft:chicken": true
-			"minecraft:parrot": true
-			"minecraft:pillager": true
-			"minecraft:tropical_fish": false
-			"livingthings:snail": true
+			"roots:purple_sprout": true
+			"minecraft:bee": true
+			"aquaculture:minnow": false
 			"minecraft:cave_spider": true
 			"aquaculture:atlantic_herring": false
-			"aquaculture:catfish": false
-			"minecraft:witch": true
-			"minecraft:cat": true
-			"minecraft:slime": true
-			"minecraft:wandering_trader": true
-			"livingthings:shark": true
-			"aquaculture:red_grouper": false
-			"minecraft:phantom": true
-			"minecraft:skeleton_horse": true
-			"minecraft:spider": true
-			"minecraft:skeleton": true
-			"creeperoverhaul:beach_creeper": true
-			"irons_spellbooks:priest": true
-			"minecraft:dolphin": true
-			"irons_spellbooks:cryomancer": true
-			"creeperoverhaul:jungle_creeper": true
-			"minecraft:sheep": true
-			"alshanex_familiars:hunter_pet": true
-			"aquaculture:carp": false
-			"livingthings:flamingo": true
-			"aquaculture:smallmouth_bass": false
-			"minecraft:turtle": true
-			"bosses_of_mass_destruction:lich": true
-			"aquaculture:muskellunge": false
-			"roots:beetle": true
-			"aquaculture:tambaqui": false
-			"minecraft:villager": true
-			"roots:purple_sprout": true
-			"minecraft:bat": true
-			"minecraft:creeper": true
-			"irons_spellbooks:necromancer": true
-			"aquaculture:atlantic_halibut": false
-			"minecraft:pig": true
-			"livingthings:koala": true
-			"minecraft:pufferfish": false
-			"aquaculture:perch": false
-			"aquaculture:tuna": false
-			"creeperoverhaul:cave_creeper": true
-			"aquaculture:bluegill": false
-			"forbidden_arcanus:lost_soul": true
-			"irons_spellbooks:archevoker": true
-			"minecraft:zombie_villager": true
-			"minecraft:cod": false
 			"creeperoverhaul:ocean_creeper": true
+			"minecraft:slime": true
+			"aquaculture:catfish": false
+			"roots:beetle": true
+			"livingthings:crab": true
+			"aquaculture:bluegill": false
 			"minecraft:guardian": true
-			"biomeswevegone:oddion": true
+			"artifacts:mimic": true
+			"minecraft:creeper": true
+			"irons_spellbooks:pyromancer": true
 			"minecraft:squid": true
-			"cataclysm:ender_guardian": true
-			"roots:deer": true
-			"minecraft:fox": true
-			"minecraft:rabbit": true
-			"minecraft:wolf": true
-			"minecraft:bee": true
-			"biomeswevegone:man_o_war": true
-			"aquaculture:rainbow_trout": false
-			"aquaculture:jellyfish": false
-			"minecraft:glow_squid": true
+			"biomeswevegone:oddion": true
+			"minecraft:salmon": false
+			"minecraft:pig": true
+			"minecraft:ravager": true
 			"minecraft:iron_golem": true
-			"aquaculture:arrau_turtle": false
+			"minecraft:pillager": true
+			"aquaculture:tambaqui": false
+			"minecraft:axolotl": true
+			"minecraft:fox": true
+			"alshanex_familiars:mage_pet": true
+			"minecraft:skeleton": true
+			"minecraft:pufferfish": false
+			"aquaculture:smallmouth_bass": false
+			"aquaculture:tuna": false
+			"minecraft:horse": true
+			"minecraft:phantom": true
 			"roots:owl": true
-			"minecraft:trader_llama": true
-			"aquaculture:piranha": false
-			"aquaculture:arapaima": true
+			"irons_spellbooks:necromancer": true
 			"livingthings:raccoon": true
 			"minecraft:cow": true
-			"aquaculture:brown_trout": false
-			"minecraft:zombie": true
-			"minecraft:ravager": true
-			"livingthings:crab": true
-			"minecraft:enderman": true
+			"alshanex_familiars:hunter_pet": true
+			"minecraft:vindicator": true
+			"irons_spellbooks:priest": true
+			"minecraft:villager": true
+			"forbidden_arcanus:lost_soul": true
+			"bosses_of_mass_destruction:lich": true
+			"minecraft:cod": false
 			"minecraft:stray": true
-			"artifacts:mimic": true
+			"aquaculture:gar": false
+			"minecraft:bat": true
+			"biomeswevegone:man_o_war": true
+			"livingthings:seahorse": true
+			"minecraft:wandering_trader": true
+			"irons_spellbooks:archevoker": true
+			"minecraft:enderman": true
+			"livingthings:peacock": true
+			"irons_spellbooks:cryomancer": true
+			"aquaculture:atlantic_halibut": false
+			"livingthings:snail": true
+			"aquaculture:rainbow_trout": false
+			"minecraft:cat": true
+			"creeperoverhaul:cave_creeper": true
+			"minecraft:chicken": true
+			"livingthings:shark": true
+			"aquaculture:red_grouper": false
+			"minecraft:glow_squid": true
+			"minecraft:parrot": true
+			"creeperoverhaul:bamboo_creeper": true
+			"minecraft:wolf": true
+			"cataclysm:ender_guardian": true
+			"aquaculture:piranha": false
+			"aquaculture:carp": false
+			"minecraft:turtle": true
+			"minecraft:sheep": true
+			"aquaculture:jellyfish": false
+			"minecraft:dolphin": true
+			"aquaculture:arrau_turtle": false
+			"aquaculture:muskellunge": false
+			"minecraft:rabbit": true
+			"aquaculture:perch": false
+			"minecraft:tropical_fish": false
+			"creeperoverhaul:jungle_creeper": true
+			"minecraft:spider": true
+			"minecraft:skeleton_horse": true
+			"livingthings:flamingo": true
 			"livingthings:mantaray": true
+			"minecraft:witch": true
+			"aquaculture:arapaima": true
+			"minecraft:zombie_villager": true
 			"alshanex_familiars:druid_pet": true
-			"alshanex_familiars:mage_pet": true
 		}
 		
 		# Minimap font scaling (values not a multiple of 0.5 may look bad)

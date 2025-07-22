@@ -36,8 +36,8 @@
 					type: "item"
 				}
 			]
-			x: 1.5d
-			y: 0.0d
+			x: -1.0d
+			y: -0.5d
 		}
 		{
 			dependencies: ["347255E5B6B39D8A"]
@@ -47,8 +47,230 @@
 				item: { count: 1, id: "nautec:aquarine_steel_ingot" }
 				type: "item"
 			}]
+			x: -1.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3D0EEBD8542F4415"]
+			id: "16B0BF5B7B40D420"
+			tasks: [{
+				id: "36B499ED41913326"
+				item: { count: 1, id: "nautec:mixer" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["16B0BF5B7B40D420"]
+			id: "3BD13467D522E84D"
+			tasks: [{
+				id: "672FA3B6C0871520"
+				item: { count: 1, id: "nautec:eas_bucket" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["3BD13467D522E84D"]
+			id: "5CD0544457316419"
+			tasks: [{
+				id: "5E1A159F654531B3"
+				item: { count: 1, id: "oritech:enderic_lens" }
+				type: "item"
+			}]
 			x: 3.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["5CD0544457316419"]
+			id: "571631E476B40498"
+			tasks: [{
+				id: "129A5AA490DE163D"
+				item: { count: 1, id: "oritech:laser_arm_block" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["571631E476B40498"]
+			id: "469E9AB8E73867C7"
+			tasks: [{
+				id: "33B55073C6B6BC3C"
+				item: { count: 1, id: "oritech:fluxite" }
+				type: "item"
+			}]
+			x: 1.5d
 			y: 0.0d
+		}
+		{
+			dependencies: ["469E9AB8E73867C7"]
+			id: "13459D73924CCC47"
+			tasks: [{
+				id: "6B29EB7AD80ED4E5"
+				item: { count: 1, id: "oritech:energite_ingot" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["4FA479F7A44A413B"]
+			id: "1ED4929A778D5B2A"
+			tasks: [{
+				id: "0590EFD6B758D88A"
+				item: { count: 1, id: "electrodynamics:circuitbasic" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["13459D73924CCC47"]
+			id: "4FA479F7A44A413B"
+			tasks: [{
+				id: "1C60023DCE004382"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["1ED4929A778D5B2A"]
+			id: "14D84304D9E3B6CE"
+			tasks: [{
+				id: "6F60E2171889D2F1"
+				item: { count: 1, id: "electrodynamics:wiremill" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["14D84304D9E3B6CE"]
+			id: "1928C46B554C5DD0"
+			tasks: [
+				{
+					id: "0334B793AB9B5597"
+					item: { count: 1, id: "electrodynamics:wirecopper" }
+					type: "item"
+				}
+				{
+					id: "66781A2D74FE8AB7"
+					item: { count: 1, id: "electrodynamics:coil" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["1928C46B554C5DD0"]
+			id: "31F6B900AE1DE4CD"
+			tasks: [{
+				id: "5F18EB952E7E25DB"
+				item: { count: 1, id: "electrodynamics:motor" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["31F6B900AE1DE4CD"]
+			id: "15911FF54D682CBE"
+			tasks: [{
+				id: "4EEF0318D390C8BF"
+				item: { count: 1, id: "electrodynamics:electricfurnace" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["15911FF54D682CBE"]
+			id: "134DEA1D6762FF9D"
+			tasks: [{
+				id: "57264D83BB7854CE"
+				item: { count: 1, id: "electrodynamics:electricarcfurnace" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["134DEA1D6762FF9D"]
+			id: "265F519580EB6D88"
+			tasks: [{
+				id: "1BCC8359019CFFA0"
+				item: { count: 1, id: "electrodynamics:ingotbronze" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["1B1B33213C872722"]
+			id: "7CC2C029B63C79E0"
+			tasks: [{
+				id: "6957A09C146B27BF"
+				item: { count: 1, id: "electrodynamics:circuitadvanced" }
+				type: "item"
+			}]
+			x: 11.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["265F519580EB6D88"]
+			id: "2DDDD27DC8F6711C"
+			tasks: [{
+				id: "2D37767670E56219"
+				item: { count: 1, id: "justdirethings:gooblock_tier1" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["2DDDD27DC8F6711C"]
+			id: "1B1B33213C872722"
+			tasks: [{
+				id: "3934323A2D100A25"
+				item: { count: 1, id: "justdirethings:ferricore_ingot" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["7CC2C029B63C79E0"]
+			id: "1E4FCB9689875720"
+			tasks: [{
+				id: "45B5A18A8CF29B1A"
+				item: { count: 1, id: "electrodynamics:mineralcrusher" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["1E4FCB9689875720"]
+			id: "3EAA3623DF8859E4"
+			tasks: [
+				{
+					id: "0730C68F6669D79B"
+					item: { count: 1, id: "electrodynamics:oxidedititanium" }
+					type: "item"
+				}
+				{
+					id: "6BA5E3D9BA3A775F"
+					item: { count: 1, id: "electrodynamics:ingottitanium" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: 0.5d
 		}
 	]
 }

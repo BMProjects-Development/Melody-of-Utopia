@@ -76,8 +76,8 @@
 				item: { count: 1, id: "oritech:assembler_block" }
 				type: "item"
 			}]
-			x: 4.0d
-			y: 0.0d
+			x: 3.0d
+			y: 1.5d
 		}
 		{
 			dependencies: ["3756B701E85AFD43"]
@@ -88,7 +88,7 @@
 				type: "item"
 			}]
 			x: 4.5d
-			y: 1.5d
+			y: 2.0d
 		}
 		{
 			dependencies: ["60203BD5A024FF45"]
@@ -131,8 +131,8 @@
 				item: { count: 1, id: "enchanted:witch_oven" }
 				type: "item"
 			}]
-			x: 9.0d
-			y: -1.0d
+			x: 8.5d
+			y: -1.5d
 		}
 		{
 			dependencies: ["65FA1A46DFAEAF51"]
@@ -149,8 +149,8 @@
 					type: "item"
 				}
 			]
-			x: 10.5d
-			y: -1.0d
+			x: 10.0d
+			y: -1.5d
 		}
 		{
 			dependencies: ["1DCE3BE041FCB333"]
@@ -160,7 +160,7 @@
 				item: { count: 1, id: "enchanted:distillery" }
 				type: "item"
 			}]
-			x: 11.5d
+			x: 10.5d
 			y: 0.0d
 		}
 		{
@@ -171,8 +171,8 @@
 				item: { count: 1, id: "enchanted:tear_of_the_goddess" }
 				type: "item"
 			}]
-			x: 12.0d
-			y: -1.5d
+			x: 10.0d
+			y: 1.5d
 		}
 		{
 			dependencies: ["5535D3641C565621"]
@@ -182,7 +182,7 @@
 				item: { count: 1, id: "enchanted:gypsum" }
 				type: "item"
 			}]
-			x: 12.0d
+			x: 11.0d
 			y: 1.5d
 		}
 		{
@@ -196,8 +196,8 @@
 				item: { count: 1, id: "enchanted:ritual_chalk" }
 				type: "item"
 			}]
-			x: 13.0d
-			y: 0.0d
+			x: 10.5d
+			y: 2.5d
 		}
 		{
 			dependencies: ["16A954157B56BFAC"]
@@ -207,8 +207,8 @@
 				item: { count: 1, id: "enchanted:golden_chalk" }
 				type: "item"
 			}]
-			x: 14.5d
-			y: 0.0d
+			x: 12.0d
+			y: 3.0d
 		}
 		{
 			dependencies: ["57B9E5A5801788D4"]
@@ -218,8 +218,8 @@
 				item: { count: 1, id: "enchanted:attuned_stone_charged" }
 				type: "item"
 			}]
-			x: 15.0d
-			y: -1.0d
+			x: 13.5d
+			y: 2.5d
 		}
 		{
 			dependencies: ["4AE2492ACE20C190"]
@@ -229,7 +229,7 @@
 				item: { count: 1, id: "malum:crude_scythe" }
 				type: "item"
 			}]
-			x: 17.0d
+			x: 14.5d
 			y: -1.5d
 		}
 		{
@@ -240,7 +240,7 @@
 				item: { count: 1, id: "malum:spirit_altar" }
 				type: "item"
 			}]
-			x: 17.0d
+			x: 14.5d
 			y: 1.5d
 		}
 		{
@@ -254,7 +254,7 @@
 				item: { count: 1, id: "malum:hex_ash" }
 				type: "item"
 			}]
-			x: 18.0d
+			x: 15.5d
 			y: 1.0d
 		}
 		{
@@ -268,7 +268,7 @@
 				item: { count: 1, id: "malum:runewood_totem_base" }
 				type: "item"
 			}]
-			x: 19.0d
+			x: 16.5d
 			y: 0.0d
 		}
 		{
@@ -279,7 +279,7 @@
 				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(malum:spirits)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			x: 18.0d
+			x: 15.5d
 			y: -1.0d
 		}
 		{
@@ -296,8 +296,8 @@
 					type: "item"
 				}
 			]
-			x: 16.0d
-			y: -1.0d
+			x: 13.5d
+			y: 1.0d
 		}
 		{
 			dependencies: ["4F2581E963AA8864"]
@@ -307,7 +307,7 @@
 				item: { count: 1, id: "malum:refined_soulstone" }
 				type: "item"
 			}]
-			x: 16.5d
+			x: 14.0d
 			y: 0.0d
 		}
 	]
