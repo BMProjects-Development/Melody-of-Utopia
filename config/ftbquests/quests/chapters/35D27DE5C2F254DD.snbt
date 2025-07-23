@@ -197,7 +197,7 @@
 				item: { count: 1, id: "productivemetalworks:casting_basin" }
 				type: "item"
 			}]
-			x: 10.0d
+			x: 9.5d
 			y: -3.0d
 		}
 		{
@@ -337,17 +337,14 @@
 			y: 0.5d
 		}
 		{
-			dependencies: [
-				"11A98FF1161FD3E6"
-				"395B230280832D54"
-			]
+			dependencies: ["5C604A864EC4E4E5"]
 			id: "3A1E72B503BE9789"
 			tasks: [{
 				id: "03AA3F362B146562"
 				item: { count: 1, id: "modular_machinery_reborn:modularium" }
 				type: "item"
 			}]
-			x: 21.0d
+			x: 22.5d
 			y: 0.0d
 		}
 		{
@@ -385,7 +382,7 @@
 					type: "item"
 				}
 			]
-			x: 22.5d
+			x: 24.0d
 			y: 0.0d
 		}
 		{
@@ -396,7 +393,7 @@
 				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:ingots/steel)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			x: 24.0d
+			x: 25.5d
 			y: 0.0d
 		}
 		{
@@ -511,6 +508,19 @@
 			}]
 			x: 10.0d
 			y: 1.5d
+		}
+		{
+			dependencies: [
+				"11A98FF1161FD3E6"
+				"395B230280832D54"
+			]
+			id: "5C604A864EC4E4E5"
+			tasks: [{
+				id: "18E556DF65329423"
+				type: "checkmark"
+			}]
+			x: 21.0d
+			y: 0.0d
 		}
 	]
 }
