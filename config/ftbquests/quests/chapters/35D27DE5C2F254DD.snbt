@@ -15,18 +15,13 @@
 			id: "3CC615CC88E197B9"
 			tasks: [
 				{
-					id: "1AADDE31F9E10660"
-					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(minecraft:logs)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-					type: "item"
-				}
-				{
-					id: "769BB7AED8FCD30B"
-					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(minecraft:planks)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-					type: "item"
-				}
-				{
 					id: "526F2A65CA0FB968"
 					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:rods/wooden)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					id: "1A46F1F4B43582DA"
+					item: { count: 1, id: "roots:wildroot" }
 					type: "item"
 				}
 			]
@@ -204,11 +199,6 @@
 			dependencies: ["3CC615CC88E197B9"]
 			id: "78B779581AD7F88A"
 			tasks: [
-				{
-					id: "23421C8D2CBDFEB5"
-					item: { count: 1, id: "roots:wildroot" }
-					type: "item"
-				}
 				{
 					id: "50AA7E6A6A446658"
 					item: { count: 1, id: "roots:wooden_knife" }
