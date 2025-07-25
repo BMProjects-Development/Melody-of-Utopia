@@ -1,0 +1,36 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "6_768A9D4291EF976D"
+	group: "54CCFF10D3A78C5A"
+	icon: {
+		id: "stellaris:rocket_nose_cone"
+	}
+	id: "768A9D4291EF976D"
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["3B88A3DB5D253B84"]
+			id: "47C2B0A36B8F3BB2"
+			tasks: [{
+				id: "370B85FACF9038F2"
+				item: { count: 1, id: "stellaris:rocket_station" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["47C2B0A36B8F3BB2"]
+			id: "16E72E135A55C617"
+			tasks: [{
+				id: "6DF19140EE01E84F"
+				item: { components: { "stellaris:rocket_component": { fuel: 5000, fuel_capacity: 5000, fuel_texture: "stellaris:util/energy_full", fuel_type: "radioactive", model: "tiny", skin: "stellaris" } }, count: 1, id: "stellaris:rocket" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+	]
+}

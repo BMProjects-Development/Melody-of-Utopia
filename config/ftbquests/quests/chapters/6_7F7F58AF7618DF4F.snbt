@@ -161,5 +161,125 @@
 			x: 8.0d
 			y: 0.0d
 		}
+		{
+			dependencies: ["3B7EDF9B875BB152"]
+			id: "00A44C69F95F0A40"
+			tasks: [{
+				id: "28B1414B260EB3C7"
+				item: { count: 1, id: "electrodynamics:platestainlesssteel" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["00A44C69F95F0A40"]
+			id: "0DF23DCB8CDCED88"
+			tasks: [{
+				id: "3D5C67ED041E2F36"
+				item: { count: 1, id: "electrodynamics:reinforcedalloyer" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0DF23DCB8CDCED88"]
+			id: "6E63DE9690FA45D8"
+			tasks: [{
+				id: "35BE0E1D18F6F6A9"
+				item: { count: 1, id: "electrodynamics:ingottitaniumcarbide" }
+				type: "item"
+			}]
+			x: 11.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["0DF23DCB8CDCED88"]
+			id: "5187F644DAF7C6F9"
+			tasks: [{
+				id: "427B92F7F84891E6"
+				item: { count: 1, id: "electrodynamics:ingothslasteel" }
+				type: "item"
+			}]
+			x: 11.5d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"6E63DE9690FA45D8"
+				"5187F644DAF7C6F9"
+			]
+			id: "761667EC2F1AF49A"
+			tasks: [
+				{
+					id: "20473B1646CF2336"
+					item: { count: 1, id: "electrodynamics:platetitaniumcarbide" }
+					type: "item"
+				}
+				{
+					id: "5F075CFBB9B32CB5"
+					item: { count: 1, id: "electrodynamics:platehslasteel" }
+					type: "item"
+				}
+			]
+			x: 12.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["761667EC2F1AF49A"]
+			id: "31FC8B84A780049E"
+			tasks: [{
+				id: "3A6BC7802FEE9795"
+				item: { count: 1, id: "nuclearscience:gascentrifuge" }
+				type: "item"
+			}]
+			x: 14.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["31FC8B84A780049E"]
+			id: "7238074FAEF35693"
+			tasks: [{
+				id: "16FFF11BF54CA7A9"
+				item: { count: 1, id: "nuclearscience:uranium235" }
+				type: "item"
+			}]
+			x: 15.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7238074FAEF35693"]
+			id: "5EA2A3E3C6EFE9DC"
+			tasks: [{
+				id: "3F7DE83EB10D1DDC"
+				item: { count: 1, id: "nuclearscience:fuelleuo2" }
+				type: "item"
+			}]
+			x: 17.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5EA2A3E3C6EFE9DC"]
+			id: "4845D70325C5D6B8"
+			tasks: [{
+				id: "43413158CE9B6DBD"
+				item: { count: 1, id: "nuclearscience:fissionreactorcore" }
+				type: "item"
+			}]
+			x: 18.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4845D70325C5D6B8"]
+			id: "3B88A3DB5D253B84"
+			tasks: [{
+				id: "7F4F0CF6C5B11AA1"
+				item: { count: 1, id: "nuclearscience:actinium225" }
+				type: "item"
+			}]
+			x: 20.0d
+			y: 0.0d
+		}
 	]
 }
