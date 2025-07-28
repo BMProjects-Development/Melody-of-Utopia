@@ -1,7 +1,7 @@
 {
   "category": "caupona:cook_recipes",
   "icon": "caupona:egg_drop_soup",
-  "name": "Egg Drop Soup",
+  "name": "Яичный суп",
   "pages": [
     {
       "type": "caupona:cookrecipe",

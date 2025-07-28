@@ -1,28 +1,28 @@
 {
-  "name": "Dispense tweaks",
+  "name": "Твики для раздатчика",
   "icon": "minecraft:dispenser",
   "category": "caupona:tweaks",
   "sortnum": 0,
   "pages": [
     {
       "type": "text",
-      "text": "Dispensers now have a few new functions to automate cooking."
+      "text": "Раздатчики теперь имеют несколько новых функций для автоматизации приготовления пищи."
     },
     {
       "type": "text",
-      "text": "When there are bowls or buckets inside a dispenser, it would try to drain fluid containers in front of it. This can be used for automating stew output."
+      "text": "Если внутри раздатчика есть миски или ведра, он попытается слить жидкость из контейнеров перед собой. Это можно использовать для автоматизации получения тушеного мяса."
     },
-     {
+    {
       "type": "text",
-      "text": "When there are water buckets or bowls of stew inside a dispenser, it would try to fill the fluid container in front of it. This can be used to add water to pots automatically, or to automate fluid mixing."
+      "text": "Если внутри раздатчика есть ведра с водой или миски с тушеным мясом, он попытается наполнить контейнер для жидкости перед собой. Это можно использовать для автоматического добавления воды в котлы или для автоматизации смешивания жидкостей."
     },
-     {
+    {
       "type": "text",
-      "text": "When there are oil bottles inside a dispenser, and there is a gravy boat (placed oil bottle) in front, it would try to replace the gravy boat with the ones in its inventory. This can be used for automating oil restocking."
+      "text": "Если внутри раздатчика есть бутылки с маслом, а перед ним находится соусница (размещенная бутылка с маслом), он попытается заменить соусницу на те, что находятся в его инвентаре. Это можно использовать для автоматизации пополнения запасов масла."
     },
-     {
+    {
       "type": "text",
-      "text": "Also, putting bowls inside a dispenser allows it to take out cooked dishes from frying pans. Putting spice jars inside dispenser can replace other spice jars in GUIs of utensils, while putting flower pots inside can withdraw the spices."
+      "text": "Также, если поместить миски внутрь раздатчика, он сможет вынимать приготовленные блюда со сковородок. Помещение баночек со специями внутрь раздатчика может заменить другие баночки со специями в интерфейсах утвари, а помещение цветочных горшков внутрь может вынимать специи."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "category": "caupona:sautee_recipes",
   "icon": "caupona:sauteed_beef",
-  "name": "Sautéed Beef",
+  "name": "Жареная говядина",
   "pages": [
     {
       "type": "caupona:fryrecipe",

@@ -1,7 +1,7 @@
 {
   "category": "caupona:cook_recipes",
   "icon": "caupona:gruel",
-  "name": "Gruel",
+  "name": "Баланда",
   "pages": [
     {
       "type": "caupona:cookrecipe",

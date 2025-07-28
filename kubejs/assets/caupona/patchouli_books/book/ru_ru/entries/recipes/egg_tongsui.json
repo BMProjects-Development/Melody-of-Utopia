@@ -1,7 +1,7 @@
 {
   "category": "caupona:cook_recipes",
   "icon": "caupona:egg_tongsui",
-  "name": "Egg Tongsui",
+  "name": "Яичный тонгсуй",
   "pages": [
     {
       "type": "caupona:cookrecipe",

@@ -1,7 +1,7 @@
 {
   "category": "caupona:sautee_recipes",
   "icon": "caupona:seared_poultry",
-  "name": "Seared Poultry",
+  "name": "Жареная птица",
   "pages": [
     {
       "type": "caupona:fryrecipe",

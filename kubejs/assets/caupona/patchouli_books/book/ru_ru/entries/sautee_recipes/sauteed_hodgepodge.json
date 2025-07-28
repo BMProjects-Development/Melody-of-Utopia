@@ -1,7 +1,7 @@
 {
   "category": "caupona:sautee_recipes",
   "icon": "caupona:sauteed_hodgepodge",
-  "name": "Sautéed Hodge-Podge",
+  "name": "Жареная солянка",
   "pages": [
     {
       "type": "caupona:fryrecipe",

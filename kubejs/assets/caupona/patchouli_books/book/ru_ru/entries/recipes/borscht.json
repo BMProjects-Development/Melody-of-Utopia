@@ -1,7 +1,7 @@
 {
   "category": "caupona:cook_recipes",
   "icon": "caupona:borscht",
-  "name": "Borscht",
+  "name": "Борщик (вкусный)",
   "pages": [
     {
       "type": "caupona:cookrecipe",

@@ -1,7 +1,7 @@
 {
   "category": "caupona:sautee_recipes",
   "icon": "caupona:seared_fillet",
-  "name": "Seared Fillet",
+  "name": "Жареное филе",
   "pages": [
     {
       "type": "caupona:fryrecipe",

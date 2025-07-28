@@ -1,7 +1,7 @@
 {
   "category": "caupona:sautee_recipes",
   "icon": "caupona:sauteed_greens",
-  "name": "Sautéed Greens",
+  "name": "Жареная зелень",
   "pages": [
     {
       "type": "caupona:fryrecipe",

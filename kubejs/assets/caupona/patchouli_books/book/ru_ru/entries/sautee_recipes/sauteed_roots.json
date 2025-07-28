@@ -1,7 +1,7 @@
 {
   "category": "caupona:sautee_recipes",
   "icon": "caupona:sauteed_roots",
-  "name": "Sautéed Roots",
+  "name": "Жареные корни",
   "pages": [
     {
       "type": "caupona:fryrecipe",

@@ -1,7 +1,7 @@
 {
   "category": "caupona:sautee_recipes",
   "icon": "caupona:sauteed_seafood",
-  "name": "Sautéed Seafood",
+  "name": "Жареные морепродукты",
   "pages": [
     {
       "type": "caupona:fryrecipe",

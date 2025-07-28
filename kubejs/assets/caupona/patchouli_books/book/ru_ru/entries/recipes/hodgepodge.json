@@ -1,7 +1,7 @@
 {
   "category": "caupona:cook_recipes",
   "icon": "caupona:hodgepodge",
-  "name": "Hodge-Podge",
+  "name": "Солянка",
   "pages": [
     {
       "type": "caupona:cookrecipe",

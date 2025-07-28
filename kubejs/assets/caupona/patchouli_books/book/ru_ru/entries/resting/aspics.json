@@ -1,16 +1,16 @@
 {
-	"name": "Aspics",
+	"name": "Аспики",
 	"icon": "caupona:poultry_soup_aspic",
 	"category": "caupona:resting",
 	"sortnum": 0,
 	"pages": [
 		{
 			"type": "text",
-			"text": "All stews $(l:intro/base)with stoke base$(/l) can turn into aspics when rested. Aspics can stack and keep all the properties of the stews"
+			"text": "Все тушеные блюда $(l:intro/base)на основе бульона$(/l) могут превращаться в аспики при отстаивании. Аспики могут складываться и сохраняют все свойства тушеных блюд."
 		},
 		{
 			"type": "text",
-			"text": "Aspics can be heated in stew pots (no fluid required) or portable braziers (one bowl of water required) to turn back into stews."
+			"text": "Аспики можно нагревать в котлах для тушения (жидкость не требуется) или переносных жаровнях (требуется одна миска воды), чтобы они снова превратились в тушеные блюда."
 		}
 	]
 }

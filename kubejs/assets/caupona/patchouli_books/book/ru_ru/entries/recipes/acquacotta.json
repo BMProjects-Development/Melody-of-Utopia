@@ -1,7 +1,7 @@
 {
   "category": "caupona:cook_recipes",
   "icon": "caupona:acquacotta",
-  "name": "Acquacotta",
+  "name": "Аккуактотта",
   "pages": [
     {
       "type": "caupona:cookrecipe",

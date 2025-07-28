@@ -1,7 +1,7 @@
 {
   "category": "caupona:cook_recipes",
   "icon": "caupona:vegetable_chowder",
-  "name": "Vegetable Chowder",
+  "name": "Овощной чаудер",
   "pages": [
     {
       "type": "caupona:cookrecipe",
