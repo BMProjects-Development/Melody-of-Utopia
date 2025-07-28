@@ -4,7 +4,7 @@
 
 ["Altar Options"]
 	#Range of altars
-	# Default: 16
+	# Default: 32
 	# Range: > 1
 	altar_range = 16
 	#Multiplier for altar power recharge rates

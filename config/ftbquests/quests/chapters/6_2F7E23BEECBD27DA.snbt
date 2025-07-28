@@ -113,15 +113,18 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["4D04C9BB4520FC99"]
+			dependencies: [
+				"4D04C9BB4520FC99"
+				"2061510B3BF6FE95"
+			]
 			id: "5DF685388B6C811A"
 			tasks: [{
 				id: "3B50207D805EC1B2"
 				item: { count: 1, id: "oritech:biosteel_ingot" }
 				type: "item"
 			}]
-			x: 8.0d
-			y: 0.0d
+			x: 7.0d
+			y: -1.5d
 		}
 		{
 			dependencies: ["5DF685388B6C811A"]
@@ -132,7 +135,7 @@
 				type: "item"
 			}]
 			x: 8.5d
-			y: -1.5d
+			y: -2.0d
 		}
 		{
 			dependencies: ["65FA1A46DFAEAF51"]
@@ -309,6 +312,74 @@
 			}]
 			x: 14.0d
 			y: 0.0d
+		}
+		{
+			dependencies: ["624EFA49A151AA4F"]
+			id: "10228A3EE05CC2DD"
+			tasks: [
+				{
+					id: "2A9441D9399D394F"
+					item: { count: 1, id: "elementalcraft:inert_crystal" }
+					type: "item"
+				}
+				{
+					id: "53865E380551D68B"
+					item: { count: 1, id: "elementalcraft:contained_crystal" }
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["10228A3EE05CC2DD"]
+			id: "282230EDC4B8D206"
+			tasks: [
+				{
+					id: "2418815FA374067F"
+					item: { count: 1, id: "elementalcraft:elementpipe_rudimentary" }
+					type: "item"
+				}
+				{
+					id: "431ADCDCF473AC8E"
+					item: { count: 1, id: "elementalcraft:small_container" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["10228A3EE05CC2DD"]
+			id: "1922F663CEF1743F"
+			tasks: [
+				{
+					id: "4849F7B8540E8FBF"
+					item: { count: 1, id: "elementalcraft:rudimentary_element_extractor" }
+					type: "item"
+				}
+				{
+					id: "398D23BBBCD88841"
+					item: { count: 1, id: "elementalcraft:infuser" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"1922F663CEF1743F"
+				"282230EDC4B8D206"
+			]
+			id: "2061510B3BF6FE95"
+			tasks: [{
+				id: "1BA55214E0B585BD"
+				item: { count: 1, id: "elementalcraft:drenched_iron_ingot" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: -3.0d
 		}
 	]
 }

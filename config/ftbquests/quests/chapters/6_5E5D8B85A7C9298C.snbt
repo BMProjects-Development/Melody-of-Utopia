@@ -113,7 +113,7 @@
 				item: { count: 1, id: "oritech:energite_ingot" }
 				type: "item"
 			}]
-			x: 3.0d
+			x: 2.5d
 			y: 0.5d
 		}
 		{
@@ -124,7 +124,7 @@
 				item: { count: 1, id: "electrodynamics:circuitbasic" }
 				type: "item"
 			}]
-			x: 5.5d
+			x: 5.0d
 			y: 1.0d
 		}
 		{
@@ -134,7 +134,7 @@
 				id: "1C60023DCE004382"
 				type: "checkmark"
 			}]
-			x: 4.5d
+			x: 4.0d
 			y: 0.5d
 		}
 		{
@@ -145,7 +145,7 @@
 				item: { count: 1, id: "electrodynamics:wiremill" }
 				type: "item"
 			}]
-			x: 5.0d
+			x: 4.5d
 			y: 2.5d
 		}
 		{
@@ -174,7 +174,7 @@
 				item: { count: 1, id: "electrodynamics:motor" }
 				type: "item"
 			}]
-			x: 7.0d
+			x: 7.5d
 			y: 3.0d
 		}
 		{
@@ -185,7 +185,7 @@
 				item: { count: 1, id: "electrodynamics:electricfurnace" }
 				type: "item"
 			}]
-			x: 8.0d
+			x: 9.0d
 			y: 2.5d
 		}
 		{
@@ -196,7 +196,7 @@
 				item: { count: 1, id: "electrodynamics:electricarcfurnace" }
 				type: "item"
 			}]
-			x: 7.5d
+			x: 8.5d
 			y: 1.0d
 		}
 		{
@@ -207,7 +207,7 @@
 				item: { count: 1, id: "electrodynamics:ingotbronze" }
 				type: "item"
 			}]
-			x: 8.5d
+			x: 9.5d
 			y: 0.5d
 		}
 		{
@@ -218,7 +218,7 @@
 				item: { count: 1, id: "electrodynamics:circuitadvanced" }
 				type: "item"
 			}]
-			x: 11.5d
+			x: 12.5d
 			y: -0.5d
 		}
 		{
@@ -229,7 +229,7 @@
 				item: { count: 1, id: "justdirethings:gooblock_tier1" }
 				type: "item"
 			}]
-			x: 10.0d
+			x: 11.0d
 			y: 0.5d
 		}
 		{
@@ -240,7 +240,7 @@
 				item: { count: 1, id: "justdirethings:ferricore_ingot" }
 				type: "item"
 			}]
-			x: 10.5d
+			x: 11.5d
 			y: -0.5d
 		}
 		{
@@ -251,7 +251,7 @@
 				item: { count: 1, id: "electrodynamics:mineralcrusher" }
 				type: "item"
 			}]
-			x: 12.0d
+			x: 13.0d
 			y: 0.5d
 		}
 		{
@@ -269,7 +269,7 @@
 					type: "item"
 				}
 			]
-			x: 13.5d
+			x: 14.5d
 			y: 0.5d
 		}
 	]

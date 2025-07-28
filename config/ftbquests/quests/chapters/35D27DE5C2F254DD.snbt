@@ -452,18 +452,11 @@
 		{
 			dependencies: ["30104B579AC5C4E5"]
 			id: "417463D48E12DACB"
-			tasks: [
-				{
-					id: "2A65DE5E455B79A9"
-					item: { count: 1, id: "minecraft:iron_ingot" }
-					type: "item"
-				}
-				{
-					id: "6AE83A2F5959852F"
-					item: { count: 1, id: "minecraft:iron_block" }
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "2A65DE5E455B79A9"
+				item: { count: 1, id: "minecraft:iron_ingot" }
+				type: "item"
+			}]
 			x: 4.0d
 			y: 0.0d
 		}
