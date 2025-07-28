@@ -26,6 +26,8 @@
     "minecraft:netherite_helmet": ["defense:30"],
     "minecraft:netherite_chestplate": ["defense:30"],
     "minecraft:netherite_leggings": ["defense:30"],
-    "minecraft:netherite_boots": ["defense:30"]
+    "minecraft:netherite_boots": ["defense:30"],
+	
+	"minecraft:diamond_ore": ["mining:5"]
   }
 }

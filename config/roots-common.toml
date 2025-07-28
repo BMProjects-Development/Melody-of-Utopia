@@ -142,3 +142,13 @@
 	drop_wildroot = true
 	#whether or not grove spores should drop from grass
 	drop_grove_spores = true
+
+[fungal_transmuter]
+	#the amount of power the Fungal Transmuter will consume per tick
+	# Default: 50
+	# Range: > 1
+	fungal_transmuter_power_per_tick = 50
+	#the maximum amount of power the Fungal Transmuter can store
+	# Default: 5000
+	# Range: > 1
+	fungal_transmuter_max_stored_power = 5000
