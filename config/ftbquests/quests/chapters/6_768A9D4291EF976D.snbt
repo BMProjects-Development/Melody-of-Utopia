@@ -11,14 +11,17 @@
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: ["3B88A3DB5D253B84"]
+			dependencies: [
+				"2599FCFDF61DD30E"
+				"3DAFF21134E7CD85"
+			]
 			id: "47C2B0A36B8F3BB2"
 			tasks: [{
 				id: "370B85FACF9038F2"
 				item: { count: 1, id: "stellaris:rocket_station" }
 				type: "item"
 			}]
-			x: 0.0d
+			x: 4.5d
 			y: 0.0d
 		}
 		{
@@ -29,8 +32,63 @@
 				item: { components: { "stellaris:rocket_component": { fuel: 5000, fuel_capacity: 5000, fuel_texture: "stellaris:util/energy_full", fuel_type: "radioactive", model: "tiny", skin: "stellaris" } }, count: 1, id: "stellaris:rocket" }
 				type: "item"
 			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3B88A3DB5D253B84"]
+			id: "544331A15A8A72EC"
+			tasks: [{
+				id: "49735C3AD7790057"
+				item: { count: 1, id: "electrodynamics:circuitultimate" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["544331A15A8A72EC"]
+			id: "57058BAE84082D0E"
+			tasks: [{
+				id: "139AE23BC12BF5DE"
+				item: { count: 1, id: "nuclearscience:particleinjector" }
+				type: "item"
+			}]
 			x: 1.5d
 			y: 0.0d
+		}
+		{
+			dependencies: ["57058BAE84082D0E"]
+			id: "676CF6021515C709"
+			tasks: [{
+				id: "01791E5235FBAE9B"
+				item: { count: 1, id: "nuclearscience:cellantimattersmall" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["676CF6021515C709"]
+			id: "3DAFF21134E7CD85"
+			tasks: [{
+				id: "1710D970E4DF699F"
+				item: { count: 1, id: "nuclearscience:cellantimatterlarge" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["57058BAE84082D0E"]
+			id: "2599FCFDF61DD30E"
+			tasks: [{
+				id: "5F0A8415468E4502"
+				item: { count: 1, id: "nuclearscience:celldarkmatter" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.5d
 		}
 	]
 }

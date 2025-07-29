@@ -340,14 +340,11 @@
 					type: "item"
 				}
 			]
-			x: 25.5d
+			x: 24.5d
 			y: 0.0d
 		}
 		{
-			dependencies: [
-				"3085223ADDD69457"
-				"0562D3BB7BD3944A"
-			]
+			dependencies: ["61DBA42A6871FC33"]
 			id: "36C013908D7732D6"
 			tasks: [
 				{
@@ -381,7 +378,7 @@
 					type: "item"
 				}
 			]
-			x: 27.5d
+			x: 29.5d
 			y: 0.0d
 		}
 		{
@@ -392,7 +389,7 @@
 				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:ingots/steel)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			x: 29.0d
+			x: 31.0d
 			y: 0.0d
 		}
 		{
@@ -403,7 +400,7 @@
 				id: "3821374CF16D872B"
 				type: "dimension"
 			}]
-			x: 23.0d
+			x: 22.0d
 			y: 0.0d
 		}
 		{
@@ -427,7 +424,7 @@
 				item: { count: 1, id: "eternal_starlight:thermal_springstone_ingot" }
 				type: "item"
 			}]
-			x: 23.5d
+			x: 22.5d
 			y: -1.5d
 		}
 		{
@@ -438,7 +435,7 @@
 				item: { count: 1, id: "eternal_starlight:aureate_flower" }
 				type: "item"
 			}]
-			x: 23.5d
+			x: 22.5d
 			y: 1.5d
 		}
 		{
@@ -519,7 +516,7 @@
 				id: "18E556DF65329423"
 				type: "checkmark"
 			}]
-			x: 24.0d
+			x: 23.0d
 			y: 0.0d
 		}
 		{
@@ -602,7 +599,7 @@
 				id: "69A93D47321B92D7"
 				type: "checkmark"
 			}]
-			x: 21.0d
+			x: 20.5d
 			y: 0.0d
 		}
 		{
@@ -613,7 +610,7 @@
 				item: { count: 1, id: "roots:primal_grove_stone" }
 				type: "item"
 			}]
-			x: 27.0d
+			x: 26.0d
 			y: -1.0d
 		}
 		{
@@ -631,8 +628,39 @@
 					type: "item"
 				}
 			]
-			x: 27.0d
+			x: 26.0d
 			y: 1.0d
+		}
+		{
+			dependencies: [
+				"3085223ADDD69457"
+				"0562D3BB7BD3944A"
+			]
+			id: "46D40484ADE7403A"
+			tasks: [{
+				id: "1F1A396EF49D1593"
+				type: "checkmark"
+			}]
+			x: 26.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["46D40484ADE7403A"]
+			id: "61DBA42A6871FC33"
+			tasks: [
+				{
+					id: "64429BA4E6AE2AE5"
+					item: { count: 1, id: "oritech:raw_nickel" }
+					type: "item"
+				}
+				{
+					id: "558C7422A78132EB"
+					item: { count: 1, id: "oritech:nickel_ingot" }
+					type: "item"
+				}
+			]
+			x: 28.0d
+			y: 0.0d
 		}
 	]
 }
