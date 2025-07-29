@@ -40,7 +40,10 @@
 			y: -1.5d
 		}
 		{
-			dependencies: ["0C6C92B9F1704873"]
+			dependencies: [
+				"0C6C92B9F1704873"
+				"06C70FABB3143298"
+			]
 			id: "624EFA49A151AA4F"
 			tasks: [
 				{
@@ -80,7 +83,10 @@
 			y: 1.5d
 		}
 		{
-			dependencies: ["3756B701E85AFD43"]
+			dependencies: [
+				"3756B701E85AFD43"
+				"772EA2735D56D57D"
+			]
 			id: "60203BD5A024FF45"
 			tasks: [{
 				id: "594A3348084230F7"
@@ -94,8 +100,8 @@
 			dependencies: ["60203BD5A024FF45"]
 			id: "4B18E1227807C4D5"
 			tasks: [{
-				id: "4650BD67A8DAF839"
-				item: { count: 1, id: "oritech:centrifuge_block" }
+				id: "119C77FF04FD11D9"
+				item: { count: 1, id: "oritech:pulverizer_block" }
 				type: "item"
 			}]
 			x: 9.0d
@@ -104,11 +110,23 @@
 		{
 			dependencies: ["4B18E1227807C4D5"]
 			id: "4D04C9BB4520FC99"
-			tasks: [{
-				id: "3B79EAF2C9DCDCB3"
-				item: { count: 1, id: "oritech:raw_biopolymer" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "1A30BD262D98857B"
+					item: { count: 1, id: "oritech:biomass" }
+					type: "item"
+				}
+				{
+					id: "0E66291C08CE70D5"
+					item: { count: 1, id: "oritech:biomass_block" }
+					type: "item"
+				}
+				{
+					id: "3B79EAF2C9DCDCB3"
+					item: { count: 1, id: "oritech:raw_biopolymer" }
+					type: "item"
+				}
+			]
 			x: 9.5d
 			y: 0.0d
 		}
@@ -138,7 +156,10 @@
 			y: -2.0d
 		}
 		{
-			dependencies: ["65FA1A46DFAEAF51"]
+			dependencies: [
+				"65FA1A46DFAEAF51"
+				"2C5452C0E8C71A2E"
+			]
 			id: "1DCE3BE041FCB333"
 			tasks: [
 				{
@@ -200,7 +221,7 @@
 				type: "item"
 			}]
 			x: 19.0d
-			y: 2.5d
+			y: 3.0d
 		}
 		{
 			dependencies: ["16A954157B56BFAC"]
@@ -210,19 +231,22 @@
 				item: { count: 1, id: "enchanted:golden_chalk" }
 				type: "item"
 			}]
-			x: 20.5d
+			x: 17.5d
 			y: 3.0d
 		}
 		{
-			dependencies: ["57B9E5A5801788D4"]
+			dependencies: [
+				"57B9E5A5801788D4"
+				"2B8FBFAFC16649D3"
+			]
 			id: "693853BAF768F27F"
 			tasks: [{
 				id: "5F8A62A3B0E651CE"
 				item: { count: 1, id: "enchanted:attuned_stone_charged" }
 				type: "item"
 			}]
-			x: 22.0d
-			y: 2.5d
+			x: 17.0d
+			y: 4.5d
 		}
 		{
 			dependencies: ["4AE2492ACE20C190"]
@@ -232,8 +256,8 @@
 				item: { count: 1, id: "malum:crude_scythe" }
 				type: "item"
 			}]
-			x: 23.5d
-			y: -1.5d
+			x: 21.5d
+			y: 6.0d
 		}
 		{
 			dependencies: ["4AE2492ACE20C190"]
@@ -243,8 +267,8 @@
 				item: { count: 1, id: "malum:spirit_altar" }
 				type: "item"
 			}]
-			x: 23.5d
-			y: 1.5d
+			x: 21.5d
+			y: 3.0d
 		}
 		{
 			dependencies: [
@@ -257,22 +281,8 @@
 				item: { count: 1, id: "malum:hex_ash" }
 				type: "item"
 			}]
-			x: 24.5d
-			y: 1.0d
-		}
-		{
-			dependencies: [
-				"7D59D8CE0744BCE9"
-				"3CB9B0988049A411"
-			]
-			id: "4FA5EB532B5A268B"
-			tasks: [{
-				id: "66DA834A3C5CA806"
-				item: { count: 1, id: "malum:runewood_totem_base" }
-				type: "item"
-			}]
-			x: 25.5d
-			y: 0.0d
+			x: 22.5d
+			y: 3.5d
 		}
 		{
 			dependencies: ["4BD18509B2B40F84"]
@@ -282,36 +292,29 @@
 				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(malum:spirits)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			x: 24.5d
-			y: -1.0d
+			x: 22.5d
+			y: 5.5d
 		}
 		{
 			dependencies: ["693853BAF768F27F"]
 			id: "4F2581E963AA8864"
-			tasks: [
-				{
-					id: "485735EF8797F510"
-					type: "checkmark"
-				}
-				{
-					id: "310010283CB924B8"
-					item: { count: 1, id: "malum:raw_soulstone" }
-					type: "item"
-				}
-			]
-			x: 22.5d
-			y: 1.0d
+			tasks: [{
+				id: "485735EF8797F510"
+				type: "checkmark"
+			}]
+			x: 18.5d
+			y: 5.0d
 		}
 		{
-			dependencies: ["4F2581E963AA8864"]
+			dependencies: ["60FD3FC5FE212DDE"]
 			id: "4AE2492ACE20C190"
 			tasks: [{
 				id: "38E5301A1D0E531C"
 				item: { count: 1, id: "malum:refined_soulstone" }
 				type: "item"
 			}]
-			x: 23.0d
-			y: 0.0d
+			x: 21.0d
+			y: 4.5d
 		}
 		{
 			dependencies: ["342B5FBFEF983B6F"]
@@ -467,6 +470,242 @@
 			}]
 			x: 4.5d
 			y: -2.0d
+		}
+		{
+			dependencies: ["2C5452C0E8C71A2E"]
+			id: "53E7838907408F9E"
+			tasks: [
+				{
+					id: "71FD765C8383EF1E"
+					item: { count: 1, id: "enchanted:breath_of_the_goddess" }
+					type: "item"
+				}
+				{
+					id: "0661AC0706048250"
+					item: { count: 1, id: "enchanted:exhale_of_the_horned_one" }
+					type: "item"
+				}
+			]
+			x: 17.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["37AB07D70969CC49"]
+			id: "1F02B602BC5977AB"
+			tasks: [{
+				id: "66B06BFAD4333DC8"
+				item: { count: 1, id: "undergarden:regalium_crystal" }
+				type: "item"
+			}]
+			x: 13.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["1F02B602BC5977AB"]
+			id: "3D1CB4DFA4251B6C"
+			tasks: [{
+				id: "043C1076D76810F3"
+				item: { count: 1, id: "undergarden:regalium_block" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"53E7838907408F9E"
+				"1AD181F2B1C27179"
+			]
+			id: "7D85F76C26B77859"
+			tasks: [{
+				id: "37E5F4DF9512F9C8"
+				item: { count: 1, id: "enchanted:altar" }
+				type: "item"
+			}]
+			x: 17.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["37AB07D70969CC49"]
+			id: "03B45FAEAA0AB93D"
+			tasks: [{
+				id: "1D99260E0E5A400D"
+				item: { count: 1, id: "undergarden:shiverstone" }
+				type: "item"
+			}]
+			x: 15.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["03B45FAEAA0AB93D"]
+			id: "687B411BE961A07B"
+			tasks: [{
+				id: "3C0E899FA9346186"
+				item: { count: 1, id: "elementalcraft:whiterock" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["687B411BE961A07B"]
+			id: "1AD181F2B1C27179"
+			tasks: [{
+				id: "2C1C5CAE7C001E5D"
+				item: { count: 1, id: "elementalcraft:whiterock_brick" }
+				type: "item"
+			}]
+			x: 15.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["65FA1A46DFAEAF51"]
+			id: "2C5452C0E8C71A2E"
+			tasks: [
+				{
+					id: "6A04FE0FE7804E53"
+					item: { count: 1, id: "enchanted:soft_clay_jar" }
+					type: "item"
+				}
+				{
+					id: "050CE3B18815AA29"
+					item: { count: 1, id: "enchanted:clay_jar" }
+					type: "item"
+				}
+			]
+			x: 17.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["67BD6A73E50D5E6B"]
+			id: "06C70FABB3143298"
+			tasks: [{
+				id: "2AFA52249F99EA4E"
+				item: { count: 1, id: "oritech:motor" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["06C70FABB3143298"]
+			id: "0DBB950EEFAE2A73"
+			tasks: [{
+				id: "26EE092697857237"
+				item: { count: 1, id: "oritech:centrifuge_block" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["0DBB950EEFAE2A73"]
+			id: "337DB16324969A92"
+			tasks: [{
+				id: "1D5A45B98D32BEB3"
+				item: { count: 1, id: "oritech:still_naphtha_bucket" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["337DB16324969A92"]
+			id: "541A01BEA9DA6E10"
+			tasks: [{
+				id: "639629C5E263FE4A"
+				item: { count: 1, id: "oritech:polymer_resin" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["541A01BEA9DA6E10"]
+			id: "772EA2735D56D57D"
+			tasks: [{
+				id: "1CB6DAEA0A4A34B3"
+				item: { count: 1, id: "oritech:plastic_sheet" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["7D85F76C26B77859"]
+			id: "2B8FBFAFC16649D3"
+			tasks: [{
+				id: "44240D042F45DC66"
+				type: "checkmark"
+			}]
+			x: 16.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["4F2581E963AA8864"]
+			id: "60FD3FC5FE212DDE"
+			tasks: [{
+				id: "622F6972EAB83376"
+				item: { count: 1, id: "malum:raw_soulstone" }
+				type: "item"
+			}]
+			x: 19.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["7D59D8CE0744BCE9"]
+			id: "786063A9FD9502CB"
+			tasks: [{
+				id: "618B29FAA1A20ECA"
+				item: { count: 1, id: "malum:tainted_rock" }
+				type: "item"
+			}]
+			x: 23.5d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"786063A9FD9502CB"
+				"7AE176460ECCA694"
+				"5097AB98FE834E41"
+			]
+			id: "129E548CE843AFE4"
+			tasks: [
+				{
+					id: "71E0B9443BA7EA5E"
+					item: { count: 1, id: "malum:spirit_crucible" }
+					type: "item"
+				}
+				{
+					id: "2DF41532287BE287"
+					item: { count: 1, id: "malum:alchemical_impetus" }
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7D59D8CE0744BCE9"]
+			id: "7AE176460ECCA694"
+			tasks: [{
+				id: "1070D36C729CD944"
+				item: { count: 1, id: "malum:twisted_rock" }
+				type: "item"
+			}]
+			x: 21.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["7D59D8CE0744BCE9"]
+			id: "5097AB98FE834E41"
+			tasks: [{
+				id: "1663F709A4038B65"
+				item: { count: 1, id: "malum:alchemical_calx" }
+				type: "item"
+			}]
+			x: 22.5d
+			y: 2.0d
 		}
 	]
 }
