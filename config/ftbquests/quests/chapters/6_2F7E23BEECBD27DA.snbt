@@ -152,7 +152,7 @@
 				item: { count: 1, id: "enchanted:witch_oven" }
 				type: "item"
 			}]
-			x: 17.0d
+			x: 18.5d
 			y: -2.0d
 		}
 		{
@@ -173,7 +173,7 @@
 					type: "item"
 				}
 			]
-			x: 18.5d
+			x: 20.0d
 			y: -1.5d
 		}
 		{
@@ -184,7 +184,7 @@
 				item: { count: 1, id: "enchanted:distillery" }
 				type: "item"
 			}]
-			x: 19.0d
+			x: 20.5d
 			y: 0.0d
 		}
 		{
@@ -195,7 +195,7 @@
 				item: { count: 1, id: "enchanted:tear_of_the_goddess" }
 				type: "item"
 			}]
-			x: 18.5d
+			x: 20.0d
 			y: 1.5d
 		}
 		{
@@ -206,7 +206,7 @@
 				item: { count: 1, id: "enchanted:gypsum" }
 				type: "item"
 			}]
-			x: 19.5d
+			x: 21.0d
 			y: 1.5d
 		}
 		{
@@ -220,7 +220,7 @@
 				item: { count: 1, id: "enchanted:ritual_chalk" }
 				type: "item"
 			}]
-			x: 19.0d
+			x: 20.5d
 			y: 3.0d
 		}
 		{
@@ -231,7 +231,7 @@
 				item: { count: 1, id: "enchanted:golden_chalk" }
 				type: "item"
 			}]
-			x: 17.5d
+			x: 19.0d
 			y: 3.0d
 		}
 		{
@@ -245,7 +245,7 @@
 				item: { count: 1, id: "enchanted:attuned_stone_charged" }
 				type: "item"
 			}]
-			x: 17.0d
+			x: 18.5d
 			y: 4.5d
 		}
 		{
@@ -256,7 +256,7 @@
 				item: { count: 1, id: "malum:crude_scythe" }
 				type: "item"
 			}]
-			x: 21.5d
+			x: 23.0d
 			y: 6.0d
 		}
 		{
@@ -267,7 +267,7 @@
 				item: { count: 1, id: "malum:spirit_altar" }
 				type: "item"
 			}]
-			x: 21.5d
+			x: 23.0d
 			y: 3.0d
 		}
 		{
@@ -281,7 +281,7 @@
 				item: { count: 1, id: "malum:hex_ash" }
 				type: "item"
 			}]
-			x: 22.5d
+			x: 24.0d
 			y: 3.5d
 		}
 		{
@@ -292,7 +292,7 @@
 				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(malum:spirits)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			x: 22.5d
+			x: 24.0d
 			y: 5.5d
 		}
 		{
@@ -302,7 +302,7 @@
 				id: "485735EF8797F510"
 				type: "checkmark"
 			}]
-			x: 18.5d
+			x: 20.0d
 			y: 5.0d
 		}
 		{
@@ -313,7 +313,7 @@
 				item: { count: 1, id: "malum:refined_soulstone" }
 				type: "item"
 			}]
-			x: 21.0d
+			x: 22.5d
 			y: 4.5d
 		}
 		{
@@ -378,14 +378,14 @@
 			y: -3.0d
 		}
 		{
-			dependencies: ["5DF685388B6C811A"]
+			dependencies: ["69B1F685963928F3"]
 			id: "503D472E0B01982F"
 			tasks: [{
 				id: "32B48377B3695F67"
 				item: { count: 1, id: "eternal_starlight:oxidized_golem_steel_ingot" }
 				type: "item"
 			}]
-			x: 11.5d
+			x: 13.0d
 			y: -1.5d
 		}
 		{
@@ -396,7 +396,7 @@
 				item: { count: 1, id: "eternal_starlight:golem_steel_ingot" }
 				type: "item"
 			}]
-			x: 12.0d
+			x: 13.5d
 			y: 0.0d
 		}
 		{
@@ -407,7 +407,7 @@
 				item: { count: 1, id: "undergarden:catalyst" }
 				type: "item"
 			}]
-			x: 13.5d
+			x: 15.0d
 			y: 0.0d
 		}
 		{
@@ -418,7 +418,7 @@
 				id: "345ABD439E9D5E39"
 				type: "dimension"
 			}]
-			x: 14.0d
+			x: 15.5d
 			y: -1.5d
 		}
 		{
@@ -436,7 +436,7 @@
 					type: "item"
 				}
 			]
-			x: 15.5d
+			x: 17.0d
 			y: -2.0d
 		}
 		{
@@ -486,7 +486,7 @@
 					type: "item"
 				}
 			]
-			x: 17.5d
+			x: 19.0d
 			y: 0.5d
 		}
 		{
@@ -497,7 +497,7 @@
 				item: { count: 1, id: "undergarden:regalium_crystal" }
 				type: "item"
 			}]
-			x: 13.5d
+			x: 15.0d
 			y: -3.0d
 		}
 		{
@@ -508,7 +508,7 @@
 				item: { count: 1, id: "undergarden:regalium_block" }
 				type: "item"
 			}]
-			x: 12.0d
+			x: 13.5d
 			y: -3.0d
 		}
 		{
@@ -522,7 +522,7 @@
 				item: { count: 1, id: "enchanted:altar" }
 				type: "item"
 			}]
-			x: 17.0d
+			x: 18.5d
 			y: 2.0d
 		}
 		{
@@ -533,7 +533,7 @@
 				item: { count: 1, id: "undergarden:shiverstone" }
 				type: "item"
 			}]
-			x: 15.5d
+			x: 17.0d
 			y: -1.0d
 		}
 		{
@@ -544,7 +544,7 @@
 				item: { count: 1, id: "elementalcraft:whiterock" }
 				type: "item"
 			}]
-			x: 15.0d
+			x: 16.5d
 			y: 0.5d
 		}
 		{
@@ -555,7 +555,7 @@
 				item: { count: 1, id: "elementalcraft:whiterock_brick" }
 				type: "item"
 			}]
-			x: 15.5d
+			x: 17.0d
 			y: 2.0d
 		}
 		{
@@ -573,7 +573,7 @@
 					type: "item"
 				}
 			]
-			x: 17.0d
+			x: 18.5d
 			y: -1.0d
 		}
 		{
@@ -638,7 +638,7 @@
 				id: "44240D042F45DC66"
 				type: "checkmark"
 			}]
-			x: 16.5d
+			x: 18.0d
 			y: 3.0d
 		}
 		{
@@ -649,7 +649,7 @@
 				item: { count: 1, id: "malum:raw_soulstone" }
 				type: "item"
 			}]
-			x: 19.5d
+			x: 21.0d
 			y: 5.0d
 		}
 		{
@@ -660,15 +660,11 @@
 				item: { count: 1, id: "malum:tainted_rock" }
 				type: "item"
 			}]
-			x: 23.5d
+			x: 25.0d
 			y: 1.5d
 		}
 		{
-			dependencies: [
-				"786063A9FD9502CB"
-				"7AE176460ECCA694"
-				"5097AB98FE834E41"
-			]
+			dependencies: ["4DC7222C1A8FDEB1"]
 			id: "129E548CE843AFE4"
 			tasks: [
 				{
@@ -682,7 +678,7 @@
 					type: "item"
 				}
 			]
-			x: 22.5d
+			x: 26.5d
 			y: 0.0d
 		}
 		{
@@ -693,7 +689,7 @@
 				item: { count: 1, id: "malum:twisted_rock" }
 				type: "item"
 			}]
-			x: 21.5d
+			x: 23.0d
 			y: 1.5d
 		}
 		{
@@ -704,8 +700,54 @@
 				item: { count: 1, id: "malum:alchemical_calx" }
 				type: "item"
 			}]
-			x: 22.5d
+			x: 24.0d
 			y: 2.0d
+		}
+		{
+			dependencies: ["5DF685388B6C811A"]
+			id: "69B1F685963928F3"
+			tasks: [{
+				id: "79A3390A95AFC83A"
+				type: "checkmark"
+			}]
+			x: 11.5d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"5097AB98FE834E41"
+				"7AE176460ECCA694"
+				"786063A9FD9502CB"
+			]
+			id: "70FAC6024CAE53B1"
+			tasks: [{
+				id: "570089D616AD477C"
+				item: { count: 1, id: "bosses_of_mass_destruction:soul_star" }
+				type: "item"
+			}]
+			x: 24.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["14F5B5F6068C0DA3"]
+			id: "4DC7222C1A8FDEB1"
+			tasks: [{
+				id: "6109692F586C2F1F"
+				item: { count: 1, id: "bosses_of_mass_destruction:ancient_anima" }
+				type: "item"
+			}]
+			x: 26.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["70FAC6024CAE53B1"]
+			id: "14F5B5F6068C0DA3"
+			tasks: [{
+				id: "40E5BD6722CECB44"
+				type: "checkmark"
+			}]
+			x: 24.5d
+			y: -1.5d
 		}
 	]
 }

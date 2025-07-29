@@ -124,17 +124,17 @@
 				item: { count: 1, id: "electrodynamics:circuitbasic" }
 				type: "item"
 			}]
-			x: 5.0d
+			x: 17.0d
 			y: 1.0d
 		}
 		{
-			dependencies: ["13459D73924CCC47"]
+			dependencies: ["5DF91E93E9D48553"]
 			id: "4FA479F7A44A413B"
 			tasks: [{
 				id: "1C60023DCE004382"
 				type: "checkmark"
 			}]
-			x: 4.0d
+			x: 16.0d
 			y: 0.5d
 		}
 		{
@@ -145,7 +145,7 @@
 				item: { count: 1, id: "electrodynamics:wiremill" }
 				type: "item"
 			}]
-			x: 4.5d
+			x: 16.5d
 			y: 2.5d
 		}
 		{
@@ -163,7 +163,7 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
+			x: 18.0d
 			y: 3.0d
 		}
 		{
@@ -174,7 +174,7 @@
 				item: { count: 1, id: "electrodynamics:motor" }
 				type: "item"
 			}]
-			x: 7.5d
+			x: 19.5d
 			y: 3.0d
 		}
 		{
@@ -185,7 +185,7 @@
 				item: { count: 1, id: "electrodynamics:electricfurnace" }
 				type: "item"
 			}]
-			x: 9.0d
+			x: 21.0d
 			y: 2.5d
 		}
 		{
@@ -196,7 +196,7 @@
 				item: { count: 1, id: "electrodynamics:electricarcfurnace" }
 				type: "item"
 			}]
-			x: 8.5d
+			x: 20.5d
 			y: 1.0d
 		}
 		{
@@ -207,7 +207,7 @@
 				item: { count: 1, id: "electrodynamics:ingotbronze" }
 				type: "item"
 			}]
-			x: 9.5d
+			x: 21.5d
 			y: 0.5d
 		}
 		{
@@ -218,7 +218,7 @@
 				item: { count: 1, id: "electrodynamics:circuitadvanced" }
 				type: "item"
 			}]
-			x: 12.5d
+			x: 24.5d
 			y: -0.5d
 		}
 		{
@@ -229,7 +229,7 @@
 				item: { count: 1, id: "justdirethings:gooblock_tier1" }
 				type: "item"
 			}]
-			x: 11.0d
+			x: 23.0d
 			y: 0.5d
 		}
 		{
@@ -240,7 +240,7 @@
 				item: { count: 1, id: "justdirethings:ferricore_ingot" }
 				type: "item"
 			}]
-			x: 11.5d
+			x: 23.5d
 			y: -0.5d
 		}
 		{
@@ -251,7 +251,7 @@
 				item: { count: 1, id: "electrodynamics:mineralcrusher" }
 				type: "item"
 			}]
-			x: 13.0d
+			x: 25.0d
 			y: 0.5d
 		}
 		{
@@ -269,6 +269,144 @@
 					type: "item"
 				}
 			]
+			x: 26.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["13459D73924CCC47"]
+			id: "4AD44DB368314998"
+			tasks: [{
+				id: "3593ECD919F5C8A3"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["4AD44DB368314998"]
+			id: "2909B7AC666FE6D8"
+			tasks: [{
+				id: "28A9C4B886F66E86"
+				item: { count: 1, id: "undergarden:rogdorium" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["2909B7AC666FE6D8"]
+			id: "33A3D100297FF43A"
+			tasks: [{
+				id: "2A48B53D9C95787B"
+				type: "checkmark"
+			}]
+			x: 5.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["33A3D100297FF43A"]
+			id: "5180075321DEC4F9"
+			tasks: [
+				{
+					id: "075821B36121035F"
+					item: { count: 1, id: "undergarden:forgotten_nugget" }
+					type: "item"
+				}
+				{
+					id: "6955CD0D751A9227"
+					item: { count: 1, id: "undergarden:forgotten_ingot" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["5180075321DEC4F9"]
+			id: "2CFE83004CB80428"
+			tasks: [{
+				id: "0F9A670289CA7907"
+				type: "checkmark"
+			}]
+			x: 7.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["2CFE83004CB80428"]
+			id: "72682631B8BFF43D"
+			tasks: [{
+				id: "7AC16A7A8C3580DD"
+				item: { count: 1, id: "iceandfire:fire_dragon_heart" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"72682631B8BFF43D"
+				"7D15686E90004BB8"
+			]
+			id: "0180C5A7B86B0C17"
+			tasks: [{
+				id: "009C3082D4DFB676"
+				item: { count: 1, id: "iceandfire:dragonforge_fire_core_disabled" }
+				type: "item"
+			}]
+			x: 11.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["2CFE83004CB80428"]
+			id: "0D71635CC829EBE9"
+			tasks: [{
+				id: "11E5DCAB5E7244AF"
+				item: { count: 1, id: "iceandfire:dragonscales_red" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["0D71635CC829EBE9"]
+			id: "1C073645C724F5DC"
+			tasks: [{
+				id: "0AA632FA1EB831BB"
+				item: { count: 1, id: "iceandfire:dragonscale_red" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1C073645C724F5DC"]
+			id: "7D15686E90004BB8"
+			tasks: [{
+				id: "48961B7FE199AC56"
+				item: { count: 1, id: "iceandfire:dragonforge_fire_brick" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["0180C5A7B86B0C17"]
+			id: "200DEE76F1463A8A"
+			tasks: [{
+				id: "617A1457F8D4D240"
+				type: "checkmark"
+			}]
+			x: 13.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["200DEE76F1463A8A"]
+			id: "5DF91E93E9D48553"
+			tasks: [{
+				id: "6AD3214D298F2275"
+				item: { count: 1, id: "iceandfire:dragonsteel_fire_ingot" }
+				type: "item"
+			}]
 			x: 14.5d
 			y: 0.5d
 		}
