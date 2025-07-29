@@ -340,11 +340,14 @@
 					type: "item"
 				}
 			]
-			x: 23.0d
+			x: 25.5d
 			y: 0.0d
 		}
 		{
-			dependencies: ["3A1E72B503BE9789"]
+			dependencies: [
+				"3085223ADDD69457"
+				"0562D3BB7BD3944A"
+			]
 			id: "36C013908D7732D6"
 			tasks: [
 				{
@@ -378,7 +381,7 @@
 					type: "item"
 				}
 			]
-			x: 24.5d
+			x: 27.5d
 			y: 0.0d
 		}
 		{
@@ -389,18 +392,18 @@
 				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:ingots/steel)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			x: 26.0d
+			x: 29.0d
 			y: 0.0d
 		}
 		{
-			dependencies: ["299D7F9988EEAB1A"]
+			dependencies: ["2815CCAE7CF74DAE"]
 			id: "48748F16856615D1"
 			tasks: [{
 				dimension: "eternal_starlight:starlight"
 				id: "3821374CF16D872B"
 				type: "dimension"
 			}]
-			x: 20.5d
+			x: 23.0d
 			y: 0.0d
 		}
 		{
@@ -424,7 +427,7 @@
 				item: { count: 1, id: "eternal_starlight:thermal_springstone_ingot" }
 				type: "item"
 			}]
-			x: 21.0d
+			x: 23.5d
 			y: -1.5d
 		}
 		{
@@ -435,7 +438,7 @@
 				item: { count: 1, id: "eternal_starlight:aureate_flower" }
 				type: "item"
 			}]
-			x: 21.0d
+			x: 23.5d
 			y: 1.5d
 		}
 		{
@@ -516,7 +519,7 @@
 				id: "18E556DF65329423"
 				type: "checkmark"
 			}]
-			x: 21.5d
+			x: 24.0d
 			y: 0.0d
 		}
 		{
@@ -591,6 +594,45 @@
 			]
 			x: 5.0d
 			y: 3.5d
+		}
+		{
+			dependencies: ["299D7F9988EEAB1A"]
+			id: "2815CCAE7CF74DAE"
+			tasks: [{
+				id: "69A93D47321B92D7"
+				type: "checkmark"
+			}]
+			x: 21.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3A1E72B503BE9789"]
+			id: "3085223ADDD69457"
+			tasks: [{
+				id: "7BCBA311EFC6291A"
+				item: { count: 1, id: "roots:primal_grove_stone" }
+				type: "item"
+			}]
+			x: 27.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["3A1E72B503BE9789"]
+			id: "0562D3BB7BD3944A"
+			tasks: [
+				{
+					id: "6DDCCC3B87CB1B55"
+					item: { count: 1, id: "roots:grove_crafter" }
+					type: "item"
+				}
+				{
+					id: "20A5C6B4DEB424D3"
+					item: { count: 1, id: "roots:grove_pedestal" }
+					type: "item"
+				}
+			]
+			x: 27.0d
+			y: 1.0d
 		}
 	]
 }
