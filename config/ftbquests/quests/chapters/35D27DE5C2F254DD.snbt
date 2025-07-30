@@ -443,8 +443,9 @@
 			id: "2CFDCE14A89CF8E6"
 			tasks: [
 				{
-					id: "6A8C2B52394392DD"
-					type: "checkmark"
+					id: "77F000B3F6138A85"
+					item: { count: 1, id: "mou_tweaks:stone_pickaxe_head" }
+					type: "item"
 				}
 				{
 					id: "08D92EDFACCC9420"
@@ -477,10 +478,17 @@
 		{
 			dependencies: ["07608567D3861BC4"]
 			id: "2DCD3296AAF4518E"
-			tasks: [{
-				id: "37FBD2641E4F2C69"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "37FBD2641E4F2C69"
+					type: "checkmark"
+				}
+				{
+					id: "6B1302C61AEF05AE"
+					item: { count: 1, id: "mou_tweaks:iron_pickaxe_head" }
+					type: "item"
+				}
+			]
 			x: 12.0d
 			y: 0.0d
 		}
@@ -524,8 +532,9 @@
 			id: "59B98AE2A04E4900"
 			tasks: [
 				{
-					id: "723591EA5FE79384"
-					type: "checkmark"
+					id: "1F23D0F0F824363B"
+					item: { count: 1, id: "mou_tweaks:stone_axe_head" }
+					type: "item"
 				}
 				{
 					id: "4AADCF19830C1F8A"
