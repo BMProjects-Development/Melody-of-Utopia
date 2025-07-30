@@ -21,7 +21,7 @@
 				item: { count: 1, id: "stellaris:rocket_station" }
 				type: "item"
 			}]
-			x: 4.5d
+			x: 11.5d
 			y: 0.0d
 		}
 		{
@@ -32,7 +32,7 @@
 				item: { components: { "stellaris:rocket_component": { fuel: 5000, fuel_capacity: 5000, fuel_texture: "stellaris:util/energy_full", fuel_type: "radioactive", model: "tiny", skin: "stellaris" } }, count: 1, id: "stellaris:rocket" }
 				type: "item"
 			}]
-			x: 6.0d
+			x: 13.0d
 			y: 0.0d
 		}
 		{
@@ -47,14 +47,14 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["544331A15A8A72EC"]
+			dependencies: ["16107E3594739751"]
 			id: "57058BAE84082D0E"
 			tasks: [{
 				id: "139AE23BC12BF5DE"
 				item: { count: 1, id: "nuclearscience:particleinjector" }
 				type: "item"
 			}]
-			x: 1.5d
+			x: 8.5d
 			y: 0.0d
 		}
 		{
@@ -65,7 +65,7 @@
 				item: { count: 1, id: "nuclearscience:cellantimattersmall" }
 				type: "item"
 			}]
-			x: 2.0d
+			x: 9.0d
 			y: -1.5d
 		}
 		{
@@ -76,7 +76,7 @@
 				item: { count: 1, id: "nuclearscience:cellantimatterlarge" }
 				type: "item"
 			}]
-			x: 4.0d
+			x: 11.0d
 			y: -1.5d
 		}
 		{
@@ -87,8 +87,300 @@
 				item: { count: 1, id: "nuclearscience:celldarkmatter" }
 				type: "item"
 			}]
-			x: 3.0d
+			x: 10.0d
 			y: 0.5d
+		}
+		{
+			dependencies: ["544331A15A8A72EC"]
+			id: "0CEB9069CA03FACD"
+			tasks: [{
+				id: "1568BA54D2F92183"
+				item: { count: 1, id: "electrodynamics:chemicalreactor" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0CEB9069CA03FACD"]
+			id: "1423F883B8820CDF"
+			tasks: [
+				{
+					id: "7FBD2253492C0054"
+					item: { count: 1, id: "chemicalscience:dust_urea" }
+					type: "item"
+				}
+				{
+					id: "5B3DA875590E27C4"
+					item: { count: 1, id: "electrodynamics:dustaluminum" }
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["1423F883B8820CDF"]
+			id: "3E8D0712731335DD"
+			tasks: [{
+				id: "4D602A7636381AFD"
+				item: { count: 1, id: "chemicalscience:copper_aluminate_catalyst" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["3E8D0712731335DD"]
+			id: "3C67DBA96DE45C8C"
+			tasks: [{
+				id: "3020CE8EF6DDF6DF"
+				item: { count: 1, id: "chemicalscience:polymer_dpp" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["0CEB9069CA03FACD"]
+			id: "51DCEEFE47298EDA"
+			tasks: [{
+				id: "1E658D2291865A02"
+				item: { count: 1, id: "chemicalscience:dust_ammoniumcarbonate" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["51DCEEFE47298EDA"]
+			id: "4E689DEC68EC77FE"
+			tasks: [{
+				id: "269BA59AD897FBA9"
+				item: { count: 1, id: "chemicalscience:dust_succinimide" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["4E689DEC68EC77FE"]
+			id: "0CEBC9FE988E468A"
+			tasks: [
+				{
+					id: "6CBF848D0A27368D"
+					item: { count: 1, id: "chemicalscience:dust_nbromosuccinimide" }
+					type: "item"
+				}
+				{
+					id: "582E8CC17801FA75"
+					item: { count: 1, id: "chemicalscience:dust_magnesium" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["0CEBC9FE988E468A"]
+			id: "182D0C0ED4FC8009"
+			tasks: [{
+				id: "1C0AA962123BD43E"
+				item: { count: 1, id: "chemicalscience:polymer_dtt" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"182D0C0ED4FC8009"
+				"3C67DBA96DE45C8C"
+			]
+			id: "64E136BF61139C30"
+			tasks: [{
+				id: "7E271C4F15F1A26E"
+				item: { count: 1, id: "chemicalscience:polymer_dppdtt" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0CEB9069CA03FACD"]
+			id: "4198A06FF2CB8856"
+			tasks: [{
+				id: "469194464749349F"
+				item: { count: 1, id: "chemicalscience:dust_nitrochlorobenzene" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["0CEB9069CA03FACD"]
+			id: "3DB045A98B3DBCAE"
+			tasks: [{
+				id: "4D44B9465E88CE92"
+				item: { count: 1, id: "chemicalscience:dust_palladiumchloride" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["3DB045A98B3DBCAE"]
+			id: "2CD94910F08B2D91"
+			tasks: [{
+				id: "70C83636997CD3E2"
+				item: { count: 1, id: "chemicalscience:palladium_carbon_catalyst" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"2CD94910F08B2D91"
+				"4198A06FF2CB8856"
+			]
+			id: "1F5259F9DA2CD579"
+			tasks: [{
+				id: "071B3B3D2BCDD109"
+				item: { count: 1, id: "chemicalscience:dust_paraphenylenediamine" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["0CEB9069CA03FACD"]
+			id: "26A8A5B1E6B8AC5F"
+			tasks: [{
+				id: "0DCBEFF9ABC6BED9"
+				item: { count: 1, id: "chemicalscience:dust_phosphorus" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["26A8A5B1E6B8AC5F"]
+			id: "654889DD3DFA74C3"
+			tasks: [{
+				id: "79CA089D0F9593FE"
+				item: { count: 1, id: "chemicalscience:dust_phosphoruschloride" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["654889DD3DFA74C3"]
+			id: "563424AEAD397DEA"
+			tasks: [{
+				id: "4416C7E6328B5FB3"
+				item: { count: 1, id: "chemicalscience:dust_terephthaloylchloride" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"1F5259F9DA2CD579"
+				"563424AEAD397DEA"
+			]
+			id: "5946F2C0955C4C94"
+			tasks: [{
+				id: "266A5EF8FB404E2D"
+				item: { count: 1, id: "chemicalscience:polymer_paraphenyleneterephthalamide" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["0CEB9069CA03FACD"]
+			id: "0022C7EF64B9270B"
+			tasks: [{
+				id: "0B3CF1D241AF3A08"
+				item: { count: 1, id: "chemicalscience:dust_magnesium" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["0022C7EF64B9270B"]
+			id: "70EFB41550B204B3"
+			tasks: [{
+				id: "706FEDD5E5609F3F"
+				item: { count: 1, id: "chemicalscience:crystal_magnesiumchloride" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["70EFB41550B204B3"]
+			id: "065802B662E31A0A"
+			tasks: [{
+				id: "3DFC91D313AF0C0E"
+				item: { count: 1, id: "chemicalscience:titanium_magnesium_catalyst" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["065802B662E31A0A"]
+			id: "233C284723239AA8"
+			tasks: [{
+				id: "71E8971DB247638E"
+				item: { count: 1, id: "chemicalscience:polymer_vinylchloride" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["065802B662E31A0A"]
+			id: "2BED974E68536729"
+			tasks: [{
+				id: "290D08EAD8BA363B"
+				item: { count: 1, id: "chemicalscience:polymer_styrene" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["065802B662E31A0A"]
+			id: "04AEDDF3FF8BFEE1"
+			tasks: [{
+				id: "1DBB6C9B5E054502"
+				item: { count: 1, id: "chemicalscience:polymer_propylene" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"04AEDDF3FF8BFEE1"
+				"2BED974E68536729"
+				"5946F2C0955C4C94"
+				"233C284723239AA8"
+				"64E136BF61139C30"
+			]
+			id: "16107E3594739751"
+			tasks: [{
+				id: "0502F62F9E18666D"
+				type: "checkmark"
+			}]
+			x: 7.0d
+			y: 0.0d
 		}
 	]
 }

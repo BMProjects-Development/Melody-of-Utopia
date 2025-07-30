@@ -145,7 +145,10 @@
 			y: -1.5d
 		}
 		{
-			dependencies: ["1EC9C5B8E29DC051"]
+			dependencies: [
+				"1EC9C5B8E29DC051"
+				"521D99A36E64FC6B"
+			]
 			id: "65FA1A46DFAEAF51"
 			tasks: [{
 				id: "4E3A4F5199CC0CD6"
@@ -508,8 +511,8 @@
 				item: { count: 1, id: "undergarden:regalium_block" }
 				type: "item"
 			}]
-			x: 13.5d
-			y: -3.0d
+			x: 15.5d
+			y: -4.5d
 		}
 		{
 			dependencies: [
@@ -599,7 +602,10 @@
 			y: 1.0d
 		}
 		{
-			dependencies: ["0DBB950EEFAE2A73"]
+			dependencies: [
+				"0DBB950EEFAE2A73"
+				"3D00DBD84E900612"
+			]
 			id: "337DB16324969A92"
 			tasks: [{
 				id: "1D5A45B98D32BEB3"
@@ -748,6 +754,49 @@
 			}]
 			x: 24.5d
 			y: -1.5d
+		}
+		{
+			dependencies: ["3D1CB4DFA4251B6C"]
+			id: "5DC57FB1E696C3E0"
+			tasks: [{
+				id: "597E947C30D971FB"
+				item: { count: 1, id: "bosses_of_mass_destruction:void_lily" }
+				type: "item"
+			}]
+			x: 17.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["5016B7D1708B5ADE"]
+			id: "521D99A36E64FC6B"
+			tasks: [{
+				id: "0DEBD781996D6663"
+				item: { count: 1, id: "bosses_of_mass_destruction:void_thorn" }
+				type: "item"
+			}]
+			x: 19.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["5DC57FB1E696C3E0"]
+			id: "5016B7D1708B5ADE"
+			tasks: [{
+				id: "22E98B11090C319D"
+				type: "checkmark"
+			}]
+			x: 18.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["06C70FABB3143298"]
+			id: "3D00DBD84E900612"
+			tasks: [{
+				id: "09EE72414B4967CE"
+				item: { count: 1, id: "oritech:refinery_block" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.5d
 		}
 	]
 }
