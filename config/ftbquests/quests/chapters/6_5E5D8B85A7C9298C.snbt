@@ -113,7 +113,7 @@
 				item: { count: 1, id: "oritech:energite_ingot" }
 				type: "item"
 			}]
-			x: 6.0d
+			x: 5.5d
 			y: 0.5d
 		}
 		{
@@ -124,7 +124,7 @@
 				item: { count: 1, id: "electrodynamics:circuitbasic" }
 				type: "item"
 			}]
-			x: 19.5d
+			x: 19.0d
 			y: 1.0d
 		}
 		{
@@ -137,7 +137,7 @@
 				id: "1C60023DCE004382"
 				type: "checkmark"
 			}]
-			x: 18.0d
+			x: 17.5d
 			y: 0.5d
 		}
 		{
@@ -148,7 +148,7 @@
 				item: { count: 1, id: "electrodynamics:wiremill" }
 				type: "item"
 			}]
-			x: 20.0d
+			x: 19.5d
 			y: 2.5d
 		}
 		{
@@ -166,7 +166,7 @@
 					type: "item"
 				}
 			]
-			x: 21.5d
+			x: 21.0d
 			y: 3.0d
 		}
 		{
@@ -177,7 +177,7 @@
 				item: { count: 1, id: "electrodynamics:motor" }
 				type: "item"
 			}]
-			x: 23.0d
+			x: 22.5d
 			y: 3.0d
 		}
 		{
@@ -188,7 +188,7 @@
 				item: { count: 1, id: "electrodynamics:electricfurnace" }
 				type: "item"
 			}]
-			x: 24.5d
+			x: 24.0d
 			y: 2.5d
 		}
 		{
@@ -199,7 +199,7 @@
 				item: { count: 1, id: "electrodynamics:electricarcfurnace" }
 				type: "item"
 			}]
-			x: 25.0d
+			x: 24.5d
 			y: 1.0d
 		}
 		{
@@ -210,7 +210,7 @@
 				item: { count: 1, id: "electrodynamics:ingotbronze" }
 				type: "item"
 			}]
-			x: 25.5d
+			x: 25.0d
 			y: -0.5d
 		}
 		{
@@ -221,7 +221,7 @@
 				item: { count: 1, id: "electrodynamics:circuitadvanced" }
 				type: "item"
 			}]
-			x: 33.5d
+			x: 33.0d
 			y: 2.0d
 		}
 		{
@@ -232,7 +232,7 @@
 				item: { count: 1, id: "justdirethings:gooblock_tier1" }
 				type: "item"
 			}]
-			x: 31.5d
+			x: 31.0d
 			y: 1.0d
 		}
 		{
@@ -243,7 +243,7 @@
 				item: { count: 1, id: "justdirethings:ferricore_ingot" }
 				type: "item"
 			}]
-			x: 32.0d
+			x: 31.5d
 			y: 2.0d
 		}
 		{
@@ -254,7 +254,7 @@
 				item: { count: 1, id: "electrodynamics:mineralcrusher" }
 				type: "item"
 			}]
-			x: 34.0d
+			x: 33.5d
 			y: 1.0d
 		}
 		{
@@ -272,7 +272,7 @@
 					type: "item"
 				}
 			]
-			x: 35.0d
+			x: 34.5d
 			y: 0.0d
 		}
 		{
@@ -282,7 +282,7 @@
 				id: "3593ECD919F5C8A3"
 				type: "checkmark"
 			}]
-			x: 7.5d
+			x: 7.0d
 			y: 0.5d
 		}
 		{
@@ -293,7 +293,7 @@
 				item: { count: 1, id: "undergarden:rogdorium" }
 				type: "item"
 			}]
-			x: 8.0d
+			x: 7.5d
 			y: 2.0d
 		}
 		{
@@ -303,7 +303,7 @@
 				id: "2A48B53D9C95787B"
 				type: "checkmark"
 			}]
-			x: 9.0d
+			x: 8.5d
 			y: 2.0d
 		}
 		{
@@ -321,7 +321,7 @@
 					type: "item"
 				}
 			]
-			x: 9.5d
+			x: 9.0d
 			y: 0.5d
 		}
 		{
@@ -334,7 +334,7 @@
 				id: "0F9A670289CA7907"
 				type: "checkmark"
 			}]
-			x: 10.5d
+			x: 10.0d
 			y: 2.0d
 		}
 		{
@@ -345,7 +345,7 @@
 				item: { count: 1, id: "iceandfire:fire_dragon_heart" }
 				type: "item"
 			}]
-			x: 12.0d
+			x: 11.5d
 			y: 1.5d
 		}
 		{
@@ -359,7 +359,7 @@
 				item: { count: 1, id: "iceandfire:dragonforge_fire_core_disabled" }
 				type: "item"
 			}]
-			x: 13.5d
+			x: 13.0d
 			y: 2.0d
 		}
 		{
@@ -370,7 +370,7 @@
 				item: { count: 1, id: "iceandfire:dragonscales_red" }
 				type: "item"
 			}]
-			x: 11.0d
+			x: 10.5d
 			y: 3.0d
 		}
 		{
@@ -381,7 +381,7 @@
 				item: { count: 1, id: "iceandfire:dragonscale_red" }
 				type: "item"
 			}]
-			x: 12.0d
+			x: 11.5d
 			y: 3.5d
 		}
 		{
@@ -392,7 +392,7 @@
 				item: { count: 1, id: "iceandfire:dragonforge_fire_brick" }
 				type: "item"
 			}]
-			x: 13.0d
+			x: 12.5d
 			y: 3.0d
 		}
 		{
@@ -402,7 +402,7 @@
 				id: "617A1457F8D4D240"
 				type: "checkmark"
 			}]
-			x: 14.0d
+			x: 13.5d
 			y: 0.5d
 		}
 		{
@@ -413,7 +413,7 @@
 				item: { count: 1, id: "iceandfire:dragonsteel_fire_ingot" }
 				type: "item"
 			}]
-			x: 15.5d
+			x: 15.0d
 			y: 0.5d
 		}
 		{
@@ -436,7 +436,7 @@
 					type: "item"
 				}
 			]
-			x: 9.5d
+			x: 9.0d
 			y: 3.5d
 		}
 		{
@@ -446,7 +446,7 @@
 				id: "27F97406FEB0A369"
 				type: "checkmark"
 			}]
-			x: 17.0d
+			x: 16.5d
 			y: 0.5d
 		}
 		{
@@ -457,7 +457,7 @@
 				item: { count: 1, id: "cataclysm:remnant_skull" }
 				type: "item"
 			}]
-			x: 17.5d
+			x: 17.0d
 			y: -1.0d
 		}
 		{
@@ -525,7 +525,7 @@
 					type: "item"
 				}
 			]
-			x: 17.5d
+			x: 17.0d
 			y: 2.0d
 		}
 		{
@@ -535,7 +535,7 @@
 				id: "21D0017054C4A11B"
 				type: "checkmark"
 			}]
-			x: 27.0d
+			x: 26.5d
 			y: -1.0d
 		}
 		{
@@ -553,7 +553,7 @@
 					type: "structure"
 				}
 			]
-			x: 28.5d
+			x: 28.0d
 			y: -1.0d
 		}
 		{
@@ -564,7 +564,7 @@
 				item: { count: 1, id: "cataclysm:athame" }
 				type: "item"
 			}]
-			x: 29.0d
+			x: 28.5d
 			y: -2.0d
 		}
 		{
@@ -587,7 +587,7 @@
 					type: "item"
 				}
 			]
-			x: 29.0d
+			x: 28.5d
 			y: 0.0d
 		}
 		{
@@ -601,7 +601,7 @@
 				item: { count: 1, id: "cataclysm:abyssal_sacrifice" }
 				type: "item"
 			}]
-			x: 29.5d
+			x: 29.0d
 			y: -1.0d
 		}
 		{
@@ -611,7 +611,7 @@
 				id: "4424B526F42D4C8D"
 				type: "checkmark"
 			}]
-			x: 31.0d
+			x: 30.5d
 			y: -0.5d
 		}
 	]

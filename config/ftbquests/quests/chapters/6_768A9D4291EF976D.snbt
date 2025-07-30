@@ -330,7 +330,7 @@
 				item: { count: 1, id: "chemicalscience:titanium_magnesium_catalyst" }
 				type: "item"
 			}]
-			x: 5.0d
+			x: 5.5d
 			y: -4.0d
 		}
 		{
@@ -341,8 +341,8 @@
 				item: { count: 1, id: "chemicalscience:polymer_vinylchloride" }
 				type: "item"
 			}]
-			x: 7.5d
-			y: -3.5d
+			x: 7.0d
+			y: -3.0d
 		}
 		{
 			dependencies: ["065802B662E31A0A"]
@@ -353,7 +353,7 @@
 				type: "item"
 			}]
 			x: 6.5d
-			y: -3.0d
+			y: -2.5d
 		}
 		{
 			dependencies: ["065802B662E31A0A"]
@@ -363,8 +363,8 @@
 				item: { count: 1, id: "chemicalscience:polymer_propylene" }
 				type: "item"
 			}]
-			x: 5.5d
-			y: -2.5d
+			x: 6.0d
+			y: -2.0d
 		}
 		{
 			dependencies: [
