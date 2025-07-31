@@ -462,16 +462,10 @@
 				"1A93E64689281AC9"
 			]
 			id: "417463D48E12DACB"
-			tasks: [
-				{
-					id: "61B84EE796123770"
-					type: "checkmark"
-				}
-				{
-					id: "613A6F6DEBD8B999"
-					type: "checkmark"
-				}
-			]
+			tasks: [{
+				id: "61B84EE796123770"
+				type: "checkmark"
+			}]
 			x: 4.5d
 			y: 0.0d
 		}

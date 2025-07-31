@@ -448,6 +448,7 @@
 			dependencies: [
 				"32E3017E5631AF94"
 				"2704378C716EC722"
+				"628004BD2347F044"
 			]
 			id: "34B29EAB938E73B3"
 			tasks: [{
@@ -746,6 +747,17 @@
 			}]
 			x: 19.5d
 			y: -1.5d
+		}
+		{
+			dependencies: ["239B4B34D926216E"]
+			id: "628004BD2347F044"
+			tasks: [{
+				id: "5D0FFFADA599A857"
+				item: { count: 1, id: "cataclysm:void_core" }
+				type: "item"
+			}]
+			x: 34.5d
+			y: -2.5d
 		}
 	]
 }
