@@ -22,14 +22,14 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["490AC030C257AB73"]
+			dependencies: ["49B5FE3A1955F2D8"]
 			id: "3B5EFBE9A7854A97"
 			tasks: [{
 				dimension: "minecraft:the_nether"
 				id: "7D12631FA7374814"
 				type: "dimension"
 			}]
-			x: 1.5d
+			x: 4.5d
 			y: 0.0d
 		}
 		{
@@ -47,7 +47,7 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
+			x: 5.0d
 			y: -1.5d
 		}
 		{
@@ -58,7 +58,7 @@
 				item: { count: 1, id: "minecraft:nether_wart" }
 				type: "item"
 			}]
-			x: 2.0d
+			x: 5.0d
 			y: 1.5d
 		}
 		{
@@ -72,7 +72,7 @@
 				item: { count: 1, id: "justdirethings:gooblock_tier2" }
 				type: "item"
 			}]
-			x: 3.0d
+			x: 6.0d
 			y: 0.0d
 		}
 		{
@@ -83,7 +83,7 @@
 				item: { count: 1, id: "justdirethings:blazegold_ingot" }
 				type: "item"
 			}]
-			x: 4.5d
+			x: 7.5d
 			y: 0.0d
 		}
 		{
@@ -97,18 +97,21 @@
 				item: { count: 1, id: "electrodynamics:circuitelite" }
 				type: "item"
 			}]
-			x: 11.0d
+			x: 22.0d
 			y: -1.5d
 		}
 		{
-			dependencies: ["19968AA4558DFBD7"]
+			dependencies: [
+				"19968AA4558DFBD7"
+				"0CD599AF7904A3FE"
+			]
 			id: "044D858F6E7AFBF3"
 			tasks: [{
 				id: "461958925F069E7B"
 				item: { count: 1, id: "electrodynamics:energizedalloyer" }
 				type: "item"
 			}]
-			x: 12.5d
+			x: 23.5d
 			y: -2.0d
 		}
 		{
@@ -119,7 +122,7 @@
 				item: { count: 1, id: "electrodynamics:chemicalcrystallizer" }
 				type: "item"
 			}]
-			x: 12.0d
+			x: 23.0d
 			y: -0.5d
 		}
 		{
@@ -147,7 +150,7 @@
 					type: "item"
 				}
 			]
-			x: 13.0d
+			x: 24.0d
 			y: -0.5d
 		}
 		{
@@ -161,7 +164,7 @@
 				item: { count: 1, id: "electrodynamics:ingotstainlesssteel" }
 				type: "item"
 			}]
-			x: 14.0d
+			x: 25.0d
 			y: -1.5d
 		}
 		{
@@ -172,7 +175,7 @@
 				item: { count: 1, id: "electrodynamics:platestainlesssteel" }
 				type: "item"
 			}]
-			x: 14.5d
+			x: 25.5d
 			y: -2.5d
 		}
 		{
@@ -183,7 +186,7 @@
 				item: { count: 1, id: "electrodynamics:reinforcedalloyer" }
 				type: "item"
 			}]
-			x: 16.0d
+			x: 27.0d
 			y: -2.5d
 		}
 		{
@@ -194,7 +197,7 @@
 				item: { count: 1, id: "electrodynamics:ingottitaniumcarbide" }
 				type: "item"
 			}]
-			x: 15.5d
+			x: 27.5d
 			y: -3.5d
 		}
 		{
@@ -205,8 +208,8 @@
 				item: { count: 1, id: "electrodynamics:ingothslasteel" }
 				type: "item"
 			}]
-			x: 16.5d
-			y: -3.5d
+			x: 27.5d
+			y: -1.5d
 		}
 		{
 			dependencies: [
@@ -226,8 +229,8 @@
 					type: "item"
 				}
 			]
-			x: 16.0d
-			y: -5.0d
+			x: 28.0d
+			y: -2.5d
 		}
 		{
 			dependencies: [
@@ -240,8 +243,8 @@
 				item: { count: 1, id: "nuclearscience:gascentrifuge" }
 				type: "item"
 			}]
-			x: 23.0d
-			y: -1.0d
+			x: 39.0d
+			y: -2.5d
 		}
 		{
 			dependencies: ["31FC8B84A780049E"]
@@ -251,8 +254,8 @@
 				item: { count: 1, id: "nuclearscience:uranium235" }
 				type: "item"
 			}]
-			x: 24.5d
-			y: -1.0d
+			x: 40.5d
+			y: -2.0d
 		}
 		{
 			dependencies: ["7238074FAEF35693"]
@@ -262,7 +265,7 @@
 				item: { count: 1, id: "nuclearscience:fuelleuo2" }
 				type: "item"
 			}]
-			x: 26.0d
+			x: 41.5d
 			y: -1.0d
 		}
 		{
@@ -273,7 +276,7 @@
 				item: { count: 1, id: "nuclearscience:fissionreactorcore" }
 				type: "item"
 			}]
-			x: 27.0d
+			x: 42.0d
 			y: 0.0d
 		}
 		{
@@ -284,17 +287,17 @@
 				item: { count: 1, id: "nuclearscience:actinium225" }
 				type: "item"
 			}]
-			x: 28.5d
+			x: 43.5d
 			y: 0.0d
 		}
 		{
-			dependencies: ["3E1209B7AD470BBA"]
+			dependencies: ["201906053D17C621"]
 			id: "6A150D23B34B87DE"
 			tasks: [{
 				id: "008CFF996D46FFD7"
 				type: "checkmark"
 			}]
-			x: 5.0d
+			x: 16.0d
 			y: 1.0d
 		}
 		{
@@ -312,7 +315,7 @@
 					type: "structure"
 				}
 			]
-			x: 6.0d
+			x: 17.0d
 			y: 1.5d
 		}
 		{
@@ -323,7 +326,7 @@
 				item: { count: 1, id: "cataclysm:strange_key" }
 				type: "item"
 			}]
-			x: 6.5d
+			x: 17.5d
 			y: 0.0d
 		}
 		{
@@ -334,7 +337,7 @@
 				item: { count: 1, id: "cataclysm:cursium_ingot" }
 				type: "item"
 			}]
-			x: 7.5d
+			x: 18.5d
 			y: 0.0d
 		}
 		{
@@ -345,7 +348,7 @@
 				item: { count: 1, id: "cataclysm:black_steel_ingot" }
 				type: "item"
 			}]
-			x: 7.0d
+			x: 18.0d
 			y: 2.0d
 		}
 		{
@@ -358,7 +361,7 @@
 				id: "1AF5882B73475ADE"
 				type: "checkmark"
 			}]
-			x: 8.0d
+			x: 19.0d
 			y: 1.5d
 		}
 		{
@@ -376,7 +379,7 @@
 					type: "item"
 				}
 			]
-			x: 9.0d
+			x: 20.0d
 			y: 1.0d
 		}
 		{
@@ -387,7 +390,7 @@
 				item: { count: 1, id: "minecraft:nether_star" }
 				type: "item"
 			}]
-			x: 9.5d
+			x: 20.5d
 			y: -0.5d
 		}
 		{
@@ -400,7 +403,7 @@
 				id: "52DA4EF035E51E65"
 				type: "checkmark"
 			}]
-			x: 10.0d
+			x: 21.0d
 			y: -1.5d
 		}
 		{
@@ -411,7 +414,7 @@
 				item: { count: 1, id: "cataclysm:ignitium_ingot" }
 				type: "item"
 			}]
-			x: 10.5d
+			x: 21.5d
 			y: -2.5d
 		}
 		{
@@ -422,7 +425,7 @@
 				item: { count: 1, id: "bosses_of_mass_destruction:blazing_eye" }
 				type: "item"
 			}]
-			x: 10.5d
+			x: 21.5d
 			y: 0.0d
 		}
 		{
@@ -432,8 +435,8 @@
 				id: "76FE58EE7B64FA28"
 				type: "checkmark"
 			}]
-			x: 17.5d
-			y: -5.0d
+			x: 29.5d
+			y: -2.5d
 		}
 		{
 			dependencies: ["1960F66D7DABED22"]
@@ -443,8 +446,8 @@
 				id: "0B7CAD14F6E0DC1A"
 				type: "dimension"
 			}]
-			x: 18.5d
-			y: -4.0d
+			x: 31.0d
+			y: -2.5d
 		}
 		{
 			dependencies: ["55F048227FDD5D1C"]
@@ -453,8 +456,8 @@
 				id: "1B5860DE28D1ED7D"
 				type: "checkmark"
 			}]
-			x: 20.0d
-			y: -4.0d
+			x: 32.5d
+			y: -2.5d
 		}
 		{
 			dependencies: ["239B4B34D926216E"]
@@ -471,8 +474,8 @@
 					type: "item"
 				}
 			]
-			x: 21.0d
-			y: -3.0d
+			x: 33.5d
+			y: -3.5d
 		}
 		{
 			dependencies: ["239B4B34D926216E"]
@@ -482,8 +485,8 @@
 				item: { count: 1, id: "bosses_of_mass_destruction:obsidian_heart" }
 				type: "item"
 			}]
-			x: 19.0d
-			y: -3.0d
+			x: 33.5d
+			y: -1.5d
 		}
 		{
 			dependencies: [
@@ -496,7 +499,7 @@
 				item: { count: 1, id: "justdirethings:gooblock_tier3" }
 				type: "item"
 			}]
-			x: 20.0d
+			x: 34.5d
 			y: -2.5d
 		}
 		{
@@ -507,8 +510,8 @@
 				item: { count: 1, id: "justdirethings:celestigem" }
 				type: "item"
 			}]
-			x: 20.5d
-			y: -1.5d
+			x: 36.0d
+			y: -2.5d
 		}
 		{
 			dependencies: ["41F1240622B356F9"]
@@ -518,8 +521,8 @@
 				item: { count: 1, id: "justdirethings:gooblock_tier4" }
 				type: "item"
 			}]
-			x: 21.5d
-			y: -1.0d
+			x: 37.5d
+			y: -2.5d
 		}
 		{
 			dependencies: ["088359757D7165D6"]
@@ -529,8 +532,8 @@
 				item: { count: 1, id: "justdirethings:eclipsealloy_ingot" }
 				type: "item"
 			}]
-			x: 22.0d
-			y: -2.5d
+			x: 38.0d
+			y: -3.5d
 		}
 		{
 			dependencies: ["088359757D7165D6"]
@@ -540,17 +543,17 @@
 				item: { count: 1, id: "justdirethings:time_crystal" }
 				type: "item"
 			}]
-			x: 22.0d
-			y: 0.5d
+			x: 38.0d
+			y: -1.5d
 		}
 		{
-			dependencies: ["3E1209B7AD470BBA"]
+			dependencies: ["201906053D17C621"]
 			id: "2E9F1A6ACBBFC19C"
 			tasks: [{
 				id: "6CA6BB17177C707D"
 				type: "checkmark"
 			}]
-			x: 5.0d
+			x: 16.0d
 			y: -1.0d
 		}
 		{
@@ -561,7 +564,7 @@
 				item: { count: 1, id: "minecraft:ancient_debris" }
 				type: "item"
 			}]
-			x: 6.0d
+			x: 17.0d
 			y: -1.5d
 		}
 		{
@@ -579,7 +582,7 @@
 					type: "item"
 				}
 			]
-			x: 7.0d
+			x: 18.0d
 			y: -1.5d
 		}
 		{
@@ -590,7 +593,7 @@
 				item: { count: 1, id: "oritech:duratium_ingot" }
 				type: "item"
 			}]
-			x: 8.5d
+			x: 19.5d
 			y: -2.0d
 		}
 		{
@@ -601,8 +604,181 @@
 				item: { count: 1, id: "oritech:atomic_forge_block" }
 				type: "item"
 			}]
-			x: 8.5d
+			x: 19.5d
 			y: -3.0d
+		}
+		{
+			dependencies: ["12CDA6DD45A720D5"]
+			id: "159F4E3FBD0DB200"
+			tasks: [{
+				id: "5D0B7A64254D8290"
+				item: { count: 1, id: "oritech:heisenberg_compensator" }
+				type: "item"
+			}]
+			x: 21.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["7DFC5A226D298EF6"]
+			id: "12CDA6DD45A720D5"
+			tasks: [{
+				id: "14635BBBB4425A2E"
+				item: { count: 1, id: "oritech:super_ai_chip" }
+				type: "item"
+			}]
+			x: 20.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["159F4E3FBD0DB200"]
+			id: "0CD599AF7904A3FE"
+			tasks: [{
+				id: "707AD543BA71B5A8"
+				item: { count: 1, id: "oritech:prometheum_ingot" }
+				type: "item"
+			}]
+			x: 23.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["3E1209B7AD470BBA"]
+			id: "6180D190B081617A"
+			tasks: [{
+				id: "6B4E2BE83A140EF7"
+				item: { count: 1, id: "forbidden_arcanus:clibano_core" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6180D190B081617A"]
+			id: "4188573B76DE55DC"
+			tasks: [{
+				id: "037664EE026A8AE5"
+				item: { count: 1, id: "forbidden_arcanus:arcane_crystal" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["6180D190B081617A"]
+			id: "52CF1B34B643513E"
+			tasks: [{
+				id: "46F557375D206411"
+				item: { count: 1, id: "forbidden_arcanus:obsidiansteel_ingot" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["4188573B76DE55DC"]
+			id: "7F588AD8F1BFE611"
+			tasks: [{
+				id: "37D8B3AEB29E2413"
+				item: { count: 1, id: "forbidden_arcanus:arcane_crystal_dust" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7F588AD8F1BFE611"]
+			id: "3E6C15879C54D71C"
+			tasks: [{
+				id: "034DC0CAF5264142"
+				item: { count: 1, id: "forbidden_arcanus:mundabitur_dust" }
+				type: "item"
+			}]
+			x: 12.5d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"7F588AD8F1BFE611"
+				"52CF1B34B643513E"
+			]
+			id: "0D45D6CD04835E32"
+			tasks: [{
+				id: "15154939B9046FC0"
+				item: { count: 1, id: "forbidden_arcanus:corrupti_dust" }
+				type: "item"
+			}]
+			x: 12.5d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"0D45D6CD04835E32"
+				"3E6C15879C54D71C"
+			]
+			id: "6C8538D296C744B4"
+			tasks: [{
+				id: "51D30157AC2DB547"
+				item: { count: 1, id: "forbidden_arcanus:deorum_ingot" }
+				type: "item"
+			}]
+			x: 13.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6C8538D296C744B4"]
+			id: "524E621BDE4B74AA"
+			tasks: [{
+				id: "1557672A75DCC27F"
+				item: { count: 1, id: "forbidden_arcanus:hephaestus_forge_tier_1" }
+				type: "item"
+			}]
+			x: 14.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["524E621BDE4B74AA"]
+			id: "201906053D17C621"
+			tasks: [{
+				id: "15104F6EBEFC923D"
+				item: { count: 1, id: "forbidden_arcanus:hephaestus_forge_tier_2" }
+				type: "item"
+			}]
+			x: 15.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["490AC030C257AB73"]
+			id: "2CF252A7EFDD3A17"
+			tasks: [{
+				id: "2CBE59C2C6780B3C"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: -0.5d
+		}
+		{
+			dependencies: [
+				"2CF252A7EFDD3A17"
+				"64B221A4545C4B94"
+			]
+			id: "49B5FE3A1955F2D8"
+			tasks: [{
+				id: "4A0B60C670B100A9"
+				item: { count: 1, id: "fdbosses:lightning_core" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["490AC030C257AB73"]
+			id: "64B221A4545C4B94"
+			tasks: [{
+				id: "6777FCFB3BBF8E58"
+				item: { count: 1, id: "fdbosses:eye_of_chesed" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.5d
 		}
 	]
 }

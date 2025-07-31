@@ -42,11 +42,23 @@
 		{
 			dependencies: ["347255E5B6B39D8A"]
 			id: "3D0EEBD8542F4415"
-			tasks: [{
-				id: "280919214599E896"
-				item: { count: 1, id: "nautec:aquarine_steel_ingot" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "280919214599E896"
+					item: { count: 1, id: "nautec:aquarine_steel_ingot" }
+					type: "item"
+				}
+				{
+					id: "72BA5628DCA0217B"
+					item: { count: 1, id: "nautec:gear" }
+					type: "item"
+				}
+				{
+					id: "1104631DD319BED4"
+					item: { count: 1, id: "nautec:whisk" }
+					type: "item"
+				}
+			]
 			x: -1.5d
 			y: -2.0d
 		}
@@ -73,14 +85,14 @@
 			y: -2.5d
 		}
 		{
-			dependencies: ["31DD6E364E145E62"]
+			dependencies: ["6FFC6B0888F481AB"]
 			id: "5CD0544457316419"
 			tasks: [{
 				id: "5E1A159F654531B3"
 				item: { count: 1, id: "oritech:enderic_lens" }
 				type: "item"
 			}]
-			x: 2.5d
+			x: 13.0d
 			y: 0.5d
 		}
 		{
@@ -91,7 +103,7 @@
 				item: { count: 1, id: "oritech:laser_arm_block" }
 				type: "item"
 			}]
-			x: 3.5d
+			x: 13.5d
 			y: 1.5d
 		}
 		{
@@ -102,7 +114,7 @@
 				item: { count: 1, id: "oritech:fluxite" }
 				type: "item"
 			}]
-			x: 5.0d
+			x: 15.0d
 			y: 1.5d
 		}
 		{
@@ -113,7 +125,7 @@
 				item: { count: 1, id: "oritech:energite_ingot" }
 				type: "item"
 			}]
-			x: 5.5d
+			x: 15.5d
 			y: 0.5d
 		}
 		{
@@ -124,7 +136,7 @@
 				item: { count: 1, id: "electrodynamics:circuitbasic" }
 				type: "item"
 			}]
-			x: 19.0d
+			x: 29.0d
 			y: 1.0d
 		}
 		{
@@ -137,7 +149,7 @@
 				id: "1C60023DCE004382"
 				type: "checkmark"
 			}]
-			x: 17.5d
+			x: 27.5d
 			y: 0.5d
 		}
 		{
@@ -148,7 +160,7 @@
 				item: { count: 1, id: "electrodynamics:wiremill" }
 				type: "item"
 			}]
-			x: 19.5d
+			x: 29.5d
 			y: 2.5d
 		}
 		{
@@ -166,8 +178,8 @@
 					type: "item"
 				}
 			]
-			x: 21.0d
-			y: 3.0d
+			x: 30.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["1928C46B554C5DD0"]
@@ -177,8 +189,8 @@
 				item: { count: 1, id: "electrodynamics:motor" }
 				type: "item"
 			}]
-			x: 22.5d
-			y: 3.0d
+			x: 31.0d
+			y: 5.0d
 		}
 		{
 			dependencies: ["31F6B900AE1DE4CD"]
@@ -188,8 +200,8 @@
 				item: { count: 1, id: "electrodynamics:electricfurnace" }
 				type: "item"
 			}]
-			x: 24.0d
-			y: 2.5d
+			x: 32.5d
+			y: 5.0d
 		}
 		{
 			dependencies: ["15911FF54D682CBE"]
@@ -199,30 +211,30 @@
 				item: { count: 1, id: "electrodynamics:electricarcfurnace" }
 				type: "item"
 			}]
-			x: 24.5d
-			y: 1.0d
+			x: 33.5d
+			y: 4.0d
 		}
 		{
 			dependencies: ["134DEA1D6762FF9D"]
 			id: "265F519580EB6D88"
 			tasks: [{
-				id: "1BCC8359019CFFA0"
-				item: { count: 1, id: "electrodynamics:ingotbronze" }
+				id: "64A7B97B054852B2"
+				item: { count: 1, id: "nautec:cast_iron_ingot" }
 				type: "item"
 			}]
-			x: 25.0d
-			y: -0.5d
+			x: 34.0d
+			y: 2.5d
 		}
 		{
-			dependencies: ["1B1B33213C872722"]
+			dependencies: ["1D18095ED310B70E"]
 			id: "7CC2C029B63C79E0"
 			tasks: [{
 				id: "6957A09C146B27BF"
 				item: { count: 1, id: "electrodynamics:circuitadvanced" }
 				type: "item"
 			}]
-			x: 33.0d
-			y: 2.0d
+			x: 43.5d
+			y: 1.5d
 		}
 		{
 			dependencies: ["32626193AFEE629D"]
@@ -232,8 +244,8 @@
 				item: { count: 1, id: "justdirethings:gooblock_tier1" }
 				type: "item"
 			}]
-			x: 31.0d
-			y: 1.0d
+			x: 40.0d
+			y: -0.5d
 		}
 		{
 			dependencies: ["2DDDD27DC8F6711C"]
@@ -243,8 +255,8 @@
 				item: { count: 1, id: "justdirethings:ferricore_ingot" }
 				type: "item"
 			}]
-			x: 31.5d
-			y: 2.0d
+			x: 40.5d
+			y: 1.0d
 		}
 		{
 			dependencies: ["7CC2C029B63C79E0"]
@@ -254,7 +266,7 @@
 				item: { count: 1, id: "electrodynamics:mineralcrusher" }
 				type: "item"
 			}]
-			x: 33.5d
+			x: 45.0d
 			y: 1.0d
 		}
 		{
@@ -272,7 +284,7 @@
 					type: "item"
 				}
 			]
-			x: 34.5d
+			x: 46.0d
 			y: 0.0d
 		}
 		{
@@ -282,7 +294,7 @@
 				id: "3593ECD919F5C8A3"
 				type: "checkmark"
 			}]
-			x: 7.0d
+			x: 17.0d
 			y: 0.5d
 		}
 		{
@@ -293,7 +305,7 @@
 				item: { count: 1, id: "undergarden:rogdorium" }
 				type: "item"
 			}]
-			x: 7.5d
+			x: 17.5d
 			y: 2.0d
 		}
 		{
@@ -303,7 +315,7 @@
 				id: "2A48B53D9C95787B"
 				type: "checkmark"
 			}]
-			x: 8.5d
+			x: 18.5d
 			y: 2.0d
 		}
 		{
@@ -321,7 +333,7 @@
 					type: "item"
 				}
 			]
-			x: 9.0d
+			x: 19.0d
 			y: 0.5d
 		}
 		{
@@ -334,7 +346,7 @@
 				id: "0F9A670289CA7907"
 				type: "checkmark"
 			}]
-			x: 10.0d
+			x: 20.0d
 			y: 2.0d
 		}
 		{
@@ -345,7 +357,7 @@
 				item: { count: 1, id: "iceandfire:fire_dragon_heart" }
 				type: "item"
 			}]
-			x: 11.5d
+			x: 21.5d
 			y: 1.5d
 		}
 		{
@@ -359,7 +371,7 @@
 				item: { count: 1, id: "iceandfire:dragonforge_fire_core_disabled" }
 				type: "item"
 			}]
-			x: 13.0d
+			x: 23.0d
 			y: 2.0d
 		}
 		{
@@ -370,7 +382,7 @@
 				item: { count: 1, id: "iceandfire:dragonscales_red" }
 				type: "item"
 			}]
-			x: 10.5d
+			x: 20.5d
 			y: 3.0d
 		}
 		{
@@ -381,7 +393,7 @@
 				item: { count: 1, id: "iceandfire:dragonscale_red" }
 				type: "item"
 			}]
-			x: 11.5d
+			x: 21.5d
 			y: 3.5d
 		}
 		{
@@ -392,7 +404,7 @@
 				item: { count: 1, id: "iceandfire:dragonforge_fire_brick" }
 				type: "item"
 			}]
-			x: 12.5d
+			x: 22.5d
 			y: 3.0d
 		}
 		{
@@ -402,7 +414,7 @@
 				id: "617A1457F8D4D240"
 				type: "checkmark"
 			}]
-			x: 13.5d
+			x: 23.5d
 			y: 0.5d
 		}
 		{
@@ -413,7 +425,7 @@
 				item: { count: 1, id: "iceandfire:dragonsteel_fire_ingot" }
 				type: "item"
 			}]
-			x: 15.0d
+			x: 25.0d
 			y: 0.5d
 		}
 		{
@@ -436,7 +448,7 @@
 					type: "item"
 				}
 			]
-			x: 9.0d
+			x: 19.0d
 			y: 3.5d
 		}
 		{
@@ -446,7 +458,7 @@
 				id: "27F97406FEB0A369"
 				type: "checkmark"
 			}]
-			x: 16.5d
+			x: 26.5d
 			y: 0.5d
 		}
 		{
@@ -457,7 +469,7 @@
 				item: { count: 1, id: "cataclysm:remnant_skull" }
 				type: "item"
 			}]
-			x: 17.0d
+			x: 27.0d
 			y: -1.0d
 		}
 		{
@@ -525,18 +537,18 @@
 					type: "item"
 				}
 			]
-			x: 17.0d
+			x: 27.0d
 			y: 2.0d
 		}
 		{
-			dependencies: ["265F519580EB6D88"]
+			dependencies: ["30042ADD546728F6"]
 			id: "73CDBB199CB60FF3"
 			tasks: [{
 				id: "21D0017054C4A11B"
 				type: "checkmark"
 			}]
-			x: 26.5d
-			y: -1.0d
+			x: 35.5d
+			y: -2.0d
 		}
 		{
 			dependencies: ["73CDBB199CB60FF3"]
@@ -553,8 +565,8 @@
 					type: "structure"
 				}
 			]
-			x: 28.0d
-			y: -1.0d
+			x: 37.0d
+			y: -2.0d
 		}
 		{
 			dependencies: ["739DE2DCAC1B4A1E"]
@@ -564,8 +576,8 @@
 				item: { count: 1, id: "cataclysm:athame" }
 				type: "item"
 			}]
-			x: 28.5d
-			y: -2.0d
+			x: 37.5d
+			y: -3.0d
 		}
 		{
 			dependencies: ["739DE2DCAC1B4A1E"]
@@ -587,8 +599,8 @@
 					type: "item"
 				}
 			]
-			x: 28.5d
-			y: 0.0d
+			x: 37.5d
+			y: -1.0d
 		}
 		{
 			dependencies: [
@@ -601,8 +613,8 @@
 				item: { count: 1, id: "cataclysm:abyssal_sacrifice" }
 				type: "item"
 			}]
-			x: 29.0d
-			y: -1.0d
+			x: 38.0d
+			y: -2.0d
 		}
 		{
 			dependencies: ["2A54C5B7B70F68C2"]
@@ -611,8 +623,241 @@
 				id: "4424B526F42D4C8D"
 				type: "checkmark"
 			}]
-			x: 30.5d
+			x: 39.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["31DD6E364E145E62"]
+			id: "31F5E212F295235A"
+			tasks: [
+				{
+					id: "6D41439AF4B8F316"
+					item: { count: 1, id: "elementalcraft:binder" }
+					type: "item"
+				}
+				{
+					id: "35B7AB63290E1A5D"
+					item: { count: 1, id: "elementalcraft:container" }
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["31F5E212F295235A"]
+			id: "1FD60E20F830A6C2"
+			tasks: [{
+				id: "14844973C76BD052"
+				item: { count: 1, id: "elementalcraft:swift_alloy_ingot" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["31F5E212F295235A"]
+			id: "17EDEF938ACF9193"
+			tasks: [{
+				id: "5577C7657102D1C8"
+				item: { count: 1, id: "elementalcraft:springaline_shard" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"1FD60E20F830A6C2"
+				"17EDEF938ACF9193"
+			]
+			id: "570B25B5845441E7"
+			tasks: [{
+				id: "440E38599D518F6E"
+				item: { count: 1, id: "malum:hallowed_gold_ingot" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["570B25B5845441E7"]
+			id: "0116772BA0E76DA6"
+			tasks: [{
+				id: "1F9F77394DFA74D2"
+				item: { count: 1, id: "elementalcraft:strongly_contained_crystal" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["0116772BA0E76DA6"]
+			id: "2117CC577B3EA66D"
+			tasks: [{
+				id: "11FE2C456E6DDB28"
+				item: { count: 1, id: "elementalcraft:crystallizer" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["2097CFC356D14F52"]
+			id: "5D616DB4D6121E1B"
+			tasks: [{
+				id: "186C9101FE69B9D2"
+				item: { count: 1, id: "elementalcraft:pure_infuser" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["2117CC577B3EA66D"]
+			id: "339112442EEFF816"
+			tasks: [
+				{
+					id: "34DDF6538E5546D8"
+					item: { count: 1, id: "elementalcraft:fine_fire_gem" }
+					type: "item"
+				}
+				{
+					id: "1D793E4318415606"
+					item: { count: 1, id: "elementalcraft:fine_water_gem" }
+					type: "item"
+				}
+				{
+					id: "66A6B8FCE3BA6466"
+					item: { count: 1, id: "elementalcraft:fine_earth_gem" }
+					type: "item"
+				}
+				{
+					id: "30CF8EF5E7A30612"
+					item: { count: 1, id: "elementalcraft:fine_air_gem" }
+					type: "item"
+				}
+			]
+			x: 9.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["339112442EEFF816"]
+			id: "67C5D06D31813B38"
+			tasks: [
+				{
+					id: "1C3F07B0CB1F7121"
+					item: { count: 1, id: "elementalcraft:pedestal_fire" }
+					type: "item"
+				}
+				{
+					id: "7F44D7D407732FF8"
+					item: { count: 1, id: "elementalcraft:pedestal_water" }
+					type: "item"
+				}
+				{
+					id: "66F6D5300581BF00"
+					item: { count: 1, id: "elementalcraft:pedestal_earth" }
+					type: "item"
+				}
+				{
+					id: "0FF0DADB1905FF07"
+					item: { count: 1, id: "elementalcraft:pedestal_air" }
+					type: "item"
+				}
+			]
+			x: 11.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["0116772BA0E76DA6"]
+			id: "2097CFC356D14F52"
+			tasks: [{
+				id: "784E9EF24077F604"
+				item: { count: 1, id: "malum:convoluted_lens" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"67C5D06D31813B38"
+				"5D616DB4D6121E1B"
+			]
+			id: "6FFC6B0888F481AB"
+			tasks: [{
+				id: "3981977D8535DB31"
+				item: { count: 1, id: "elementalcraft:purecrystal" }
+				type: "item"
+			}]
+			x: 11.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["265F519580EB6D88"]
+			id: "3B59765458436B28"
+			tasks: [
+				{
+					id: "041ECE54753657EE"
+					item: { count: 1, id: "nautec:cast_iron_rod" }
+					type: "item"
+				}
+				{
+					id: "2461EDDD685EEBA0"
+					item: { count: 1, id: "nautec:aquarine_steel_pickaxe" }
+					type: "item"
+				}
+			]
+			x: 34.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["3B59765458436B28"]
+			id: "30042ADD546728F6"
+			tasks: [
+				{
+					id: "3827790F2575128D"
+					item: { count: 1, id: "irons_spellbooks:raw_mithril" }
+					type: "item"
+				}
+				{
+					id: "25970523A8218B0A"
+					item: { count: 1, id: "irons_spellbooks:mithril_scrap" }
+					type: "item"
+				}
+			]
+			x: 35.0d
 			y: -0.5d
+		}
+		{
+			dependencies: ["1B1B33213C872722"]
+			id: "1D18095ED310B70E"
+			tasks: [
+				{
+					id: "203BD2A3F035007B"
+					item: { count: 1, id: "nautec:damaged_aquatic_chip" }
+					type: "item"
+				}
+				{
+					id: "7427F053BA00CE08"
+					item: { count: 1, id: "nautec:aquatic_chip" }
+					type: "item"
+				}
+			]
+			x: 42.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["570B25B5845441E7"]
+			id: "148FE77524758D56"
+			tasks: [{
+				id: "1CD3533B3850E9E2"
+				item: { count: 1, id: "elementalcraft:unset_jewel" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: -1.0d
 		}
 	]
 }

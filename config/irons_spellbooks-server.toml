@@ -787,7 +787,7 @@
 		CooldownInSeconds = 12.0
 		AllowCrafting = true
 
-	#alshanex_familiars:sound
+	#familiarslib:sound
 	[Spells."alshanex_familiars:birds_spell"]
 		Enabled = true
 		School = "alshanex_familiars:sound"

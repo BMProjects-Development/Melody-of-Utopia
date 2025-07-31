@@ -445,10 +445,17 @@
 		{
 			dependencies: ["624EFA49A151AA4F"]
 			id: "3AA32CBE4591DB96"
-			tasks: [{
-				id: "554258F2A71FF8A1"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "4870540E9948F5ED"
+					item: { count: 1, id: "oritech:electrum_ingot" }
+					type: "item"
+				}
+				{
+					id: "554258F2A71FF8A1"
+					type: "checkmark"
+				}
+			]
 			x: 3.5d
 			y: -1.5d
 		}
