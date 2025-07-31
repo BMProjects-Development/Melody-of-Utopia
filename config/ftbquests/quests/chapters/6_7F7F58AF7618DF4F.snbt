@@ -97,7 +97,7 @@
 				item: { count: 1, id: "electrodynamics:circuitelite" }
 				type: "item"
 			}]
-			x: 22.0d
+			x: 23.0d
 			y: -1.5d
 		}
 		{
@@ -111,7 +111,7 @@
 				item: { count: 1, id: "electrodynamics:energizedalloyer" }
 				type: "item"
 			}]
-			x: 23.5d
+			x: 24.5d
 			y: -2.0d
 		}
 		{
@@ -122,7 +122,7 @@
 				item: { count: 1, id: "electrodynamics:chemicalcrystallizer" }
 				type: "item"
 			}]
-			x: 23.0d
+			x: 24.0d
 			y: -0.5d
 		}
 		{
@@ -150,7 +150,7 @@
 					type: "item"
 				}
 			]
-			x: 24.0d
+			x: 25.0d
 			y: -0.5d
 		}
 		{
@@ -164,7 +164,7 @@
 				item: { count: 1, id: "electrodynamics:ingotstainlesssteel" }
 				type: "item"
 			}]
-			x: 25.0d
+			x: 26.0d
 			y: -1.5d
 		}
 		{
@@ -175,7 +175,7 @@
 				item: { count: 1, id: "electrodynamics:platestainlesssteel" }
 				type: "item"
 			}]
-			x: 25.5d
+			x: 26.5d
 			y: -2.5d
 		}
 		{
@@ -186,7 +186,7 @@
 				item: { count: 1, id: "electrodynamics:reinforcedalloyer" }
 				type: "item"
 			}]
-			x: 27.0d
+			x: 28.0d
 			y: -2.5d
 		}
 		{
@@ -197,8 +197,8 @@
 				item: { count: 1, id: "electrodynamics:ingottitaniumcarbide" }
 				type: "item"
 			}]
-			x: 27.5d
-			y: -3.5d
+			x: 28.5d
+			y: -4.0d
 		}
 		{
 			dependencies: ["0DF23DCB8CDCED88"]
@@ -208,8 +208,8 @@
 				item: { count: 1, id: "electrodynamics:ingothslasteel" }
 				type: "item"
 			}]
-			x: 27.5d
-			y: -1.5d
+			x: 28.5d
+			y: -1.0d
 		}
 		{
 			dependencies: [
@@ -229,7 +229,7 @@
 					type: "item"
 				}
 			]
-			x: 28.0d
+			x: 29.0d
 			y: -2.5d
 		}
 		{
@@ -243,51 +243,7 @@
 				item: { count: 1, id: "nuclearscience:gascentrifuge" }
 				type: "item"
 			}]
-			x: 39.0d
-			y: -2.5d
-		}
-		{
-			dependencies: ["31FC8B84A780049E"]
-			id: "7238074FAEF35693"
-			tasks: [{
-				id: "16FFF11BF54CA7A9"
-				item: { count: 1, id: "nuclearscience:uranium235" }
-				type: "item"
-			}]
-			x: 40.5d
-			y: -2.0d
-		}
-		{
-			dependencies: ["7238074FAEF35693"]
-			id: "5EA2A3E3C6EFE9DC"
-			tasks: [{
-				id: "3F7DE83EB10D1DDC"
-				item: { count: 1, id: "nuclearscience:fuelleuo2" }
-				type: "item"
-			}]
-			x: 41.5d
-			y: -1.0d
-		}
-		{
-			dependencies: ["5EA2A3E3C6EFE9DC"]
-			id: "4845D70325C5D6B8"
-			tasks: [{
-				id: "43413158CE9B6DBD"
-				item: { count: 1, id: "nuclearscience:fissionreactorcore" }
-				type: "item"
-			}]
-			x: 42.0d
-			y: 0.0d
-		}
-		{
-			dependencies: ["4845D70325C5D6B8"]
-			id: "3B88A3DB5D253B84"
-			tasks: [{
-				id: "7F4F0CF6C5B11AA1"
-				item: { count: 1, id: "nuclearscience:actinium225" }
-				type: "item"
-			}]
-			x: 43.5d
+			x: 38.5d
 			y: 0.0d
 		}
 		{
@@ -337,7 +293,7 @@
 				item: { count: 1, id: "cataclysm:cursium_ingot" }
 				type: "item"
 			}]
-			x: 18.5d
+			x: 19.5d
 			y: 0.0d
 		}
 		{
@@ -348,7 +304,7 @@
 				item: { count: 1, id: "cataclysm:black_steel_ingot" }
 				type: "item"
 			}]
-			x: 18.0d
+			x: 18.5d
 			y: 2.0d
 		}
 		{
@@ -361,7 +317,7 @@
 				id: "1AF5882B73475ADE"
 				type: "checkmark"
 			}]
-			x: 19.0d
+			x: 20.0d
 			y: 1.5d
 		}
 		{
@@ -379,7 +335,7 @@
 					type: "item"
 				}
 			]
-			x: 20.0d
+			x: 21.0d
 			y: 1.0d
 		}
 		{
@@ -390,7 +346,7 @@
 				item: { count: 1, id: "minecraft:nether_star" }
 				type: "item"
 			}]
-			x: 20.5d
+			x: 21.5d
 			y: -0.5d
 		}
 		{
@@ -403,7 +359,7 @@
 				id: "52DA4EF035E51E65"
 				type: "checkmark"
 			}]
-			x: 21.0d
+			x: 22.0d
 			y: -1.5d
 		}
 		{
@@ -414,7 +370,7 @@
 				item: { count: 1, id: "cataclysm:ignitium_ingot" }
 				type: "item"
 			}]
-			x: 21.5d
+			x: 22.5d
 			y: -2.5d
 		}
 		{
@@ -425,7 +381,7 @@
 				item: { count: 1, id: "bosses_of_mass_destruction:blazing_eye" }
 				type: "item"
 			}]
-			x: 21.5d
+			x: 22.5d
 			y: 0.0d
 		}
 		{
@@ -435,7 +391,7 @@
 				id: "76FE58EE7B64FA28"
 				type: "checkmark"
 			}]
-			x: 29.5d
+			x: 30.5d
 			y: -2.5d
 		}
 		{
@@ -446,7 +402,7 @@
 				id: "0B7CAD14F6E0DC1A"
 				type: "dimension"
 			}]
-			x: 31.0d
+			x: 32.0d
 			y: -2.5d
 		}
 		{
@@ -456,7 +412,7 @@
 				id: "1B5860DE28D1ED7D"
 				type: "checkmark"
 			}]
-			x: 32.5d
+			x: 33.5d
 			y: -2.5d
 		}
 		{
@@ -474,7 +430,7 @@
 					type: "item"
 				}
 			]
-			x: 33.5d
+			x: 34.5d
 			y: -3.5d
 		}
 		{
@@ -485,7 +441,7 @@
 				item: { count: 1, id: "bosses_of_mass_destruction:obsidian_heart" }
 				type: "item"
 			}]
-			x: 33.5d
+			x: 34.5d
 			y: -1.5d
 		}
 		{
@@ -499,7 +455,7 @@
 				item: { count: 1, id: "justdirethings:gooblock_tier3" }
 				type: "item"
 			}]
-			x: 34.5d
+			x: 35.5d
 			y: -2.5d
 		}
 		{
@@ -511,7 +467,7 @@
 				type: "item"
 			}]
 			x: 36.0d
-			y: -2.5d
+			y: -1.0d
 		}
 		{
 			dependencies: ["41F1240622B356F9"]
@@ -521,8 +477,8 @@
 				item: { count: 1, id: "justdirethings:gooblock_tier4" }
 				type: "item"
 			}]
-			x: 37.5d
-			y: -2.5d
+			x: 37.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["088359757D7165D6"]
@@ -533,7 +489,7 @@
 				type: "item"
 			}]
 			x: 38.0d
-			y: -3.5d
+			y: -1.0d
 		}
 		{
 			dependencies: ["088359757D7165D6"]
@@ -544,7 +500,7 @@
 				type: "item"
 			}]
 			x: 38.0d
-			y: -1.5d
+			y: 1.0d
 		}
 		{
 			dependencies: ["201906053D17C621"]
@@ -586,14 +542,14 @@
 			y: -1.5d
 		}
 		{
-			dependencies: ["69A9B9E74FB4CEA3"]
+			dependencies: ["686E54585F44D861"]
 			id: "6D0EE80A13C17008"
 			tasks: [{
 				id: "13EE1AC86B1D3B79"
 				item: { count: 1, id: "oritech:duratium_ingot" }
 				type: "item"
 			}]
-			x: 19.5d
+			x: 20.5d
 			y: -2.0d
 		}
 		{
@@ -604,7 +560,7 @@
 				item: { count: 1, id: "oritech:atomic_forge_block" }
 				type: "item"
 			}]
-			x: 19.5d
+			x: 20.5d
 			y: -3.0d
 		}
 		{
@@ -615,7 +571,7 @@
 				item: { count: 1, id: "oritech:heisenberg_compensator" }
 				type: "item"
 			}]
-			x: 21.5d
+			x: 22.5d
 			y: -4.5d
 		}
 		{
@@ -626,7 +582,7 @@
 				item: { count: 1, id: "oritech:super_ai_chip" }
 				type: "item"
 			}]
-			x: 20.0d
+			x: 21.0d
 			y: -4.0d
 		}
 		{
@@ -637,7 +593,7 @@
 				item: { count: 1, id: "oritech:prometheum_ingot" }
 				type: "item"
 			}]
-			x: 23.0d
+			x: 24.0d
 			y: -4.0d
 		}
 		{
@@ -779,6 +735,17 @@
 			}]
 			x: 1.5d
 			y: 0.5d
+		}
+		{
+			dependencies: ["69A9B9E74FB4CEA3"]
+			id: "686E54585F44D861"
+			tasks: [{
+				id: "5ED4980244E3C227"
+				item: { count: 1, id: "elementalcraft:fireite_ingot" }
+				type: "item"
+			}]
+			x: 19.5d
+			y: -1.5d
 		}
 	]
 }

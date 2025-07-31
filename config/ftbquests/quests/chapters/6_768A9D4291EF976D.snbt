@@ -21,18 +21,18 @@
 				item: { count: 1, id: "stellaris:rocket_station" }
 				type: "item"
 			}]
-			x: 11.5d
+			x: 15.0d
 			y: 0.0d
 		}
 		{
-			dependencies: ["47C2B0A36B8F3BB2"]
+			dependencies: ["6C727663FA533A08"]
 			id: "16E72E135A55C617"
 			tasks: [{
 				id: "6DF19140EE01E84F"
 				item: { components: { "stellaris:rocket_component": { fuel: 5000, fuel_capacity: 5000, fuel_texture: "stellaris:util/energy_full", fuel_type: "radioactive", model: "tiny", skin: "stellaris" } }, count: 1, id: "stellaris:rocket" }
 				type: "item"
 			}]
-			x: 13.0d
+			x: 18.0d
 			y: 0.0d
 		}
 		{
@@ -43,7 +43,7 @@
 				item: { count: 1, id: "electrodynamics:circuitultimate" }
 				type: "item"
 			}]
-			x: 0.0d
+			x: 3.5d
 			y: 0.0d
 		}
 		{
@@ -54,7 +54,7 @@
 				item: { count: 1, id: "nuclearscience:particleinjector" }
 				type: "item"
 			}]
-			x: 8.5d
+			x: 12.0d
 			y: 0.0d
 		}
 		{
@@ -65,7 +65,7 @@
 				item: { count: 1, id: "nuclearscience:cellantimattersmall" }
 				type: "item"
 			}]
-			x: 9.0d
+			x: 12.5d
 			y: -1.5d
 		}
 		{
@@ -76,7 +76,7 @@
 				item: { count: 1, id: "nuclearscience:cellantimatterlarge" }
 				type: "item"
 			}]
-			x: 11.0d
+			x: 14.5d
 			y: -1.5d
 		}
 		{
@@ -87,7 +87,7 @@
 				item: { count: 1, id: "nuclearscience:celldarkmatter" }
 				type: "item"
 			}]
-			x: 10.0d
+			x: 13.5d
 			y: 0.5d
 		}
 		{
@@ -98,7 +98,7 @@
 				item: { count: 1, id: "electrodynamics:chemicalreactor" }
 				type: "item"
 			}]
-			x: 1.5d
+			x: 5.0d
 			y: 0.0d
 		}
 		{
@@ -116,7 +116,7 @@
 					type: "item"
 				}
 			]
-			x: 2.5d
+			x: 6.0d
 			y: -0.5d
 		}
 		{
@@ -127,7 +127,7 @@
 				item: { count: 1, id: "chemicalscience:copper_aluminate_catalyst" }
 				type: "item"
 			}]
-			x: 3.5d
+			x: 7.0d
 			y: -1.0d
 		}
 		{
@@ -138,7 +138,7 @@
 				item: { count: 1, id: "chemicalscience:polymer_dpp" }
 				type: "item"
 			}]
-			x: 5.5d
+			x: 9.0d
 			y: -1.0d
 		}
 		{
@@ -149,7 +149,7 @@
 				item: { count: 1, id: "chemicalscience:dust_ammoniumcarbonate" }
 				type: "item"
 			}]
-			x: 2.5d
+			x: 6.0d
 			y: 0.5d
 		}
 		{
@@ -160,7 +160,7 @@
 				item: { count: 1, id: "chemicalscience:dust_succinimide" }
 				type: "item"
 			}]
-			x: 3.5d
+			x: 7.0d
 			y: 1.0d
 		}
 		{
@@ -178,7 +178,7 @@
 					type: "item"
 				}
 			]
-			x: 4.5d
+			x: 8.0d
 			y: 1.0d
 		}
 		{
@@ -189,7 +189,7 @@
 				item: { count: 1, id: "chemicalscience:polymer_dtt" }
 				type: "item"
 			}]
-			x: 5.5d
+			x: 9.0d
 			y: 1.0d
 		}
 		{
@@ -203,7 +203,7 @@
 				item: { count: 1, id: "chemicalscience:polymer_dppdtt" }
 				type: "item"
 			}]
-			x: 6.0d
+			x: 9.5d
 			y: 0.0d
 		}
 		{
@@ -214,8 +214,8 @@
 				item: { count: 1, id: "chemicalscience:dust_nitrochlorobenzene" }
 				type: "item"
 			}]
-			x: 1.0d
-			y: 2.0d
+			x: 4.5d
+			y: 2.5d
 		}
 		{
 			dependencies: ["0CEB9069CA03FACD"]
@@ -225,7 +225,7 @@
 				item: { count: 1, id: "chemicalscience:dust_palladiumchloride" }
 				type: "item"
 			}]
-			x: 0.5d
+			x: 3.5d
 			y: 1.0d
 		}
 		{
@@ -236,8 +236,8 @@
 				item: { count: 1, id: "chemicalscience:palladium_carbon_catalyst" }
 				type: "item"
 			}]
-			x: 0.0d
-			y: 3.0d
+			x: 4.0d
+			y: 3.5d
 		}
 		{
 			dependencies: [
@@ -250,8 +250,8 @@
 				item: { count: 1, id: "chemicalscience:dust_paraphenylenediamine" }
 				type: "item"
 			}]
-			x: 4.0d
-			y: 3.0d
+			x: 7.5d
+			y: 3.5d
 		}
 		{
 			dependencies: ["0CEB9069CA03FACD"]
@@ -261,7 +261,7 @@
 				item: { count: 1, id: "chemicalscience:dust_phosphorus" }
 				type: "item"
 			}]
-			x: 2.0d
+			x: 5.5d
 			y: 1.5d
 		}
 		{
@@ -272,7 +272,7 @@
 				item: { count: 1, id: "chemicalscience:dust_phosphoruschloride" }
 				type: "item"
 			}]
-			x: 3.0d
+			x: 6.5d
 			y: 2.0d
 		}
 		{
@@ -283,8 +283,8 @@
 				item: { count: 1, id: "chemicalscience:dust_terephthaloylchloride" }
 				type: "item"
 			}]
-			x: 4.5d
-			y: 2.0d
+			x: 8.0d
+			y: 2.5d
 		}
 		{
 			dependencies: [
@@ -297,7 +297,7 @@
 				item: { count: 1, id: "chemicalscience:polymer_paraphenyleneterephthalamide" }
 				type: "item"
 			}]
-			x: 6.0d
+			x: 10.5d
 			y: 2.5d
 		}
 		{
@@ -308,7 +308,7 @@
 				item: { count: 1, id: "chemicalscience:dust_magnesium" }
 				type: "item"
 			}]
-			x: 1.5d
+			x: 5.0d
 			y: -2.0d
 		}
 		{
@@ -319,8 +319,8 @@
 				item: { count: 1, id: "chemicalscience:crystal_magnesiumchloride" }
 				type: "item"
 			}]
-			x: 2.5d
-			y: -3.5d
+			x: 6.0d
+			y: -4.0d
 		}
 		{
 			dependencies: ["70EFB41550B204B3"]
@@ -330,7 +330,7 @@
 				item: { count: 1, id: "chemicalscience:titanium_magnesium_catalyst" }
 				type: "item"
 			}]
-			x: 5.5d
+			x: 10.5d
 			y: -4.0d
 		}
 		{
@@ -341,8 +341,8 @@
 				item: { count: 1, id: "chemicalscience:polymer_vinylchloride" }
 				type: "item"
 			}]
-			x: 7.0d
-			y: -3.0d
+			x: 11.5d
+			y: -2.5d
 		}
 		{
 			dependencies: ["065802B662E31A0A"]
@@ -352,8 +352,8 @@
 				item: { count: 1, id: "chemicalscience:polymer_styrene" }
 				type: "item"
 			}]
-			x: 6.5d
-			y: -2.5d
+			x: 10.5d
+			y: -2.0d
 		}
 		{
 			dependencies: ["065802B662E31A0A"]
@@ -363,8 +363,8 @@
 				item: { count: 1, id: "chemicalscience:polymer_propylene" }
 				type: "item"
 			}]
-			x: 6.0d
-			y: -2.0d
+			x: 9.5d
+			y: -2.5d
 		}
 		{
 			dependencies: [
@@ -379,8 +379,295 @@
 				id: "0502F62F9E18666D"
 				type: "checkmark"
 			}]
-			x: 7.0d
+			x: 10.5d
 			y: 0.0d
+		}
+		{
+			dependencies: ["31FC8B84A780049E"]
+			id: "7238074FAEF35693"
+			tasks: [{
+				id: "16FFF11BF54CA7A9"
+				item: { count: 1, id: "nuclearscience:uranium235" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7238074FAEF35693"]
+			id: "5EA2A3E3C6EFE9DC"
+			tasks: [{
+				id: "3F7DE83EB10D1DDC"
+				item: { count: 1, id: "nuclearscience:fuelleuo2" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["5EA2A3E3C6EFE9DC"]
+			id: "4845D70325C5D6B8"
+			tasks: [{
+				id: "43413158CE9B6DBD"
+				item: { count: 1, id: "nuclearscience:fissionreactorcore" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["4845D70325C5D6B8"]
+			id: "3B88A3DB5D253B84"
+			tasks: [{
+				id: "7F4F0CF6C5B11AA1"
+				item: { count: 1, id: "nuclearscience:actinium225" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["47C2B0A36B8F3BB2"]
+			id: "6C727663FA533A08"
+			tasks: [
+				{
+					id: "25C236CCF5BCF8B8"
+					item: { count: 1, id: "stellaris:rocket_nose_cone" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "57201941927E363E"
+					item: { count: 1, id: "stellaris:rocket_fin" }
+					type: "item"
+				}
+				{
+					id: "7168FF52D7948B56"
+					item: { count: 1, id: "stellaris:rocket_engine" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "71F861B7C752EB50"
+					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:ingots/steel)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["16E72E135A55C617"]
+			id: "46966844F4F79150"
+			tasks: [{
+				id: "73A8DF387A370916"
+				item: { count: 1, id: "stellaris:rocket_launch_pad" }
+				type: "item"
+			}]
+			x: 19.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["46966844F4F79150"]
+			id: "5043883AF3986B45"
+			tasks: [{
+				dimension: "stellaris:moon"
+				id: "6F2E0785F339F6C4"
+				type: "dimension"
+			}]
+			x: 21.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5043883AF3986B45"]
+			id: "1C02E5D510C2FD9F"
+			tasks: [
+				{
+					id: "7B449C859756682C"
+					item: { count: 1, id: "stellaris:raw_desh_ingot" }
+					type: "item"
+				}
+				{
+					id: "6F4770D3439C8D42"
+					item: { count: 1, id: "stellaris:desh_ingot" }
+					type: "item"
+				}
+			]
+			x: 21.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["5043883AF3986B45"]
+			id: "781CF6D339F65C24"
+			tasks: [{
+				id: "5FBE920D1E4242EA"
+				item: { count: 1, id: "stellaris:tiny_rocket_upgrade" }
+				type: "item"
+			}]
+			x: 21.5d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"781CF6D339F65C24"
+				"1C02E5D510C2FD9F"
+			]
+			id: "0F79283EA37F7024"
+			tasks: [{
+				id: "64712AD77020B8CA"
+				item: { count: 1, id: "stellaris:small_rocket_upgrade" }
+				type: "item"
+			}]
+			x: 22.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0F79283EA37F7024"]
+			id: "27519996E6155E1F"
+			tasks: [{
+				dimension: "stellaris:mars"
+				id: "50C7DC1043A5172F"
+				type: "dimension"
+			}]
+			x: 23.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["0F79283EA37F7024"]
+			id: "2D96BFC2B5F61777"
+			tasks: [{
+				dimension: "stellaris:venus"
+				id: "12837AAAE4E9E69F"
+				type: "dimension"
+			}]
+			x: 23.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"27519996E6155E1F"
+				"2D96BFC2B5F61777"
+			]
+			id: "3C794D7A87F5873C"
+			tasks: [{
+				id: "79893084BF3CC2E7"
+				item: { count: 1, id: "stellaris:normal_rocket_upgrade" }
+				type: "item"
+			}]
+			x: 24.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C794D7A87F5873C"]
+			id: "2165870C26A67FA2"
+			tasks: [{
+				dimension: "stellaris:mercury"
+				id: "6282E7519EE770F1"
+				type: "dimension"
+			}]
+			x: 25.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2165870C26A67FA2"]
+			id: "20D555E71CA027C6"
+			tasks: [{
+				id: "3CCC8C1D8B3DD2E2"
+				item: { count: 1, id: "stellaris:big_rocket_upgrade" }
+				type: "item"
+			}]
+			x: 26.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["2D96BFC2B5F61777"]
+			id: "6B4AA5867E62E2DD"
+			tasks: [
+				{
+					id: "6AB030EABECF68AC"
+					item: { count: 1, id: "stellaris:raw_corronium" }
+					type: "item"
+				}
+				{
+					id: "0CC0B654E6ED9E96"
+					item: { count: 1, id: "stellaris:corronium_ingot" }
+					type: "item"
+				}
+			]
+			x: 23.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["2165870C26A67FA2"]
+			id: "0213E8BCCC66894B"
+			tasks: [
+				{
+					id: "71B9AE702EC876EC"
+					item: { count: 1, id: "stellaris:raw_solerium" }
+					type: "item"
+				}
+				{
+					id: "26EF77FC65B71EAF"
+					item: { count: 1, id: "stellaris:solerium" }
+					type: "item"
+				}
+			]
+			x: 26.5d
+			y: 0.5d
+		}
+		{
+			dependencies: [
+				"0213E8BCCC66894B"
+				"20D555E71CA027C6"
+			]
+			id: "25CF0117ABED5816"
+			tasks: [{
+				id: "2D93771C73381F23"
+				type: "checkmark"
+			}]
+			x: 28.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["27519996E6155E1F"]
+			id: "6A10386D5A19FEF9"
+			tasks: [
+				{
+					id: "0A01CDE3FE9AADE5"
+					item: { count: 1, id: "stellaris:raw_tharsite" }
+					type: "item"
+				}
+				{
+					id: "27DE177CF65D0CDE"
+					item: { count: 1, id: "stellaris:tharsite_ingot" }
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["27519996E6155E1F"]
+			id: "4F10CB580DAFFC60"
+			tasks: [
+				{
+					id: "17C7587D3CB42265"
+					item: { count: 1, id: "stellaris:plutonium_piece" }
+					type: "item"
+				}
+				{
+					id: "3D8EC6839EC08331"
+					item: { count: 1, id: "stellaris:plutonium_nugget" }
+					type: "item"
+				}
+				{
+					id: "6F8374AB4683CA48"
+					item: { count: 1, id: "stellaris:plutonium_ingot" }
+					type: "item"
+				}
+			]
+			x: 23.5d
+			y: 2.5d
 		}
 	]
 }
