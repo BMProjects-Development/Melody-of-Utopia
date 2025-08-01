@@ -4,7 +4,7 @@
 	filename: "6_7F7F58AF7618DF4F"
 	group: "54CCFF10D3A78C5A"
 	icon: {
-		id: "ae2:controller"
+		id: "electrodynamics:titaniumheatcoil"
 	}
 	id: "7F7F58AF7618DF4F"
 	order_index: 3

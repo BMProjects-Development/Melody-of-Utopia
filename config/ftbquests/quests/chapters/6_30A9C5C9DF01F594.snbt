@@ -16,7 +16,7 @@
 				id: "2156F1FF9FF9BC64"
 				type: "checkmark"
 			}]
-			x: -21.0d
+			x: 0.0d
 			y: 0.0d
 		}
 		{
@@ -28,8 +28,8 @@
 				item: { count: 1, id: "caupona:mud_kitchen_stove" }
 				type: "item"
 			}]
-			x: -23.0d
-			y: -2.5d
+			x: -1.5d
+			y: -1.5d
 		}
 		{
 			dependencies: ["6A3EA1749D90793D"]
@@ -39,7 +39,7 @@
 				item: { count: 1, id: "caupona:stone_brick_kitchen_stove" }
 				type: "item"
 			}]
-			x: -28.0d
+			x: -5.0d
 			y: -2.0d
 		}
 		{
@@ -50,7 +50,7 @@
 				item: { count: 1, id: "caupona:brick_kitchen_stove" }
 				type: "item"
 			}]
-			x: -27.5d
+			x: -5.0d
 			y: -1.0d
 		}
 		{
@@ -61,7 +61,7 @@
 				item: { count: 1, id: "caupona:opus_incertum_kitchen_stove" }
 				type: "item"
 			}]
-			x: -28.0d
+			x: -4.5d
 			y: -3.0d
 		}
 		{
@@ -72,8 +72,8 @@
 				item: { count: 1, id: "caupona:opus_latericium_kitchen_stove" }
 				type: "item"
 			}]
-			x: -27.0d
-			y: -3.5d
+			x: -3.5d
+			y: -3.0d
 		}
 		{
 			dependencies: [
@@ -87,8 +87,8 @@
 				item: { count: 1, id: "caupona:mud_counter_with_dolium" }
 				type: "item"
 			}]
-			x: -24.5d
-			y: -6.5d
+			x: -3.5d
+			y: -6.0d
 		}
 		{
 			dependencies: [
@@ -103,8 +103,8 @@
 				item: { count: 1, id: "caupona:stone_brick_counter_with_dolium" }
 				type: "item"
 			}]
-			x: -22.5d
-			y: -10.5d
+			x: -3.5d
+			y: -7.0d
 		}
 		{
 			dependencies: [
@@ -118,8 +118,8 @@
 				item: { count: 1, id: "caupona:brick_counter_with_dolium" }
 				type: "item"
 			}]
-			x: -23.5d
-			y: -8.5d
+			x: -3.0d
+			y: -4.0d
 		}
 		{
 			dependencies: [
@@ -133,8 +133,8 @@
 				item: { count: 1, id: "caupona:opus_incertum_counter_with_dolium" }
 				type: "item"
 			}]
-			x: -24.0d
-			y: -7.5d
+			x: -3.0d
+			y: -8.0d
 		}
 		{
 			dependencies: [
@@ -148,8 +148,8 @@
 				item: { count: 1, id: "caupona:opus_latericium_counter_with_dolium" }
 				type: "item"
 			}]
-			x: -23.0d
-			y: -9.5d
+			x: -3.5d
+			y: -5.0d
 		}
 		{
 			dependencies: ["3E74B1155E1226F1"]
@@ -168,7 +168,7 @@
 					type: "item"
 				}
 			]
-			x: -29.0d
+			x: -8.0d
 			y: 0.0d
 		}
 		{
@@ -179,7 +179,7 @@
 				item: { count: 1, id: "caupona:clay_cistern" }
 				type: "item"
 			}]
-			x: -29.0d
+			x: -8.0d
 			y: -4.0d
 		}
 		{
@@ -190,8 +190,8 @@
 				item: { count: 1, id: "caupona:stew_pot" }
 				type: "item"
 			}]
-			x: -26.5d
-			y: -7.0d
+			x: -6.0d
+			y: -6.0d
 		}
 		{
 			dependencies: ["3E74B1155E1226F1"]
@@ -203,8 +203,8 @@
 				item: { count: 1, id: "caupona:lead_stew_pot" }
 				type: "item"
 			}]
-			x: -25.0d
-			y: -5.0d
+			x: 0.5d
+			y: -3.0d
 		}
 		{
 			dependencies: ["3E74B1155E1226F1"]
@@ -215,8 +215,8 @@
 				item: { count: 1, id: "minecraft:clay" }
 				type: "item"
 			}]
-			x: -25.0d
-			y: -1.5d
+			x: -3.0d
+			y: -1.0d
 		}
 		{
 			dependencies: ["6A3EA1749D90793D"]
@@ -227,8 +227,8 @@
 				item: { count: 1, id: "minecraft:terracotta" }
 				type: "item"
 			}]
-			x: -22.5d
-			y: -5.5d
+			x: -2.0d
+			y: -6.0d
 		}
 		{
 			dependencies: ["3E74B1155E1226F1"]
@@ -239,8 +239,8 @@
 				item: { count: 1, id: "caupona:stone_griddle" }
 				type: "item"
 			}]
-			x: -17.5d
-			y: -2.5d
+			x: -1.5d
+			y: 1.0d
 		}
 		{
 			dependencies: ["3E74B1155E1226F1"]
@@ -251,8 +251,8 @@
 				item: { count: 1, id: "caupona:copper_frying_pan" }
 				type: "item"
 			}]
-			x: -17.5d
-			y: -3.5d
+			x: -0.5d
+			y: -1.5d
 		}
 		{
 			dependencies: ["3E74B1155E1226F1"]
@@ -263,11 +263,11 @@
 				item: { count: 1, id: "caupona:iron_frying_pan" }
 				type: "item"
 			}]
-			x: -17.5d
-			y: -4.5d
+			x: 0.5d
+			y: -1.5d
 		}
 		{
-			dependencies: ["3E74B1155E1226F1"]
+			dependencies: ["056F8747A765FA91"]
 			hide_until_deps_complete: true
 			id: "13ED55DB87B07B07"
 			tasks: [{
@@ -275,8 +275,8 @@
 				item: { count: 1, id: "caupona:lead_frying_pan" }
 				type: "item"
 			}]
-			x: -18.5d
-			y: -4.5d
+			x: -0.5d
+			y: -3.0d
 		}
 		{
 			dependencies: ["2330EB194F04A8A2"]
@@ -286,7 +286,7 @@
 				item: { count: 1, id: "caupona:clay_portable_brazier" }
 				type: "item"
 			}]
-			x: -30.0d
+			x: -9.0d
 			y: 1.5d
 		}
 		{
@@ -297,7 +297,7 @@
 				item: { count: 1, id: "caupona:portable_brazier" }
 				type: "item"
 			}]
-			x: -30.0d
+			x: -9.0d
 			y: -2.0d
 		}
 		{
@@ -314,7 +314,7 @@
 				to_observe: "caupona:walnut_fruits"
 				type: "observation"
 			}]
-			x: -15.0d
+			x: 6.0d
 			y: -4.5d
 		}
 		{
@@ -330,7 +330,7 @@
 				to_observe: "caupona:fig_fruits"
 				type: "observation"
 			}]
-			x: -15.0d
+			x: 6.0d
 			y: -3.5d
 		}
 		{
@@ -346,7 +346,7 @@
 				to_observe: "caupona:wolfberry_fruits"
 				type: "observation"
 			}]
-			x: -15.0d
+			x: 6.0d
 			y: -5.5d
 		}
 		{
@@ -357,7 +357,7 @@
 				item: { count: 1, id: "caupona:fig" }
 				type: "item"
 			}]
-			x: -13.5d
+			x: 7.5d
 			y: -3.5d
 		}
 		{
@@ -368,7 +368,7 @@
 				item: { count: 1, id: "caupona:walnut" }
 				type: "item"
 			}]
-			x: -13.5d
+			x: 7.5d
 			y: -4.5d
 		}
 		{
@@ -379,7 +379,7 @@
 				item: { count: 1, id: "caupona:wolfberries" }
 				type: "item"
 			}]
-			x: -13.5d
+			x: 7.5d
 			y: -5.5d
 		}
 		{
@@ -390,7 +390,7 @@
 				item: { count: 1, id: "caupona:leaden_walnut" }
 				type: "item"
 			}]
-			x: -12.5d
+			x: 8.5d
 			y: -4.5d
 		}
 		{
@@ -403,7 +403,7 @@
 				item: { components: { "patchouli:book": "caupona:book" }, count: 1, id: "patchouli:guide_book" }
 				type: "item"
 			}]
-			x: -21.0d
+			x: 0.0d
 			y: 2.0d
 		}
 		{
@@ -414,7 +414,7 @@
 				item: { count: 1, id: "caupona:silphium" }
 				type: "item"
 			}]
-			x: -12.5d
+			x: 7.5d
 			y: -6.5d
 		}
 		{
@@ -430,7 +430,7 @@
 				to_observe: "caupona:silphium_block"
 				type: "observation"
 			}]
-			x: -15.0d
+			x: 6.0d
 			y: -6.5d
 		}
 		{
@@ -448,7 +448,7 @@
 				to_observe: "caupona:fumarole_vent"
 				type: "observation"
 			}]
-			x: -15.0d
+			x: 6.0d
 			y: -1.0d
 		}
 		{
@@ -466,7 +466,7 @@
 				to_observe: "caupona:litharge_fumarole_vent"
 				type: "observation"
 			}]
-			x: -15.0d
+			x: 6.0d
 			y: 0.0d
 		}
 		{
@@ -482,7 +482,7 @@
 				to_observe: "caupona:fumarole_boulder"
 				type: "observation"
 			}]
-			x: -14.0d
+			x: 7.0d
 			y: -1.0d
 		}
 		{
@@ -498,7 +498,7 @@
 				to_observe: "caupona:litharge_fumarole_boulder"
 				type: "observation"
 			}]
-			x: -14.0d
+			x: 7.0d
 			y: 0.0d
 		}
 		{
@@ -514,7 +514,7 @@
 				to_observe: "caupona:pumice_bloom"
 				type: "observation"
 			}]
-			x: -15.0d
+			x: 6.5d
 			y: -2.0d
 		}
 		{
@@ -526,7 +526,7 @@
 				item: { count: 1, id: "caupona:bisque_aspic" }
 				type: "item"
 			}]
-			x: -31.5d
+			x: -10.5d
 			y: 1.5d
 		}
 		{
@@ -538,7 +538,7 @@
 				item: { count: 1, id: "caupona:borscht_aspic" }
 				type: "item"
 			}]
-			x: -31.5d
+			x: -10.5d
 			y: -0.5d
 		}
 		{
@@ -550,7 +550,7 @@
 				item: { count: 1, id: "caupona:dilute_soup_aspic" }
 				type: "item"
 			}]
-			x: -31.5d
+			x: -10.5d
 			y: 0.5d
 		}
 		{
@@ -562,7 +562,7 @@
 				item: { count: 1, id: "caupona:egg_drop_soup_aspic" }
 				type: "item"
 			}]
-			x: -31.5d
+			x: -10.5d
 			y: -1.5d
 		}
 		{
@@ -574,7 +574,7 @@
 				item: { count: 1, id: "caupona:fish_soup_aspic" }
 				type: "item"
 			}]
-			x: -31.5d
+			x: -10.5d
 			y: -2.5d
 		}
 		{
@@ -586,7 +586,7 @@
 				item: { count: 1, id: "caupona:goulash_aspic" }
 				type: "item"
 			}]
-			x: -32.5d
+			x: -11.5d
 			y: -2.5d
 		}
 		{
@@ -598,7 +598,7 @@
 				item: { count: 1, id: "caupona:hodgepodge_aspic" }
 				type: "item"
 			}]
-			x: -32.5d
+			x: -11.5d
 			y: -1.5d
 		}
 		{
@@ -610,7 +610,7 @@
 				item: { count: 1, id: "caupona:meat_soup_aspic" }
 				type: "item"
 			}]
-			x: -32.5d
+			x: -11.5d
 			y: -0.5d
 		}
 		{
@@ -623,7 +623,7 @@
 				item: { count: 1, id: "caupona:mushroom_soup_aspic" }
 				type: "item"
 			}]
-			x: -32.5d
+			x: -11.5d
 			y: 0.5d
 		}
 		{
@@ -635,7 +635,7 @@
 				item: { count: 1, id: "caupona:nettle_soup_aspic" }
 				type: "item"
 			}]
-			x: -32.5d
+			x: -11.5d
 			y: 1.5d
 		}
 		{
@@ -647,7 +647,7 @@
 				item: { count: 1, id: "caupona:poultry_soup_aspic" }
 				type: "item"
 			}]
-			x: -33.5d
+			x: -12.5d
 			y: 1.5d
 		}
 		{
@@ -659,7 +659,7 @@
 				item: { count: 1, id: "caupona:pumpkin_soup_aspic" }
 				type: "item"
 			}]
-			x: -33.5d
+			x: -12.5d
 			y: 0.5d
 		}
 		{
@@ -671,7 +671,7 @@
 				item: { count: 1, id: "caupona:seaweed_soup_aspic" }
 				type: "item"
 			}]
-			x: -33.5d
+			x: -12.5d
 			y: -0.5d
 		}
 		{
@@ -683,7 +683,7 @@
 				item: { count: 1, id: "caupona:stock_aspic" }
 				type: "item"
 			}]
-			x: -33.5d
+			x: -12.5d
 			y: -1.5d
 		}
 		{
@@ -695,7 +695,7 @@
 				item: { count: 1, id: "caupona:stracciatella_aspic" }
 				type: "item"
 			}]
-			x: -33.5d
+			x: -12.5d
 			y: -2.5d
 		}
 		{
@@ -710,8 +710,8 @@
 				item: { count: 1, id: "caupona:vegetable_soup_aspic" }
 				type: "item"
 			}]
-			x: -34.5d
-			y: -2.5d
+			x: -13.5d
+			y: -0.5d
 		}
 		{
 			dependencies: ["3E74B1155E1226F1"]
@@ -723,8 +723,8 @@
 				item: { count: 1, id: "minecraft:glass_bottle" }
 				type: "item"
 			}]
-			x: -21.5d
-			y: -11.5d
+			x: 0.5d
+			y: -9.0d
 		}
 		{
 			dependencies: [
@@ -741,7 +741,7 @@
 				item: { count: 1, id: "caupona:gravy_boat" }
 				type: "item"
 			}]
-			x: -18.5d
+			x: 2.5d
 			y: -9.0d
 		}
 		{
@@ -752,8 +752,8 @@
 				item: { count: 1, id: "caupona:chives_spice_jar" }
 				type: "item"
 			}]
-			x: -16.5d
-			y: 1.0d
+			x: 2.5d
+			y: -1.5d
 		}
 		{
 			dependencies: ["2F8B48AF0E9F1DF8"]
@@ -763,8 +763,8 @@
 				item: { count: 1, id: "caupona:garum_spice_jar" }
 				type: "item"
 			}]
-			x: -15.5d
-			y: 2.5d
+			x: 4.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["2F8B48AF0E9F1DF8"]
@@ -774,8 +774,8 @@
 				item: { count: 1, id: "caupona:sugar_spice_jar" }
 				type: "item"
 			}]
-			x: -16.0d
-			y: 3.5d
+			x: 3.5d
+			y: 1.0d
 		}
 		{
 			dependencies: ["2F8B48AF0E9F1DF8"]
@@ -785,8 +785,8 @@
 				item: { count: 1, id: "caupona:vinegar_spice_jar" }
 				type: "item"
 			}]
-			x: -15.5d
-			y: 1.5d
+			x: 3.5d
+			y: -1.0d
 		}
 		{
 			dependencies: ["3E74B1155E1226F1"]
@@ -797,8 +797,8 @@
 				item: { count: 1, id: "minecraft:flower_pot" }
 				type: "item"
 			}]
-			x: -18.0d
-			y: 2.0d
+			x: 2.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["0036DEB8C8B88C17"]
@@ -808,8 +808,8 @@
 				item: { components: { "minecraft:lore": [ "{\"translate\":\"tooltip.caupona.display_only\"}", "{\"translate\":\"tooltip.caupona.cook_required\"}" ] }, count: 1, id: "caupona:huevos_pericos" }
 				type: "item"
 			}]
-			x: -14.5d
-			y: -11.0d
+			x: 4.0d
+			y: -10.5d
 		}
 		{
 			dependencies: ["3D88BD45324709CC"]
@@ -819,7 +819,7 @@
 				item: { components: { "minecraft:lore": [ "{\"translate\":\"tooltip.caupona.display_only\"}", "{\"translate\":\"tooltip.caupona.cook_required\"}" ] }, count: 1, id: "caupona:huevos_pericos_loaf" }
 				type: "item"
 			}]
-			x: -25.5d
+			x: -4.5d
 			y: -15.0d
 		}
 		{
@@ -830,8 +830,8 @@
 				item: { components: { "minecraft:lore": [ "{\"translate\":\"tooltip.caupona.display_only\"}", "{\"translate\":\"tooltip.caupona.cook_required\"}" ] }, count: 1, id: "caupona:sauteed_beef" }
 				type: "item"
 			}]
-			x: -14.5d
-			y: -9.0d
+			x: 4.0d
+			y: -7.5d
 		}
 		{
 			dependencies: ["3D88BD45324709CC"]
@@ -841,7 +841,7 @@
 				item: { components: { "minecraft:lore": [ "{\"translate\":\"tooltip.caupona.display_only\"}", "{\"translate\":\"tooltip.caupona.cook_required\"}" ] }, count: 1, id: "caupona:sauteed_beef_loaf" }
 				type: "item"
 			}]
-			x: -21.5d
+			x: -0.5d
 			y: -15.0d
 		}
 		{
@@ -852,8 +852,8 @@
 				item: { components: { "minecraft:lore": [ "{\"translate\":\"tooltip.caupona.display_only\"}", "{\"translate\":\"tooltip.caupona.cook_required\"}" ] }, count: 1, id: "caupona:sauteed_greens" }
 				type: "item"
 			}]
-			x: -16.5d
-			y: -8.0d
+			x: 2.5d
+			y: -6.0d
 		}
 		{
 			dependencies: ["3D88BD45324709CC"]
@@ -863,7 +863,7 @@
 				item: { components: { "minecraft:lore": [ "{\"translate\":\"tooltip.caupona.display_only\"}", "{\"translate\":\"tooltip.caupona.cook_required\"}" ] }, count: 1, id: "caupona:sauteed_greens_loaf" }
 				type: "item"
 			}]
-			x: -22.5d
+			x: -1.5d
 			y: -15.0d
 		}
 		{
@@ -874,8 +874,8 @@
 				item: { components: { "minecraft:lore": [ "{\"translate\":\"tooltip.caupona.display_only\"}", "{\"translate\":\"tooltip.caupona.cook_required\"}" ] }, count: 1, id: "caupona:sauteed_hodgepodge" }
 				type: "item"
 			}]
-			x: -17.5d
-			y: -7.5d
+			x: 1.5d
+			y: -6.5d
 		}
 		{
 			dependencies: ["3D88BD45324709CC"]
@@ -885,7 +885,7 @@
 				item: { components: { "minecraft:lore": [ "{\"translate\":\"tooltip.caupona.display_only\"}", "{\"translate\":\"tooltip.caupona.cook_required\"}" ] }, count: 1, id: "caupona:sauteed_hodgepodge_loaf" }
 				type: "item"
 			}]
-			x: -21.5d
+			x: -0.5d
 			y: -14.0d
 		}
 		{
@@ -896,8 +896,8 @@
 				item: { components: { "minecraft:lore": [ "{\"translate\":\"tooltip.caupona.display_only\"}", "{\"translate\":\"tooltip.caupona.cook_required\"}" ] }, count: 1, id: "caupona:sauteed_meat" }
 				type: "item"
 			}]
-			x: -15.5d
-			y: -8.5d
+			x: 3.5d
+			y: -6.5d
 		}
 		{
 			dependencies: ["3D88BD45324709CC"]
@@ -907,7 +907,7 @@
 				item: { components: { "minecraft:lore": [ "{\"translate\":\"tooltip.caupona.display_only\"}", "{\"translate\":\"tooltip.caupona.cook_required\"}" ] }, count: 1, id: "caupona:sauteed_meat_loaf" }
 				type: "item"
 			}]
-			x: -23.5d
+			x: -2.5d
 			y: -15.0d
 		}
 		{
@@ -918,8 +918,8 @@
 				item: { components: { "minecraft:lore": [ "{\"translate\":\"tooltip.caupona.display_only\"}", "{\"translate\":\"tooltip.caupona.cook_required\"}" ] }, count: 1, id: "caupona:sauteed_mushrooms" }
 				type: "item"
 			}]
-			x: -14.5d
-			y: -10.0d
+			x: 4.5d
+			y: -9.0d
 		}
 		{
 			dependencies: ["3D88BD45324709CC"]
@@ -929,7 +929,7 @@
 				item: { components: { "minecraft:lore": [ "{\"translate\":\"tooltip.caupona.display_only\"}", "{\"translate\":\"tooltip.caupona.cook_required\"}" ] }, count: 1, id: "caupona:sauteed_mushrooms_loaf" }
 				type: "item"
 			}]
-			x: -24.5d
+			x: -3.5d
 			y: -15.0d
 		}
 		{
@@ -940,8 +940,8 @@
 				item: { components: { "minecraft:lore": [ "{\"translate\":\"tooltip.caupona.display_only\"}", "{\"translate\":\"tooltip.caupona.cook_required\"}" ] }, count: 1, id: "caupona:sauteed_roots" }
 				type: "item"
 			}]
-			x: -16.5d
-			y: -11.5d
+			x: 2.5d
+			y: -12.0d
 		}
 		{
 			dependencies: ["3D88BD45324709CC"]
@@ -951,7 +951,7 @@
 				item: { components: { "minecraft:lore": [ "{\"translate\":\"tooltip.caupona.display_only\"}", "{\"translate\":\"tooltip.caupona.cook_required\"}" ] }, count: 1, id: "caupona:sauteed_roots_loaf" }
 				type: "item"
 			}]
-			x: -22.5d
+			x: -1.5d
 			y: -14.0d
 		}
 		{
@@ -962,7 +962,7 @@
 				item: { components: { "minecraft:lore": [ "{\"translate\":\"tooltip.caupona.display_only\"}", "{\"translate\":\"tooltip.caupona.cook_required\"}" ] }, count: 1, id: "caupona:sauteed_seafood" }
 				type: "item"
 			}]
-			x: -15.5d
+			x: 3.5d
 			y: -11.5d
 		}
 		{
@@ -973,7 +973,7 @@
 				item: { components: { "minecraft:lore": [ "{\"translate\":\"tooltip.caupona.display_only\"}", "{\"translate\":\"tooltip.caupona.cook_required\"}" ] }, count: 1, id: "caupona:sauteed_seafood_loaf" }
 				type: "item"
 			}]
-			x: -25.5d
+			x: -4.5d
 			y: -16.0d
 		}
 		{
@@ -984,7 +984,7 @@
 				item: { components: { "minecraft:lore": [ "{\"translate\":\"tooltip.caupona.display_only\"}", "{\"translate\":\"tooltip.caupona.cook_required\"}" ] }, count: 1, id: "caupona:sauteed_vegetables" }
 				type: "item"
 			}]
-			x: -18.5d
+			x: 1.0d
 			y: -7.5d
 		}
 		{
@@ -995,7 +995,7 @@
 				item: { components: { "minecraft:lore": [ "{\"translate\":\"tooltip.caupona.display_only\"}", "{\"translate\":\"tooltip.caupona.cook_required\"}" ] }, count: 1, id: "caupona:sauteed_vegetables_loaf" }
 				type: "item"
 			}]
-			x: -23.5d
+			x: -2.5d
 			y: -14.0d
 		}
 		{
@@ -1006,8 +1006,8 @@
 				item: { components: { "minecraft:lore": [ "{\"translate\":\"tooltip.caupona.display_only\"}", "{\"translate\":\"tooltip.caupona.cook_required\"}" ] }, count: 1, id: "caupona:seared_fillet" }
 				type: "item"
 			}]
-			x: -17.5d
-			y: -11.0d
+			x: 1.5d
+			y: -11.5d
 		}
 		{
 			dependencies: ["3D88BD45324709CC"]
@@ -1017,7 +1017,7 @@
 				item: { components: { "minecraft:lore": [ "{\"translate\":\"tooltip.caupona.display_only\"}", "{\"translate\":\"tooltip.caupona.cook_required\"}" ] }, count: 1, id: "caupona:seared_fillet_loaf" }
 				type: "item"
 			}]
-			x: -25.5d
+			x: -4.5d
 			y: -14.0d
 		}
 		{
@@ -1028,8 +1028,8 @@
 				item: { components: { "minecraft:lore": [ "{\"translate\":\"tooltip.caupona.display_only\"}", "{\"translate\":\"tooltip.caupona.cook_required\"}" ] }, count: 1, id: "caupona:seared_poultry" }
 				type: "item"
 			}]
-			x: -18.5d
-			y: -11.0d
+			x: 1.0d
+			y: -10.5d
 		}
 		{
 			dependencies: ["3D88BD45324709CC"]
@@ -1039,7 +1039,7 @@
 				item: { components: { "minecraft:lore": [ "{\"translate\":\"tooltip.caupona.display_only\"}", "{\"translate\":\"tooltip.caupona.cook_required\"}" ] }, count: 1, id: "caupona:seared_poultry_loaf" }
 				type: "item"
 			}]
-			x: -24.5d
+			x: -3.5d
 			y: -14.0d
 		}
 		{
@@ -1056,8 +1056,8 @@
 				item: { count: 1, id: "caupona:loaf_dough" }
 				type: "item"
 			}]
-			x: -25.5d
-			y: -10.5d
+			x: -2.5d
+			y: -9.0d
 		}
 		{
 			dependencies: ["5A44FDD079CEF615"]
@@ -1067,7 +1067,7 @@
 				item: { count: 1, id: "caupona:loaf" }
 				type: "item"
 			}]
-			x: -26.5d
+			x: -2.0d
 			y: -10.5d
 		}
 		{
@@ -1079,8 +1079,8 @@
 				item: { count: 1, id: "caupona:iron_skimmer" }
 				type: "item"
 			}]
-			x: -30.0d
-			y: -11.5d
+			x: -8.0d
+			y: -12.5d
 		}
 		{
 			dependencies: ["0EFF67C77B209644"]
@@ -1091,7 +1091,7 @@
 				item: { count: 1, id: "caupona:bamboo_skimmer" }
 				type: "item"
 			}]
-			x: -29.0d
+			x: -7.0d
 			y: -12.5d
 		}
 		{
@@ -1102,8 +1102,8 @@
 				item: { count: 1, id: "caupona:sapa_spice_jar" }
 				type: "item"
 			}]
-			x: -17.0d
-			y: 4.0d
+			x: 2.5d
+			y: 1.5d
 		}
 		{
 			dependencies: ["2F8B48AF0E9F1DF8"]
@@ -1113,8 +1113,8 @@
 				item: { count: 1, id: "caupona:asafoetida_spice_jar" }
 				type: "item"
 			}]
-			x: -18.0d
-			y: 4.0d
+			x: 1.5d
+			y: 1.5d
 		}
 		{
 			dependencies: ["7145C7965AA9A2B8"]
@@ -1125,7 +1125,7 @@
 				item: { count: 1, id: "caupona:loaf_bowl" }
 				type: "item"
 			}]
-			x: -25.5d
+			x: -2.5d
 			y: -12.0d
 		}
 		{
@@ -1136,7 +1136,7 @@
 				item: { components: { "caupona:fluid_type": { fluid: "caupona:bisque" }, "caupona:stew_info": { base: "caupona:bisque", effects: [ ], feffects: [ ], hasSpice: 0b, heal: 0, items: [ ], sat: 0.0f }, "minecraft:lore": [ "{\"translate\":\"tooltip.caupona.display_only\"}", "{\"translate\":\"tooltip.caupona.cook_required\"}" ] }, count: 1, id: "caupona:bisque_loaf" }
 				type: "item"
 			}]
-			x: -24.5d
+			x: -3.5d
 			y: -16.0d
 		}
 		{
@@ -1147,7 +1147,7 @@
 				item: { components: { "caupona:fluid_type": { fluid: "caupona:borscht" }, "caupona:stew_info": { base: "caupona:borscht", effects: [ ], feffects: [ ], hasSpice: 0b, heal: 0, items: [ ], sat: 0.0f }, "minecraft:lore": [ "{\"translate\":\"tooltip.caupona.display_only\"}", "{\"translate\":\"tooltip.caupona.cook_required\"}" ] }, count: 1, id: "caupona:borscht_loaf" }
 				type: "item"
 			}]
-			x: -23.5d
+			x: -2.5d
 			y: -16.0d
 		}
 		{
@@ -1158,7 +1158,7 @@
 				item: { components: { "caupona:fluid_type": { fluid: "caupona:egg_drop_soup" }, "caupona:stew_info": { base: "caupona:egg_drop_soup", effects: [ ], feffects: [ ], hasSpice: 0b, heal: 0, items: [ ], sat: 0.0f }, "minecraft:lore": [ "{\"translate\":\"tooltip.caupona.display_only\"}", "{\"translate\":\"tooltip.caupona.cook_required\"}" ] }, count: 1, id: "caupona:egg_drop_soup_loaf" }
 				type: "item"
 			}]
-			x: -22.5d
+			x: -1.5d
 			y: -16.0d
 		}
 		{
@@ -1169,7 +1169,7 @@
 				item: { components: { "caupona:fluid_type": { fluid: "caupona:goulash" }, "caupona:stew_info": { base: "caupona:goulash", effects: [ ], feffects: [ ], hasSpice: 0b, heal: 0, items: [ ], sat: 0.0f }, "minecraft:lore": [ "{\"translate\":\"tooltip.caupona.display_only\"}", "{\"translate\":\"tooltip.caupona.cook_required\"}" ] }, count: 1, id: "caupona:goulash_loaf" }
 				type: "item"
 			}]
-			x: -21.5d
+			x: -0.5d
 			y: -16.0d
 		}
 		{
@@ -1180,7 +1180,7 @@
 				item: { components: { "caupona:fluid_type": { fluid: "caupona:fish_soup" }, "caupona:stew_info": { base: "caupona:fish_soup", effects: [ ], feffects: [ ], hasSpice: 0b, heal: 0, items: [ ], sat: 0.0f }, "minecraft:lore": [ "{\"translate\":\"tooltip.caupona.display_only\"}", "{\"translate\":\"tooltip.caupona.cook_required\"}" ] }, count: 1, id: "caupona:fish_soup_loaf" }
 				type: "item"
 			}]
-			x: -21.5d
+			x: -0.5d
 			y: -17.0d
 		}
 		{
@@ -1191,7 +1191,7 @@
 				item: { components: { "caupona:fluid_type": { fluid: "caupona:hodgepodge" }, "caupona:stew_info": { base: "caupona:hodgepodge", effects: [ ], feffects: [ ], hasSpice: 0b, heal: 0, items: [ ], sat: 0.0f }, "minecraft:lore": [ "{\"translate\":\"tooltip.caupona.display_only\"}", "{\"translate\":\"tooltip.caupona.cook_required\"}" ] }, count: 1, id: "caupona:hodgepodge_loaf" }
 				type: "item"
 			}]
-			x: -22.5d
+			x: -1.5d
 			y: -17.0d
 		}
 		{
@@ -1202,7 +1202,7 @@
 				item: { components: { "caupona:fluid_type": { fluid: "caupona:meat_soup" }, "caupona:stew_info": { base: "caupona:meat_soup", effects: [ ], feffects: [ ], hasSpice: 0b, heal: 0, items: [ ], sat: 0.0f }, "minecraft:lore": [ "{\"translate\":\"tooltip.caupona.display_only\"}", "{\"translate\":\"tooltip.caupona.cook_required\"}" ] }, count: 1, id: "caupona:meat_soup_loaf" }
 				type: "item"
 			}]
-			x: -23.5d
+			x: -2.5d
 			y: -17.0d
 		}
 		{
@@ -1213,7 +1213,7 @@
 				item: { components: { "caupona:fluid_type": { fluid: "caupona:mushroom_soup" }, "caupona:stew_info": { base: "caupona:mushroom_soup", effects: [ ], feffects: [ ], hasSpice: 0b, heal: 0, items: [ ], sat: 0.0f }, "minecraft:lore": [ "{\"translate\":\"tooltip.caupona.display_only\"}", "{\"translate\":\"tooltip.caupona.cook_required\"}" ] }, count: 1, id: "caupona:mushroom_soup_loaf" }
 				type: "item"
 			}]
-			x: -24.5d
+			x: -3.5d
 			y: -17.0d
 		}
 		{
@@ -1224,7 +1224,7 @@
 				item: { components: { "caupona:fluid_type": { fluid: "caupona:nettle_soup" }, "caupona:stew_info": { base: "caupona:nettle_soup", effects: [ ], feffects: [ ], hasSpice: 0b, heal: 0, items: [ ], sat: 0.0f }, "minecraft:lore": [ "{\"translate\":\"tooltip.caupona.display_only\"}", "{\"translate\":\"tooltip.caupona.cook_required\"}" ] }, count: 1, id: "caupona:nettle_soup_loaf" }
 				type: "item"
 			}]
-			x: -25.5d
+			x: -4.5d
 			y: -17.0d
 		}
 		{
@@ -1235,7 +1235,7 @@
 				item: { components: { "caupona:fluid_type": { fluid: "caupona:poultry_soup" }, "caupona:stew_info": { base: "caupona:poultry_soup", effects: [ ], feffects: [ ], hasSpice: 0b, heal: 0, items: [ ], sat: 0.0f }, "minecraft:lore": [ "{\"translate\":\"tooltip.caupona.display_only\"}", "{\"translate\":\"tooltip.caupona.cook_required\"}" ] }, count: 1, id: "caupona:poultry_soup_loaf" }
 				type: "item"
 			}]
-			x: -25.5d
+			x: -4.5d
 			y: -18.0d
 		}
 		{
@@ -1246,7 +1246,7 @@
 				item: { components: { "caupona:fluid_type": { fluid: "caupona:pumpkin_soup" }, "caupona:stew_info": { base: "caupona:pumpkin_soup", effects: [ ], feffects: [ ], hasSpice: 0b, heal: 0, items: [ ], sat: 0.0f }, "minecraft:lore": [ "{\"translate\":\"tooltip.caupona.display_only\"}", "{\"translate\":\"tooltip.caupona.cook_required\"}" ] }, count: 1, id: "caupona:pumpkin_soup_loaf" }
 				type: "item"
 			}]
-			x: -24.5d
+			x: -3.5d
 			y: -18.0d
 		}
 		{
@@ -1257,7 +1257,7 @@
 				item: { components: { "caupona:fluid_type": { fluid: "caupona:seaweed_soup" }, "caupona:stew_info": { base: "caupona:seaweed_soup", effects: [ ], feffects: [ ], hasSpice: 0b, heal: 0, items: [ ], sat: 0.0f }, "minecraft:lore": [ "{\"translate\":\"tooltip.caupona.display_only\"}", "{\"translate\":\"tooltip.caupona.cook_required\"}" ] }, count: 1, id: "caupona:seaweed_soup_loaf" }
 				type: "item"
 			}]
-			x: -23.5d
+			x: -2.5d
 			y: -18.0d
 		}
 		{
@@ -1268,7 +1268,7 @@
 				item: { components: { "caupona:fluid_type": { fluid: "caupona:stock" }, "caupona:stew_info": { base: "caupona:stock", effects: [ ], feffects: [ ], hasSpice: 0b, heal: 0, items: [ ], sat: 0.0f }, "minecraft:lore": [ "{\"translate\":\"tooltip.caupona.display_only\"}", "{\"translate\":\"tooltip.caupona.cook_required\"}" ] }, count: 1, id: "caupona:stock_loaf" }
 				type: "item"
 			}]
-			x: -22.5d
+			x: -1.5d
 			y: -18.0d
 		}
 		{
@@ -1279,7 +1279,7 @@
 				item: { components: { "caupona:fluid_type": { fluid: "caupona:vegetable_soup" }, "caupona:stew_info": { base: "caupona:vegetable_soup", effects: [ ], feffects: [ ], hasSpice: 0b, heal: 0, items: [ ], sat: 0.0f }, "minecraft:lore": [ "{\"translate\":\"tooltip.caupona.display_only\"}", "{\"translate\":\"tooltip.caupona.cook_required\"}" ] }, count: 1, id: "caupona:vegetable_soup_loaf" }
 				type: "item"
 			}]
-			x: -21.5d
+			x: -0.5d
 			y: -18.0d
 		}
 		{
@@ -1290,8 +1290,8 @@
 				item: { components: { "caupona:fluid_type": { fluid: "minecraft:water" }, "caupona:stew_info": { base: "minecraft:water", effects: [ ], feffects: [ ], hasSpice: 0b, heal: 0, items: [ ], sat: 0.0f }, "minecraft:lore": [ "{\"translate\":\"tooltip.caupona.display_only\"}", "{\"translate\":\"tooltip.caupona.cook_required\"}" ] }, count: 1, id: "caupona:water" }
 				type: "item"
 			}]
-			x: -31.5d
-			y: -4.0d
+			x: -9.0d
+			y: -3.5d
 		}
 		{
 			dependencies: ["6647C9DAF0DC579C"]
@@ -1301,8 +1301,8 @@
 				item: { components: { "caupona:fluid_type": { fluid: "caupona:nail_soup" }, "caupona:stew_info": { base: "caupona:nail_soup", effects: [ ], feffects: [ ], hasSpice: 0b, heal: 0, items: [ ], sat: 0.0f }, "minecraft:lore": [ "{\"translate\":\"tooltip.caupona.display_only\"}", "{\"translate\":\"tooltip.caupona.cook_required\"}" ] }, count: 1, id: "caupona:nail_soup" }
 				type: "item"
 			}]
-			x: -28.5d
-			y: -9.5d
+			x: -5.0d
+			y: -9.0d
 		}
 		{
 			dependencies: ["6647C9DAF0DC579C"]
@@ -1312,8 +1312,8 @@
 				item: { components: { "caupona:fluid_type": { fluid: "caupona:scalded_milk" }, "caupona:stew_info": { base: "caupona:scalded_milk", effects: [ ], feffects: [ ], hasSpice: 0b, heal: 0, items: [ ], sat: 0.0f }, "minecraft:lore": [ "{\"translate\":\"tooltip.caupona.display_only\"}", "{\"translate\":\"tooltip.caupona.cook_required\"}" ] }, count: 1, id: "caupona:scalded_milk" }
 				type: "item"
 			}]
-			x: -29.5d
-			y: -7.5d
+			x: -7.0d
+			y: -9.0d
 		}
 		{
 			dependencies: ["6647C9DAF0DC579C"]
@@ -1323,8 +1323,8 @@
 				item: { components: { "caupona:fluid_type": { fluid: "caupona:stock" }, "caupona:stew_info": { base: "caupona:stock", effects: [ ], feffects: [ ], hasSpice: 0b, heal: 0, items: [ ], sat: 0.0f }, "minecraft:lore": [ "{\"translate\":\"tooltip.caupona.display_only\"}", "{\"translate\":\"tooltip.caupona.cook_required\"}" ] }, count: 1, id: "caupona:stock" }
 				type: "item"
 			}]
-			x: -29.5d
-			y: -9.0d
+			x: -6.0d
+			y: -9.5d
 		}
 		{
 			dependencies: ["756614DA90F205C7"]
@@ -1333,7 +1333,7 @@
 				id: "7BE84052045F9D7A"
 				type: "checkmark"
 			}]
-			x: -28.0d
+			x: -6.0d
 			y: -7.5d
 		}
 		{
@@ -1345,8 +1345,8 @@
 				id: "5C81E299C5D05D12"
 				type: "checkmark"
 			}]
-			x: -31.5d
-			y: -9.0d
+			x: -10.0d
+			y: -11.5d
 		}
 		{
 			dependencies: ["4BB52ED270C36612"]
@@ -1356,7 +1356,7 @@
 				item: { components: { "caupona:fluid_type": { fluid: "caupona:acquacotta" }, "caupona:stew_info": { base: "caupona:acquacotta", effects: [ ], feffects: [ ], hasSpice: 0b, heal: 0, items: [ ], sat: 0.0f }, "minecraft:lore": [ "{\"translate\":\"tooltip.caupona.display_only\"}", "{\"translate\":\"tooltip.caupona.cook_required\"}" ] }, count: 1, id: "caupona:acquacotta" }
 				type: "item"
 			}]
-			x: -33.0d
+			x: -12.0d
 			y: -10.5d
 		}
 		{
@@ -1367,7 +1367,7 @@
 				item: { components: { "caupona:fluid_type": { fluid: "caupona:bisque" }, "caupona:stew_info": { base: "caupona:bisque", effects: [ ], feffects: [ ], hasSpice: 0b, heal: 0, items: [ ], sat: 0.0f }, "minecraft:lore": [ "{\"translate\":\"tooltip.caupona.display_only\"}", "{\"translate\":\"tooltip.caupona.cook_required\"}" ] }, count: 1, id: "caupona:bisque" }
 				type: "item"
 			}]
-			x: -33.0d
+			x: -12.0d
 			y: -11.5d
 		}
 		{
@@ -1378,7 +1378,7 @@
 				item: { components: { "caupona:fluid_type": { fluid: "caupona:borscht" }, "caupona:stew_info": { base: "caupona:borscht", effects: [ ], feffects: [ ], hasSpice: 0b, heal: 0, items: [ ], sat: 0.0f }, "minecraft:lore": [ "{\"translate\":\"tooltip.caupona.display_only\"}", "{\"translate\":\"tooltip.caupona.cook_required\"}" ] }, count: 1, id: "caupona:borscht" }
 				type: "item"
 			}]
-			x: -33.0d
+			x: -12.0d
 			y: -12.5d
 		}
 		{
@@ -1389,7 +1389,7 @@
 				item: { components: { "caupona:fluid_type": { fluid: "caupona:borscht_cream" }, "caupona:stew_info": { base: "caupona:borscht_cream", effects: [ ], feffects: [ ], hasSpice: 0b, heal: 0, items: [ ], sat: 0.0f }, "minecraft:lore": [ "{\"translate\":\"tooltip.caupona.display_only\"}", "{\"translate\":\"tooltip.caupona.cook_required\"}" ] }, count: 1, id: "caupona:borscht_cream" }
 				type: "item"
 			}]
-			x: -33.0d
+			x: -12.0d
 			y: -13.5d
 		}
 		{
@@ -1400,7 +1400,7 @@
 				item: { components: { "caupona:fluid_type": { fluid: "caupona:congee" }, "caupona:stew_info": { base: "caupona:congee", effects: [ ], feffects: [ ], hasSpice: 0b, heal: 0, items: [ ], sat: 0.0f }, "minecraft:lore": [ "{\"translate\":\"tooltip.caupona.display_only\"}", "{\"translate\":\"tooltip.caupona.cook_required\"}" ] }, count: 1, id: "caupona:congee" }
 				type: "item"
 			}]
-			x: -33.0d
+			x: -12.0d
 			y: -14.5d
 		}
 		{
@@ -1411,7 +1411,7 @@
 				item: { components: { "caupona:fluid_type": { fluid: "caupona:cream_of_meat_soup" }, "caupona:stew_info": { base: "caupona:cream_of_meat_soup", effects: [ ], feffects: [ ], hasSpice: 0b, heal: 0, items: [ ], sat: 0.0f }, "minecraft:lore": [ "{\"translate\":\"tooltip.caupona.display_only\"}", "{\"translate\":\"tooltip.caupona.cook_required\"}" ] }, count: 1, id: "caupona:cream_of_meat_soup" }
 				type: "item"
 			}]
-			x: -33.0d
+			x: -12.0d
 			y: -9.5d
 		}
 		{
@@ -1422,7 +1422,7 @@
 				item: { components: { "caupona:fluid_type": { fluid: "caupona:cream_of_mushroom_soup" }, "caupona:stew_info": { base: "caupona:cream_of_mushroom_soup", effects: [ ], feffects: [ ], hasSpice: 0b, heal: 0, items: [ ], sat: 0.0f }, "minecraft:lore": [ "{\"translate\":\"tooltip.caupona.display_only\"}", "{\"translate\":\"tooltip.caupona.cook_required\"}" ] }, count: 1, id: "caupona:cream_of_mushroom_soup" }
 				type: "item"
 			}]
-			x: -34.0d
+			x: -13.0d
 			y: -9.5d
 		}
 		{
@@ -1433,7 +1433,7 @@
 				item: { components: { "caupona:fluid_type": { fluid: "caupona:custard" }, "caupona:stew_info": { base: "caupona:custard", effects: [ ], feffects: [ ], hasSpice: 0b, heal: 0, items: [ ], sat: 0.0f }, "minecraft:lore": [ "{\"translate\":\"tooltip.caupona.display_only\"}", "{\"translate\":\"tooltip.caupona.cook_required\"}" ] }, count: 1, id: "caupona:custard" }
 				type: "item"
 			}]
-			x: -34.0d
+			x: -13.0d
 			y: -10.5d
 		}
 		{
@@ -1444,7 +1444,7 @@
 				item: { components: { "caupona:fluid_type": { fluid: "caupona:dilute_soup" }, "caupona:stew_info": { base: "caupona:dilute_soup", effects: [ ], feffects: [ ], hasSpice: 0b, heal: 0, items: [ ], sat: 0.0f }, "minecraft:lore": [ "{\"translate\":\"tooltip.caupona.display_only\"}", "{\"translate\":\"tooltip.caupona.cook_required\"}" ] }, count: 1, id: "caupona:dilute_soup" }
 				type: "item"
 			}]
-			x: -34.0d
+			x: -13.0d
 			y: -11.5d
 		}
 		{
@@ -1455,7 +1455,7 @@
 				item: { components: { "caupona:fluid_type": { fluid: "caupona:egg_drop_soup" }, "caupona:stew_info": { base: "caupona:egg_drop_soup", effects: [ ], feffects: [ ], hasSpice: 0b, heal: 0, items: [ ], sat: 0.0f }, "minecraft:lore": [ "{\"translate\":\"tooltip.caupona.display_only\"}", "{\"translate\":\"tooltip.caupona.cook_required\"}" ] }, count: 1, id: "caupona:egg_drop_soup" }
 				type: "item"
 			}]
-			x: -34.0d
+			x: -13.0d
 			y: -12.5d
 		}
 		{
@@ -1466,7 +1466,7 @@
 				item: { components: { "caupona:fluid_type": { fluid: "caupona:egg_tongsui" }, "caupona:stew_info": { base: "caupona:egg_tongsui", effects: [ ], feffects: [ ], hasSpice: 0b, heal: 0, items: [ ], sat: 0.0f }, "minecraft:lore": [ "{\"translate\":\"tooltip.caupona.display_only\"}", "{\"translate\":\"tooltip.caupona.cook_required\"}" ] }, count: 1, id: "caupona:egg_tongsui" }
 				type: "item"
 			}]
-			x: -34.0d
+			x: -13.0d
 			y: -13.5d
 		}
 		{
@@ -1477,7 +1477,7 @@
 				item: { components: { "caupona:fluid_type": { fluid: "caupona:fish_chowder" }, "caupona:stew_info": { base: "caupona:fish_chowder", effects: [ ], feffects: [ ], hasSpice: 0b, heal: 0, items: [ ], sat: 0.0f }, "minecraft:lore": [ "{\"translate\":\"tooltip.caupona.display_only\"}", "{\"translate\":\"tooltip.caupona.cook_required\"}" ] }, count: 1, id: "caupona:fish_chowder" }
 				type: "item"
 			}]
-			x: -34.0d
+			x: -13.0d
 			y: -14.5d
 		}
 		{
@@ -1488,7 +1488,7 @@
 				item: { components: { "caupona:fluid_type": { fluid: "caupona:fish_soup" }, "caupona:stew_info": { base: "caupona:fish_soup", effects: [ ], feffects: [ ], hasSpice: 0b, heal: 0, items: [ ], sat: 0.0f }, "minecraft:lore": [ "{\"translate\":\"tooltip.caupona.display_only\"}", "{\"translate\":\"tooltip.caupona.cook_required\"}" ] }, count: 1, id: "caupona:fish_soup" }
 				type: "item"
 			}]
-			x: -35.0d
+			x: -14.0d
 			y: -14.5d
 		}
 		{
@@ -1499,7 +1499,7 @@
 				item: { components: { "caupona:fluid_type": { fluid: "caupona:fricassee" }, "caupona:stew_info": { base: "caupona:fricassee", effects: [ ], feffects: [ ], hasSpice: 0b, heal: 0, items: [ ], sat: 0.0f }, "minecraft:lore": [ "{\"translate\":\"tooltip.caupona.display_only\"}", "{\"translate\":\"tooltip.caupona.cook_required\"}" ] }, count: 1, id: "caupona:fricassee" }
 				type: "item"
 			}]
-			x: -35.0d
+			x: -14.0d
 			y: -13.5d
 		}
 		{
@@ -1510,7 +1510,7 @@
 				item: { components: { "caupona:fluid_type": { fluid: "caupona:goji_tongsui" }, "caupona:stew_info": { base: "caupona:goji_tongsui", effects: [ ], feffects: [ ], hasSpice: 0b, heal: 0, items: [ ], sat: 0.0f }, "minecraft:lore": [ "{\"translate\":\"tooltip.caupona.display_only\"}", "{\"translate\":\"tooltip.caupona.cook_required\"}" ] }, count: 1, id: "caupona:goji_tongsui" }
 				type: "item"
 			}]
-			x: -35.0d
+			x: -14.0d
 			y: -12.5d
 		}
 		{
@@ -1521,7 +1521,7 @@
 				item: { components: { "caupona:fluid_type": { fluid: "caupona:goulash" }, "caupona:stew_info": { base: "caupona:goulash", effects: [ ], feffects: [ ], hasSpice: 0b, heal: 0, items: [ ], sat: 0.0f }, "minecraft:lore": [ "{\"translate\":\"tooltip.caupona.display_only\"}", "{\"translate\":\"tooltip.caupona.cook_required\"}" ] }, count: 1, id: "caupona:goulash" }
 				type: "item"
 			}]
-			x: -35.0d
+			x: -14.0d
 			y: -11.5d
 		}
 		{
@@ -1532,7 +1532,7 @@
 				item: { components: { "caupona:fluid_type": { fluid: "caupona:gruel" }, "caupona:stew_info": { base: "caupona:gruel", effects: [ ], feffects: [ ], hasSpice: 0b, heal: 0, items: [ ], sat: 0.0f }, "minecraft:lore": [ "{\"translate\":\"tooltip.caupona.display_only\"}", "{\"translate\":\"tooltip.caupona.cook_required\"}" ] }, count: 1, id: "caupona:gruel" }
 				type: "item"
 			}]
-			x: -35.0d
+			x: -14.0d
 			y: -10.5d
 		}
 		{
@@ -1543,7 +1543,7 @@
 				item: { components: { "caupona:fluid_type": { fluid: "caupona:hodgepodge" }, "caupona:stew_info": { base: "caupona:hodgepodge", effects: [ ], feffects: [ ], hasSpice: 0b, heal: 0, items: [ ], sat: 0.0f }, "minecraft:lore": [ "{\"translate\":\"tooltip.caupona.display_only\"}", "{\"translate\":\"tooltip.caupona.cook_required\"}" ] }, count: 1, id: "caupona:hodgepodge" }
 				type: "item"
 			}]
-			x: -35.0d
+			x: -14.0d
 			y: -9.5d
 		}
 		{
@@ -1554,7 +1554,7 @@
 				item: { components: { "caupona:fluid_type": { fluid: "caupona:meat_soup" }, "caupona:stew_info": { base: "caupona:meat_soup", effects: [ ], feffects: [ ], hasSpice: 0b, heal: 0, items: [ ], sat: 0.0f }, "minecraft:lore": [ "{\"translate\":\"tooltip.caupona.display_only\"}", "{\"translate\":\"tooltip.caupona.cook_required\"}" ] }, count: 1, id: "caupona:meat_soup" }
 				type: "item"
 			}]
-			x: -36.0d
+			x: -15.0d
 			y: -9.5d
 		}
 		{
@@ -1565,7 +1565,7 @@
 				item: { components: { "caupona:fluid_type": { fluid: "caupona:mushroom_soup" }, "caupona:stew_info": { base: "caupona:mushroom_soup", effects: [ ], feffects: [ ], hasSpice: 0b, heal: 0, items: [ ], sat: 0.0f }, "minecraft:lore": [ "{\"translate\":\"tooltip.caupona.display_only\"}", "{\"translate\":\"tooltip.caupona.cook_required\"}" ] }, count: 1, id: "caupona:mushroom_soup" }
 				type: "item"
 			}]
-			x: -36.0d
+			x: -15.0d
 			y: -10.5d
 		}
 		{
@@ -1576,7 +1576,7 @@
 				item: { components: { "caupona:fluid_type": { fluid: "caupona:nettle_soup" }, "caupona:stew_info": { base: "caupona:nettle_soup", effects: [ ], feffects: [ ], hasSpice: 0b, heal: 0, items: [ ], sat: 0.0f }, "minecraft:lore": [ "{\"translate\":\"tooltip.caupona.display_only\"}", "{\"translate\":\"tooltip.caupona.cook_required\"}" ] }, count: 1, id: "caupona:nettle_soup" }
 				type: "item"
 			}]
-			x: -36.0d
+			x: -15.0d
 			y: -11.5d
 		}
 		{
@@ -1587,7 +1587,7 @@
 				item: { components: { "caupona:fluid_type": { fluid: "caupona:okroshka" }, "caupona:stew_info": { base: "caupona:okroshka", effects: [ ], feffects: [ ], hasSpice: 0b, heal: 0, items: [ ], sat: 0.0f }, "minecraft:lore": [ "{\"translate\":\"tooltip.caupona.display_only\"}", "{\"translate\":\"tooltip.caupona.cook_required\"}" ] }, count: 1, id: "caupona:okroshka" }
 				type: "item"
 			}]
-			x: -36.0d
+			x: -15.0d
 			y: -12.5d
 		}
 		{
@@ -1598,7 +1598,7 @@
 				item: { components: { "caupona:fluid_type": { fluid: "caupona:porridge" }, "caupona:stew_info": { base: "caupona:porridge", effects: [ ], feffects: [ ], hasSpice: 0b, heal: 0, items: [ ], sat: 0.0f }, "minecraft:lore": [ "{\"translate\":\"tooltip.caupona.display_only\"}", "{\"translate\":\"tooltip.caupona.cook_required\"}" ] }, count: 1, id: "caupona:porridge" }
 				type: "item"
 			}]
-			x: -36.0d
+			x: -15.0d
 			y: -13.5d
 		}
 		{
@@ -1609,7 +1609,7 @@
 				item: { components: { "caupona:fluid_type": { fluid: "caupona:poultry_soup" }, "caupona:stew_info": { base: "caupona:poultry_soup", effects: [ ], feffects: [ ], hasSpice: 0b, heal: 0, items: [ ], sat: 0.0f }, "minecraft:lore": [ "{\"translate\":\"tooltip.caupona.display_only\"}", "{\"translate\":\"tooltip.caupona.cook_required\"}" ] }, count: 1, id: "caupona:poultry_soup" }
 				type: "item"
 			}]
-			x: -36.0d
+			x: -15.0d
 			y: -14.5d
 		}
 		{
@@ -1620,7 +1620,7 @@
 				item: { components: { "caupona:fluid_type": { fluid: "caupona:pumpkin_soup" }, "caupona:stew_info": { base: "caupona:pumpkin_soup", effects: [ ], feffects: [ ], hasSpice: 0b, heal: 0, items: [ ], sat: 0.0f }, "minecraft:lore": [ "{\"translate\":\"tooltip.caupona.display_only\"}", "{\"translate\":\"tooltip.caupona.cook_required\"}" ] }, count: 1, id: "caupona:pumpkin_soup" }
 				type: "item"
 			}]
-			x: -37.0d
+			x: -16.0d
 			y: -14.5d
 		}
 		{
@@ -1631,7 +1631,7 @@
 				item: { components: { "caupona:fluid_type": { fluid: "caupona:pumpkin_soup_cream" }, "caupona:stew_info": { base: "caupona:pumpkin_soup_cream", effects: [ ], feffects: [ ], hasSpice: 0b, heal: 0, items: [ ], sat: 0.0f }, "minecraft:lore": [ "{\"translate\":\"tooltip.caupona.display_only\"}", "{\"translate\":\"tooltip.caupona.cook_required\"}" ] }, count: 1, id: "caupona:pumpkin_soup_cream" }
 				type: "item"
 			}]
-			x: -37.0d
+			x: -16.0d
 			y: -13.5d
 		}
 		{
@@ -1642,7 +1642,7 @@
 				item: { components: { "caupona:fluid_type": { fluid: "caupona:rice_pudding" }, "caupona:stew_info": { base: "caupona:rice_pudding", effects: [ ], feffects: [ ], hasSpice: 0b, heal: 0, items: [ ], sat: 0.0f }, "minecraft:lore": [ "{\"translate\":\"tooltip.caupona.display_only\"}", "{\"translate\":\"tooltip.caupona.cook_required\"}" ] }, count: 1, id: "caupona:rice_pudding" }
 				type: "item"
 			}]
-			x: -37.0d
+			x: -16.0d
 			y: -12.5d
 		}
 		{
@@ -1653,7 +1653,7 @@
 				item: { components: { "caupona:fluid_type": { fluid: "caupona:seaweed_soup" }, "caupona:stew_info": { base: "caupona:seaweed_soup", effects: [ ], feffects: [ ], hasSpice: 0b, heal: 0, items: [ ], sat: 0.0f }, "minecraft:lore": [ "{\"translate\":\"tooltip.caupona.display_only\"}", "{\"translate\":\"tooltip.caupona.cook_required\"}" ] }, count: 1, id: "caupona:seaweed_soup" }
 				type: "item"
 			}]
-			x: -37.0d
+			x: -16.0d
 			y: -11.5d
 		}
 		{
@@ -1664,7 +1664,7 @@
 				item: { components: { "caupona:fluid_type": { fluid: "caupona:stracciatella" }, "caupona:stew_info": { base: "caupona:stracciatella", effects: [ ], feffects: [ ], hasSpice: 0b, heal: 0, items: [ ], sat: 0.0f }, "minecraft:lore": [ "{\"translate\":\"tooltip.caupona.display_only\"}", "{\"translate\":\"tooltip.caupona.cook_required\"}" ] }, count: 1, id: "caupona:stracciatella" }
 				type: "item"
 			}]
-			x: -37.0d
+			x: -16.0d
 			y: -10.5d
 		}
 		{
@@ -1675,7 +1675,7 @@
 				item: { components: { "caupona:fluid_type": { fluid: "caupona:ukha" }, "caupona:stew_info": { base: "caupona:ukha", effects: [ ], feffects: [ ], hasSpice: 0b, heal: 0, items: [ ], sat: 0.0f }, "minecraft:lore": [ "{\"translate\":\"tooltip.caupona.display_only\"}", "{\"translate\":\"tooltip.caupona.cook_required\"}" ] }, count: 1, id: "caupona:ukha" }
 				type: "item"
 			}]
-			x: -37.0d
+			x: -16.0d
 			y: -9.5d
 		}
 		{
@@ -1686,7 +1686,7 @@
 				item: { components: { "caupona:fluid_type": { fluid: "caupona:vegetable_chowder" }, "caupona:stew_info": { base: "caupona:vegetable_chowder", effects: [ ], feffects: [ ], hasSpice: 0b, heal: 0, items: [ ], sat: 0.0f }, "minecraft:lore": [ "{\"translate\":\"tooltip.caupona.display_only\"}", "{\"translate\":\"tooltip.caupona.cook_required\"}" ] }, count: 1, id: "caupona:vegetable_chowder" }
 				type: "item"
 			}]
-			x: -38.0d
+			x: -17.0d
 			y: -9.5d
 		}
 		{
@@ -1697,8 +1697,8 @@
 				item: { components: { "caupona:fluid_type": { fluid: "caupona:vegetable_soup" }, "caupona:stew_info": { base: "caupona:vegetable_soup", effects: [ ], feffects: [ ], hasSpice: 0b, heal: 0, items: [ ], sat: 0.0f }, "minecraft:lore": [ "{\"translate\":\"tooltip.caupona.display_only\"}", "{\"translate\":\"tooltip.caupona.cook_required\"}" ] }, count: 1, id: "caupona:vegetable_soup" }
 				type: "item"
 			}]
-			x: -38.0d
-			y: -10.5d
+			x: -17.0d
+			y: -12.0d
 		}
 		{
 			dependencies: ["4BB52ED270C36612"]
@@ -1708,8 +1708,8 @@
 				item: { components: { "caupona:fluid_type": { fluid: "caupona:walnut_soup" }, "caupona:stew_info": { base: "caupona:walnut_soup", effects: [ ], feffects: [ ], hasSpice: 0b, heal: 0, items: [ ], sat: 0.0f }, "minecraft:lore": [ "{\"translate\":\"tooltip.caupona.display_only\"}", "{\"translate\":\"tooltip.caupona.cook_required\"}" ] }, count: 1, id: "caupona:walnut_soup" }
 				type: "item"
 			}]
-			x: -38.0d
-			y: -11.5d
+			x: -17.0d
+			y: -14.5d
 		}
 		{
 			dependencies: ["756614DA90F205C7"]
@@ -1719,8 +1719,8 @@
 				item: { components: { "caupona:fluid_type": { fluid: "caupona:bone_gelatin" }, "caupona:stew_info": { base: "caupona:bone_gelatin", effects: [ ], feffects: [ ], hasSpice: 0b, heal: 0, items: [ ], sat: 0.0f }, "minecraft:lore": [ "{\"translate\":\"tooltip.caupona.display_only\"}", "{\"translate\":\"tooltip.caupona.cook_required\"}" ] }, count: 1, id: "caupona:bone_gelatin" }
 				type: "item"
 			}]
-			x: -30.0d
-			y: -5.5d
+			x: -8.0d
+			y: -6.0d
 		}
 		{
 			dependencies: ["73B0041E99776F71"]
@@ -1730,7 +1730,7 @@
 				item: { count: 1, id: "caupona:snail_bait" }
 				type: "item"
 			}]
-			x: -31.5d
+			x: -9.5d
 			y: -6.5d
 		}
 		{
@@ -1741,8 +1741,8 @@
 				item: { count: 1, id: "caupona:snail" }
 				type: "item"
 			}]
-			x: -33.0d
-			y: -5.5d
+			x: -11.0d
+			y: -6.0d
 		}
 		{
 			dependencies: ["083AF2C9A29A3C3E"]
@@ -1752,8 +1752,8 @@
 				item: { count: 1, id: "caupona:snail_block" }
 				type: "item"
 			}]
-			x: -33.0d
-			y: -7.0d
+			x: -12.5d
+			y: -6.5d
 		}
 		{
 			dependencies: ["3E74B1155E1226F1"]
@@ -1764,8 +1764,8 @@
 				id: "36F702A725AB09BE"
 				type: "checkmark"
 			}]
-			x: -21.0d
-			y: -8.5d
+			x: -0.5d
+			y: -4.5d
 		}
 		{
 			dependencies: ["3E74B1155E1226F1"]
@@ -1776,8 +1776,8 @@
 				id: "075806DCD05CA959"
 				type: "checkmark"
 			}]
-			x: -25.0d
-			y: -3.5d
+			x: 0.5d
+			y: -4.5d
 		}
 		{
 			dependencies: ["3E74B1155E1226F1"]
@@ -1788,7 +1788,7 @@
 				id: "4F93BAA44E82D750"
 				type: "checkmark"
 			}]
-			x: -28.5d
+			x: -7.5d
 			y: -11.0d
 		}
 	]

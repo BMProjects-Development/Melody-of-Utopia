@@ -1,0 +1,24 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:rods"
+      }
+    }
+  ],
+  "type": "productivemetalworks:item_casting",
+  "cast": {
+    "tag": "c:rods"
+  },
+  "consume_cast": true,
+  "fluid": {
+    "amount": 360,
+    "tag": "c:molten_iron"
+  },
+  "result": {
+    "count": 1,
+    "id": "productivemetalworks:rod_cast"
+  }
+}
