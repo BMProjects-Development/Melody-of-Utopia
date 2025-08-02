@@ -113,5 +113,21 @@ ServerEvents.recipes(event => {
 	  }
 	)
 	
+	event.remove({output: 'minecraft:crafting_table'})
+	event.shapeless('minecraft:crafting_table', [
+		'mou_tweaks:dirty_iron_ingot',
+		'#minecraft:planks',
+		'#minecraft:logs',
+		'#minecraft:logs'
+	])
+	
+	event.remove({output: 'minecraft:stonecutter'})
+	event.shapeless('minecraft:stonecutter', [
+		'#c:cobblestones',
+		'#c:cobblestones',
+		'#c:cobblestones',
+		'minecraft:flint'
+	])
+	
 	
 })
