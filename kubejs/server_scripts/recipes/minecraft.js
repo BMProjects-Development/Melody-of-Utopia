@@ -1,5 +1,10 @@
 ServerEvents.recipes(event => {
 
+
+	event.shapeless('minecraft:stick', [
+		'roots:wildroot',
+		'roots:wildroot'
+	])
 	
 	event.remove({output: 'minecraft:wooden_pickaxe'})
 	event.shapeless('minecraft:wooden_pickaxe', [

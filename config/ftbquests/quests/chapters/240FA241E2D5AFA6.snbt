@@ -4,57 +4,7 @@
 	filename: "240FA241E2D5AFA6"
 	group: ""
 	icon: {
-		components: {
-			"relics:data": {
-				abilities: {
-					abilities: {
-						compass: {
-							extender: {
-								cooldown: 0
-								cooldownCap: 0
-								ticking: 0b
-							}
-							lock: {
-								breaks: 5
-							}
-							points: 0
-							research: {
-								links: { }
-								researched: 0b
-							}
-							stats: { }
-						}
-						trade: {
-							extender: {
-								cooldown: 0
-								cooldownCap: 0
-								ticking: 0b
-							}
-							lock: {
-								breaks: 0
-							}
-							points: 0
-							research: {
-								links: { }
-								researched: 0b
-							}
-							stats: {
-								rolls: {
-									initialValue: 0.67995d
-								}
-							}
-						}
-					}
-				}
-				leveling: {
-					experience: 0
-					level: 0
-					luck: 0
-					points: 0
-				}
-			}
-		}
-		id: "relics:bastion_ring"
+		id: "roots:enchanted_turf"
 	}
 	id: "240FA241E2D5AFA6"
 	order_index: 0

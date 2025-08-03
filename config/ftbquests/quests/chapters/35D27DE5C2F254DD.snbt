@@ -15,13 +15,14 @@
 			id: "3CC615CC88E197B9"
 			tasks: [
 				{
-					id: "526F2A65CA0FB968"
-					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:rods/wooden)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					count: 2L
+					id: "1A46F1F4B43582DA"
+					item: { count: 1, id: "roots:wildroot" }
 					type: "item"
 				}
 				{
-					id: "1A46F1F4B43582DA"
-					item: { count: 1, id: "roots:wildroot" }
+					id: "526F2A65CA0FB968"
+					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:rods/wooden)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					type: "item"
 				}
 			]
@@ -87,8 +88,9 @@
 			id: "7B58E118F79AC42C"
 			tasks: [
 				{
+					count: 3L
 					id: "6B31C6673A2038CD"
-					item: { count: 1, id: "minecraft:cobblestone" }
+					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:cobblestones)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					type: "item"
 				}
 				{
@@ -208,6 +210,7 @@
 					type: "item"
 				}
 				{
+					count: 3L
 					id: "1FC136ADA9AC686F"
 					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(roots:barks)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					type: "item"
