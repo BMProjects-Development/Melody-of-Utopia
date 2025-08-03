@@ -1,0 +1,13 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "6_4086D191A26A2F73"
+	group: "5CA267C8314C0BD8"
+	icon: {
+		id: "ae2:controller"
+	}
+	id: "4086D191A26A2F73"
+	order_index: 2
+	quest_links: [ ]
+	quests: [ ]
+}
