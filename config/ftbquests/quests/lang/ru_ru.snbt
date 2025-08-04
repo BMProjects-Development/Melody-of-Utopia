@@ -31,6 +31,7 @@
 	quest.0548DAE5D972C20F.title: "Найти грецкий орех"
 	quest.074E94714B8207EA.quest_desc: ["Теперь, имея немного коры, я могу создать свой первый полноценный инструмент - &6Деревянную кирку&r."]
 	quest.074E94714B8207EA.quest_subtitle: "Первый инструмент"
+	quest.074E94714B8207EA.quest_subtitle: "Первый инструмент!"
 	quest.0EFF67C77B209644.quest_desc: ["Шумовки используются для удаления пены из супа, уменьшая концентрацию на 0.5 каждый раз, пока не будет достигнут нижний предел. После снятия пены ни тип, ни основа не будут изменены."]
 	quest.129E548CE843AFE4.quest_subtitle: "Переход в 3 Главу!"
 	quest.14F5B5F6068C0DA3.quest_subtitle: "Теперь можно убивать Ночного лича!"
@@ -43,7 +44,10 @@
 	quest.299D7F9988EEAB1A.quest_subtitle: "на короткое время"
 	quest.2CF252A7EFDD3A17.quest_subtitle: "Теперь можно убивать Хеседа!"
 	quest.2CFE83004CB80428.quest_subtitle: "Теперь можно убивать Драконов!"
+	quest.2E65DC9AE080A1CA.quest_desc: ["https://www.graalvm.org/latest/reference-manual/js/"]
+	quest.2E65DC9AE080A1CA.quest_subtitle: "Use GraalJS"
 	quest.2E9F1A6ACBBFC19C.quest_subtitle: "Теперь можно добывать Незерит!"
+	quest.32308216B127CBDC.quest_desc: ["&9IntegratedDynamics&r - очень сильный мод, позволяет делать вещи пострашнее чем то, что умеет &9AE2&r. Крайне рекомендуем сделать из него первую систему и пару автокрафтов, необычно и забавно. А еще он может &aсделать систему&r &2из всего&r, что умеет хранить предметы... ( не забываем прошлую главу хранилищ ) ^_^"]
 	quest.33A3D100297FF43A.quest_subtitle: "Теперь можно убивать Древнего защитника!"
 	quest.3AA32CBE4591DB96.quest_subtitle: "Теперь можно добывать Алмазы и Инертные кристаллы!"
 	quest.3CC615CC88E197B9.quest_desc: [
@@ -81,6 +85,7 @@
 	quest.6A150D23B34B87DE.quest_subtitle: "Теперь можно убивать Маледиктуса и его приспешников!"
 	quest.6D8CA79C71E14695.quest_subtitle: "Теперь можно убивать Игниса и Огненную перчатку!"
 	quest.6D9FE2452BCE504A.quest_desc: ["Та жа печь для нагрева, но в 2 раза горячее, и потребляет больше топлива"]
+	quest.6F44719C1D6CD7A0.title: "Обогащённое мериловое бревно"
 	quest.71E9DD123690BAD5.quest_desc: ["&4&nКРАЙНЕ&r&r полезная книжка в которой расписано почти всё что нужно для понимания мода"]
 	quest.73CDBB199CB60FF3.quest_subtitle: "Теперь можно убивать Левиафана и его приспешников!"
 	quest.75903D7618C618C4.quest_desc: ["Нужен для разогревания холодца"]
@@ -93,7 +98,6 @@
 	]
 	quest.78B779581AD7F88A.quest_subtitle: "Деревообработка"
 	quest.78B779581AD7F88A.title: "Добыча коры"
-	quest.7B58E118F79AC42C.title: "Твёрдые материалы"
 	quest.7DB0DAD453584BE6.quest_subtitle: "Теперь можно убивать Древнего Ревенанта"
 	quest.7EE070002E9F18CF.quest_subtitle: "Начало 3 Главы!"
 	task.008CFF996D46FFD7.title: "Прокачка навыка Атака до 25 уровня"
@@ -101,8 +105,10 @@
 	task.0502F62F9E18666D.title: "Продвинутый сборщик предметов (Мультиблок)"
 	task.05AA92C9EB1DB010.title: "Увидеть сильфий"
 	task.075806DCD05CA959.title: "Печки"
+	task.08B91136193A818C.title: "Any #functionalstorage:drawer"
 	task.09515675C9025ACA.title: "Новое начало..."
 	task.0963B296BD5BBBBC.title: "Медная форма слитка"
+	task.0F6B5FC5325E7059.title: "Общая информация"
 	task.0F9A670289CA7907.title: "Прокачка навыка Атака до 17 уровня"
 	task.111AD3B977C5F8EB.title: "Найти свинцовистый фумарольный валун"
 	task.14559E24A10AFB97.title: "Грецкий орех"
@@ -124,14 +130,19 @@
 	task.2B6B8126EAB79E49.title: "Помощь!"
 	task.2CBE59C2C6780B3C.title: "Прокачка навыка Атака до 24 уровня"
 	task.31CFD4B47DB1A3A9.title: "Any #functionalstorage:drawer_1x2"
+	task.3222991973AFDB9D.title: "Any #sophisticatedstorage:all_storage"
 	task.3593ECD919F5C8A3.title: "Прокачка навыка Добыча до 10 уровня!"
 	task.35D6A17C19549F5C.title: "Найти жерло фумарола"
 	task.36F702A725AB09BE.title: "Столешницы с долием"
 	task.384F748C675868A5.title: "Any #functionalstorage:drawer_2x2"
 	task.40E5BD6722CECB44.title: "Прокачка навыка Атака до 10 уровня"
+	task.4150049DC5AAA6BD.title: "Any #sophisticatedstorage:base_tier_wooden_storage"
+	task.4396CC2CA3166887.title: "Any #functionalstorage:drawer_1x1"
 	task.44240D042F45DC66.title: "Прокачка алтаря и ритуалы!"
 	task.4424B526F42D4C8D.title: "Убить Левиафана"
+	task.44311B6BD3D868F3.title: "Any #sophisticatedstorage:base_tier_wooden_storage"
 	task.485735EF8797F510.title: "Прокачка навыка Добыча до 7 уровня!"
+	task.4B7146CD7E55E4D4.title: "Полезные улучшения"
 	task.4CB429084E9B93AD.title: "Найти фумарольный валун"
 	task.4F93BAA44E82D750.title: "Шумовки"
 	task.526F2A65CA0FB968.title: "Палочка"
