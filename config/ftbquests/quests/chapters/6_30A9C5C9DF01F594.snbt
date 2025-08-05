@@ -617,7 +617,6 @@
 			dependencies: ["756614DA90F205C7"]
 			hide_dependency_lines: true
 			id: "7908A17F2E2A32A0"
-			shape: "square"
 			tasks: [{
 				id: "371731274F4A8316"
 				item: { count: 1, id: "caupona:mushroom_soup_aspic" }
