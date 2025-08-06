@@ -56,11 +56,13 @@
 			id: "30104B579AC5C4E5"
 			tasks: [
 				{
+					count: 2L
 					id: "45E7A58FAEB0ED9D"
 					item: { count: 1, id: "minecraft:coal" }
 					type: "item"
 				}
 				{
+					count: 2L
 					id: "3F8AD2B27CA69743"
 					item: { count: 1, id: "minecraft:raw_iron" }
 					type: "item"
@@ -548,6 +550,7 @@
 			dependencies: ["59B98AE2A04E4900"]
 			id: "1A93E64689281AC9"
 			tasks: [{
+				count: 3L
 				id: "717BA1B7D0ECAC89"
 				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(minecraft:logs)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
