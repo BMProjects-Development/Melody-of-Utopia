@@ -50,6 +50,7 @@
 		}
 		{
 			dependencies: ["074A156B74DC43D6"]
+			hide_until_deps_complete: true
 			id: "0E24FA81046AF107"
 			tasks: [{
 				id: "422C466E802A5A51"
@@ -80,6 +81,7 @@
 				id: "integrateddynamics:menril_log_filled"
 			}
 			id: "6F44719C1D6CD7A0"
+			optional: true
 			tasks: [{
 				id: "5DC25F1FFBD5104E"
 				observe_type: 0
@@ -172,6 +174,7 @@
 				"2CF1A929A06BA47A"
 				"31BE4E76D15CEE47"
 			]
+			hide_until_deps_complete: true
 			id: "311491F39417007B"
 			tasks: [{
 				id: "1BA5C5651F6A5A04"
@@ -194,7 +197,9 @@
 		}
 		{
 			dependencies: ["11BA1DA5E6587472"]
+			hide_until_deps_complete: true
 			id: "31BE4E76D15CEE47"
+			optional: true
 			tasks: [{
 				id: "701A6D37073C3A18"
 				item: { count: 1, id: "integrateddynamics:proto_chorus" }
@@ -220,6 +225,7 @@
 				"4BCB3EC6E96F00A1"
 				"7746539FA320CE46"
 			]
+			hide_until_deps_complete: true
 			id: "02C95D2E50AE20DE"
 			size: 1.2d
 			tasks: [{
@@ -235,6 +241,7 @@
 				"0E24FA81046AF107"
 				"2608825774240A52"
 			]
+			hide_until_deps_complete: true
 			id: "081AA88D532279EE"
 			tasks: [{
 				id: "3D86457C82D83D06"
@@ -713,6 +720,7 @@
 		}
 		{
 			dependencies: ["18DCAFE2A48919AC"]
+			hide_until_deps_complete: true
 			id: "6AB38D79D16D95EE"
 			tasks: [{
 				id: "39896C7AFAC03C8D"
@@ -724,6 +732,7 @@
 		}
 		{
 			dependencies: ["18DCAFE2A48919AC"]
+			hide_until_deps_complete: true
 			id: "4E5D79AA46AB0658"
 			tasks: [{
 				id: "47FE4BBA8A19C18B"
@@ -735,6 +744,7 @@
 		}
 		{
 			dependencies: ["18DCAFE2A48919AC"]
+			hide_until_deps_complete: true
 			id: "6FF2F47A81D5B463"
 			tasks: [{
 				id: "64F7566216698945"
@@ -746,6 +756,7 @@
 		}
 		{
 			dependencies: ["18DCAFE2A48919AC"]
+			hide_until_deps_complete: true
 			id: "5A1E1F29E78E653E"
 			tasks: [{
 				id: "76AE99C595AF108D"
@@ -768,6 +779,7 @@
 		}
 		{
 			dependencies: ["18DCAFE2A48919AC"]
+			hide_until_deps_complete: true
 			id: "79CDDA4AAC549F28"
 			tasks: [{
 				id: "5E89BC71966BE810"
@@ -779,6 +791,7 @@
 		}
 		{
 			dependencies: ["18DCAFE2A48919AC"]
+			hide_until_deps_complete: true
 			id: "297A668E4F6DD892"
 			tasks: [{
 				id: "1DEBCC428364BBA1"
@@ -790,6 +803,7 @@
 		}
 		{
 			dependencies: ["18DCAFE2A48919AC"]
+			hide_until_deps_complete: true
 			id: "7E3B0F8D70717F12"
 			tasks: [{
 				id: "3FFA55E22975DC86"
@@ -801,6 +815,7 @@
 		}
 		{
 			dependencies: ["18DCAFE2A48919AC"]
+			hide_until_deps_complete: true
 			id: "2E361A041763A21A"
 			tasks: [{
 				id: "002996FAB91EA8BB"
@@ -855,6 +870,7 @@
 		{
 			dependencies: ["540570F3AE63DAE5"]
 			id: "77E4443EAA413957"
+			optional: true
 			tasks: [{
 				id: "0ADC6AE3C897EB73"
 				item: { count: 1, id: "integratedscripting:scripting_disk" }
@@ -869,6 +885,7 @@
 				"77E4443EAA413957"
 			]
 			id: "12EA1802EDEA9B3E"
+			optional: true
 			tasks: [{
 				id: "3AF4D70380E154BB"
 				item: { count: 1, id: "integratedscripting:scripting_drive" }
@@ -881,6 +898,7 @@
 			dependencies: ["32308216B127CBDC"]
 			hide_dependency_lines: true
 			id: "540570F3AE63DAE5"
+			optional: true
 			tasks: [{
 				id: "260CC632C8F498DA"
 				item: { count: 1, id: "integratedscripting:mendesite" }
@@ -892,6 +910,7 @@
 		{
 			dependencies: ["12EA1802EDEA9B3E"]
 			id: "2E65DC9AE080A1CA"
+			optional: true
 			tasks: [{
 				id: "72F4CDBB6770AAB8"
 				item: { count: 1, id: "integratedscripting:part_terminal_scripting" }
@@ -904,6 +923,7 @@
 			dependencies: ["32308216B127CBDC"]
 			hide_dependency_lines: true
 			id: "2E67EF6262454D8A"
+			optional: true
 			tasks: [{
 				id: "070406333BE7464A"
 				item: { count: 1, id: "integrateddynamics:variablestore" }

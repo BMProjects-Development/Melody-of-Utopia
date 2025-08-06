@@ -1205,6 +1205,7 @@
 		{
 			dependencies: ["36E529F74BD98ED8"]
 			id: "7BBC90A0AE4B5C96"
+			optional: true
 			tasks: [{
 				id: "2E7612E8565F5B84"
 				item: { count: 1, id: "sophisticatedstorage:copper_to_iron_tier_upgrade" }
@@ -1216,6 +1217,7 @@
 		{
 			dependencies: ["36E529F74BD98ED8"]
 			id: "1044B825887F2388"
+			optional: true
 			tasks: [{
 				id: "4AE1D1D649C9DD69"
 				item: { count: 1, id: "sophisticatedstorage:copper_to_gold_tier_upgrade" }
@@ -1227,6 +1229,7 @@
 		{
 			dependencies: ["36E529F74BD98ED8"]
 			id: "58502C57B0455D1A"
+			optional: true
 			tasks: [{
 				id: "732FF170DC07A3C9"
 				item: { count: 1, id: "sophisticatedstorage:copper_to_diamond_tier_upgrade" }
@@ -1238,6 +1241,7 @@
 		{
 			dependencies: ["36E529F74BD98ED8"]
 			id: "1365055F00B2A828"
+			optional: true
 			tasks: [{
 				id: "12A6CE170ABD54B8"
 				item: { count: 1, id: "sophisticatedstorage:copper_to_netherite_tier_upgrade" }
