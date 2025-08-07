@@ -18,7 +18,7 @@
 				item: { count: 1, id: "sophisticatedbackpacks:backpack" }
 				type: "item"
 			}]
-			x: -9.100000000000001d
+			x: -6.500000000000001d
 			y: 1.3d
 		}
 		{
@@ -138,7 +138,7 @@
 				type: "item"
 			}]
 			x: 3.5d
-			y: 2.0d
+			y: 2.5d
 		}
 		{
 			dependencies: ["0B90526A7B105124"]
@@ -148,8 +148,8 @@
 				item: { count: 1, id: "sophisticatedbackpacks:advanced_magnet_upgrade" }
 				type: "item"
 			}]
-			x: 4.5d
-			y: 1.0d
+			x: 4.0d
+			y: 1.5d
 		}
 		{
 			dependencies: ["5661D0AA51704E1C"]
@@ -160,7 +160,7 @@
 				type: "item"
 			}]
 			x: 2.5d
-			y: 1.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["1FF10011666F12BF"]
@@ -171,7 +171,7 @@
 				type: "item"
 			}]
 			x: 3.0d
-			y: 0.0d
+			y: 1.0d
 		}
 		{
 			dependencies: ["76CEBF2E8AB3C3CC"]
@@ -292,7 +292,7 @@
 				type: "item"
 			}]
 			x: 5.5d
-			y: 10.5d
+			y: 10.0d
 		}
 		{
 			dependencies: ["13C4B5C49BA91BA5"]
@@ -302,8 +302,8 @@
 				item: { count: 1, id: "sophisticatedbackpacks:everlasting_upgrade" }
 				type: "item"
 			}]
-			x: 2.5d
-			y: 16.0d
+			x: 3.0d
+			y: 14.5d
 		}
 		{
 			dependencies: ["76CEBF2E8AB3C3CC"]
@@ -345,7 +345,7 @@
 				item: { count: 1, id: "sophisticatedbackpacks:auto_smoking_upgrade" }
 				type: "item"
 			}]
-			x: -17.0d
+			x: -17.5d
 			y: -0.5d
 		}
 		{
@@ -356,7 +356,7 @@
 				item: { count: 1, id: "sophisticatedbackpacks:blasting_upgrade" }
 				type: "item"
 			}]
-			x: 4.0d
+			x: 3.5d
 			y: 3.5d
 		}
 		{
@@ -367,7 +367,7 @@
 				item: { count: 1, id: "sophisticatedbackpacks:auto_blasting_upgrade" }
 				type: "item"
 			}]
-			x: 5.0d
+			x: 4.5d
 			y: 3.0d
 		}
 		{
@@ -378,7 +378,7 @@
 				item: { count: 1, id: "sophisticatedbackpacks:crafting_upgrade" }
 				type: "item"
 			}]
-			x: -4.0d
+			x: -3.0d
 			y: 2.5d
 		}
 		{
@@ -511,8 +511,8 @@
 				item: { count: 1, id: "sophisticatedbackpacks:stack_upgrade_omega_tier" }
 				type: "item"
 			}]
-			x: 2.0d
-			y: 18.0d
+			x: 5.2d
+			y: 17.55d
 		}
 		{
 			id: "743AB66A1EA24309"
@@ -564,8 +564,8 @@
 				item: { count: 1, id: "sophisticatedbackpacks:tank_upgrade" }
 				type: "item"
 			}]
-			x: 6.5d
-			y: 4.5d
+			x: 7.0d
+			y: 5.0d
 		}
 		{
 			dependencies: ["5661D0AA51704E1C"]
@@ -608,7 +608,7 @@
 				type: "item"
 			}]
 			x: 7.5d
-			y: 6.5d
+			y: 6.0d
 		}
 		{
 			dependencies: ["36A7558E23164135"]
@@ -619,7 +619,7 @@
 				type: "item"
 			}]
 			x: 5.5d
-			y: 8.0d
+			y: 7.0d
 		}
 		{
 			id: "7A33D43A29D2416A"
@@ -659,8 +659,8 @@
 				item: { count: 1, id: "sophisticatedbackpacks:upgrade_base" }
 				type: "item"
 			}]
-			x: -11.5d
-			y: -0.5d
+			x: -8.5d
+			y: -3.0d
 		}
 		{
 			dependencies: ["547BA909E494C520"]
@@ -692,7 +692,7 @@
 				item: { count: 1, id: "sophisticatedstorage:advanced_pickup_upgrade" }
 				type: "item"
 			}]
-			x: 2.0d
+			x: 2.5d
 			y: 12.0d
 		}
 		{
@@ -724,7 +724,7 @@
 				item: { count: 1, id: "sophisticatedstorage:magnet_upgrade" }
 				type: "item"
 			}]
-			x: 4.0d
+			x: 3.5d
 			y: 12.0d
 		}
 		{
@@ -767,7 +767,7 @@
 				item: { count: 1, id: "sophisticatedstorage:compacting_upgrade" }
 				type: "item"
 			}]
-			x: 4.0d
+			x: 3.0d
 			y: 10.0d
 		}
 		{
@@ -779,7 +779,7 @@
 				type: "item"
 			}]
 			x: 3.5d
-			y: 8.5d
+			y: 9.0d
 		}
 		{
 			id: "43F66441EB6942B3"
@@ -788,7 +788,7 @@
 				item: { count: 1, id: "sophisticatedstorage:void_upgrade" }
 				type: "item"
 			}]
-			x: -18.5d
+			x: -16.5d
 			y: 15.5d
 		}
 		{
@@ -799,7 +799,7 @@
 				item: { count: 1, id: "sophisticatedstorage:advanced_void_upgrade" }
 				type: "item"
 			}]
-			x: -18.5d
+			x: -16.0d
 			y: 16.5d
 		}
 		{
@@ -809,7 +809,7 @@
 				item: { count: 1, id: "sophisticatedstorage:smelting_upgrade" }
 				type: "item"
 			}]
-			x: -16.5d
+			x: -13.5d
 			y: 15.5d
 		}
 		{
@@ -820,7 +820,7 @@
 				item: { count: 1, id: "sophisticatedstorage:auto_smelting_upgrade" }
 				type: "item"
 			}]
-			x: -16.5d
+			x: -14.0d
 			y: 16.5d
 		}
 		{
@@ -1070,7 +1070,7 @@
 				item: { count: 1, id: "sophisticatedstorage:xp_pump_upgrade" }
 				type: "item"
 			}]
-			x: -17.5d
+			x: -15.0d
 			y: 15.5d
 		}
 		{
@@ -1092,7 +1092,7 @@
 				item: { count: 1, id: "sophisticatedstorage:hopper_upgrade" }
 				type: "item"
 			}]
-			x: -1.0d
+			x: -1.5d
 			y: 8.5d
 		}
 		{
@@ -1134,8 +1134,8 @@
 				item: { count: 1, id: "sophisticatedstorage:basic_tier_upgrade" }
 				type: "item"
 			}]
-			x: -11.5d
-			y: 4.5d
+			x: -10.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["06A22CF7B11B3026"]
@@ -1211,7 +1211,7 @@
 				item: { count: 1, id: "sophisticatedstorage:copper_to_iron_tier_upgrade" }
 				type: "item"
 			}]
-			x: -9.0d
+			x: -8.5d
 			y: 5.5d
 		}
 		{
@@ -1224,7 +1224,7 @@
 				type: "item"
 			}]
 			x: -9.5d
-			y: 6.5d
+			y: 6.0d
 		}
 		{
 			dependencies: ["36E529F74BD98ED8"]
@@ -1236,7 +1236,7 @@
 				type: "item"
 			}]
 			x: -9.5d
-			y: 7.5d
+			y: 7.0d
 		}
 		{
 			dependencies: ["36E529F74BD98ED8"]
@@ -1247,8 +1247,8 @@
 				item: { count: 1, id: "sophisticatedstorage:copper_to_netherite_tier_upgrade" }
 				type: "item"
 			}]
-			x: -9.0d
-			y: 8.5d
+			x: -8.5d
+			y: 7.5d
 		}
 		{
 			dependencies: ["6B1690CA644BEAA9"]
@@ -1258,8 +1258,8 @@
 				item: { count: 1, id: "sophisticatedstorage:iron_to_gold_tier_upgrade" }
 				type: "item"
 			}]
-			x: -4.0d
-			y: 4.0d
+			x: -2.5d
+			y: 5.0d
 		}
 		{
 			dependencies: ["6B1690CA644BEAA9"]
@@ -1270,7 +1270,7 @@
 				type: "item"
 			}]
 			x: -1.5d
-			y: 4.0d
+			y: 4.5d
 		}
 		{
 			dependencies: ["6B1690CA644BEAA9"]
@@ -1280,7 +1280,7 @@
 				item: { count: 1, id: "sophisticatedstorage:iron_to_netherite_tier_upgrade" }
 				type: "item"
 			}]
-			x: 0.0d
+			x: -0.5d
 			y: 5.0d
 		}
 		{
@@ -1292,7 +1292,7 @@
 				type: "item"
 			}]
 			x: 1.0d
-			y: 6.5d
+			y: 8.5d
 		}
 		{
 			dependencies: ["20917E0B85A7D98B"]
@@ -1302,8 +1302,8 @@
 				item: { count: 1, id: "sophisticatedstorage:gold_to_netherite_tier_upgrade" }
 				type: "item"
 			}]
-			x: 2.5d
-			y: 7.5d
+			x: 2.0d
+			y: 8.5d
 		}
 		{
 			dependencies: ["0F2D17B268C4D9A4"]

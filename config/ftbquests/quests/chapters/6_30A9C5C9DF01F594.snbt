@@ -287,7 +287,7 @@
 				type: "item"
 			}]
 			x: -9.0d
-			y: 1.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["78E9BEF625B0BBFE"]
@@ -297,7 +297,7 @@
 				item: { count: 1, id: "caupona:portable_brazier" }
 				type: "item"
 			}]
-			x: -9.0d
+			x: -9.5d
 			y: -2.0d
 		}
 		{
@@ -391,7 +391,7 @@
 				type: "item"
 			}]
 			x: 8.5d
-			y: -4.5d
+			y: -5.0d
 		}
 		{
 			dependencies: ["3E74B1155E1226F1"]
@@ -751,7 +751,7 @@
 				item: { count: 1, id: "caupona:chives_spice_jar" }
 				type: "item"
 			}]
-			x: 2.5d
+			x: 1.5d
 			y: -1.5d
 		}
 		{
@@ -763,7 +763,7 @@
 				type: "item"
 			}]
 			x: 4.0d
-			y: 0.0d
+			y: -0.5d
 		}
 		{
 			dependencies: ["2F8B48AF0E9F1DF8"]
@@ -773,8 +773,8 @@
 				item: { count: 1, id: "caupona:sugar_spice_jar" }
 				type: "item"
 			}]
-			x: 3.5d
-			y: 1.0d
+			x: 4.0d
+			y: 0.5d
 		}
 		{
 			dependencies: ["2F8B48AF0E9F1DF8"]
@@ -784,7 +784,7 @@
 				item: { count: 1, id: "caupona:vinegar_spice_jar" }
 				type: "item"
 			}]
-			x: 3.5d
+			x: 3.0d
 			y: -1.0d
 		}
 		{
@@ -1101,8 +1101,8 @@
 				item: { count: 1, id: "caupona:sapa_spice_jar" }
 				type: "item"
 			}]
-			x: 2.5d
-			y: 1.5d
+			x: 3.0d
+			y: 1.0d
 		}
 		{
 			dependencies: ["2F8B48AF0E9F1DF8"]
@@ -1290,7 +1290,7 @@
 				type: "item"
 			}]
 			x: -9.0d
-			y: -3.5d
+			y: -4.0d
 		}
 		{
 			dependencies: ["6647C9DAF0DC579C"]
@@ -1301,7 +1301,7 @@
 				type: "item"
 			}]
 			x: -5.0d
-			y: -9.0d
+			y: -8.5d
 		}
 		{
 			dependencies: ["6647C9DAF0DC579C"]
@@ -1312,7 +1312,7 @@
 				type: "item"
 			}]
 			x: -7.0d
-			y: -9.0d
+			y: -8.5d
 		}
 		{
 			dependencies: ["6647C9DAF0DC579C"]
@@ -1323,7 +1323,7 @@
 				type: "item"
 			}]
 			x: -6.0d
-			y: -9.5d
+			y: -9.0d
 		}
 		{
 			dependencies: ["756614DA90F205C7"]
@@ -1729,8 +1729,8 @@
 				item: { count: 1, id: "caupona:snail_bait" }
 				type: "item"
 			}]
-			x: -9.5d
-			y: -6.5d
+			x: -8.5d
+			y: -7.0d
 		}
 		{
 			dependencies: ["2DE1375B3AE83820"]
@@ -1740,8 +1740,8 @@
 				item: { count: 1, id: "caupona:snail" }
 				type: "item"
 			}]
-			x: -11.0d
-			y: -6.0d
+			x: -9.5d
+			y: -7.0d
 		}
 		{
 			dependencies: ["083AF2C9A29A3C3E"]
@@ -1751,8 +1751,8 @@
 				item: { count: 1, id: "caupona:snail_block" }
 				type: "item"
 			}]
-			x: -12.5d
-			y: -6.5d
+			x: -10.0d
+			y: -6.0d
 		}
 		{
 			dependencies: ["3E74B1155E1226F1"]
@@ -1788,7 +1788,7 @@
 				type: "checkmark"
 			}]
 			x: -7.5d
-			y: -11.0d
+			y: -11.5d
 		}
 	]
 }
