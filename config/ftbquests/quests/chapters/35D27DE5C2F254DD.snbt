@@ -120,11 +120,13 @@
 			id: "571BE4C9A9816D89"
 			tasks: [
 				{
+					count: 16L
 					id: "7BAF4899E42E8365"
 					item: { count: 1, id: "productivemetalworks:fire_clay" }
 					type: "item"
 				}
 				{
+					count: 16L
 					id: "5B2785DFEF2BE58A"
 					item: { count: 1, id: "productivemetalworks:fire_brick" }
 					type: "item"
@@ -137,6 +139,7 @@
 			dependencies: ["571BE4C9A9816D89"]
 			id: "1CEDD1431EFB062E"
 			tasks: [{
+				count: 8L
 				id: "67BFAACC2C433A05"
 				item: { count: 1, id: "productivemetalworks:black_fire_bricks" }
 				type: "item"
@@ -497,6 +500,7 @@
 			dependencies: ["751AD3579AF3E0FC"]
 			id: "1A49380B89A3F5F7"
 			tasks: [{
+				count: 4L
 				id: "0819E255166939F7"
 				item: { count: 1, id: "minecraft:raw_copper" }
 				type: "item"
@@ -508,6 +512,7 @@
 			dependencies: ["1A49380B89A3F5F7"]
 			id: "2888D8201D01E60C"
 			tasks: [{
+				count: 4L
 				id: "2D2F4EF05EEE701D"
 				item: { count: 1, id: "minecraft:copper_ingot" }
 				type: "item"
