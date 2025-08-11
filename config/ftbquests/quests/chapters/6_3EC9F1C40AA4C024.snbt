@@ -1,5 +1,5 @@
 {
-	default_hide_dependency_lines: false
+	default_hide_dependency_lines: true
 	default_quest_shape: ""
 	filename: "6_3EC9F1C40AA4C024"
 	group: "76435D80AF3D34AF"
@@ -9,5 +9,1017 @@
 	id: "3EC9F1C40AA4C024"
 	order_index: 2
 	quest_links: [ ]
-	quests: [ ]
+	quests: [
+		{
+			dependencies: ["67A39D30E69F5A1B"]
+			id: "7ADEB2782CD7AE5E"
+			tasks: [{
+				id: "2439159BDE17FEF4"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7ADEB2782CD7AE5E"]
+			id: "2843121D03769033"
+			tasks: [{
+				id: "7B8188EF63D3E026"
+				item: { count: 1, id: "plushies:panda_plushie" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["7ADEB2782CD7AE5E"]
+			id: "41BEA94C67222351"
+			tasks: [{
+				id: "0277315D665FB469"
+				item: { count: 1, id: "plushies:parrot_plushie" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["7ADEB2782CD7AE5E"]
+			id: "28544C6ADD63E3BE"
+			tasks: [{
+				id: "50DB289C4A204109"
+				item: { count: 1, id: "plushies:camel_plushie" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["7ADEB2782CD7AE5E"]
+			id: "427B0AD795387B44"
+			tasks: [{
+				id: "6A00F36291B9F4B3"
+				item: { count: 1, id: "plushies:llama_plushie" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["7ADEB2782CD7AE5E"]
+			id: "7E3C6F75C76B033E"
+			tasks: [{
+				id: "52F1F0AD63037922"
+				item: { count: 1, id: "plushies:cow_plushie" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["7ADEB2782CD7AE5E"]
+			id: "0A17A7A3C875CDB2"
+			tasks: [{
+				id: "175FBCB6E376198B"
+				item: { count: 1, id: "plushies:mooshroom_plushie" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["7ADEB2782CD7AE5E"]
+			id: "1F846787F7B375FC"
+			tasks: [{
+				id: "0A8713131DF0735D"
+				item: { count: 1, id: "plushies:sheep_plushie" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["7ADEB2782CD7AE5E"]
+			id: "3B83DD3481BE114F"
+			tasks: [{
+				id: "442734A4CC28BF86"
+				item: { count: 1, id: "plushies:pig_plushie" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["7ADEB2782CD7AE5E"]
+			id: "663A0B2FEBD68997"
+			tasks: [{
+				id: "18C7883CB2C29087"
+				item: { count: 1, id: "plushies:horse_plushie" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["7ADEB2782CD7AE5E"]
+			id: "1E68BA5BC36EDEA7"
+			tasks: [{
+				id: "10B97DBE29DDD746"
+				item: { count: 1, id: "plushies:mule_plushie" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["7ADEB2782CD7AE5E"]
+			id: "2A89A02921EE6657"
+			tasks: [{
+				id: "0D28CB5516F6B4D4"
+				item: { count: 1, id: "plushies:donkey_plushie" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["7ADEB2782CD7AE5E"]
+			id: "712BACF615B5BD23"
+			tasks: [{
+				id: "45E33930EE5F65CC"
+				item: { count: 1, id: "plushies:bee_plushie" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["7ADEB2782CD7AE5E"]
+			id: "4872CD28E744BA93"
+			tasks: [{
+				id: "51D768C282B580FB"
+				item: { count: 1, id: "plushies:cat_plushie" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["7ADEB2782CD7AE5E"]
+			id: "3C2039145CB3C8F3"
+			tasks: [{
+				id: "29B8BF6EB4E69115"
+				item: { count: 1, id: "plushies:chicken_plushie" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["7ADEB2782CD7AE5E"]
+			id: "6D3639D89B077C30"
+			tasks: [{
+				id: "4F7B38AB2584E277"
+				item: { count: 1, id: "plushies:wolf_plushie" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["7ADEB2782CD7AE5E"]
+			id: "3ECDEA8377114A03"
+			tasks: [{
+				id: "5292DDAA027A3112"
+				item: { count: 1, id: "plushies:allay_plushie" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["7ADEB2782CD7AE5E"]
+			id: "58DD780467A063C0"
+			tasks: [{
+				id: "619774F3C107CFEF"
+				item: { count: 1, id: "plushies:red_fox_plushie" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["7ADEB2782CD7AE5E"]
+			id: "17F1428D38E9E105"
+			tasks: [{
+				id: "64BE10122A8BFD09"
+				item: { count: 1, id: "plushies:white_fox_plushie" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["7ADEB2782CD7AE5E"]
+			id: "5D2E9B28C1D115B4"
+			tasks: [{
+				id: "4922C6ADF9C6FFEF"
+				item: { count: 1, id: "plushies:snow_golem_plushie" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["7ADEB2782CD7AE5E"]
+			id: "616A304E3B9C7D86"
+			tasks: [{
+				id: "1B13A5F75788FCE1"
+				item: { count: 1, id: "plushies:polar_bear_plushie" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["7ADEB2782CD7AE5E"]
+			id: "2C8B850039AD1335"
+			tasks: [{
+				id: "1F9CE6CA155651DE"
+				item: { count: 1, id: "plushies:goat_plushie" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["7ADEB2782CD7AE5E"]
+			id: "4BB626F05FBE4A0D"
+			tasks: [{
+				id: "4188224FDAD40002"
+				item: { count: 1, id: "plushies:sniffer_plushie" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["7ADEB2782CD7AE5E"]
+			id: "0AED3E5F82A34E64"
+			tasks: [{
+				id: "4D51A160A9693A74"
+				item: { count: 1, id: "plushies:bat_plushie" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["7ADEB2782CD7AE5E"]
+			id: "415CBA1ACD82E9D2"
+			tasks: [{
+				id: "25B9F2FC6B5A4898"
+				item: { count: 1, id: "plushies:ocelot_plushie" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["7ADEB2782CD7AE5E"]
+			id: "298F842DF5519278"
+			tasks: [{
+				id: "224E3355A513855D"
+				item: { count: 1, id: "plushies:armadillo_plushie" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["7ADEB2782CD7AE5E"]
+			id: "0BCEDCDB024E39EF"
+			tasks: [{
+				id: "3FD54F17B80854F9"
+				item: { count: 1, id: "plushies:brown_rabbit_plushie" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["7ADEB2782CD7AE5E"]
+			id: "3E3513549A863E8B"
+			tasks: [{
+				id: "5AC5CE51F736DF3D"
+				item: { count: 1, id: "plushies:white_rabbit_plushie" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["7ADEB2782CD7AE5E"]
+			id: "368564EC5D1693E9"
+			tasks: [{
+				id: "62DC45D385C9C2F8"
+				item: { count: 1, id: "plushies:yellow_rabbit_plushie" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["7ADEB2782CD7AE5E"]
+			id: "47D435C0C5B8584D"
+			tasks: [{
+				id: "6F44EF4F29E48E44"
+				item: { count: 1, id: "plushies:black_rabbit_plushie" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["7ADEB2782CD7AE5E"]
+			id: "60D8FB968550CEF5"
+			tasks: [{
+				id: "37B900055A72982E"
+				item: { count: 1, id: "plushies:white_splotched_rabbit_plushie" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["7ADEB2782CD7AE5E"]
+			id: "215E515D28396198"
+			tasks: [{
+				id: "259B9BE855D1B436"
+				item: { count: 1, id: "plushies:salt_rabbit_plushie" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["7ADEB2782CD7AE5E"]
+			id: "1A9267B57C600E15"
+			tasks: [{
+				id: "33B619DE4BFD7302"
+				item: { count: 1, id: "plushies:toast_rabbit_plushie" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["7ADEB2782CD7AE5E"]
+			id: "1F9FCA302DDCBE3A"
+			tasks: [{
+				id: "6D8D80ECFCAD7CFD"
+				item: { count: 1, id: "plushies:killer_bunny_plushie" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["7ADEB2782CD7AE5E"]
+			id: "494C7E919A1BE28C"
+			tasks: [{
+				id: "237820472B96632E"
+				item: { count: 1, id: "plushies:iron_golem_plushie" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["7ADEB2782CD7AE5E"]
+			id: "37FCFA21BF56F656"
+			tasks: [{
+				id: "72A0475F6C5C69B7"
+				item: { count: 1, id: "plushies:wandering_trader_plushie" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["7ADEB2782CD7AE5E"]
+			id: "0AA5772B9E0962AB"
+			tasks: [{
+				id: "45869247C69E155A"
+				item: { count: 1, id: "plushies:villager_plushie" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["7ADEB2782CD7AE5E"]
+			id: "3DF98234D6878903"
+			tasks: [{
+				id: "11F61CC1D174FCD0"
+				item: { count: 1, id: "plushies:zombie_villager_plushie" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7ADEB2782CD7AE5E"]
+			id: "230CA7F2BAA1DDA3"
+			tasks: [{
+				id: "36610D0BB7526072"
+				item: { count: 1, id: "plushies:pillager_plushie" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7ADEB2782CD7AE5E"]
+			id: "3B2634AA90C7FEBB"
+			tasks: [{
+				id: "17531C8332C30DF5"
+				item: { count: 1, id: "plushies:illusioner_plushie" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7ADEB2782CD7AE5E"]
+			id: "299EB4F73DB89FDE"
+			tasks: [{
+				id: "5C90735B663DE6D2"
+				item: { count: 1, id: "plushies:vindicator_plushie" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7ADEB2782CD7AE5E"]
+			id: "340E3EC9358038AE"
+			tasks: [{
+				id: "303DC839F498479B"
+				item: { count: 1, id: "plushies:evoker_plushie" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7ADEB2782CD7AE5E"]
+			id: "5B27C6AEB2276AD6"
+			tasks: [{
+				id: "20687AE7FF3A6840"
+				item: { count: 1, id: "plushies:witch_plushie" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7ADEB2782CD7AE5E"]
+			id: "5661FAA800F2ACC3"
+			tasks: [{
+				id: "6A2866C649418133"
+				item: { count: 1, id: "plushies:ravager_plushie" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7ADEB2782CD7AE5E"]
+			id: "3132B1561EF93A77"
+			tasks: [{
+				id: "508EE6C45C54E0EE"
+				item: { count: 1, id: "plushies:vex_plushie" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7ADEB2782CD7AE5E"]
+			id: "7726EEDC5C4DA781"
+			tasks: [{
+				id: "3843371B02CF9219"
+				item: { count: 1, id: "plushies:breeze_plushie" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7ADEB2782CD7AE5E"]
+			id: "0A1ED695605C605D"
+			tasks: [{
+				id: "1B956704A6B17005"
+				item: { count: 1, id: "plushies:creeper_plushie" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["7ADEB2782CD7AE5E"]
+			id: "424EF48038033D41"
+			tasks: [{
+				id: "57D904577F816EA3"
+				item: { count: 1, id: "plushies:skeleton_plushie" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["7ADEB2782CD7AE5E"]
+			id: "31E608313720EAAD"
+			tasks: [{
+				id: "1E59200CA8579C0F"
+				item: { count: 1, id: "plushies:stray_plushie" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["7ADEB2782CD7AE5E"]
+			id: "59F0353F78B93105"
+			tasks: [{
+				id: "12E4C4C286731DBC"
+				item: { count: 1, id: "plushies:zombie_horse_plushie" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["7ADEB2782CD7AE5E"]
+			id: "4F2C5FD014CADA22"
+			tasks: [{
+				id: "1CDA9B0265D74EC6"
+				item: { count: 1, id: "plushies:bogged_plushie" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["7ADEB2782CD7AE5E"]
+			id: "72666EBE6A419F67"
+			tasks: [{
+				id: "7C2A12ED4FD4619F"
+				item: { count: 1, id: "plushies:skeleton_horse_plushie" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["7ADEB2782CD7AE5E"]
+			id: "6C3021B1D467DFF4"
+			tasks: [{
+				id: "116D0C17017266DD"
+				item: { count: 1, id: "plushies:spider_plushie" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["7ADEB2782CD7AE5E"]
+			id: "19538D5776B12DE8"
+			tasks: [{
+				id: "5BA59DADE7759148"
+				item: { count: 1, id: "plushies:cave_spider_plushie" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["7ADEB2782CD7AE5E"]
+			id: "75FDF0B8E9833962"
+			tasks: [{
+				id: "4D6D0F3D87B28884"
+				item: { count: 1, id: "plushies:warden_plushie" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["7ADEB2782CD7AE5E"]
+			id: "1BCD9114813BF166"
+			tasks: [{
+				id: "5E41A96D762FC598"
+				item: { count: 1, id: "plushies:wither_plushie" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7ADEB2782CD7AE5E"]
+			id: "40393DBF5B8AEEFF"
+			tasks: [{
+				id: "76B83DE12D4B588A"
+				item: { count: 1, id: "plushies:phantom_plushie" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["7ADEB2782CD7AE5E"]
+			id: "3D5AA51F864EFDB5"
+			tasks: [{
+				id: "30C686A6AA227BFF"
+				item: { count: 1, id: "plushies:silverfish_plushie" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["7ADEB2782CD7AE5E"]
+			id: "28FB00C6B59C45CA"
+			tasks: [{
+				id: "2223648208DB2FA7"
+				item: { count: 1, id: "plushies:slime_plushie" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["7ADEB2782CD7AE5E"]
+			id: "7C930BE1857BA703"
+			tasks: [{
+				id: "3962F2DC70465964"
+				item: { count: 1, id: "plushies:zombie_plushie" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["7ADEB2782CD7AE5E"]
+			id: "3B12657849617437"
+			tasks: [{
+				id: "1D2CF2B9A4B7DA3F"
+				item: { count: 1, id: "plushies:husk_plushie" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["7ADEB2782CD7AE5E"]
+			id: "36E15A6C32B8DB98"
+			tasks: [{
+				id: "391CE1A0707020BB"
+				item: { count: 1, id: "plushies:drowned_plushie" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["7ADEB2782CD7AE5E"]
+			id: "3D43D330DCEA07C4"
+			tasks: [{
+				id: "5BA4F7505299C827"
+				item: { count: 1, id: "plushies:axolotl_plushie" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7ADEB2782CD7AE5E"]
+			id: "118C1EB1DDEA3A75"
+			tasks: [{
+				id: "10D159B6CB063E80"
+				item: { count: 1, id: "plushies:dolphin_plushie" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["7ADEB2782CD7AE5E"]
+			id: "18C9D76ECEDDC582"
+			tasks: [{
+				id: "39BC18571FB6DA7A"
+				item: { count: 1, id: "plushies:squid_plushie" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["7ADEB2782CD7AE5E"]
+			id: "6EEDDFEDCF9F07C4"
+			tasks: [{
+				id: "6FCA7BDCA09D04FC"
+				item: { count: 1, id: "plushies:glow_squid_plushie" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["7ADEB2782CD7AE5E"]
+			id: "257BE6EE50CF787C"
+			tasks: [{
+				id: "776ADC0325855091"
+				item: { count: 1, id: "plushies:guardian_plushie" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["7ADEB2782CD7AE5E"]
+			id: "5DDD28C0E977CDD9"
+			tasks: [{
+				id: "54D8D19B33D80AE9"
+				item: { count: 1, id: "plushies:elder_guardian_plushie" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7ADEB2782CD7AE5E"]
+			id: "5A464DE061881561"
+			tasks: [{
+				id: "334BD8DC154A25D4"
+				item: { count: 1, id: "plushies:turtle_plushie" }
+				type: "item"
+			}]
+			x: -5.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["7ADEB2782CD7AE5E"]
+			id: "1D970CA4F8EC0B25"
+			tasks: [{
+				id: "5D23B8C37F5BA3A8"
+				item: { count: 1, id: "plushies:frog_plushie" }
+				type: "item"
+			}]
+			x: -5.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["7ADEB2782CD7AE5E"]
+			id: "6C1066B528DC31DC"
+			tasks: [{
+				id: "13C00B59560F4706"
+				item: { count: 1, id: "plushies:warm_frog_plushie" }
+				type: "item"
+			}]
+			x: -5.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7ADEB2782CD7AE5E"]
+			id: "18A35E9E9852D278"
+			tasks: [{
+				id: "102687D273C9330D"
+				item: { count: 1, id: "plushies:cold_frog_plushie" }
+				type: "item"
+			}]
+			x: -5.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["7ADEB2782CD7AE5E"]
+			id: "0F4FFFFC48A5D129"
+			tasks: [{
+				id: "093A82EDC07A6DEB"
+				item: { count: 1, id: "plushies:tadpole_plushie" }
+				type: "item"
+			}]
+			x: -5.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["7ADEB2782CD7AE5E"]
+			id: "43784EB3063AC88F"
+			tasks: [{
+				id: "3CBE6E5DE196874A"
+				item: { count: 1, id: "plushies:salmon_plushie" }
+				type: "item"
+			}]
+			x: -6.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["7ADEB2782CD7AE5E"]
+			id: "0BFA98FD5E361E8F"
+			tasks: [{
+				id: "7FC2CE08C7B3EF85"
+				item: { count: 1, id: "plushies:cod_plushie" }
+				type: "item"
+			}]
+			x: -6.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["7ADEB2782CD7AE5E"]
+			id: "241A22160CB3EEF3"
+			tasks: [{
+				id: "414461CEC4EC9369"
+				item: { count: 1, id: "plushies:pufferfish_plushie" }
+				type: "item"
+			}]
+			x: -6.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7ADEB2782CD7AE5E"]
+			id: "4B6C3D3CB0D5E2E1"
+			tasks: [{
+				id: "6A402E31BA0D8E45"
+				item: { count: 1, id: "plushies:small_tropical_fish_plushie" }
+				type: "item"
+			}]
+			x: -6.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["7ADEB2782CD7AE5E"]
+			id: "246D86B044C99AB8"
+			tasks: [{
+				id: "0785EB1FAB137578"
+				item: { count: 1, id: "plushies:large_tropical_fish_plushie" }
+				type: "item"
+			}]
+			x: -6.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["7ADEB2782CD7AE5E"]
+			id: "3EFE4FFCF4CF2A00"
+			tasks: [{
+				id: "0A1AC6BB145AB115"
+				item: { count: 1, id: "plushies:wither_skeleton_plushie" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7ADEB2782CD7AE5E"]
+			id: "478D0988155D6936"
+			tasks: [{
+				id: "4FB043C93BAD108B"
+				item: { count: 1, id: "plushies:piglin_plushie" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7ADEB2782CD7AE5E"]
+			id: "54A3B8462709E7AA"
+			tasks: [{
+				id: "761C26C8591FCF5F"
+				item: { count: 1, id: "plushies:piglin_brute_plushie" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["7ADEB2782CD7AE5E"]
+			id: "476A6009201E1E2C"
+			tasks: [{
+				id: "29B48420FD85FD83"
+				item: { count: 1, id: "plushies:zombiefied_piglin_plushie" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["7ADEB2782CD7AE5E"]
+			id: "186459AB9D66F05B"
+			tasks: [{
+				id: "34CFFF0956B5B94E"
+				item: { count: 1, id: "plushies:blaze_plushie" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["7ADEB2782CD7AE5E"]
+			id: "2A9251E4D2450FD6"
+			tasks: [{
+				id: "27B894599EFA372B"
+				item: { count: 1, id: "plushies:ghast_plushie" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["7ADEB2782CD7AE5E"]
+			id: "11221548D2EF4812"
+			tasks: [{
+				id: "451D48D0E5F0E7FB"
+				item: { count: 1, id: "plushies:hoglin_plushie" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["7ADEB2782CD7AE5E"]
+			id: "13CE59A0A0BA9608"
+			tasks: [{
+				id: "37041B4135733A6E"
+				item: { count: 1, id: "plushies:zoglin_plushie" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["7ADEB2782CD7AE5E"]
+			id: "0330EFC09B586E8A"
+			tasks: [{
+				id: "5F7F4903D117F292"
+				item: { count: 1, id: "plushies:strider_plushie" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["7ADEB2782CD7AE5E"]
+			id: "76E2CDF94816846B"
+			tasks: [{
+				id: "684ED781695454DE"
+				item: { count: 1, id: "plushies:magma_cube_plushie" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["7ADEB2782CD7AE5E"]
+			id: "176B407DAC76FEA1"
+			tasks: [{
+				id: "3513180E0DAD0091"
+				item: { count: 1, id: "plushies:enderman_plushie" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["7ADEB2782CD7AE5E"]
+			id: "1C552F7E53F05B46"
+			tasks: [{
+				id: "13613F1EFAAB8E3C"
+				item: { count: 1, id: "plushies:endermite_plushie" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7ADEB2782CD7AE5E"]
+			id: "0529D84C86CC4DC8"
+			tasks: [{
+				id: "2695E784AAC059FC"
+				item: { count: 1, id: "plushies:shulker_plushie" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["7ADEB2782CD7AE5E"]
+			id: "35EAFF06E3778354"
+			tasks: [{
+				id: "40A671030379BE0B"
+				item: { count: 1, id: "plushies:dragon_plushie" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: 0.0d
+		}
+	]
 }
