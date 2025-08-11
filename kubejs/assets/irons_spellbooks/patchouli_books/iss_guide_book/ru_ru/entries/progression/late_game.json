@@ -1,0 +1,78 @@
+{
+  "name": "Поздняя игра",
+  "icon": "irons_spellbooks:arcane_anvil",
+  "category": "irons_spellbooks:root",
+  "sortnum": -1,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Волшебная наковальня",
+      "text": "Поздние этапы игры начинаются после получения незерита и огромного количества базовых ресурсов, а ключевым элементом становится Волшебная Наковальня.$(br2)Это самая мощная верстальная установка, позволяющая улучшать свитки, усиливать броню и книги заклинаний, а также накладывать заклинания на оружие."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "irons_spellbooks:arcane_anvil"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Улучшенные книги заклинаний",
+      "text": "Здесь показаны лучшие создаваемые книги заклинаний. Повреждённую книгу можно найти в Древних Городах.",
+      "recipe": "irons_spellbooks:netherite_spell_book"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "irons_spellbooks:dragonskin_spell_book",
+      "text": "Драконью кожу можно получить после победы над Драконом Края"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "irons_spellbooks:cryomancer_helmet",
+      "recipe2": "irons_spellbooks:pyromancer_helmet",
+      "title": "Школьная броня"
+    },
+    {
+      "type": "patchouli:entity",
+      "name": "Пример: Броня Криомага",
+      "entity": "minecraft:armor_stand{ArmorItems:[{id:'irons_spellbooks:cryomancer_boots',Count:1b},{id:'irons_spellbooks:cryomancer_leggings',Count:1b},{id:'irons_spellbooks:cryomancer_chestplate',Count:1b},{id:'irons_spellbooks:cryomancer_helmet',Count:1b}],NoBasePlate:1b}",
+      "text": "Школьная броня создаётся из магической ткани и руны определённой школы по данному шаблону"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:upgrade_orb",
+      "title": "Улучшение",
+      "text": "Апгрейды — финальная стадия прогрессии. По умолчанию можно улучшать любую броню и книги заклинаний.$(br2)Сферы улучшения определённого атрибута создаются из базовой сферы и 8 рун нужного типа."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "irons_spellbooks:upgrade_orb",
+      "recipe2": "irons_spellbooks:fire_upgrade_orb"
+    },
+    {
+      "type": "patchouli:multiblock",
+      "name": "Материалы для улучшений",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            " D S ",
+            "DA0PF"
+          ]
+        ],
+        "mapping": {
+          "D": "minecraft:deepslate",
+          "A": "irons_spellbooks:deepslate_mithril_ore",
+          "P": "irons_spellbooks:armor_pile",
+          "S": "minecraft:soul_sand",
+          "F": "minecraft:soul_fire"
+        }
+      },
+      "text": "Мифрил — редкая руда Верхнего мира, встречается ниже y = -38 в закрытых полостях. Для добычи требуется кирка из незерита."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "irons_spellbooks:citadel_keeper",
+      "text": "Эссенцию Пепла можно получить с Древних Рыцарей, которых можно пробудить, разрушив груды брони в Нижнем мире."
+    }
+  ]
+}
