@@ -2,12 +2,12 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "6_0096C31EE23E55F7"
-	group: "5CA267C8314C0BD8"
+	group: "21566CA0AD556BC8"
 	icon: {
 		id: "sophisticatedbackpacks:backpack"
 	}
 	id: "0096C31EE23E55F7"
-	order_index: 0
+	order_index: 1
 	quest_links: [ ]
 	quests: [
 		{
