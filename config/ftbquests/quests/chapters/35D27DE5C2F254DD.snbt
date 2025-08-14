@@ -229,8 +229,8 @@
 			dependencies: ["2DCD3296AAF4518E"]
 			id: "4A67E1707E7FECFE"
 			tasks: [{
-				id: "1D1470293ED20999"
-				item: { count: 1, id: "minecraft:iron_pickaxe" }
+				id: "63A48EF72FA7B164"
+				item: { count: 1, id: "everythingcopper:copper_pickaxe" }
 				type: "item"
 			}]
 			x: 19.5d
@@ -422,8 +422,9 @@
 			]
 			id: "299D7F9988EEAB1A"
 			tasks: [{
-				id: "6B7296D46E18B108"
-				type: "checkmark"
+				id: "50D156932AD3D63B"
+				item: { count: 1, id: "mou_tweaks:dimension_bar" }
+				type: "item"
 			}]
 			x: 25.0d
 			y: 0.0d
@@ -489,8 +490,8 @@
 					type: "item"
 				}
 				{
-					id: "6B1302C61AEF05AE"
-					item: { count: 1, id: "mou_tweaks:iron_pickaxe_head" }
+					id: "78AD7FC3A4AFC1E2"
+					item: { count: 1, id: "mou_tweaks:copper_pickaxe_head" }
 					type: "item"
 				}
 			]

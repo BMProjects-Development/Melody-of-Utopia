@@ -303,7 +303,7 @@
 				type: "item"
 			}]
 			x: 3.0d
-			y: 14.5d
+			y: 14.0d
 		}
 		{
 			dependencies: ["76CEBF2E8AB3C3CC"]
@@ -670,8 +670,8 @@
 				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(sophisticatedstorage:base_tier_wooden_storage)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			x: -8.5d
-			y: 4.0d
+			x: -7.5d
+			y: 4.5d
 		}
 		{
 			dependencies: ["20917E0B85A7D98B"]
@@ -895,8 +895,8 @@
 				item: { count: 1, id: "sophisticatedstorage:stack_upgrade_tier_1" }
 				type: "item"
 			}]
-			x: -8.0d
-			y: 13.5d
+			x: -7.15d
+			y: 13.65d
 		}
 		{
 			dependencies: [
@@ -927,8 +927,8 @@
 				item: { count: 1, id: "sophisticatedstorage:stack_upgrade_tier_2" }
 				type: "item"
 			}]
-			x: -4.0d
-			y: 11.0d
+			x: -3.9000000000000004d
+			y: 10.4d
 		}
 		{
 			dependencies: [
@@ -943,8 +943,8 @@
 				item: { count: 1, id: "sophisticatedstorage:stack_upgrade_tier_3" }
 				type: "item"
 			}]
-			x: -2.0d
-			y: 12.0d
+			x: -1.3d
+			y: 11.05d
 		}
 		{
 			dependencies: [
@@ -959,8 +959,8 @@
 				item: { count: 1, id: "sophisticatedstorage:stack_upgrade_tier_4" }
 				type: "item"
 			}]
-			x: -2.0d
-			y: 14.5d
+			x: -1.3d
+			y: 14.3d
 		}
 		{
 			dependencies: [
@@ -975,8 +975,8 @@
 				item: { count: 1, id: "sophisticatedstorage:stack_upgrade_tier_5" }
 				type: "item"
 			}]
-			x: -5.0d
-			y: 16.0d
+			x: -3.9000000000000004d
+			y: 15.600000000000001d
 		}
 		{
 			id: "55F75FA6A0AE9FE2"
@@ -1018,7 +1018,7 @@
 				item: { count: 1, id: "sophisticatedstorage:stack_upgrade_omega_tier" }
 				type: "item"
 			}]
-			x: -5.8500000000000005d
+			x: -4.550000000000001d
 			y: 13.65d
 		}
 		{
@@ -1134,7 +1134,7 @@
 				item: { count: 1, id: "sophisticatedstorage:basic_tier_upgrade" }
 				type: "item"
 			}]
-			x: -10.0d
+			x: -9.0d
 			y: 4.0d
 		}
 		{
@@ -1186,8 +1186,8 @@
 				item: { count: 1, id: "sophisticatedstorage:basic_to_diamond_tier_upgrade" }
 				type: "item"
 			}]
-			x: -0.65d
-			y: 15.600000000000001d
+			x: 1.4d
+			y: 15.4d
 		}
 		{
 			dependencies: ["0F2D17B268C4D9A4"]
@@ -1199,8 +1199,8 @@
 				item: { count: 1, id: "sophisticatedstorage:basic_to_netherite_tier_upgrade" }
 				type: "item"
 			}]
-			x: -3.2500000000000004d
-			y: 18.200000000000003d
+			x: -1.4d
+			y: 16.8d
 		}
 		{
 			dependencies: ["36E529F74BD98ED8"]
@@ -1313,8 +1313,8 @@
 				item: { count: 1, id: "sophisticatedstorage:diamond_to_netherite_tier_upgrade" }
 				type: "item"
 			}]
-			x: 1.0d
-			y: 15.5d
+			x: 2.0d
+			y: 17.5d
 		}
 		{
 			id: "02C29886D663A8D8"
@@ -1378,7 +1378,7 @@
 				item: { count: 1, id: "sophisticatedstorage:upgrade_base" }
 				type: "item"
 			}]
-			x: -7.0d
+			x: -6.5d
 			y: 15.5d
 		}
 	]
