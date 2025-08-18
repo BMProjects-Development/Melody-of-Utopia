@@ -241,11 +241,13 @@
 			id: "18AEA608E40CC1C9"
 			tasks: [
 				{
+					count: 18L
 					id: "43601E4E0822FF5A"
 					item: { count: 1, id: "minecraft:redstone" }
 					type: "item"
 				}
 				{
+					count: 2L
 					id: "1B8782D9D05AF7CF"
 					item: { count: 1, id: "minecraft:redstone_block" }
 					type: "item"
