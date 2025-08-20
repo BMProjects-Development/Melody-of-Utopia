@@ -347,10 +347,13 @@
 			id: "3A1E72B503BE9789"
 			tasks: [
 				{
-					id: "70BB2D5D09E32B7E"
-					type: "checkmark"
+					count: 3L
+					id: "589280493FB361B0"
+					item: { count: 1, id: "mou_tweaks:raw_modularium" }
+					type: "item"
 				}
 				{
+					count: 3L
 					id: "03AA3F362B146562"
 					item: { count: 1, id: "modular_machinery_reborn:modularium" }
 					type: "item"
@@ -437,6 +440,7 @@
 			dependencies: ["0B6A3FB693317F06"]
 			id: "11A98FF1161FD3E6"
 			tasks: [{
+				count: 2L
 				id: "5EB6AC0BF27CEC78"
 				item: { count: 1, id: "eternal_starlight:thermal_springstone_ingot" }
 				type: "item"
@@ -617,17 +621,11 @@
 		{
 			dependencies: ["299D7F9988EEAB1A"]
 			id: "2815CCAE7CF74DAE"
-			tasks: [
-				{
-					id: "69A93D47321B92D7"
-					type: "checkmark"
-				}
-				{
-					id: "4F307DEAADE9D52D"
-					item: { count: 1, id: "eternal_starlight:orb_of_prophecy" }
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "4F307DEAADE9D52D"
+				item: { count: 1, id: "eternal_starlight:orb_of_prophecy" }
+				type: "item"
+			}]
 			x: 26.5d
 			y: 0.0d
 		}
@@ -667,8 +665,9 @@
 			]
 			id: "46D40484ADE7403A"
 			tasks: [{
-				id: "1F1A396EF49D1593"
-				type: "checkmark"
+				id: "718D8C0D8E933F6E"
+				item: { count: 1, id: "mou_tweaks:mining_tome_lvl1" }
+				type: "item"
 			}]
 			x: 33.5d
 			y: 0.0d
@@ -678,11 +677,13 @@
 			id: "61DBA42A6871FC33"
 			tasks: [
 				{
+					count: 3L
 					id: "64429BA4E6AE2AE5"
 					item: { count: 1, id: "oritech:raw_nickel" }
 					type: "item"
 				}
 				{
+					count: 3L
 					id: "558C7422A78132EB"
 					item: { count: 1, id: "oritech:nickel_ingot" }
 					type: "item"
@@ -695,6 +696,7 @@
 			dependencies: ["48748F16856615D1"]
 			id: "0B6A3FB693317F06"
 			tasks: [{
+				count: 2L
 				id: "596863FA22AA8991"
 				item: { count: 1, id: "eternal_starlight:thermal_springstone" }
 				type: "item"

@@ -1,0 +1,15 @@
+{
+  "type": "refurbished_furniture:workbench_constructing",
+  "materials": [
+    {
+      "count": 7,
+      "ingredient": {
+        "tag": "minecraft:logs"
+      }
+    }
+  ],
+  "result": {
+    "count": 5,
+    "id": "roots:grove_pedestal"
+  }
+}

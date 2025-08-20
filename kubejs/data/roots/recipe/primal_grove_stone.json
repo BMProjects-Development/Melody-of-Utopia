@@ -1,0 +1,21 @@
+{
+  "type": "refurbished_furniture:workbench_constructing",
+  "materials": [
+    {
+      "count": 6,
+      "ingredient": {
+        "tag": "roots:runestone"
+      }
+    },
+    {
+      "count": 2,
+      "ingredient": {
+        "item": "modular_machinery_reborn:modularium"
+      }
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "roots:primal_grove_stone"
+  }
+}

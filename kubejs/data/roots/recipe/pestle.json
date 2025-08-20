@@ -1,0 +1,15 @@
+{
+  "type": "refurbished_furniture:workbench_constructing",
+  "materials": [
+    {
+      "count": 5,
+      "ingredient": {
+        "tag": "c:stones"
+      }
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "roots:pestle"
+  }
+}

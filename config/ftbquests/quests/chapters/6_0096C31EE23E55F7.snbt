@@ -1180,27 +1180,27 @@
 			dependencies: ["20917E0B85A7D98B"]
 			id: "0F2D17B268C4D9A4"
 			shape: "eclipse_circle"
-			size: 1.4d
+			size: 1.3d
 			tasks: [{
 				id: "0972D42A2B3E1868"
 				item: { count: 1, id: "sophisticatedstorage:basic_to_diamond_tier_upgrade" }
 				type: "item"
 			}]
-			x: 1.4d
-			y: 15.4d
+			x: 1.3d
+			y: 15.600000000000001d
 		}
 		{
 			dependencies: ["0F2D17B268C4D9A4"]
 			id: "40536A717038959A"
 			shape: "eclipse_circle"
-			size: 1.4d
+			size: 1.3d
 			tasks: [{
 				id: "49F3706D034EC8CC"
 				item: { count: 1, id: "sophisticatedstorage:basic_to_netherite_tier_upgrade" }
 				type: "item"
 			}]
-			x: -1.4d
-			y: 16.8d
+			x: -1.3d
+			y: 16.900000000000002d
 		}
 		{
 			dependencies: ["36E529F74BD98ED8"]
