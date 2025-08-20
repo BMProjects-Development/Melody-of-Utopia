@@ -310,6 +310,7 @@
 			]
 			id: "2CD76A92396AFEFB"
 			tasks: [{
+				count: 5L
 				id: "3BC44B7E3D1FE0AF"
 				item: { count: 1, id: "roots:runestone" }
 				type: "item"
@@ -332,6 +333,7 @@
 					type: "item"
 				}
 				{
+					count: 2L
 					id: "0FF61F590CD3520D"
 					item: { count: 1, id: "roots:runic_dust" }
 					type: "item"
@@ -615,10 +617,17 @@
 		{
 			dependencies: ["299D7F9988EEAB1A"]
 			id: "2815CCAE7CF74DAE"
-			tasks: [{
-				id: "69A93D47321B92D7"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "69A93D47321B92D7"
+					type: "checkmark"
+				}
+				{
+					id: "4F307DEAADE9D52D"
+					item: { count: 1, id: "eternal_starlight:orb_of_prophecy" }
+					type: "item"
+				}
+			]
 			x: 26.5d
 			y: 0.0d
 		}
