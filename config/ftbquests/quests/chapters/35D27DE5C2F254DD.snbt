@@ -412,7 +412,10 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["2815CCAE7CF74DAE"]
+			dependencies: [
+				"2815CCAE7CF74DAE"
+				"5DAA821E9E593ECB"
+			]
 			id: "48748F16856615D1"
 			tasks: [{
 				dimension: "eternal_starlight:starlight"
@@ -627,7 +630,7 @@
 				type: "item"
 			}]
 			x: 26.5d
-			y: 0.0d
+			y: 0.5d
 		}
 		{
 			dependencies: ["3A1E72B503BE9789"]
@@ -650,6 +653,7 @@
 					type: "item"
 				}
 				{
+					count: 5L
 					id: "20A5C6B4DEB424D3"
 					item: { count: 1, id: "roots:grove_pedestal" }
 					type: "item"
@@ -735,6 +739,34 @@
 			}]
 			x: 17.0d
 			y: 0.0d
+		}
+		{
+			dependencies: ["299D7F9988EEAB1A"]
+			id: "5DAA821E9E593ECB"
+			tasks: [
+				{
+					id: "45A65E4CBD5FBD49"
+					item: { count: 1, id: "mou_tweaks:attack_tome_lvl1" }
+					type: "item"
+				}
+				{
+					id: "55CB20176F17B53E"
+					item: { count: 1, id: "mou_tweaks:magic_tome_lvl1" }
+					type: "item"
+				}
+				{
+					id: "29041DD3D9C3FAE5"
+					item: { count: 1, id: "mou_tweaks:gathering_tome_lvl1" }
+					type: "item"
+				}
+				{
+					id: "5DC3F79404FB79D3"
+					item: { count: 1, id: "mou_tweaks:agility_tome_lvl1" }
+					type: "item"
+				}
+			]
+			x: 26.5d
+			y: -0.5d
 		}
 	]
 }
