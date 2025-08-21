@@ -168,5 +168,9 @@
   },
   "modular_machinery_reborn": {
     "machine_component_provider": true
+  },
+  "powerscale": {
+    "mob": true,
+    "alchemy_set": true
   }
 }
