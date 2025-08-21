@@ -4,7 +4,7 @@
 	filename: "6_2D3874C8A8D65133"
 	group: "653EBAFA7691976A"
 	icon: {
-		id: "waystones:waystone"
+		id: "exposure:camera"
 	}
 	id: "2D3874C8A8D65133"
 	order_index: 3

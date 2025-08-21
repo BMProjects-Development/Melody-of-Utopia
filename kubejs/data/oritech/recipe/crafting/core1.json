@@ -1,0 +1,27 @@
+{
+  "type": "refurbished_furniture:workbench_constructing",
+  "materials": [
+    {
+      "count": 1,
+      "ingredient": {
+        "tag": "c:player_workstations/crafting_tables"
+      }
+    },
+    {
+      "count": 8,
+      "ingredient": {
+        "tag": "minecraft:planks"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "eternal_starlight:swamp_silver_nugget"
+      }
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "oritech:machine_core_1"
+  }
+}

@@ -14,6 +14,7 @@
 			dependencies: ["295366864C3A8BF1"]
 			id: "67BD6A73E50D5E6B"
 			tasks: [{
+				count: 2L
 				id: "0135CDA677437F09"
 				item: { count: 1, id: "oritech:magnetic_coil" }
 				type: "item"
@@ -31,6 +32,7 @@
 					type: "item"
 				}
 				{
+					count: 4L
 					id: "73CDBF0EDD5D5BBD"
 					item: { count: 1, id: "oritech:energy_pipe" }
 					type: "item"
@@ -52,6 +54,7 @@
 					type: "item"
 				}
 				{
+					count: 3L
 					id: "690A1BF5EAABF363"
 					item: { count: 1, id: "oritech:machine_core_1" }
 					type: "item"
