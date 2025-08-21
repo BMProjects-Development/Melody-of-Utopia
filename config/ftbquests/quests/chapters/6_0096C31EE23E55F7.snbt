@@ -11,6 +11,8 @@
 	quest_links: [ ]
 	quests: [
 		{
+			dependencies: ["02E52B10E972A817"]
+			hide_until_deps_complete: true
 			id: "0B4CF6A2E6510469"
 			size: 1.3d
 			tasks: [{
@@ -109,6 +111,8 @@
 			y: -0.5d
 		}
 		{
+			dependencies: ["02E52B10E972A817"]
+			hide_until_deps_complete: true
 			id: "2115651225B387E6"
 			tasks: [{
 				id: "2FE61785C51E8740"
@@ -221,6 +225,8 @@
 			y: 6.0d
 		}
 		{
+			dependencies: ["02E52B10E972A817"]
+			hide_until_deps_complete: true
 			id: "5D5626B89D7EB8A6"
 			tasks: [{
 				id: "445BD8BAD984EC57"
@@ -242,6 +248,8 @@
 			y: 3.0d
 		}
 		{
+			dependencies: ["02E52B10E972A817"]
+			hide_until_deps_complete: true
 			id: "5DCE55CD77FDA07D"
 			tasks: [{
 				id: "7FB0AA6E4017CEB7"
@@ -263,6 +271,8 @@
 			y: 0.5d
 		}
 		{
+			dependencies: ["02E52B10E972A817"]
+			hide_until_deps_complete: true
 			id: "2387C405BA0A44F7"
 			tasks: [{
 				id: "5AB60E989896BC5D"
@@ -328,6 +338,8 @@
 			y: -1.0d
 		}
 		{
+			dependencies: ["02E52B10E972A817"]
+			hide_until_deps_complete: true
 			id: "2695206C59573E4D"
 			tasks: [{
 				id: "6CFF12FEC39606E4"
@@ -345,7 +357,7 @@
 				item: { count: 1, id: "sophisticatedbackpacks:auto_smoking_upgrade" }
 				type: "item"
 			}]
-			x: -17.5d
+			x: -17.0d
 			y: -0.5d
 		}
 		{
@@ -382,6 +394,8 @@
 			y: 2.5d
 		}
 		{
+			dependencies: ["02E52B10E972A817"]
+			hide_until_deps_complete: true
 			id: "6F2EEAD335A3D5E4"
 			tasks: [{
 				id: "7A2DB182B7645967"
@@ -472,6 +486,8 @@
 			y: 14.0d
 		}
 		{
+			dependencies: ["02E52B10E972A817"]
+			hide_until_deps_complete: true
 			id: "38E6A66A5195DFE1"
 			tasks: [{
 				id: "0210D876EAA9A2C9"
@@ -482,6 +498,8 @@
 			y: 7.5d
 		}
 		{
+			dependencies: ["02E52B10E972A817"]
+			hide_until_deps_complete: true
 			id: "3B35AE021C942E8A"
 			tasks: [{
 				id: "02A2E3BFB0102730"
@@ -492,6 +510,8 @@
 			y: 7.5d
 		}
 		{
+			dependencies: ["02E52B10E972A817"]
+			hide_until_deps_complete: true
 			id: "032736B2AC806B8C"
 			tasks: [{
 				id: "563B612B115B8ABB"
@@ -515,6 +535,8 @@
 			y: 17.55d
 		}
 		{
+			dependencies: ["02E52B10E972A817"]
+			hide_until_deps_complete: true
 			id: "743AB66A1EA24309"
 			tasks: [{
 				id: "4A50FEEEFF62BF4C"
@@ -536,6 +558,8 @@
 			y: 0.5d
 		}
 		{
+			dependencies: ["02E52B10E972A817"]
+			hide_until_deps_complete: true
 			id: "404EFC4CD6671B9C"
 			tasks: [{
 				id: "17C020EAA1DAF246"
@@ -579,6 +603,8 @@
 			y: 5.0d
 		}
 		{
+			dependencies: ["02E52B10E972A817"]
+			hide_until_deps_complete: true
 			id: "461A6B9C34DA680F"
 			tasks: [{
 				id: "24C709472DB87BD5"
@@ -622,6 +648,8 @@
 			y: 7.0d
 		}
 		{
+			dependencies: ["02E52B10E972A817"]
+			hide_until_deps_complete: true
 			id: "7A33D43A29D2416A"
 			tasks: [{
 				id: "0CB4D71234A15E14"
@@ -632,6 +660,8 @@
 			y: 1.5d
 		}
 		{
+			dependencies: ["02E52B10E972A817"]
+			hide_until_deps_complete: true
 			id: "46ED2E674C3D13F5"
 			tasks: [{
 				id: "68D7349782FAE063"
@@ -653,6 +683,8 @@
 			y: 4.0d
 		}
 		{
+			dependencies: ["02E52B10E972A817"]
+			hide_until_deps_complete: true
 			id: "583395C7181B9108"
 			tasks: [{
 				id: "44A562B996B0C6F5"
@@ -696,6 +728,8 @@
 			y: 12.0d
 		}
 		{
+			dependencies: ["02E52B10E972A817"]
+			hide_until_deps_complete: true
 			id: "494E1EB36355643A"
 			tasks: [{
 				id: "7EAF8BB7945C2951"
@@ -739,6 +773,8 @@
 			y: 13.0d
 		}
 		{
+			dependencies: ["02E52B10E972A817"]
+			hide_until_deps_complete: true
 			id: "4DED4601563C7F54"
 			tasks: [{
 				id: "3EDC73BB08086903"
@@ -782,6 +818,8 @@
 			y: 9.0d
 		}
 		{
+			dependencies: ["02E52B10E972A817"]
+			hide_until_deps_complete: true
 			id: "43F66441EB6942B3"
 			tasks: [{
 				id: "4E74DC7939D6452B"
@@ -803,6 +841,8 @@
 			y: 16.5d
 		}
 		{
+			dependencies: ["02E52B10E972A817"]
+			hide_until_deps_complete: true
 			id: "343CA75073B7A30D"
 			tasks: [{
 				id: "247C4D94E56CA2C5"
@@ -824,6 +864,8 @@
 			y: 16.5d
 		}
 		{
+			dependencies: ["02E52B10E972A817"]
+			hide_until_deps_complete: true
 			id: "5F8D7A9C4DB02A83"
 			tasks: [{
 				id: "46C0E409C05FC6C6"
@@ -845,6 +887,8 @@
 			y: 14.5d
 		}
 		{
+			dependencies: ["02E52B10E972A817"]
+			hide_until_deps_complete: true
 			id: "5EECAB92F808C64A"
 			tasks: [{
 				id: "28FA77FA651CA276"
@@ -866,6 +910,8 @@
 			y: 14.5d
 		}
 		{
+			dependencies: ["02E52B10E972A817"]
+			hide_until_deps_complete: true
 			id: "7AB62014A581D4F3"
 			tasks: [{
 				id: "54C5998EF27DC088"
@@ -876,6 +922,8 @@
 			y: 13.5d
 		}
 		{
+			dependencies: ["02E52B10E972A817"]
+			hide_until_deps_complete: true
 			id: "59C1EFEF8CB1612E"
 			tasks: [{
 				id: "690EB27D20D0ABB8"
@@ -979,6 +1027,8 @@
 			y: 15.600000000000001d
 		}
 		{
+			dependencies: ["02E52B10E972A817"]
+			hide_until_deps_complete: true
 			id: "55F75FA6A0AE9FE2"
 			tasks: [{
 				id: "2A41ABA593A66773"
@@ -989,6 +1039,8 @@
 			y: 9.0d
 		}
 		{
+			dependencies: ["02E52B10E972A817"]
+			hide_until_deps_complete: true
 			id: "33E80DF2A4D2C0D9"
 			tasks: [{
 				id: "402F21B5C68C4BAA"
@@ -999,6 +1051,8 @@
 			y: 9.0d
 		}
 		{
+			dependencies: ["02E52B10E972A817"]
+			hide_until_deps_complete: true
 			id: "51260351CE66A788"
 			tasks: [{
 				id: "1F1D1CB6E8DBB900"
@@ -1022,6 +1076,8 @@
 			y: 13.65d
 		}
 		{
+			dependencies: ["02E52B10E972A817"]
+			hide_until_deps_complete: true
 			id: "5D7FB36EA105182F"
 			tasks: [{
 				id: "5887018A3A7AC406"
@@ -1043,6 +1099,8 @@
 			y: 14.5d
 		}
 		{
+			dependencies: ["02E52B10E972A817"]
+			hide_until_deps_complete: true
 			id: "400A8699F391B7A1"
 			tasks: [{
 				id: "603E3F26E5BB765A"
@@ -1064,6 +1122,8 @@
 			y: 14.5d
 		}
 		{
+			dependencies: ["02E52B10E972A817"]
+			hide_until_deps_complete: true
 			id: "5CC40D6CA4424FC8"
 			tasks: [{
 				id: "05828CE9EF94DCC3"
@@ -1107,6 +1167,8 @@
 			y: 9.5d
 		}
 		{
+			dependencies: ["02E52B10E972A817"]
+			hide_until_deps_complete: true
 			id: "451A31DA4969D879"
 			tasks: [{
 				id: "2C28EB4D6D43D5D2"
@@ -1128,6 +1190,8 @@
 			y: 14.5d
 		}
 		{
+			dependencies: ["02E52B10E972A817"]
+			hide_until_deps_complete: true
 			id: "547BA909E494C520"
 			tasks: [{
 				id: "3AF38489AA826785"
@@ -1317,6 +1381,8 @@
 			y: 17.5d
 		}
 		{
+			dependencies: ["02E52B10E972A817"]
+			hide_until_deps_complete: true
 			id: "02C29886D663A8D8"
 			size: 2.0d
 			tasks: [{
@@ -1372,6 +1438,8 @@
 			y: 7.5d
 		}
 		{
+			dependencies: ["02E52B10E972A817"]
+			hide_until_deps_complete: true
 			id: "61B2294E5B9CB3B8"
 			tasks: [{
 				id: "659671599E5B1378"

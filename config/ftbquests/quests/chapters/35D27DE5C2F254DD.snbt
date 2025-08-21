@@ -404,8 +404,8 @@
 			dependencies: ["36C013908D7732D6"]
 			id: "295366864C3A8BF1"
 			tasks: [{
-				id: "5859CD062C27D853"
-				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:ingots/steel)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				id: "4CC5522A342463CC"
+				item: { count: 1, id: "oritech:steel_ingot" }
 				type: "item"
 			}]
 			x: 38.0d
@@ -767,6 +767,47 @@
 			]
 			x: 26.5d
 			y: -0.5d
+		}
+		{
+			dependencies: [
+				"2F4602062454F25B"
+				"29F0D2797336D81C"
+			]
+			id: "02E52B10E972A817"
+			tasks: [{
+				id: "35CC00A6B2FE39EB"
+				type: "checkmark"
+			}]
+			x: 10.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["2888D8201D01E60C"]
+			id: "43967BA460DEFA99"
+			tasks: [
+				{
+					id: "24A8F11F1C746675"
+					item: { count: 1, id: "everythingcopper:copper_helmet" }
+					type: "item"
+				}
+				{
+					id: "13CC5F9EE162D86C"
+					item: { count: 1, id: "everythingcopper:copper_chestplate" }
+					type: "item"
+				}
+				{
+					id: "30067E2452A0855B"
+					item: { count: 1, id: "everythingcopper:copper_leggings" }
+					type: "item"
+				}
+				{
+					id: "7626FC7C63124C7D"
+					item: { count: 1, id: "everythingcopper:copper_boots" }
+					type: "item"
+				}
+			]
+			x: 15.5d
+			y: 3.0d
 		}
 	]
 }

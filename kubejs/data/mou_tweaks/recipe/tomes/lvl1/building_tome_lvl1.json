@@ -1,0 +1,52 @@
+{
+  "type": "roots:grove_pouch",
+  "data": {
+    "ingredients": [
+      {
+        "item": "minecraft:book"
+      },
+      {
+        "item": "roots:runic_dust"
+      },
+      {
+        "item": "minecraft:redstone"
+      },
+      {
+        "item": "roots:dewgonia"
+      },
+      {
+        "item": "roots:pereskia"
+      },
+      {
+        "item": "roots:sylvan_leather"
+      },
+      {
+        "item": "roots:cloud_berry"
+      },
+      {
+        "item": "eternal_starlight:creteor_hide"
+      },
+      {
+        "item": "eternal_starlight:aethersent_ingot"
+      },
+      {
+        "item": "everythingcopper:copper_axe"
+      }
+    ],
+    "level_conditions": [
+      {
+        "type": "roots:grove_stone_condition",
+        "grove_type": {
+          "name": "any",
+          "tag": "roots:grove_stones"
+        },
+        "require_active": true
+      }
+    ],
+    "priority": 0,
+    "result": {
+      "count": 1,
+      "id": "mou_tweaks:building_tome_lvl1"
+    }
+  }
+}
