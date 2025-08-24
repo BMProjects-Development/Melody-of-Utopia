@@ -818,12 +818,12 @@
 			tasks: [
 				{
 					id: "3827790F2575128D"
-					item: { count: 1, id: "irons_spellbooks:raw_mithril" }
+					item: { components: { "ftbquests:missing_item": "irons_spellbooks:raw_mithril" }, count: 1, id: "ftbquests:missing_item" }
 					type: "item"
 				}
 				{
 					id: "25970523A8218B0A"
-					item: { count: 1, id: "irons_spellbooks:mithril_scrap" }
+					item: { components: { "ftbquests:missing_item": "irons_spellbooks:mithril_scrap" }, count: 1, id: "ftbquests:missing_item" }
 					type: "item"
 				}
 			]
