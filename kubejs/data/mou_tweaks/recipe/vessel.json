@@ -1,0 +1,27 @@
+{
+  "type": "roots:pyre",
+  "data": {
+    "ingredients": [
+      {
+        "item": "minecraft:glass_bottle"
+      },
+      {
+        "item": "roots:runic_dust"
+      },
+      {
+        "item": "minecraft:glass_bottle"
+      },
+      {
+        "item": "roots:runic_dust"
+      },
+      {
+        "item": "minecraft:glass_bottle"
+      }
+    ],
+    "priority": 0,
+    "result": {
+      "count": 1,
+      "id": "mou_tweaks:vessel"
+    }
+  }
+}

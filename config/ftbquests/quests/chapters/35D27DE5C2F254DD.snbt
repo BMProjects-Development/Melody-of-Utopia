@@ -431,11 +431,18 @@
 				"182CFFC1754A58F3"
 			]
 			id: "299D7F9988EEAB1A"
-			tasks: [{
-				id: "50D156932AD3D63B"
-				item: { count: 1, id: "mou_tweaks:dimension_bar" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "73179E6ED77F3E91"
+					item: { count: 1, id: "mou_tweaks:vessel" }
+					type: "item"
+				}
+				{
+					id: "50D156932AD3D63B"
+					item: { count: 1, id: "mou_tweaks:dimension_bar" }
+					type: "item"
+				}
+			]
 			x: 25.0d
 			y: 0.0d
 		}

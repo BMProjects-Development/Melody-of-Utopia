@@ -1,0 +1,27 @@
+{
+  "type": "roots:pyre",
+  "data": {
+    "ingredients": [
+      {
+        "item": "mou_tweaks:vessel"
+      },
+      {
+        "item": "roots:moonglow"
+      },
+      {
+        "item": "roots:cloud_berry"
+      },
+      {
+        "item": "roots:dewgonia"
+      },
+      {
+        "item": "roots:runic_dust"
+      }
+    ],
+    "priority": 0,
+    "result": {
+      "count": 1,
+      "id": "mou_tweaks:dimension_bar"
+    }
+  }
+}
