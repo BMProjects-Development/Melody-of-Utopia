@@ -458,6 +458,11 @@
 					id: "554258F2A71FF8A1"
 					type: "checkmark"
 				}
+				{
+					id: "6D2FE9AEA85AA613"
+					item: { count: 1, id: "mou_tweaks:mining_tome_lvl2" }
+					type: "item"
+				}
 			]
 			x: 3.5d
 			y: -1.5d
