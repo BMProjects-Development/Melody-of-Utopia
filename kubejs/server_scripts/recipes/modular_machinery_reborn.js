@@ -32,6 +32,38 @@ ServerEvents.recipes(event => {
 		E: 'eternal_starlight:malarite'
 	  }
 	)
+	
+	
+	event.shaped(
+	  Item.of('modular_machinery_reborn:inputbus_normal'), 
+	  [
+	    'EDE',
+		'BAB',
+		'CBC'
+	  ], 
+	  {
+		A: 'modular_machinery_reborn:inputbus_small',
+		B: 'modular_machinery_reborn:modularium',
+		C: 'minecraft:bucket',
+		D: 'minecraft:hopper',
+		E: 'eternal_starlight:malarite'
+	  }
+	)
+	
+	
+	event.shaped(
+	  Item.of('modular_machinery_reborn:experienceinputhatch_tiny'), 
+	  [
+	    ' C ',
+		' A ',
+		' B '
+	  ], 
+	  {
+		A: 'modular_machinery_reborn:casing_plain',
+		B: 'mou_tweaks:vessel',
+		C: 'minecraft:hopper'
+	  }
+	)
 
 	
 })

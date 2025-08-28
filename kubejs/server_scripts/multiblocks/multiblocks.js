@@ -31,7 +31,7 @@ MMREvents.machines((event) => {
                  .pattern(
                      [
                          [' aba ', 'aabaa', 'bbbbb', 'aabaa', ' aba '],
-                         ['     ', ' aaa ', ' aaa ', ' aaa ', '     '],
+                         ['     ', ' aaa ', ' aaa ', ' aea ', '     '],
                          ['     ', ' ama ', ' dac ', ' afa ', '     '],
                          ['     ', ' aaa ', ' aaa ', ' aaa ', '     '],
                          [' aba ', 'aabaa', 'bbbbb', 'aabaa', ' aba ']
@@ -43,6 +43,7 @@ MMREvents.machines((event) => {
                          'b': 'modular_machinery_reborn:casing_firebox',
                          'c': 'modular_machinery_reborn:inputbus_normal',
                          'd': 'modular_machinery_reborn:outputbus_small',
+						 'e': 'modular_machinery_reborn:experienceinputhatch_tiny',
 						 'f': 'modular_machinery_reborn:energyinputhatch_small'
                      }
                  )

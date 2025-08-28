@@ -12,15 +12,17 @@ ServerEvents.recipes(event => {
 		 
 		 
 //Primitive Assembler
-	 event.recipes.modular_machinery_reborn.machine_recipe('mmr:primitive_assembler', 20)
+	 event.recipes.modular_machinery_reborn.machine_recipe('mmr:primitve_assembler', 40)
          .width(150)
 		 .height(100)
          .produceItem('integrateddynamics:squeezer', 8 + 18 + 18 + 18 + 10 + 22 + 8, 8)
          .requireItem('minecraft:iron_block', 8 + 18, 8)
-         .requireItem('minecraft:oak_planks', 8 + 18 + 18, 8)
-         .requireItem('minecraft:stick', 8 + 18 + 18, 8)
-         .requireItem('minecraft:iron_ingot', 8 + 18 + 18, 8)
+         .requireItem('2x #minecraft:planks', 8 + 18 + 18, 8)
+         .requireItem('4x minecraft:stick', 8 + 18, 8 + 18)
+         .requireItem('minecraft:iron_ingot', 8 + 18 + 18, 8 + 18)
+		 .requireItem('eternal_starlight:starlit_diamond', 8 + 18, 8 + 18 + 18)
 		 .requireEnergy(20, 8, 8)
+		 .requireExperience(40)
 
 
 });
