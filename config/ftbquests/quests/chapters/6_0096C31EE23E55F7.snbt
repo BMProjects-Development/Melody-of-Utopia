@@ -234,7 +234,7 @@
 				type: "item"
 			}]
 			x: -13.5d
-			y: 4.0d
+			y: 3.0d
 		}
 		{
 			dependencies: ["5D5626B89D7EB8A6"]
@@ -245,7 +245,7 @@
 				type: "item"
 			}]
 			x: -13.5d
-			y: 3.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["02E52B10E972A817"]
@@ -702,8 +702,8 @@
 				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(sophisticatedstorage:base_tier_wooden_storage)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			x: -7.5d
-			y: 4.5d
+			x: -8.5d
+			y: 3.5d
 		}
 		{
 			dependencies: ["20917E0B85A7D98B"]
@@ -1007,8 +1007,8 @@
 				item: { count: 1, id: "sophisticatedstorage:stack_upgrade_tier_4" }
 				type: "item"
 			}]
-			x: -1.3d
-			y: 14.3d
+			x: -0.65d
+			y: 13.65d
 		}
 		{
 			dependencies: [
@@ -1023,7 +1023,7 @@
 				item: { count: 1, id: "sophisticatedstorage:stack_upgrade_tier_5" }
 				type: "item"
 			}]
-			x: -3.9000000000000004d
+			x: -3.2500000000000004d
 			y: 15.600000000000001d
 		}
 		{
@@ -1073,7 +1073,7 @@
 				type: "item"
 			}]
 			x: -4.550000000000001d
-			y: 13.65d
+			y: 13.000000000000002d
 		}
 		{
 			dependencies: ["02E52B10E972A817"]
@@ -1198,8 +1198,8 @@
 				item: { count: 1, id: "sophisticatedstorage:basic_tier_upgrade" }
 				type: "item"
 			}]
-			x: -9.0d
-			y: 4.0d
+			x: -11.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["06A22CF7B11B3026"]
@@ -1381,7 +1381,10 @@
 			y: 17.5d
 		}
 		{
-			dependencies: ["02E52B10E972A817"]
+			dependencies: [
+				"02E52B10E972A817"
+				"06A22CF7B11B3026"
+			]
 			hide_until_deps_complete: true
 			id: "02C29886D663A8D8"
 			size: 2.0d
@@ -1394,48 +1397,38 @@
 			y: 8.0d
 		}
 		{
-			dependencies: ["02C29886D663A8D8"]
+			dependencies: ["15E16262CBF5A57C"]
 			id: "178A69E323185026"
 			tasks: [{
 				id: "40F200DA2A4ADECD"
 				item: { count: 1, id: "sophisticatedstorage:storage_link" }
 				type: "item"
 			}]
-			x: -17.0d
-			y: 6.5d
-		}
-		{
-			dependencies: ["02C29886D663A8D8"]
-			id: "239E32ADCA4127D3"
-			tasks: [{
-				id: "6E7E024531CCA462"
-				item: { count: 1, id: "sophisticatedstorage:storage_io" }
-				type: "item"
-			}]
-			x: -17.0d
-			y: 9.5d
-		}
-		{
-			dependencies: ["02C29886D663A8D8"]
-			id: "13EC59449072853C"
-			tasks: [{
-				id: "32DE70ED104F4E0A"
-				item: { count: 1, id: "sophisticatedstorage:storage_input" }
-				type: "item"
-			}]
-			x: -16.5d
-			y: 8.5d
+			x: -20.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["02C29886D663A8D8"]
 			id: "68540CB140E6DCA2"
-			tasks: [{
-				id: "52F9DB061E91F0B3"
-				item: { count: 1, id: "sophisticatedstorage:storage_output" }
-				type: "item"
-			}]
-			x: -16.5d
-			y: 7.5d
+			tasks: [
+				{
+					id: "52F9DB061E91F0B3"
+					item: { count: 1, id: "sophisticatedstorage:storage_output" }
+					type: "item"
+				}
+				{
+					id: "689E432C0D3A62C7"
+					item: { count: 1, id: "sophisticatedstorage:storage_input" }
+					type: "item"
+				}
+				{
+					id: "03135E2F7093E7B4"
+					item: { count: 1, id: "sophisticatedstorage:storage_io" }
+					type: "item"
+				}
+			]
+			x: -20.5d
+			y: 8.0d
 		}
 		{
 			dependencies: ["02E52B10E972A817"]
@@ -1448,6 +1441,17 @@
 			}]
 			x: -6.5d
 			y: 15.5d
+		}
+		{
+			dependencies: ["02C29886D663A8D8"]
+			id: "15E16262CBF5A57C"
+			tasks: [{
+				id: "4E4BF5C65ECAE9C3"
+				item: { count: 1, id: "sophisticatedstorage:storage_tool" }
+				type: "item"
+			}]
+			x: -18.5d
+			y: 6.0d
 		}
 	]
 }
