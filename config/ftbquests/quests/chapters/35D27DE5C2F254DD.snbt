@@ -372,11 +372,13 @@
 					type: "item"
 				}
 				{
+					count: 9L
 					id: "15AC2B70F58D74EA"
 					item: { count: 1, id: "modular_machinery_reborn:casing_plain" }
 					type: "item"
 				}
 				{
+					count: 4L
 					id: "3D68FCF6A0EB8D18"
 					item: { count: 1, id: "modular_machinery_reborn:casing_firebox" }
 					type: "item"
@@ -660,7 +662,7 @@
 					type: "item"
 				}
 				{
-					count: 5L
+					count: 10L
 					id: "20A5C6B4DEB424D3"
 					item: { count: 1, id: "roots:grove_pedestal" }
 					type: "item"

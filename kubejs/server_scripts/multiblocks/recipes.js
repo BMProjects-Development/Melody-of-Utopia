@@ -1,15 +1,4 @@
 ServerEvents.recipes(event => {
-     
-//Testing 
-	 event.recipes.modular_machinery_reborn.machine_recipe('mmr:testing', 5)
-         .width(150)
-         .height(100)
-         .produceItem('4x modular_machinery_reborn:modularium', 8 + 18 + 18 + 18 + 10 + 22 + 8, 8)
-         .requireItem('minecraft:iron_ingot', 8 + 18, 8)
-         .requireItem('minecraft:gold_ingot', 8 + 18 + 18, 8)
-         .requireItem('minecraft:redstone', 8 + 18, 8 + 18)
-         .requireItem('minecraft:glowstone_dust', 8 + 18 + 18, 8 + 18)
-         .requireEnergy(20, 8, 8)
 
 
 //Smelter
@@ -20,6 +9,18 @@ ServerEvents.recipes(event => {
          .requireItem('minecraft:iron_ingot', 8 + 18, 8)
          .requireItem('minecraft:coal', 8 + 18 + 18, 8)
 		 .requireFluid('minecraft:lava', 8, 8)
+		 
+		 
+//Primitive Assembler
+	 event.recipes.modular_machinery_reborn.machine_recipe('mmr:primitive_assembler', 20)
+         .width(150)
+		 .height(100)
+         .produceItem('integrateddynamics:squeezer', 8 + 18 + 18 + 18 + 10 + 22 + 8, 8)
+         .requireItem('minecraft:iron_block', 8 + 18, 8)
+         .requireItem('minecraft:oak_planks', 8 + 18 + 18, 8)
+         .requireItem('minecraft:stick', 8 + 18 + 18, 8)
+         .requireItem('minecraft:iron_ingot', 8 + 18 + 18, 8)
+		 .requireEnergy(20, 8, 8)
 
 
 });

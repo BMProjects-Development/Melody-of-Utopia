@@ -71,7 +71,7 @@
 				item: { count: 1, id: "oritech:adamant_ingot" }
 				type: "item"
 			}]
-			x: 5.5d
+			x: 8.5d
 			y: 0.0d
 		}
 		{
@@ -82,7 +82,7 @@
 				item: { count: 1, id: "oritech:assembler_block" }
 				type: "item"
 			}]
-			x: 6.0d
+			x: 9.0d
 			y: 1.5d
 		}
 		{
@@ -96,7 +96,7 @@
 				item: { count: 1, id: "oritech:processing_unit" }
 				type: "item"
 			}]
-			x: 7.5d
+			x: 10.5d
 			y: 2.0d
 		}
 		{
@@ -107,7 +107,7 @@
 				item: { count: 1, id: "oritech:pulverizer_block" }
 				type: "item"
 			}]
-			x: 9.0d
+			x: 12.0d
 			y: 1.5d
 		}
 		{
@@ -130,7 +130,7 @@
 					type: "item"
 				}
 			]
-			x: 9.5d
+			x: 12.5d
 			y: 0.0d
 		}
 		{
@@ -144,7 +144,7 @@
 				item: { count: 1, id: "oritech:biosteel_ingot" }
 				type: "item"
 			}]
-			x: 10.0d
+			x: 13.0d
 			y: -1.5d
 		}
 		{
@@ -158,7 +158,7 @@
 				item: { count: 1, id: "enchanted:witch_oven" }
 				type: "item"
 			}]
-			x: 18.5d
+			x: 21.5d
 			y: -2.0d
 		}
 		{
@@ -179,7 +179,7 @@
 					type: "item"
 				}
 			]
-			x: 20.0d
+			x: 23.0d
 			y: -1.5d
 		}
 		{
@@ -190,7 +190,7 @@
 				item: { count: 1, id: "enchanted:distillery" }
 				type: "item"
 			}]
-			x: 20.5d
+			x: 23.5d
 			y: 0.0d
 		}
 		{
@@ -201,7 +201,7 @@
 				item: { count: 1, id: "enchanted:tear_of_the_goddess" }
 				type: "item"
 			}]
-			x: 20.0d
+			x: 23.0d
 			y: 1.5d
 		}
 		{
@@ -212,7 +212,7 @@
 				item: { count: 1, id: "enchanted:gypsum" }
 				type: "item"
 			}]
-			x: 21.0d
+			x: 24.0d
 			y: 1.5d
 		}
 		{
@@ -226,7 +226,7 @@
 				item: { count: 1, id: "enchanted:ritual_chalk" }
 				type: "item"
 			}]
-			x: 20.5d
+			x: 23.5d
 			y: 3.0d
 		}
 		{
@@ -237,7 +237,7 @@
 				item: { count: 1, id: "enchanted:golden_chalk" }
 				type: "item"
 			}]
-			x: 19.0d
+			x: 22.0d
 			y: 3.0d
 		}
 		{
@@ -251,7 +251,7 @@
 				item: { count: 1, id: "enchanted:attuned_stone_charged" }
 				type: "item"
 			}]
-			x: 18.5d
+			x: 21.5d
 			y: 4.5d
 		}
 		{
@@ -262,7 +262,7 @@
 				item: { count: 1, id: "malum:crude_scythe" }
 				type: "item"
 			}]
-			x: 23.0d
+			x: 26.0d
 			y: 6.0d
 		}
 		{
@@ -273,7 +273,7 @@
 				item: { count: 1, id: "malum:spirit_altar" }
 				type: "item"
 			}]
-			x: 23.0d
+			x: 26.0d
 			y: 3.0d
 		}
 		{
@@ -287,7 +287,7 @@
 				item: { count: 1, id: "malum:hex_ash" }
 				type: "item"
 			}]
-			x: 24.0d
+			x: 27.0d
 			y: 3.5d
 		}
 		{
@@ -298,7 +298,7 @@
 				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(malum:spirits)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			x: 24.0d
+			x: 27.0d
 			y: 5.5d
 		}
 		{
@@ -308,7 +308,7 @@
 				id: "485735EF8797F510"
 				type: "checkmark"
 			}]
-			x: 20.0d
+			x: 23.0d
 			y: 5.0d
 		}
 		{
@@ -319,7 +319,7 @@
 				item: { count: 1, id: "malum:refined_soulstone" }
 				type: "item"
 			}]
-			x: 22.5d
+			x: 25.5d
 			y: 4.5d
 		}
 		{
@@ -330,7 +330,7 @@
 				item: { count: 1, id: "elementalcraft:contained_crystal" }
 				type: "item"
 			}]
-			x: 5.5d
+			x: 8.5d
 			y: -3.0d
 		}
 		{
@@ -348,7 +348,7 @@
 					type: "item"
 				}
 			]
-			x: 7.5d
+			x: 10.5d
 			y: -3.5d
 		}
 		{
@@ -366,7 +366,7 @@
 					type: "item"
 				}
 			]
-			x: 7.5d
+			x: 10.5d
 			y: -2.5d
 		}
 		{
@@ -380,7 +380,7 @@
 				item: { count: 1, id: "elementalcraft:drenched_iron_ingot" }
 				type: "item"
 			}]
-			x: 9.5d
+			x: 12.5d
 			y: -3.0d
 		}
 		{
@@ -391,7 +391,7 @@
 				item: { count: 1, id: "eternal_starlight:oxidized_golem_steel_ingot" }
 				type: "item"
 			}]
-			x: 13.0d
+			x: 16.0d
 			y: -1.5d
 		}
 		{
@@ -402,7 +402,7 @@
 				item: { count: 1, id: "eternal_starlight:golem_steel_ingot" }
 				type: "item"
 			}]
-			x: 13.5d
+			x: 16.5d
 			y: 0.0d
 		}
 		{
@@ -413,7 +413,7 @@
 				item: { count: 1, id: "undergarden:catalyst" }
 				type: "item"
 			}]
-			x: 15.0d
+			x: 18.0d
 			y: 0.0d
 		}
 		{
@@ -424,7 +424,7 @@
 				id: "345ABD439E9D5E39"
 				type: "dimension"
 			}]
-			x: 15.5d
+			x: 18.5d
 			y: -1.5d
 		}
 		{
@@ -442,51 +442,41 @@
 					type: "item"
 				}
 			]
-			x: 17.0d
+			x: 20.0d
 			y: -2.0d
 		}
 		{
 			dependencies: ["624EFA49A151AA4F"]
 			id: "3AA32CBE4591DB96"
-			tasks: [
-				{
-					id: "4870540E9948F5ED"
-					item: { count: 1, id: "oritech:electrum_ingot" }
-					type: "item"
-				}
-				{
-					id: "554258F2A71FF8A1"
-					type: "checkmark"
-				}
-				{
-					id: "6D2FE9AEA85AA613"
-					item: { count: 1, id: "mou_tweaks:mining_tome_lvl2" }
-					type: "item"
-				}
-			]
+			tasks: [{
+				count: 4L
+				id: "4870540E9948F5ED"
+				item: { count: 1, id: "oritech:electrum_ingot" }
+				type: "item"
+			}]
 			x: 3.5d
 			y: -1.5d
 		}
 		{
-			dependencies: ["3AA32CBE4591DB96"]
+			dependencies: ["4C01E52181382CA8"]
 			id: "7EF641A12A37B8A7"
 			tasks: [{
 				id: "15656548EE1F039F"
 				item: { count: 1, id: "minecraft:diamond" }
 				type: "item"
 			}]
-			x: 4.5d
+			x: 7.5d
 			y: -1.0d
 		}
 		{
-			dependencies: ["3AA32CBE4591DB96"]
+			dependencies: ["4C01E52181382CA8"]
 			id: "342B5FBFEF983B6F"
 			tasks: [{
 				id: "44709633A29C2AB4"
 				item: { count: 1, id: "elementalcraft:inert_crystal" }
 				type: "item"
 			}]
-			x: 4.5d
+			x: 7.5d
 			y: -2.0d
 		}
 		{
@@ -504,7 +494,7 @@
 					type: "item"
 				}
 			]
-			x: 19.0d
+			x: 22.0d
 			y: 0.5d
 		}
 		{
@@ -515,7 +505,7 @@
 				item: { count: 1, id: "undergarden:regalium_crystal" }
 				type: "item"
 			}]
-			x: 15.0d
+			x: 18.0d
 			y: -3.0d
 		}
 		{
@@ -526,7 +516,7 @@
 				item: { count: 1, id: "undergarden:regalium_block" }
 				type: "item"
 			}]
-			x: 15.5d
+			x: 18.5d
 			y: -4.5d
 		}
 		{
@@ -540,7 +530,7 @@
 				item: { count: 1, id: "enchanted:altar" }
 				type: "item"
 			}]
-			x: 18.5d
+			x: 21.5d
 			y: 2.0d
 		}
 		{
@@ -551,7 +541,7 @@
 				item: { count: 1, id: "undergarden:shiverstone" }
 				type: "item"
 			}]
-			x: 17.0d
+			x: 20.0d
 			y: -1.0d
 		}
 		{
@@ -562,7 +552,7 @@
 				item: { count: 1, id: "elementalcraft:whiterock" }
 				type: "item"
 			}]
-			x: 16.5d
+			x: 19.5d
 			y: 0.5d
 		}
 		{
@@ -573,7 +563,7 @@
 				item: { count: 1, id: "elementalcraft:whiterock_brick" }
 				type: "item"
 			}]
-			x: 17.0d
+			x: 20.0d
 			y: 2.0d
 		}
 		{
@@ -591,7 +581,7 @@
 					type: "item"
 				}
 			]
-			x: 18.5d
+			x: 21.5d
 			y: -1.0d
 		}
 		{
@@ -606,32 +596,33 @@
 			y: -0.5d
 		}
 		{
-			dependencies: ["06C70FABB3143298"]
-			id: "0DBB950EEFAE2A73"
-			tasks: [{
-				id: "26EE092697857237"
-				item: { count: 1, id: "oritech:centrifuge_block" }
-				type: "item"
-			}]
-			x: 2.0d
-			y: 1.0d
-		}
-		{
 			dependencies: [
-				"0DBB950EEFAE2A73"
-				"3D00DBD84E900612"
+				"06C70FABB3143298"
+				"3AA32CBE4591DB96"
 			]
-			id: "337DB16324969A92"
-			tasks: [{
-				id: "1D5A45B98D32BEB3"
-				item: { count: 1, id: "oritech:still_naphtha_bucket" }
-				type: "item"
-			}]
+			id: "0DBB950EEFAE2A73"
+			tasks: [
+				{
+					id: "26EE092697857237"
+					item: { count: 1, id: "oritech:centrifuge_block" }
+					type: "item"
+				}
+				{
+					id: "0946F02CA55D3808"
+					item: { count: 1, id: "oritech:machine_fluid_addon" }
+					type: "item"
+				}
+				{
+					id: "3F57672B6C14EFD0"
+					item: { count: 1, id: "oritech:machine_core_1" }
+					type: "item"
+				}
+			]
 			x: 3.0d
-			y: 2.0d
+			y: 0.0d
 		}
 		{
-			dependencies: ["337DB16324969A92"]
+			dependencies: ["5BCFB59A3E06E047"]
 			id: "541A01BEA9DA6E10"
 			tasks: [{
 				id: "639629C5E263FE4A"
@@ -642,14 +633,24 @@
 			y: 2.5d
 		}
 		{
-			dependencies: ["541A01BEA9DA6E10"]
+			dependencies: [
+				"541A01BEA9DA6E10"
+				"36B71066D2FF802B"
+			]
 			id: "772EA2735D56D57D"
-			tasks: [{
-				id: "1CB6DAEA0A4A34B3"
-				item: { count: 1, id: "oritech:plastic_sheet" }
-				type: "item"
-			}]
-			x: 6.0d
+			tasks: [
+				{
+					id: "1CB6DAEA0A4A34B3"
+					item: { count: 1, id: "oritech:plastic_sheet" }
+					type: "item"
+				}
+				{
+					id: "17EA62A2341CE6BA"
+					item: { count: 1, id: "oritech:carbon_fibre_strands" }
+					type: "item"
+				}
+			]
+			x: 7.5d
 			y: 2.5d
 		}
 		{
@@ -659,7 +660,7 @@
 				id: "44240D042F45DC66"
 				type: "checkmark"
 			}]
-			x: 18.0d
+			x: 21.0d
 			y: 3.0d
 		}
 		{
@@ -670,7 +671,7 @@
 				item: { count: 1, id: "malum:raw_soulstone" }
 				type: "item"
 			}]
-			x: 21.0d
+			x: 24.0d
 			y: 5.0d
 		}
 		{
@@ -681,7 +682,7 @@
 				item: { count: 1, id: "malum:tainted_rock" }
 				type: "item"
 			}]
-			x: 25.0d
+			x: 28.0d
 			y: 1.5d
 		}
 		{
@@ -699,7 +700,7 @@
 					type: "item"
 				}
 			]
-			x: 26.5d
+			x: 29.5d
 			y: 0.0d
 		}
 		{
@@ -710,7 +711,7 @@
 				item: { count: 1, id: "malum:twisted_rock" }
 				type: "item"
 			}]
-			x: 23.0d
+			x: 26.0d
 			y: 1.5d
 		}
 		{
@@ -721,7 +722,7 @@
 				item: { count: 1, id: "malum:alchemical_calx" }
 				type: "item"
 			}]
-			x: 24.0d
+			x: 27.0d
 			y: 2.0d
 		}
 		{
@@ -731,7 +732,7 @@
 				id: "79A3390A95AFC83A"
 				type: "checkmark"
 			}]
-			x: 11.5d
+			x: 14.5d
 			y: -1.5d
 		}
 		{
@@ -746,7 +747,7 @@
 				item: { count: 1, id: "bosses_of_mass_destruction:soul_star" }
 				type: "item"
 			}]
-			x: 24.0d
+			x: 27.0d
 			y: 0.0d
 		}
 		{
@@ -757,7 +758,7 @@
 				item: { count: 1, id: "bosses_of_mass_destruction:ancient_anima" }
 				type: "item"
 			}]
-			x: 26.0d
+			x: 29.0d
 			y: -1.5d
 		}
 		{
@@ -767,7 +768,7 @@
 				id: "40E5BD6722CECB44"
 				type: "checkmark"
 			}]
-			x: 24.5d
+			x: 27.5d
 			y: -1.5d
 		}
 		{
@@ -778,7 +779,7 @@
 				item: { count: 1, id: "bosses_of_mass_destruction:void_lily" }
 				type: "item"
 			}]
-			x: 17.0d
+			x: 20.0d
 			y: -5.0d
 		}
 		{
@@ -789,7 +790,7 @@
 				item: { count: 1, id: "bosses_of_mass_destruction:void_thorn" }
 				type: "item"
 			}]
-			x: 19.0d
+			x: 22.0d
 			y: -3.0d
 		}
 		{
@@ -799,18 +800,106 @@
 				id: "22E98B11090C319D"
 				type: "checkmark"
 			}]
-			x: 18.5d
+			x: 21.5d
 			y: -4.5d
 		}
 		{
-			dependencies: ["06C70FABB3143298"]
-			id: "3D00DBD84E900612"
+			dependencies: ["3AA32CBE4591DB96"]
+			id: "6C99DF985FE8E350"
+			tasks: [
+				{
+					id: "6B3B12C7575AB7E1"
+					item: { components: { "modular_machinery_reborn:machine": "mmr:primitve_assembler" }, count: 1, id: "modular_machinery_reborn:controller" }
+					type: "item"
+				}
+				{
+					id: "1047619CD9AA67A6"
+					item: { count: 1, id: "modular_machinery_reborn:inputbus_normal" }
+					type: "item"
+				}
+				{
+					id: "212F8B31B87FB8F7"
+					item: { count: 1, id: "modular_machinery_reborn:outputbus_small" }
+					type: "item"
+				}
+				{
+					id: "0B6D211A516621A2"
+					item: { count: 1, id: "modular_machinery_reborn:experienceinputhatch_tiny" }
+					type: "item"
+				}
+				{
+					id: "4BB78B06B66AFA38"
+					item: { count: 1, id: "modular_machinery_reborn:energyinputhatch_small" }
+					type: "item"
+				}
+				{
+					count: 18L
+					id: "198D92C23FA3FDE7"
+					item: { count: 1, id: "modular_machinery_reborn:casing_firebox" }
+					type: "item"
+				}
+				{
+					count: 46L
+					id: "731E004E93C14F8A"
+					item: { count: 1, id: "modular_machinery_reborn:casing_plain" }
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["6C99DF985FE8E350"]
+			id: "4C01E52181382CA8"
 			tasks: [{
-				id: "09EE72414B4967CE"
-				item: { count: 1, id: "oritech:refinery_block" }
+				id: "363EAF3ECA9A24AD"
+				item: { count: 1, id: "mou_tweaks:mining_tome_lvl2" }
 				type: "item"
 			}]
-			x: 3.0d
+			x: 6.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["0DBB950EEFAE2A73"]
+			id: "5BCFB59A3E06E047"
+			tasks: [{
+				id: "3C539E9C6E9AC20A"
+				item: { count: 1, id: "oritech:still_oil_bucket" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["6C99DF985FE8E350"]
+			id: "295F2C0DECFDAD74"
+			tasks: [{
+				id: "30DD261C6B23F648"
+				item: { count: 1, id: "integrateddynamics:squeezer" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["295F2C0DECFDAD74"]
+			id: "36B71066D2FF802B"
+			tasks: [{
+				id: "5890157117C2771B"
+				item: { count: 1, id: "oritech:coal_dust" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["295F2C0DECFDAD74"]
+			id: "777E408A4FE57A26"
+			tasks: [{
+				id: "3E9867AAF5939F07"
+				type: "checkmark"
+			}]
+			x: 4.0d
 			y: 0.5d
 		}
 	]
