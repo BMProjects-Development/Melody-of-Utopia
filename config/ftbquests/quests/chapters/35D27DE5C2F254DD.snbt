@@ -464,6 +464,7 @@
 			dependencies: ["48748F16856615D1"]
 			id: "395B230280832D54"
 			tasks: [{
+				count: 2L
 				id: "03241EA68A01CCD0"
 				item: { count: 1, id: "eternal_starlight:saltpeter_powder" }
 				type: "item"

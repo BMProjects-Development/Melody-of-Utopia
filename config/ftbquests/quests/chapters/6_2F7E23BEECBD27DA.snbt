@@ -905,10 +905,44 @@
 		{
 			dependencies: ["6C99DF985FE8E350"]
 			id: "0A0E4D598AF4A877"
-			tasks: [{
-				id: "051E4DB11831AB5A"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "4272AFAB52B98EFF"
+					item: { components: { "modular_machinery_reborn:machine": "mmr:industrial_press" }, count: 1, id: "modular_machinery_reborn:controller" }
+					type: "item"
+				}
+				{
+					id: "08C32360279C231C"
+					item: { count: 1, id: "modular_machinery_reborn:inputbus_small" }
+					type: "item"
+				}
+				{
+					id: "3DB04094EAF2C99D"
+					item: { count: 1, id: "modular_machinery_reborn:outputbus_small" }
+					type: "item"
+				}
+				{
+					id: "5C1CE0F78B8D5A74"
+					item: { count: 1, id: "modular_machinery_reborn:energyinputhatch_small" }
+					type: "item"
+				}
+				{
+					id: "688045A757A37210"
+					item: { count: 1, id: "modular_machinery_reborn:casing_reinforced" }
+					type: "item"
+				}
+				{
+					id: "02AFF7C79A6DB253"
+					item: { count: 1, id: "modular_machinery_reborn:casing_plain" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "733A3B64A0986D8F"
+					item: { count: 1, id: "chipped:woven_iron_bars" }
+					type: "item"
+				}
+			]
 			x: 5.5d
 			y: -3.0d
 		}
@@ -916,6 +950,7 @@
 			dependencies: ["0A0E4D598AF4A877"]
 			id: "31F855982BB915CA"
 			tasks: [{
+				count: 4L
 				id: "13A1FB5DF008D1F3"
 				item: { count: 1, id: "electrodynamics:plateiron" }
 				type: "item"

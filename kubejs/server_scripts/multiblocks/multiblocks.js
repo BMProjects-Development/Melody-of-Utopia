@@ -48,6 +48,30 @@ MMREvents.machines((event) => {
                      }
                  )
          )
+		 
+		 
+ event.create('mmr:industrial_press')
+     .name('Industrial Press')
+     .structure(
+             MMRStructureBuilder.create()
+                 .pattern(
+                     [
+                         [' m ', 'dac', ' f '],
+                         [' e ', '   ', ' e '],
+                         [' e ', ' b ', ' e ']
+                     ]
+                 )
+                 .keys(
+                     {
+                         'a': 'modular_machinery_reborn:casing_plain',
+                         'b': 'modular_machinery_reborn:casing_reinforced',
+                         'c': 'modular_machinery_reborn:inputbus_small',
+                         'd': 'modular_machinery_reborn:outputbus_small',
+						 'e': 'chipped:woven_iron_bars',
+						 'f': 'modular_machinery_reborn:energyinputhatch_small'
+                     }
+                 )
+         )
 	
 
 });
