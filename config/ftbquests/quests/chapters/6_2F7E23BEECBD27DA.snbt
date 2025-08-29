@@ -902,5 +902,65 @@
 			x: 4.0d
 			y: 0.5d
 		}
+		{
+			dependencies: ["6C99DF985FE8E350"]
+			id: "0A0E4D598AF4A877"
+			tasks: [{
+				id: "051E4DB11831AB5A"
+				type: "checkmark"
+			}]
+			x: 5.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["0A0E4D598AF4A877"]
+			id: "31F855982BB915CA"
+			tasks: [{
+				id: "13A1FB5DF008D1F3"
+				item: { count: 1, id: "electrodynamics:plateiron" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["31F855982BB915CA"]
+			id: "5CC6D58023A2AEE6"
+			tasks: [{
+				id: "30B09C84EA004838"
+				item: { count: 1, id: "minecraft:iron_pickaxe" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["31F855982BB915CA"]
+			id: "4BA635283C2F8EC5"
+			tasks: [
+				{
+					id: "3B23B990551ACAE4"
+					item: { count: 1, id: "minecraft:iron_helmet" }
+					type: "item"
+				}
+				{
+					id: "5A0F6DB9479F34AC"
+					item: { count: 1, id: "minecraft:iron_chestplate" }
+					type: "item"
+				}
+				{
+					id: "20ED870137E8E3CA"
+					item: { count: 1, id: "minecraft:iron_leggings" }
+					type: "item"
+				}
+				{
+					id: "6E1DD5BFAF7F17DA"
+					item: { count: 1, id: "minecraft:iron_boots" }
+					type: "item"
+				}
+			]
+			x: 6.5d
+			y: -5.0d
+		}
 	]
 }
