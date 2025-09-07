@@ -1,33 +1,18 @@
 {
-  "type": "roots:grove_pouch",
+  "type": "roots:grove",
   "data": {
     "ingredients": [
       {
         "item": "minecraft:book"
       },
       {
-        "item": "roots:runic_dust"
-      },
-      {
-        "item": "minecraft:redstone"
-      },
-      {
-        "item": "roots:dewgonia"
-      },
-      {
-        "item": "roots:pereskia"
-      },
-      {
         "item": "roots:sylvan_leather"
       },
       {
-        "item": "roots:cloud_berry"
+        "item": "eternal_starlight:aethersent_ingot"
       },
       {
         "item": "eternal_starlight:creteor_hide"
-      },
-      {
-        "item": "eternal_starlight:aethersent_ingot"
       },
       {
         "item": "everythingcopper:copper_hoe"
