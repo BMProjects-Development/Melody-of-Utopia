@@ -89,17 +89,17 @@
 			[embeddiumextras.performance.distanceCulling.tileEntities]
 				#Toggles distance culling for Block Entities
 				#Maybe you use another mod for that :(
-				enable = true
+				enable = false
 				#Configure horizontal max distance before cull Block entities
 				#Value is squared, default was 64^2 (or 64x64)
 				# Default: 4096
 				# Range: > 0
-				cullingMaxDistanceX = 4096
+				cullingMaxDistanceX = 65536
 				#Configure vertical max distance before cull Block entities
 				#Value is raw
 				# Default: 32
 				# Range: 0 ~ 512
-				cullingMaxDistanceY = 32
+				cullingMaxDistanceY = 64
 				#List of all Block Entities to be ignored by distance culling
 				#Uses ResourceLocation to identify it
 				#Example 1: "minecraft:chest" - Ignores chests only
@@ -109,17 +109,17 @@
 			[embeddiumextras.performance.distanceCulling.entities]
 				#Toggles distance culling for entities
 				#Maybe you use another mod for that :(
-				enable = true
+				enable = false
 				#Configure horizontal max distance before cull entities
 				#Value is squared, default was 64^2 (or 64x64)
 				# Default: 4096
 				# Range: > 0
-				cullingMaxDistanceX = 4096
+				cullingMaxDistanceX = 36864
 				#Configure vertical max distance before cull entities
 				#Value is raw
 				# Default: 32
 				# Range: 0 ~ 512
-				cullingMaxDistanceY = 32
+				cullingMaxDistanceY = 64
 				#List of all Entities to be ignored by distance culling
 				#Uses ResourceLocation to identify it
 				#Example 1: "minecraft:bat" - Ignores bats only

@@ -1,4 +1,8 @@
 {
+  "framedblocks": {
+    "framed_item_frame": true,
+    "framed_block_generic": true
+  },
   "minecraft": {
     "item_storage.show_name_amount": 5,
     "furnace": true,
@@ -57,11 +61,21 @@
     "show_tree_block_counts": true,
     "show_num_chops_remaining": true
   },
-  "apothic_spawners": {
-    "spawner": true
+  "champions": {
+    "enable_affix_compact": true
   },
   "entangled": {
     "entangled_block_component": true
+  },
+  "jade_access": {
+    "held_item": true,
+    "sign": true,
+    "block": true,
+    "entity": true,
+    "entity_variant": true
+  },
+  "oritech": {
+    "machine_core_controller": true
   },
   "ftbquests": {
     "barrier": true
@@ -77,58 +91,9 @@
     "block_properties": false,
     "mod_name": true
   },
-  "ae2": {
-    "part_icon": true,
-    "charger": true,
-    "debug": true,
-    "part_tooltip": true,
-    "grid_node_state": true,
-    "pattern_provider": true,
-    "part_mod_name": true,
-    "power_storage": true,
-    "crafting_monitor": true,
-    "part_name": true
-  },
-  "productivemetalworks": {
-    "casting": true
-  },
-  "waystones": {
-    "waystone": true
-  },
-  "cookingforblockheads": {
-    "fridge": true,
-    "oven": true,
-    "sink": true,
-    "preservation_chamber": true,
-    "milk_jar": true,
-    "toaster": true
-  },
-  "framedblocks": {
-    "framed_item_frame": true,
-    "framed_block_generic": true
-  },
-  "champions": {
-    "enable_affix_compact": true
-  },
-  "jade_access": {
-    "held_item": true,
-    "sign": true,
-    "block": true,
-    "entity": true,
-    "entity_variant": true
-  },
-  "oritech": {
-    "machine_core_controller": true
-  },
-  "apotheosis": {
-    "adventure": true
-  },
   "iceandfire": {
     "multipart": true,
     "dragon": true
-  },
-  "apothic_enchanting": {
-    "ench": true
   },
   "balm": {
     "jade": true
@@ -144,6 +109,18 @@
     "drying_basin": true,
     "part": true,
     "squeezer": true
+  },
+  "ae2": {
+    "part_icon": true,
+    "charger": true,
+    "debug": true,
+    "part_tooltip": true,
+    "grid_node_state": true,
+    "pattern_provider": true,
+    "part_mod_name": true,
+    "power_storage": true,
+    "crafting_monitor": true,
+    "part_name": true
   },
   "modularrouters": {
     "router": true
@@ -163,14 +140,24 @@
   "jadeaddons.lootr": {
     "info": true
   },
+  "productivemetalworks": {
+    "casting": true
+  },
   "supplementaries": {
     "hat_stand": true
   },
+  "waystones": {
+    "waystone": true
+  },
+  "cookingforblockheads": {
+    "fridge": true,
+    "oven": true,
+    "sink": true,
+    "preservation_chamber": true,
+    "milk_jar": true,
+    "toaster": true
+  },
   "modular_machinery_reborn": {
     "machine_component_provider": true
-  },
-  "powerscale": {
-    "mob": true,
-    "alchemy_set": true
   }
 }
