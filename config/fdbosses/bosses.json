@@ -37,6 +37,28 @@
     "flyingSwordDamagePercent": 50.0,
     "chanceToSummonFlyingSword": 75.0,
     "_comment_flyingSwordShockDuration": "Time in ticks",
-    "flyingSwordShockDuration": 200
+    "flyingSwordShockDuration": 200,
+    "lightningStrikeDamagePercent": 100.0,
+    "chanceToSummonLightningStrike": 33.0,
+    "_comment_lightningStrikeShockDuration": "Time in ticks",
+    "lightningStrikeShockDuration": 200,
+    "playerMalkuthFireballToolDamagePercent": 200.0,
+    "playerMalkuthFireballAbilityCooldown": 200
+  },
+  "malkuthConfig": {
+    "slashAttackDamage": 20.0,
+    "sideRocksDamage": 40.0,
+    "earthshatterDamage": 30.0,
+    "pullAndPunchDamage": 20.0,
+    "arcSlashesDamage": 20.0,
+    "jumpBackOnSpawnCrushDamage": 30.0,
+    "impalingDoomDamage": 30.0,
+    "fireballsDamage": 50.0,
+    "cannonDamage": 20.0,
+    "nonWeakToDamageReduction": 100.0,
+    "malkuthMaxHits": 10,
+    "malkuthWarriorDamage": 10.0,
+    "malkuthWarriorEarthSlamDamage": 10.0,
+    "malkuthFloorDamage": 20.0
   }
 }
