@@ -15,7 +15,8 @@ lootTableMultiplier:
     minecraft:chests/example: 1.5
 # Minigame type by dimension.
 minigameType:
-    minecraft:overworld: clavis:overworld
+    minecraft:overworld: clavis:gear
+    minecraft:the_end: clavis:mirror
 # Additional value multipliers. Added on top of item value
 modifiers:
     # Added to the total multiplier if the item is equippable in curios or trinkets.
@@ -26,8 +27,8 @@ modifiers:
     perEnchantmentLevel: 0.25
     # Added to the total multiplier if the item is of one of specified rarities.
     rarity:
-        UNCOMMON: 1.25
         RARE: 1.5
+        UNCOMMON: 1.25
         EPIC: 2.0
 # Penalty for losing HP.
 qualityPenaltyPerHit: 0.2
