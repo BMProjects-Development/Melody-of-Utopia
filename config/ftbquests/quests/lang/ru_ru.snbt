@@ -1,6 +1,7 @@
 {
 	chapter.0096C31EE23E55F7.title: "&aПримитивное хранилище"
 	chapter.0A70170188559B71.title: "&aИнтегрированное хранилище"
+	chapter.21FC8AD824C5B8EE.title: "&6Шляпы"
 	chapter.23B9C7383404504F.title: "&6Животный мир"
 	chapter.240FA241E2D5AFA6.title: "&bВступление"
 	chapter.2D3874C8A8D65133.title: "&6Разное"
@@ -591,6 +592,7 @@
 	task.02955923AA21F8A0.title: "Найти свинцовистое жерло фумарола"
 	task.04F51802C7117635.title: "Таинственный куб"
 	task.0502F62F9E18666D.title: "Продвинутый сборщик предметов (Мультиблок)"
+	task.05976222FCF1DBDB.title: "Неудачное приземление"
 	task.05AA92C9EB1DB010.title: "Увидеть сильфий"
 	task.075806DCD05CA959.title: "Печки"
 	task.07EC22E2D8A705FD.title: "Any #minecraft:pickaxes"
@@ -648,6 +650,7 @@
 	task.526F2A65CA0FB968.title: "Палочка"
 	task.52DA4EF035E51E65.title: "Прокачка навыка Атака до 30 уровня"
 	task.59E84122B7648736.title: "Коллекции"
+	task.5B9C8E3FDC705E04.title: "Магия тотемов"
 	task.5C81E299C5D05D12.title: "Супы"
 	task.5F923075538DBA70.title: "Ящик 1х1"
 	task.606FC25F8491841C.title: "Начало готовки"

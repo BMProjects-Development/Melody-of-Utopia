@@ -13,6 +13,8 @@
 		{
 			dependencies: ["31BC1F6E223A8254"]
 			id: "3CC615CC88E197B9"
+			shape: "eclipse_circle"
+			size: 1.3d
 			tasks: [
 				{
 					count: 2L
@@ -359,7 +361,7 @@
 					type: "item"
 				}
 			]
-			x: 31.5d
+			x: 34.5d
 			y: 0.0d
 		}
 		{
@@ -399,18 +401,20 @@
 					type: "item"
 				}
 			]
-			x: 36.5d
+			x: 39.5d
 			y: 0.0d
 		}
 		{
 			dependencies: ["36C013908D7732D6"]
 			id: "295366864C3A8BF1"
+			shape: "eclipse_circle"
+			size: 1.3d
 			tasks: [{
 				id: "4CC5522A342463CC"
 				item: { count: 1, id: "oritech:steel_ingot" }
 				type: "item"
 			}]
-			x: 38.0d
+			x: 41.0d
 			y: 0.0d
 		}
 		{
@@ -424,14 +428,11 @@
 				id: "3821374CF16D872B"
 				type: "dimension"
 			}]
-			x: 28.0d
+			x: 31.0d
 			y: 0.0d
 		}
 		{
-			dependencies: [
-				"245EC0E01AAF5762"
-				"182CFFC1754A58F3"
-			]
+			dependencies: ["6ED648E7BD31C5D0"]
 			id: "299D7F9988EEAB1A"
 			tasks: [
 				{
@@ -445,7 +446,7 @@
 					type: "item"
 				}
 			]
-			x: 25.0d
+			x: 28.0d
 			y: 0.0d
 		}
 		{
@@ -457,7 +458,7 @@
 				item: { count: 1, id: "eternal_starlight:thermal_springstone_ingot" }
 				type: "item"
 			}]
-			x: 29.5d
+			x: 32.5d
 			y: -1.5d
 		}
 		{
@@ -469,7 +470,7 @@
 				item: { count: 1, id: "eternal_starlight:saltpeter_powder" }
 				type: "item"
 			}]
-			x: 29.0d
+			x: 32.0d
 			y: 0.5d
 		}
 		{
@@ -553,7 +554,7 @@
 				id: "18E556DF65329423"
 				type: "checkmark"
 			}]
-			x: 30.0d
+			x: 33.0d
 			y: 0.0d
 		}
 		{
@@ -639,7 +640,7 @@
 				item: { count: 1, id: "eternal_starlight:orb_of_prophecy" }
 				type: "item"
 			}]
-			x: 26.5d
+			x: 29.5d
 			y: 0.5d
 		}
 		{
@@ -650,7 +651,7 @@
 				item: { count: 1, id: "roots:primal_grove_stone" }
 				type: "item"
 			}]
-			x: 33.0d
+			x: 36.0d
 			y: -1.0d
 		}
 		{
@@ -669,7 +670,7 @@
 					type: "item"
 				}
 			]
-			x: 33.0d
+			x: 36.0d
 			y: 1.0d
 		}
 		{
@@ -683,7 +684,7 @@
 				item: { count: 1, id: "mou_tweaks:mining_tome_lvl1" }
 				type: "item"
 			}]
-			x: 33.5d
+			x: 36.5d
 			y: 0.0d
 		}
 		{
@@ -703,7 +704,7 @@
 					type: "item"
 				}
 			]
-			x: 35.0d
+			x: 38.0d
 			y: 0.0d
 		}
 		{
@@ -715,7 +716,7 @@
 				item: { count: 1, id: "eternal_starlight:thermal_springstone" }
 				type: "item"
 			}]
-			x: 28.5d
+			x: 31.5d
 			y: -1.5d
 		}
 		{
@@ -775,7 +776,7 @@
 					type: "item"
 				}
 			]
-			x: 26.5d
+			x: 29.5d
 			y: -0.5d
 		}
 		{
@@ -820,7 +821,7 @@
 			y: 3.0d
 		}
 		{
-			dependencies: ["67A39D30E69F5A1B"]
+			dependencies: ["37072BEE2AAD8287"]
 			id: "5886B05B5F75E745"
 			tasks: [{
 				id: "7965B3A12BE51A3F"
@@ -830,7 +831,7 @@
 			y: 1.5d
 		}
 		{
-			dependencies: ["67A39D30E69F5A1B"]
+			dependencies: ["37072BEE2AAD8287"]
 			id: "36A23A19891F5BBD"
 			tasks: [{
 				id: "7CBDDCD8EDBFFC75"
@@ -845,11 +846,47 @@
 				"36A23A19891F5BBD"
 			]
 			id: "31BC1F6E223A8254"
+			size: 1.0d
 			tasks: [{
 				id: "3C88E2E7A07D48D2"
 				type: "checkmark"
 			}]
 			x: -1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["67A39D30E69F5A1B"]
+			id: "37072BEE2AAD8287"
+			size: 1.5d
+			tasks: [{
+				id: "05976222FCF1DBDB"
+				type: "checkmark"
+			}]
+			x: -3.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"245EC0E01AAF5762"
+				"182CFFC1754A58F3"
+			]
+			id: "6869957E9217B598"
+			tasks: [{
+				id: "1D33E31BF613DCD8"
+				item: { count: 1, id: "totemic:totem_whittling_knife" }
+				type: "item"
+			}]
+			x: 25.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6869957E9217B598"]
+			id: "6ED648E7BD31C5D0"
+			tasks: [{
+				id: "5B9C8E3FDC705E04"
+				type: "checkmark"
+			}]
+			x: 26.5d
 			y: 0.0d
 		}
 	]
