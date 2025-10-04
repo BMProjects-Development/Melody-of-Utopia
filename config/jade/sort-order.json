@@ -14,6 +14,7 @@
   "apotheosis:adventure": null,
   "apothic_enchanting:ench": null,
   "apothic_spawners:spawner": null,
+  "ars_nouveau:mob_jar": null,
   "balm:jade": null,
   "champions:enable_affix_compact": null,
   "cookingforblockheads:fridge": null,
@@ -122,6 +123,7 @@
   "supplementaries:hat_stand": null,
   "supplementaries:present": null,
   "supplementaries:safe": null,
+  "theurgy:mercury_flux": null,
   "treechop:plugin": null,
   "waystones:waystone": null
 }
