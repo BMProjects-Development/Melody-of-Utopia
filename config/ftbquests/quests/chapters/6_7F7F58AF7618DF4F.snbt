@@ -2,12 +2,12 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "6_7F7F58AF7618DF4F"
-	group: "6D4EA993B51834FA"
+	group: "2E4B0EE5C08A026B"
 	icon: {
 		id: "electrodynamics:titaniumheatcoil"
 	}
 	id: "7F7F58AF7618DF4F"
-	order_index: 0
+	order_index: 3
 	quest_links: [ ]
 	quests: [
 		{
@@ -421,12 +421,12 @@
 			tasks: [
 				{
 					id: "7293BB5AE7167A49"
-					item: { count: 1, id: "ender_dragon_loot:dragon_scale" }
+					item: { components: { "ftbquests:missing_item": "ender_dragon_loot:dragon_scale" }, count: 1, id: "ftbquests:missing_item" }
 					type: "item"
 				}
 				{
 					id: "22C3BBCC137E6D94"
-					item: { count: 1, id: "ender_dragon_loot:dragon_shard" }
+					item: { components: { "ftbquests:missing_item": "ender_dragon_loot:dragon_shard" }, count: 1, id: "ftbquests:missing_item" }
 					type: "item"
 				}
 			]

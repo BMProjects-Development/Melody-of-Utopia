@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "35D27DE5C2F254DD"
-	group: "21566CA0AD556BC8"
+	group: "2E4B0EE5C08A026B"
 	icon: {
 		id: "minecraft:crafting_table"
 	}
@@ -11,7 +11,7 @@
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: ["31BC1F6E223A8254"]
+			dependencies: ["67A39D30E69F5A1B"]
 			id: "3CC615CC88E197B9"
 			shape: "eclipse_circle"
 			size: 1.3d
@@ -821,51 +821,6 @@
 			y: 3.0d
 		}
 		{
-			dependencies: ["37072BEE2AAD8287"]
-			id: "5886B05B5F75E745"
-			tasks: [{
-				id: "7965B3A12BE51A3F"
-				type: "checkmark"
-			}]
-			x: -2.0d
-			y: 1.5d
-		}
-		{
-			dependencies: ["37072BEE2AAD8287"]
-			id: "36A23A19891F5BBD"
-			tasks: [{
-				id: "7CBDDCD8EDBFFC75"
-				type: "checkmark"
-			}]
-			x: -2.0d
-			y: -1.5d
-		}
-		{
-			dependencies: [
-				"5886B05B5F75E745"
-				"36A23A19891F5BBD"
-			]
-			id: "31BC1F6E223A8254"
-			size: 1.0d
-			tasks: [{
-				id: "3C88E2E7A07D48D2"
-				type: "checkmark"
-			}]
-			x: -1.5d
-			y: 0.0d
-		}
-		{
-			dependencies: ["67A39D30E69F5A1B"]
-			id: "37072BEE2AAD8287"
-			size: 1.5d
-			tasks: [{
-				id: "05976222FCF1DBDB"
-				type: "checkmark"
-			}]
-			x: -3.5d
-			y: 0.0d
-		}
-		{
 			dependencies: [
 				"245EC0E01AAF5762"
 				"182CFFC1754A58F3"
@@ -873,7 +828,7 @@
 			id: "6869957E9217B598"
 			tasks: [{
 				id: "1D33E31BF613DCD8"
-				item: { count: 1, id: "totemic:totem_whittling_knife" }
+				item: { components: { "ftbquests:missing_item": "totemic:totem_whittling_knife" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 25.0d

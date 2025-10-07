@@ -2,12 +2,12 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "6_2F7E23BEECBD27DA"
-	group: "74552F51C52D9F34"
+	group: "2E4B0EE5C08A026B"
 	icon: {
 		id: "oritech:magnetic_coil"
 	}
 	id: "2F7E23BEECBD27DA"
-	order_index: 0
+	order_index: 1
 	quest_links: [ ]
 	quests: [
 		{
