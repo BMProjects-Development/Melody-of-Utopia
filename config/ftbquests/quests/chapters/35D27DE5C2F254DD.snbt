@@ -361,7 +361,7 @@
 					type: "item"
 				}
 			]
-			x: 34.5d
+			x: 31.5d
 			y: 0.0d
 		}
 		{
@@ -401,7 +401,7 @@
 					type: "item"
 				}
 			]
-			x: 39.5d
+			x: 36.5d
 			y: 0.0d
 		}
 		{
@@ -414,7 +414,7 @@
 				item: { count: 1, id: "oritech:steel_ingot" }
 				type: "item"
 			}]
-			x: 41.0d
+			x: 38.0d
 			y: 0.0d
 		}
 		{
@@ -428,11 +428,14 @@
 				id: "3821374CF16D872B"
 				type: "dimension"
 			}]
-			x: 31.0d
+			x: 28.0d
 			y: 0.0d
 		}
 		{
-			dependencies: ["6ED648E7BD31C5D0"]
+			dependencies: [
+				"245EC0E01AAF5762"
+				"182CFFC1754A58F3"
+			]
 			id: "299D7F9988EEAB1A"
 			tasks: [
 				{
@@ -446,7 +449,7 @@
 					type: "item"
 				}
 			]
-			x: 28.0d
+			x: 25.0d
 			y: 0.0d
 		}
 		{
@@ -458,7 +461,7 @@
 				item: { count: 1, id: "eternal_starlight:thermal_springstone_ingot" }
 				type: "item"
 			}]
-			x: 32.5d
+			x: 29.5d
 			y: -1.5d
 		}
 		{
@@ -470,7 +473,7 @@
 				item: { count: 1, id: "eternal_starlight:saltpeter_powder" }
 				type: "item"
 			}]
-			x: 32.0d
+			x: 29.0d
 			y: 0.5d
 		}
 		{
@@ -554,7 +557,7 @@
 				id: "18E556DF65329423"
 				type: "checkmark"
 			}]
-			x: 33.0d
+			x: 30.0d
 			y: 0.0d
 		}
 		{
@@ -640,7 +643,7 @@
 				item: { count: 1, id: "eternal_starlight:orb_of_prophecy" }
 				type: "item"
 			}]
-			x: 29.5d
+			x: 26.5d
 			y: 0.5d
 		}
 		{
@@ -651,7 +654,7 @@
 				item: { count: 1, id: "roots:primal_grove_stone" }
 				type: "item"
 			}]
-			x: 36.0d
+			x: 33.0d
 			y: -1.0d
 		}
 		{
@@ -670,7 +673,7 @@
 					type: "item"
 				}
 			]
-			x: 36.0d
+			x: 33.0d
 			y: 1.0d
 		}
 		{
@@ -684,7 +687,7 @@
 				item: { count: 1, id: "mou_tweaks:mining_tome_lvl1" }
 				type: "item"
 			}]
-			x: 36.5d
+			x: 33.5d
 			y: 0.0d
 		}
 		{
@@ -704,7 +707,7 @@
 					type: "item"
 				}
 			]
-			x: 38.0d
+			x: 35.0d
 			y: 0.0d
 		}
 		{
@@ -716,7 +719,7 @@
 				item: { count: 1, id: "eternal_starlight:thermal_springstone" }
 				type: "item"
 			}]
-			x: 31.5d
+			x: 28.5d
 			y: -1.5d
 		}
 		{
@@ -776,7 +779,7 @@
 					type: "item"
 				}
 			]
-			x: 29.5d
+			x: 26.5d
 			y: -0.5d
 		}
 		{
@@ -819,30 +822,6 @@
 			]
 			x: 15.5d
 			y: 3.0d
-		}
-		{
-			dependencies: [
-				"245EC0E01AAF5762"
-				"182CFFC1754A58F3"
-			]
-			id: "6869957E9217B598"
-			tasks: [{
-				id: "1D33E31BF613DCD8"
-				item: { components: { "ftbquests:missing_item": "totemic:totem_whittling_knife" }, count: 1, id: "ftbquests:missing_item" }
-				type: "item"
-			}]
-			x: 25.0d
-			y: 0.0d
-		}
-		{
-			dependencies: ["6869957E9217B598"]
-			id: "6ED648E7BD31C5D0"
-			tasks: [{
-				id: "5B9C8E3FDC705E04"
-				type: "checkmark"
-			}]
-			x: 26.5d
-			y: 0.0d
 		}
 	]
 }
