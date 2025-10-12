@@ -7,7 +7,7 @@
 		id: "roots:enchanted_turf"
 	}
 	id: "240FA241E2D5AFA6"
-	order_index: 0
+	order_index: 1
 	quest_links: [ ]
 	quests: [{
 		id: "67A39D30E69F5A1B"

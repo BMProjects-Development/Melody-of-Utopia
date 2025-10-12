@@ -1,0 +1,545 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "1E8DE5C6805F2299"
+	group: ""
+	id: "1E8DE5C6805F2299"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "refurbished_furniture:wrench"
+			}
+			id: "049B25B537C4CEF6"
+			rewards: [{
+				count: 10
+				id: "435DBCB43D6CDE6E"
+				item: {
+					count: 1
+					id: "minecraft:diamond"
+				}
+				type: "item"
+			}]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					consume_items: false
+					id: "15ED4D9275A352E3"
+					item: { count: 1, id: "refurbished_furniture:light_electricity_generator" }
+					only_from_crafting: false
+					tags: ["gens"]
+					type: "item"
+				}
+				{
+					id: "54A00358FF5B98EF"
+					item: { count: 1, id: "refurbished_furniture:workbench" }
+					type: "item"
+				}
+				{
+					id: "665D5D9649EB9E8D"
+					item: { count: 1, id: "refurbished_furniture:wrench" }
+					type: "item"
+				}
+				{
+					count: 64L
+					id: "5CE120AF9432F77A"
+					item: { count: 1, id: "minecraft:coal" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["049B25B537C4CEF6"]
+			icon: {
+				id: "refurbished_furniture:oak_bath"
+			}
+			id: "192B293D798A460F"
+			rewards: [{
+				count: 5
+				id: "21C68B914BB81272"
+				item: {
+					count: 1
+					id: "minecraft:golden_carrot"
+				}
+				type: "item"
+			}]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "5B77744FBE40AF64"
+					item: { count: 1, id: "refurbished_furniture:white_basin" }
+					type: "item"
+				}
+				{
+					id: "4C298C9CD9468BC2"
+					item: { count: 1, id: "refurbished_furniture:oak_bath" }
+					type: "item"
+				}
+				{
+					id: "62674C7F9FF04B2D"
+					item: { count: 1, id: "refurbished_furniture:white_toilet" }
+					type: "item"
+				}
+				{
+					id: "6C7DFB5F2D311586"
+					item: { count: 1, id: "refurbished_furniture:birch_storage_cabinet" }
+					type: "item"
+				}
+			]
+			x: -1.5d
+			y: -0.5d
+		}
+		{
+			dependencies: [
+				"049B25B537C4CEF6"
+				"1FF2F535694320EF"
+			]
+			icon: {
+				id: "refurbished_furniture:television"
+			}
+			id: "569728AC99225893"
+			rewards: [
+				{
+					count: 10
+					id: "1EE0730DE2E1FBAF"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					count: 20
+					id: "62EA09E5A6C92A31"
+					item: {
+						count: 1
+						id: "minecraft:glowstone_dust"
+					}
+					type: "item"
+				}
+				{
+					count: 25
+					id: "12ED11D41428B562"
+					item: {
+						count: 1
+						id: "minecraft:redstone"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "49F25E1A68A68319"
+					item: { count: 1, id: "refurbished_furniture:white_sofa" }
+					type: "item"
+				}
+				{
+					id: "72EA24D62CE265DB"
+					item: { count: 1, id: "refurbished_furniture:television" }
+					type: "item"
+				}
+				{
+					id: "6EBE5B90C74F71AD"
+					item: { count: 1, id: "refurbished_furniture:television_remote" }
+					type: "item"
+				}
+				{
+					id: "3A85AE9012B14F58"
+					item: { count: 1, id: "refurbished_furniture:oak_drawer" }
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["049B25B537C4CEF6"]
+			icon: {
+				id: "refurbished_furniture:oak_light_ceiling_fan"
+			}
+			id: "1FF2F535694320EF"
+			rewards: [
+				{
+					count: 5
+					id: "5B5DBA0B85F6A34F"
+					item: {
+						count: 1
+						id: "minecraft:redstone"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "788B0E25AEB986B9"
+					item: {
+						count: 1
+						id: "minecraft:glowstone_dust"
+					}
+					type: "item"
+				}
+				{
+					count: 5
+					id: "022275239C89B456"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "4446FE31E0AE0812"
+					item: { count: 1, id: "refurbished_furniture:doorbell" }
+					type: "item"
+				}
+				{
+					id: "0FE10083A44C85B2"
+					item: { count: 1, id: "refurbished_furniture:light_ceiling_light" }
+					type: "item"
+				}
+				{
+					id: "611E9FCDE9AB6132"
+					item: { count: 1, id: "refurbished_furniture:light_lightswitch" }
+					type: "item"
+				}
+				{
+					id: "171C2DAA34FB71D4"
+					item: { count: 1, id: "refurbished_furniture:white_lamp" }
+					type: "item"
+				}
+				{
+					id: "1E2F5CC9230DC8CC"
+					item: { count: 1, id: "refurbished_furniture:oak_light_ceiling_fan" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["049B25B537C4CEF6"]
+			disable_recipe_mod: false
+			icon: {
+				id: "refurbished_furniture:oak_storage_jar"
+			}
+			id: "0DD203D49E068398"
+			rewards: [
+				{
+					count: 5
+					id: "4629647E7E0EEB68"
+					item: {
+						count: 1
+						id: "refurbished_furniture:sea_salt"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "50A4A4997AEC1307"
+					item: {
+						count: 1
+						id: "refurbished_furniture:wheat_flour"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					count: 3L
+					id: "650910BB11A4CD77"
+					item: { count: 1, id: "refurbished_furniture:white_kitchen_cabinetry" }
+					type: "item"
+				}
+				{
+					id: "3369018816F76801"
+					item: { count: 1, id: "refurbished_furniture:white_kitchen_sink" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "4AEA0F7B40FD5EA6"
+					item: { count: 1, id: "refurbished_furniture:white_kitchen_storage_cabinet" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "39EE7664CC422D34"
+					item: { count: 1, id: "refurbished_furniture:oak_table" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "21DCFBE7972C9B19"
+					item: { count: 1, id: "refurbished_furniture:oak_chair" }
+					type: "item"
+				}
+				{
+					id: "54A6491A703FB387"
+					item: { count: 1, id: "refurbished_furniture:oak_storage_jar" }
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"0DD203D49E068398"
+				"1FF2F535694320EF"
+			]
+			icon: {
+				id: "refurbished_furniture:frying_pan"
+			}
+			id: "2627F70A81219599"
+			rewards: [
+				{
+					count: 10
+					id: "7249EA9E3C9A47E5"
+					item: {
+						count: 1
+						id: "refurbished_furniture:sweet_berry_jam_toast"
+					}
+					type: "item"
+				}
+				{
+					id: "7074EEEA7BE0387E"
+					item: {
+						count: 1
+						id: "minecraft:diamond_block"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "4D3A8427A15DE863"
+					item: { count: 1, id: "refurbished_furniture:frying_pan" }
+					type: "item"
+				}
+				{
+					id: "42B30B7DDFD3F410"
+					item: { count: 1, id: "refurbished_furniture:light_toaster" }
+					type: "item"
+				}
+				{
+					id: "4C50B670199D4996"
+					item: { count: 1, id: "refurbished_furniture:oak_cutting_board" }
+					type: "item"
+				}
+				{
+					id: "38F9CEF9995601AE"
+					item: { count: 1, id: "refurbished_furniture:light_fridge" }
+					type: "item"
+				}
+				{
+					id: "44EE8F66D30CB1EF"
+					item: { count: 1, id: "refurbished_furniture:dark_microwave" }
+					type: "item"
+				}
+				{
+					id: "23104B9B527FE9BB"
+					item: { count: 1, id: "refurbished_furniture:light_stove" }
+					type: "item"
+				}
+				{
+					id: "4A43E36F8FD93A61"
+					item: { count: 1, id: "refurbished_furniture:light_range_hood" }
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["2627F70A81219599"]
+			icon: {
+				id: "refurbished_furniture:cooked_meatlovers_pizza"
+			}
+			id: "187F8743ACCA230E"
+			rewards: [
+				{
+					id: "7506FB3308571D30"
+					item: {
+						count: 1
+						id: "refurbished_furniture:cooked_meatlovers_pizza"
+					}
+					type: "item"
+				}
+				{
+					count: 3
+					id: "6497F0D3B3C5051D"
+					item: {
+						count: 1
+						id: "refurbished_furniture:cheese_toastie"
+					}
+					type: "item"
+				}
+				{
+					count: 5
+					id: "69EA7197D2AC55FE"
+					item: {
+						count: 1
+						id: "refurbished_furniture:glow_berry_jam_toast"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "5F9C415C825CA995"
+					item: { count: 1, id: "refurbished_furniture:cooked_vegetable_pizza" }
+					type: "item"
+				}
+				{
+					id: "6EDC09FFFF16EC3F"
+					item: { count: 1, id: "refurbished_furniture:cheese_toastie" }
+					type: "item"
+				}
+				{
+					id: "226966221715DA91"
+					item: { count: 1, id: "refurbished_furniture:sweet_berry_jam_toast" }
+					type: "item"
+				}
+				{
+					id: "32ADAF7021225111"
+					item: { count: 1, id: "refurbished_furniture:spatula" }
+					type: "item"
+				}
+				{
+					id: "1618EE2DBB4B6750"
+					item: { count: 1, id: "refurbished_furniture:knife" }
+					type: "item"
+				}
+			]
+			x: -1.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["049B25B537C4CEF6"]
+			icon: {
+				id: "refurbished_furniture:oak_mail_box"
+			}
+			id: "345FB7B502CDEC09"
+			rewards: [{
+				count: 5
+				id: "3E16626F06DA9BB7"
+				item: {
+					count: 1
+					id: "minecraft:diamond"
+				}
+				type: "item"
+			}]
+			shape: "rsquare"
+			tasks: [
+				{
+					count: 4L
+					id: "4E3B11D53D12A240"
+					item: { count: 1, id: "refurbished_furniture:oak_crate" }
+					type: "item"
+				}
+				{
+					id: "6D3D888E13A648E9"
+					item: { count: 1, id: "refurbished_furniture:white_grill" }
+					type: "item"
+				}
+				{
+					id: "43752F6B804D30CF"
+					item: { count: 1, id: "refurbished_furniture:white_cooler" }
+					type: "item"
+				}
+				{
+					id: "5EC45E7D8969941B"
+					item: { count: 1, id: "refurbished_furniture:oak_mail_box" }
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "78DD9EDBC9E7D736"
+					item: { count: 1, id: "refurbished_furniture:oak_lattice_fence" }
+					type: "item"
+				}
+				{
+					id: "7A061AB9CEAEAAC6"
+					item: { count: 1, id: "refurbished_furniture:oak_lattice_fence_gate" }
+					type: "item"
+				}
+				{
+					id: "1200EC733B090AA2"
+					item: { count: 1, id: "refurbished_furniture:stone_stepping_stones" }
+					type: "item"
+				}
+				{
+					count: 9L
+					id: "10664891DFA3D1C8"
+					item: { count: 1, id: "refurbished_furniture:white_trampoline" }
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["569728AC99225893"]
+			icon: {
+				id: "refurbished_furniture:computer"
+			}
+			id: "7034ED6BA3FFCB85"
+			rewards: [
+				{
+					count: 5
+					id: "1AC060AC1C53BE5F"
+					item: {
+						count: 1
+						id: "minecraft:gold_ingot"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "54CAB1E1D13EAD18"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "5EB76D1CB8EEAAD8"
+					item: { count: 1, id: "refurbished_furniture:computer" }
+					type: "item"
+				}
+				{
+					id: "7C5DD0DA6AEAED65"
+					item: { count: 1, id: "minecraft:white_bed" }
+					type: "item"
+				}
+				{
+					id: "699FBDF133E8AB08"
+					item: { count: 1, id: "refurbished_furniture:white_stool" }
+					type: "item"
+				}
+				{
+					id: "3A57A4846BCD6A8D"
+					item: { count: 1, id: "refurbished_furniture:spruce_table" }
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: 2.5d
+		}
+	]
+}

@@ -873,7 +873,7 @@
 			optional: true
 			tasks: [{
 				id: "0ADC6AE3C897EB73"
-				item: { count: 1, id: "integratedscripting:scripting_disk" }
+				item: { components: { "ftbquests:missing_item": "integratedscripting:scripting_disk" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 10.0d
@@ -888,7 +888,7 @@
 			optional: true
 			tasks: [{
 				id: "3AF4D70380E154BB"
-				item: { count: 1, id: "integratedscripting:scripting_drive" }
+				item: { components: { "ftbquests:missing_item": "integratedscripting:scripting_drive" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 10.5d
@@ -901,7 +901,7 @@
 			optional: true
 			tasks: [{
 				id: "260CC632C8F498DA"
-				item: { count: 1, id: "integratedscripting:mendesite" }
+				item: { components: { "ftbquests:missing_item": "integratedscripting:mendesite" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 10.5d
@@ -913,7 +913,7 @@
 			optional: true
 			tasks: [{
 				id: "72F4CDBB6770AAB8"
-				item: { count: 1, id: "integratedscripting:part_terminal_scripting" }
+				item: { components: { "ftbquests:missing_item": "integratedscripting:part_terminal_scripting" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 12.0d
