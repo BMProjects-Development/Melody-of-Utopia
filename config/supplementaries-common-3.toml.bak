@@ -184,12 +184,12 @@
 		populate_creative_tab = true
 
 	[functional.urn]
-		enabled = true
+		enabled = false
 		#Chance for an urn to spawn a critter from the urn_spawn tag
-		# Default: 0.01
+		# Default: 0
 		# Range: 0.0 ~ 1.0
-		critter_spawn_chance = 0.01
-		cave_urns = true
+		critter_spawn_chance = 0
+		cave_urns = false
 
 	[functional.soap]
 		enabled = true
@@ -596,8 +596,8 @@
 	# Default: 1.0
 	# Range: 0.0 ~ 10.0
 	red_merchant_spawn_multiplier = 1.0
-	#Save generated resources to disk in a 'debug' folder in your game directory. Mainly for debug purposes but can be used to generate assets in all wood types for your mods :0
-	debug_save_dynamic_pack = false
+	#Allowed Values: ALWAYS, CACHED, CACHED_ZIPPED, NEVER
+	dynamic_assets_generation_mode = "CACHED"
 
 #Vanilla tweaks
 [tweaks]

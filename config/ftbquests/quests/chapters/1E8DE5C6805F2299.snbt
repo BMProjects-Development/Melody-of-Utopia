@@ -2,9 +2,12 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "1E8DE5C6805F2299"
-	group: ""
+	group: "653EBAFA7691976A"
+	icon: {
+		id: "refurbished_furniture:oak_table"
+	}
 	id: "1E8DE5C6805F2299"
-	order_index: 0
+	order_index: 2
 	quest_links: [ ]
 	quests: [
 		{

@@ -1,5 +1,8 @@
 [
   {"version":1},
+  {"ingredient":{"id":"adhooks:prototype_launcher"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"adhooks:pudge_launcher","components":{"minecraft:damage":1}},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"adhooks:web_hook"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"oritech:carbon_fibre_strands"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"oritech:coal_dust"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"oritech:plastic_sheet"},"type":"item_stack","bookmarkType":"INGREDIENT"},
