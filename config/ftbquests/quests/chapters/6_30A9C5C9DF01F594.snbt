@@ -11,6 +11,8 @@
 	quest_links: [ ]
 	quests: [
 		{
+			dependencies: ["67A39D30E69F5A1B"]
+			hide_until_deps_complete: true
 			id: "3E74B1155E1226F1"
 			tasks: [{
 				id: "2156F1FF9FF9BC64"
@@ -239,7 +241,7 @@
 				item: { count: 1, id: "caupona:stone_griddle" }
 				type: "item"
 			}]
-			x: -1.5d
+			x: -3.0d
 			y: 1.0d
 		}
 		{

@@ -1,5 +1,9 @@
 [
   {"version":1},
+  {"ingredient":{"id":"roots:pyre"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"roots:decorative_soul_pyre"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"mou_tweaks:raw_modularium"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"mou_tweaks:modularium_ore"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"adhooks:prototype_launcher"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"adhooks:pudge_launcher","components":{"minecraft:damage":1}},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"adhooks:web_hook"},"type":"item_stack","bookmarkType":"INGREDIENT"},
