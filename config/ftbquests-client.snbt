@@ -5,7 +5,7 @@
 		
 		# Default: "toast"
 		# Valid values: "toast", "chat", "action_bar", "none"
-		completion_style: "toast"
+		completion_style: "action_bar"
 		
 		# Default: "toast"
 		# Valid values: "toast", "chat", "action_bar", "none"

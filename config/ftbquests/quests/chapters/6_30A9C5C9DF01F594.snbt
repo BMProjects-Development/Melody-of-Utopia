@@ -303,11 +303,12 @@
 			y: -2.0d
 		}
 		{
+			dependencies: ["67A39D30E69F5A1B"]
+			hide_until_deps_complete: true
 			icon: {
 				id: "caupona:walnut_fruits"
 			}
 			id: "0548DAE5D972C20F"
-			invisible: true
 			tasks: [{
 				id: "14559E24A10AFB97"
 				observe_type: 0
@@ -320,8 +321,9 @@
 			y: -4.5d
 		}
 		{
+			dependencies: ["67A39D30E69F5A1B"]
+			hide_until_deps_complete: true
 			id: "410D568B05BC5CFB"
-			invisible: true
 			tasks: [{
 				icon: {
 					id: "caupona:fig_fruits"
@@ -336,8 +338,9 @@
 			y: -3.5d
 		}
 		{
+			dependencies: ["67A39D30E69F5A1B"]
+			hide_until_deps_complete: true
 			id: "30DECAF5848B4870"
-			invisible: true
 			tasks: [{
 				icon: {
 					id: "caupona:wolfberry_fruits"
@@ -420,8 +423,9 @@
 			y: -6.5d
 		}
 		{
+			dependencies: ["67A39D30E69F5A1B"]
+			hide_until_deps_complete: true
 			id: "5271F13B281521C8"
-			invisible: true
 			tasks: [{
 				icon: {
 					id: "caupona:silphium_block"

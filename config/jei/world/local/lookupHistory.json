@@ -1,5 +1,13 @@
 [
   {"version":1},
+  {"ingredient":{"id":"mou_tweaks:fire_essence"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"the_afterdark:teleport_catalyst"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"the_afterdark:teleport_block"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"functionalstorage:storage_controller"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:campfire"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:stonecutter"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:flint"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:wooden_pickaxe"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"roots:pyre"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"roots:decorative_soul_pyre"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"mou_tweaks:raw_modularium"},"type":"item_stack","bookmarkType":"INGREDIENT"},

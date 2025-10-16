@@ -77,6 +77,8 @@
 			y: -1.0d
 		}
 		{
+			dependencies: ["295F2C0DECFDAD74"]
+			hide_until_deps_complete: true
 			icon: {
 				id: "integrateddynamics:menril_log_filled"
 			}
@@ -530,6 +532,8 @@
 			y: 3.0d
 		}
 		{
+			dependencies: ["295F2C0DECFDAD74"]
+			hide_until_deps_complete: true
 			id: "65A722008831BD94"
 			tasks: [{
 				id: "463EEE0212A232D4"
@@ -610,6 +614,8 @@
 			y: 4.5d
 		}
 		{
+			dependencies: ["295F2C0DECFDAD74"]
+			hide_until_deps_complete: true
 			id: "2D6D76A5F31EB99F"
 			tasks: [{
 				id: "58650E77FC47B82B"
@@ -859,6 +865,8 @@
 			y: 7.5d
 		}
 		{
+			dependencies: ["295F2C0DECFDAD74"]
+			hide_until_deps_complete: true
 			id: "18DCAFE2A48919AC"
 			tasks: [{
 				id: "4B7146CD7E55E4D4"
@@ -866,58 +874,6 @@
 			}]
 			x: 5.5d
 			y: 6.5d
-		}
-		{
-			dependencies: ["540570F3AE63DAE5"]
-			id: "77E4443EAA413957"
-			optional: true
-			tasks: [{
-				id: "0ADC6AE3C897EB73"
-				item: { components: { "ftbquests:missing_item": "integratedscripting:scripting_disk" }, count: 1, id: "ftbquests:missing_item" }
-				type: "item"
-			}]
-			x: 10.0d
-			y: 6.0d
-		}
-		{
-			dependencies: [
-				"2E67EF6262454D8A"
-				"77E4443EAA413957"
-			]
-			id: "12EA1802EDEA9B3E"
-			optional: true
-			tasks: [{
-				id: "3AF4D70380E154BB"
-				item: { components: { "ftbquests:missing_item": "integratedscripting:scripting_drive" }, count: 1, id: "ftbquests:missing_item" }
-				type: "item"
-			}]
-			x: 10.5d
-			y: 4.5d
-		}
-		{
-			dependencies: ["32308216B127CBDC"]
-			hide_dependency_lines: true
-			id: "540570F3AE63DAE5"
-			optional: true
-			tasks: [{
-				id: "260CC632C8F498DA"
-				item: { components: { "ftbquests:missing_item": "integratedscripting:mendesite" }, count: 1, id: "ftbquests:missing_item" }
-				type: "item"
-			}]
-			x: 10.5d
-			y: 7.5d
-		}
-		{
-			dependencies: ["12EA1802EDEA9B3E"]
-			id: "2E65DC9AE080A1CA"
-			optional: true
-			tasks: [{
-				id: "72F4CDBB6770AAB8"
-				item: { components: { "ftbquests:missing_item": "integratedscripting:part_terminal_scripting" }, count: 1, id: "ftbquests:missing_item" }
-				type: "item"
-			}]
-			x: 12.0d
-			y: 4.5d
 		}
 		{
 			dependencies: ["32308216B127CBDC"]
@@ -929,10 +885,12 @@
 				item: { count: 1, id: "integrateddynamics:variablestore" }
 				type: "item"
 			}]
-			x: 10.0d
+			x: -6.0d
 			y: 3.0d
 		}
 		{
+			dependencies: ["295F2C0DECFDAD74"]
+			hide_until_deps_complete: true
 			id: "32308216B127CBDC"
 			tasks: [{
 				id: "0F6B5FC5325E7059"

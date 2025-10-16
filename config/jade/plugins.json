@@ -1,4 +1,8 @@
 {
+  "framedblocks": {
+    "framed_item_frame": true,
+    "framed_block_generic": true
+  },
   "minecraft": {
     "item_storage.show_name_amount": 5,
     "furnace": true,
@@ -57,8 +61,21 @@
     "show_tree_block_counts": true,
     "show_num_chops_remaining": true
   },
+  "champions": {
+    "enable_affix_compact": true
+  },
   "entangled": {
     "entangled_block_component": true
+  },
+  "jade_access": {
+    "held_item": true,
+    "sign": true,
+    "block": true,
+    "entity": true,
+    "entity_variant": true
+  },
+  "oritech": {
+    "machine_core_controller": true
   },
   "ftbquests": {
     "barrier": true
@@ -73,49 +90,6 @@
     "registry_name": "OFF",
     "block_properties": false,
     "mod_name": true
-  },
-  "ae2": {
-    "part_icon": true,
-    "charger": true,
-    "debug": true,
-    "part_tooltip": true,
-    "grid_node_state": true,
-    "pattern_provider": true,
-    "part_mod_name": true,
-    "power_storage": true,
-    "crafting_monitor": true,
-    "part_name": true
-  },
-  "productivemetalworks": {
-    "casting": true
-  },
-  "waystones": {
-    "waystone": true
-  },
-  "cookingforblockheads": {
-    "fridge": true,
-    "oven": true,
-    "sink": true,
-    "preservation_chamber": true,
-    "milk_jar": true,
-    "toaster": true
-  },
-  "framedblocks": {
-    "framed_item_frame": true,
-    "framed_block_generic": true
-  },
-  "champions": {
-    "enable_affix_compact": true
-  },
-  "jade_access": {
-    "held_item": true,
-    "sign": true,
-    "block": true,
-    "entity": true,
-    "entity_variant": true
-  },
-  "oritech": {
-    "machine_core_controller": true
   },
   "iceandfire": {
     "multipart": true,
@@ -136,15 +110,17 @@
     "part": true,
     "squeezer": true
   },
-  "modularrouters": {
-    "router": true
-  },
-  "ftbstuff": {
-    "pump": true,
-    "autohammer": true
-  },
-  "ars_nouveau": {
-    "mob_jar": true
+  "ae2": {
+    "part_icon": true,
+    "charger": true,
+    "debug": true,
+    "part_tooltip": true,
+    "grid_node_state": true,
+    "pattern_provider": true,
+    "part_mod_name": true,
+    "power_storage": true,
+    "crafting_monitor": true,
+    "part_name": true
   },
   "nautec": {
     "aquatic_catalyst": true,
@@ -154,20 +130,17 @@
   "jadeaddons": {
     "equipment_requirement": ""
   },
-  "exposure": {
-    "lightroom": true,
-    "photograph_frame": true
-  },
   "jadeaddons.lootr": {
     "info": true
+  },
+  "productivemetalworks": {
+    "casting": true
   },
   "supplementaries": {
     "hat_stand": true
   },
-  "mysticalagriculture": {
-    "infused_farmland": true,
-    "crop": true,
-    "inferium_crop": true
+  "waystones": {
+    "waystone": true
   },
   "modular_machinery_reborn": {
     "machine_component_provider": true
