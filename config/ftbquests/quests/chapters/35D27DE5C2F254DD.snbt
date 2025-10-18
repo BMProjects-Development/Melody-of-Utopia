@@ -349,7 +349,7 @@
 					type: "item"
 				}
 			]
-			x: 37.0d
+			x: 35.5d
 			y: 0.0d
 		}
 		{
@@ -389,7 +389,7 @@
 					type: "item"
 				}
 			]
-			x: 42.0d
+			x: 40.0d
 			y: 0.0d
 		}
 		{
@@ -402,22 +402,19 @@
 				item: { count: 1, id: "oritech:steel_ingot" }
 				type: "item"
 			}]
-			x: 43.5d
+			x: 41.5d
 			y: 0.0d
 		}
 		{
-			dependencies: [
-				"2815CCAE7CF74DAE"
-				"5DAA821E9E593ECB"
-			]
+			dependencies: ["7D0352C17345BB16"]
 			id: "48748F16856615D1"
 			tasks: [{
 				dimension: "eternal_starlight:starlight"
 				id: "3821374CF16D872B"
 				type: "dimension"
 			}]
-			x: 33.5d
-			y: 0.0d
+			x: 32.5d
+			y: -2.0d
 		}
 		{
 			dependencies: [
@@ -449,8 +446,8 @@
 				item: { count: 1, id: "eternal_starlight:thermal_springstone_ingot" }
 				type: "item"
 			}]
-			x: 35.0d
-			y: -1.5d
+			x: 34.5d
+			y: -3.0d
 		}
 		{
 			dependencies: ["48748F16856615D1"]
@@ -461,8 +458,8 @@
 				item: { count: 1, id: "eternal_starlight:saltpeter_powder" }
 				type: "item"
 			}]
-			x: 34.5d
-			y: 0.5d
+			x: 33.0d
+			y: -1.0d
 		}
 		{
 			dependencies: ["22CAC058B238C734"]
@@ -539,13 +536,15 @@
 			dependencies: [
 				"11A98FF1161FD3E6"
 				"395B230280832D54"
+				"742AE7EBA3B37517"
+				"7DBF46AF8B2CDBA3"
 			]
 			id: "5C604A864EC4E4E5"
 			tasks: [{
 				id: "18E556DF65329423"
 				type: "checkmark"
 			}]
-			x: 35.5d
+			x: 34.0d
 			y: 0.0d
 		}
 		{
@@ -624,17 +623,6 @@
 			y: 3.5d
 		}
 		{
-			dependencies: ["299D7F9988EEAB1A"]
-			id: "2815CCAE7CF74DAE"
-			tasks: [{
-				id: "4F307DEAADE9D52D"
-				item: { count: 1, id: "eternal_starlight:orb_of_prophecy" }
-				type: "item"
-			}]
-			x: 32.0d
-			y: 0.5d
-		}
-		{
 			dependencies: ["3A1E72B503BE9789"]
 			id: "3085223ADDD69457"
 			tasks: [{
@@ -642,7 +630,7 @@
 				item: { count: 1, id: "roots:primal_grove_stone" }
 				type: "item"
 			}]
-			x: 38.5d
+			x: 36.0d
 			y: -1.0d
 		}
 		{
@@ -661,7 +649,7 @@
 					type: "item"
 				}
 			]
-			x: 38.5d
+			x: 36.0d
 			y: 1.0d
 		}
 		{
@@ -675,7 +663,7 @@
 				item: { count: 1, id: "mou_tweaks:mining_tome_lvl1" }
 				type: "item"
 			}]
-			x: 39.0d
+			x: 37.0d
 			y: 0.0d
 		}
 		{
@@ -695,7 +683,7 @@
 					type: "item"
 				}
 			]
-			x: 40.5d
+			x: 38.5d
 			y: 0.0d
 		}
 		{
@@ -707,8 +695,8 @@
 				item: { count: 1, id: "eternal_starlight:thermal_springstone" }
 				type: "item"
 			}]
-			x: 34.0d
-			y: -1.5d
+			x: 33.0d
+			y: -3.0d
 		}
 		{
 			dependencies: [
@@ -744,34 +732,6 @@
 			}]
 			x: 22.5d
 			y: 0.0d
-		}
-		{
-			dependencies: ["299D7F9988EEAB1A"]
-			id: "5DAA821E9E593ECB"
-			tasks: [
-				{
-					id: "45A65E4CBD5FBD49"
-					item: { count: 1, id: "mou_tweaks:attack_tome_lvl1" }
-					type: "item"
-				}
-				{
-					id: "55CB20176F17B53E"
-					item: { count: 1, id: "mou_tweaks:magic_tome_lvl1" }
-					type: "item"
-				}
-				{
-					id: "29041DD3D9C3FAE5"
-					item: { count: 1, id: "mou_tweaks:gathering_tome_lvl1" }
-					type: "item"
-				}
-				{
-					id: "5DC3F79404FB79D3"
-					item: { count: 1, id: "mou_tweaks:agility_tome_lvl1" }
-					type: "item"
-				}
-			]
-			x: 32.0d
-			y: -0.5d
 		}
 		{
 			dependencies: [
@@ -815,7 +775,7 @@
 			y: 3.0d
 		}
 		{
-			dependencies: ["67A39D30E69F5A1B"]
+			dependencies: ["3CC615CC88E197B9"]
 			id: "05A49A123E4BBBE5"
 			shape: "eclipse_circle"
 			size: 1.3d
@@ -895,6 +855,131 @@
 			}]
 			x: 4.0d
 			y: 0.5d
+		}
+		{
+			dependencies: ["299D7F9988EEAB1A"]
+			id: "7D0352C17345BB16"
+			tasks: [{
+				id: "1CEE3A254106FEE2"
+				type: "checkmark"
+			}]
+			x: 31.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["299D7F9988EEAB1A"]
+			id: "1942BADB95CCC1A1"
+			tasks: [{
+				id: "1FB7F8658F3B73D5"
+				type: "checkmark"
+			}]
+			x: 31.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["1942BADB95CCC1A1"]
+			id: "3D90551CA2E1D8BF"
+			tasks: [{
+				dimension: "the_afterdark:afterdark"
+				id: "091F20AE9C910995"
+				type: "dimension"
+			}]
+			x: 32.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3D90551CA2E1D8BF"]
+			id: "742AE7EBA3B37517"
+			tasks: [{
+				id: "54252073EE2CE87B"
+				item: { count: 1, id: "minecraft:amethyst_shard" }
+				type: "item"
+			}]
+			x: 33.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["3D90551CA2E1D8BF"]
+			id: "151E221208768B1C"
+			tasks: [{
+				id: "1FEB7C6EEC4765C7"
+				item: { count: 1, id: "minecraft:echo_shard" }
+				type: "item"
+			}]
+			x: 33.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["151E221208768B1C"]
+			id: "7DBF46AF8B2CDBA3"
+			tasks: [{
+				id: "1CB95C7B940E8CB4"
+				type: "checkmark"
+			}]
+			x: 34.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["171754CFAAEB8DE6"]
+			id: "31461F95748CA944"
+			tasks: [{
+				id: "578D93553F31DDDB"
+				type: "checkmark"
+			}]
+			x: -0.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["6F7FE5EA2D35971B"]
+			id: "171754CFAAEB8DE6"
+			tasks: [{
+				id: "12B6555B704F798F"
+				type: "checkmark"
+			}]
+			x: -0.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["295366864C3A8BF1"]
+			id: "4D8F2EB6FF90D551"
+			shape: "eclipse_circle"
+			size: 1.3d
+			tasks: [{
+				id: "493C3A934A237DE0"
+				type: "checkmark"
+			}]
+			x: 42.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["4D8F2EB6FF90D551"]
+			id: "1658E1EB397D9E67"
+			tasks: [{
+				id: "31A17EBFD8DCCCBD"
+				type: "checkmark"
+			}]
+			x: 42.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["1658E1EB397D9E67"]
+			id: "750E00E766E69612"
+			tasks: [{
+				id: "3B9ED7E57A55ECCE"
+				type: "checkmark"
+			}]
+			x: 44.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["750E00E766E69612"]
+			id: "0BF0C4495D404421"
+			tasks: [{
+				id: "0D80251162F178F2"
+				type: "checkmark"
+			}]
+			x: 44.0d
+			y: 4.5d
 		}
 	]
 }

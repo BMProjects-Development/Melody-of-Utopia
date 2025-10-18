@@ -14,6 +14,15 @@ ServerEvents.recipes(event => {
 		'#roots:barks'
 	])
 	
+	
+	event.remove({output: 'minecraft:wooden_axe'})
+	event.shapeless('minecraft:wooden_axe', [
+		'#c:rods/wooden',
+		'#roots:barks',
+		'#roots:barks',
+		'#roots:barks'
+	])
+	
 	event.remove({output: 'minecraft:stone_pickaxe'})
 	event.shapeless('minecraft:stone_pickaxe', [
 		'#c:rods/wooden',
