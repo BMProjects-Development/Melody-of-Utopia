@@ -541,7 +541,7 @@
 			y: 2.0d
 		}
 		{
-			dependencies: ["30042ADD546728F6"]
+			dependencies: ["3B59765458436B28"]
 			id: "73CDBB199CB60FF3"
 			tasks: [{
 				id: "21D0017054C4A11B"
@@ -811,24 +811,6 @@
 			]
 			x: 34.5d
 			y: 1.0d
-		}
-		{
-			dependencies: ["3B59765458436B28"]
-			id: "30042ADD546728F6"
-			tasks: [
-				{
-					id: "3827790F2575128D"
-					item: { components: { "ftbquests:missing_item": "irons_spellbooks:raw_mithril" }, count: 1, id: "ftbquests:missing_item" }
-					type: "item"
-				}
-				{
-					id: "25970523A8218B0A"
-					item: { components: { "ftbquests:missing_item": "irons_spellbooks:mithril_scrap" }, count: 1, id: "ftbquests:missing_item" }
-					type: "item"
-				}
-			]
-			x: 35.0d
-			y: -0.5d
 		}
 		{
 			dependencies: ["1B1B33213C872722"]

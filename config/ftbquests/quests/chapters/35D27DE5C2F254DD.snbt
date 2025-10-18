@@ -711,7 +711,10 @@
 			y: -1.5d
 		}
 		{
-			dependencies: ["7711F8332BECF092"]
+			dependencies: [
+				"7711F8332BECF092"
+				"4C4836E6306182C5"
+			]
 			id: "22CAC058B238C734"
 			tasks: [{
 				id: "056AC372FA090DAD"
@@ -854,19 +857,13 @@
 		{
 			dependencies: ["2828CEC794A5FDBC"]
 			id: "7711F8332BECF092"
-			size: 1.2d
-			tasks: [
-				{
-					id: "13FA01C8F23DC150"
-					type: "checkmark"
-				}
-				{
-					id: "30956C3127D031A6"
-					type: "checkmark"
-				}
-			]
+			size: 1.0d
+			tasks: [{
+				id: "13FA01C8F23DC150"
+				type: "checkmark"
+			}]
 			x: 4.0d
-			y: 0.0d
+			y: -0.5d
 		}
 		{
 			dependencies: ["765E5BC8B3E0A785"]
@@ -887,6 +884,16 @@
 				type: "checkmark"
 			}]
 			x: 10.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["2828CEC794A5FDBC"]
+			id: "4C4836E6306182C5"
+			tasks: [{
+				id: "25FEB331360565A1"
+				type: "checkmark"
+			}]
+			x: 4.0d
 			y: 0.5d
 		}
 	]

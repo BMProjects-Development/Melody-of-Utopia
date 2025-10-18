@@ -417,24 +417,6 @@
 		}
 		{
 			dependencies: ["239B4B34D926216E"]
-			id: "32E3017E5631AF94"
-			tasks: [
-				{
-					id: "7293BB5AE7167A49"
-					item: { components: { "ftbquests:missing_item": "ender_dragon_loot:dragon_scale" }, count: 1, id: "ftbquests:missing_item" }
-					type: "item"
-				}
-				{
-					id: "22C3BBCC137E6D94"
-					item: { components: { "ftbquests:missing_item": "ender_dragon_loot:dragon_shard" }, count: 1, id: "ftbquests:missing_item" }
-					type: "item"
-				}
-			]
-			x: 34.5d
-			y: -3.5d
-		}
-		{
-			dependencies: ["239B4B34D926216E"]
 			id: "2704378C716EC722"
 			tasks: [{
 				id: "0B6FB13D56BAF5F9"
@@ -446,7 +428,6 @@
 		}
 		{
 			dependencies: [
-				"32E3017E5631AF94"
 				"2704378C716EC722"
 				"628004BD2347F044"
 			]
@@ -757,7 +738,7 @@
 				type: "item"
 			}]
 			x: 34.5d
-			y: -2.5d
+			y: -3.5d
 		}
 	]
 }
