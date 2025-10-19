@@ -775,7 +775,7 @@
 			y: 3.0d
 		}
 		{
-			dependencies: ["3CC615CC88E197B9"]
+			dependencies: ["67A39D30E69F5A1B"]
 			id: "05A49A123E4BBBE5"
 			shape: "eclipse_circle"
 			size: 1.3d
@@ -793,8 +793,8 @@
 				id: "3A9920E1286C78E8"
 				type: "checkmark"
 			}]
-			x: 1.0d
-			y: -2.5d
+			x: 0.0d
+			y: -2.0d
 		}
 		{
 			dependencies: ["074E94714B8207EA"]
@@ -802,12 +802,13 @@
 			tasks: [
 				{
 					id: "14BBF0D4C7A5D23D"
-					item: { count: 1, id: "minecraft:oak_log" }
+					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(minecraft:logs)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					type: "item"
 				}
 				{
+					count: 2L
 					id: "4174F5BF6E94E815"
-					item: { count: 1, id: "minecraft:cobblestone" }
+					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:cobblestones)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					type: "item"
 				}
 			]
@@ -926,7 +927,7 @@
 				id: "578D93553F31DDDB"
 				type: "checkmark"
 			}]
-			x: -0.5d
+			x: 1.0d
 			y: -4.5d
 		}
 		{
@@ -936,11 +937,12 @@
 				id: "12B6555B704F798F"
 				type: "checkmark"
 			}]
-			x: -0.5d
-			y: -3.0d
+			x: 0.0d
+			y: -3.5d
 		}
 		{
 			dependencies: ["295366864C3A8BF1"]
+			hide_dependency_lines: true
 			id: "4D8F2EB6FF90D551"
 			shape: "eclipse_circle"
 			size: 1.3d
@@ -948,7 +950,7 @@
 				id: "493C3A934A237DE0"
 				type: "checkmark"
 			}]
-			x: 42.5d
+			x: 40.5d
 			y: 1.0d
 		}
 		{
@@ -958,8 +960,8 @@
 				id: "31A17EBFD8DCCCBD"
 				type: "checkmark"
 			}]
-			x: 42.5d
-			y: 2.5d
+			x: 41.5d
+			y: 2.0d
 		}
 		{
 			dependencies: ["1658E1EB397D9E67"]
@@ -968,8 +970,8 @@
 				id: "3B9ED7E57A55ECCE"
 				type: "checkmark"
 			}]
-			x: 44.0d
-			y: 3.0d
+			x: 41.5d
+			y: 3.5d
 		}
 		{
 			dependencies: ["750E00E766E69612"]
@@ -978,7 +980,7 @@
 				id: "0D80251162F178F2"
 				type: "checkmark"
 			}]
-			x: 44.0d
+			x: 40.5d
 			y: 4.5d
 		}
 	]

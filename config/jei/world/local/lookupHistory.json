@@ -1,5 +1,8 @@
 [
   {"version":1},
+  {"ingredient":{"id":"mou_tweaks:vessel"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"forbidden_arcanus:blacksmith_gavel_head"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"forbidden_arcanus:wooden_blacksmith_gavel"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"minecraft:campfire"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"minecraft:stone_axe"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"mou_tweaks:stone_axe_head"},"type":"item_stack","bookmarkType":"INGREDIENT"},
