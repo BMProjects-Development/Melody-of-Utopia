@@ -1,5 +1,7 @@
 [
   {"version":1},
+  {"ingredient":{"id":"oritech:atomic_forge_block"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:stonecutter"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"mou_tweaks:vessel"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"forbidden_arcanus:blacksmith_gavel_head"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"forbidden_arcanus:wooden_blacksmith_gavel"},"type":"item_stack","bookmarkType":"INGREDIENT"},
@@ -35,7 +37,6 @@
   {"ingredient":{"id":"the_afterdark:teleport_catalyst"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"the_afterdark:teleport_block"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"functionalstorage:storage_controller"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"minecraft:stonecutter"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"minecraft:flint"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"roots:decorative_soul_pyre"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"mou_tweaks:raw_modularium"},"type":"item_stack","bookmarkType":"INGREDIENT"},

@@ -135,19 +135,26 @@ ServerEvents.recipes(event => {
 		'#minecraft:logs'
 	])
 	
-	event.remove({output: 'minecraft:stonecutter'})
-	event.shapeless('minecraft:stonecutter', [
-		'#c:cobblestones',
-		'#c:cobblestones',
-		'#c:cobblestones',
-		'minecraft:flint'
-	])
-	
 	event.shapeless('minecraft:flint', [
 		'#c:gravels',
 		'#c:gravels',
 		'#c:gravels'
 	])
+	
+	
+	event.remove({output: 'minecraft:stonecutter'})
+	event.shaped(
+	  Item.of('minecraft:stonecutter'), 
+	  [
+	    '   ',
+		' A ',
+		'BBB'
+	  ], 
+	  {
+		A: 'minecraft:flint',
+		B: '#c:cobblestones'
+	  }
+	)
 	
 	
 })
