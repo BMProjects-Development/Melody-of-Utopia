@@ -39,8 +39,8 @@
 				item: { count: 1, id: "minecraft:crafting_table" }
 				type: "item"
 			}]
-			x: 16.0d
-			y: 0.5d
+			x: 13.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["78B779581AD7F88A"]
@@ -63,20 +63,11 @@
 		{
 			dependencies: ["2CFDCE14A89CF8E6"]
 			id: "30104B579AC5C4E5"
-			tasks: [
-				{
-					count: 2L
-					id: "45E7A58FAEB0ED9D"
-					item: { count: 1, id: "minecraft:coal" }
-					type: "item"
-				}
-				{
-					count: 2L
-					id: "3F8AD2B27CA69743"
-					item: { count: 1, id: "minecraft:raw_iron" }
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "45E7A58FAEB0ED9D"
+				item: { count: 1, id: "minecraft:coal" }
+				type: "item"
+			}]
 			x: 8.0d
 			y: -1.5d
 		}
@@ -102,7 +93,7 @@
 				item: { count: 1, id: "minecraft:furnace" }
 				type: "item"
 			}]
-			x: 17.5d
+			x: 15.0d
 			y: 0.0d
 		}
 		{
@@ -122,7 +113,7 @@
 					type: "item"
 				}
 			]
-			x: 19.0d
+			x: 16.5d
 			y: -0.5d
 		}
 		{
@@ -134,7 +125,7 @@
 				item: { count: 1, id: "productivemetalworks:black_fire_bricks" }
 				type: "item"
 			}]
-			x: 19.5d
+			x: 17.0d
 			y: -1.5d
 		}
 		{
@@ -167,7 +158,7 @@
 					type: "item"
 				}
 			]
-			x: 20.5d
+			x: 18.0d
 			y: -1.5d
 		}
 		{
@@ -182,7 +173,7 @@
 				item: { count: 1, id: "productivemetalworks:liquid_heating_coil" }
 				type: "item"
 			}]
-			x: 21.0d
+			x: 18.5d
 			y: 0.0d
 		}
 		{
@@ -193,7 +184,7 @@
 				item: { count: 1, id: "productivemetalworks:casting_basin" }
 				type: "item"
 			}]
-			x: 21.0d
+			x: 18.5d
 			y: -3.0d
 		}
 		{
@@ -223,7 +214,7 @@
 				item: { count: 1, id: "everythingcopper:copper_pickaxe" }
 				type: "item"
 			}]
-			x: 25.0d
+			x: 22.5d
 			y: 0.0d
 		}
 		{
@@ -243,7 +234,7 @@
 					type: "item"
 				}
 			]
-			x: 26.0d
+			x: 23.5d
 			y: 0.0d
 		}
 		{
@@ -254,7 +245,7 @@
 				item: { count: 1, id: "refurbished_furniture:workbench" }
 				type: "item"
 			}]
-			x: 26.5d
+			x: 24.0d
 			y: -1.0d
 		}
 		{
@@ -272,7 +263,7 @@
 					type: "item"
 				}
 			]
-			x: 26.5d
+			x: 24.0d
 			y: 1.0d
 		}
 		{
@@ -290,7 +281,7 @@
 					type: "item"
 				}
 			]
-			x: 29.0d
+			x: 26.5d
 			y: -0.5d
 		}
 		{
@@ -305,7 +296,7 @@
 				item: { count: 1, id: "roots:runestone" }
 				type: "item"
 			}]
-			x: 27.5d
+			x: 25.0d
 			y: 0.0d
 		}
 		{
@@ -329,7 +320,7 @@
 					type: "item"
 				}
 			]
-			x: 29.0d
+			x: 26.5d
 			y: 0.5d
 		}
 		{
@@ -349,7 +340,7 @@
 					type: "item"
 				}
 			]
-			x: 35.5d
+			x: 33.0d
 			y: 0.0d
 		}
 		{
@@ -389,7 +380,7 @@
 					type: "item"
 				}
 			]
-			x: 40.0d
+			x: 37.5d
 			y: 0.0d
 		}
 		{
@@ -402,7 +393,7 @@
 				item: { count: 1, id: "oritech:steel_ingot" }
 				type: "item"
 			}]
-			x: 41.5d
+			x: 39.0d
 			y: 0.0d
 		}
 		{
@@ -413,7 +404,7 @@
 				id: "3821374CF16D872B"
 				type: "dimension"
 			}]
-			x: 32.5d
+			x: 30.0d
 			y: -2.0d
 		}
 		{
@@ -434,7 +425,7 @@
 					type: "item"
 				}
 			]
-			x: 30.5d
+			x: 28.0d
 			y: 0.0d
 		}
 		{
@@ -446,7 +437,7 @@
 				item: { count: 1, id: "eternal_starlight:thermal_springstone_ingot" }
 				type: "item"
 			}]
-			x: 34.5d
+			x: 32.0d
 			y: -3.0d
 		}
 		{
@@ -458,7 +449,7 @@
 				item: { count: 1, id: "eternal_starlight:saltpeter_powder" }
 				type: "item"
 			}]
-			x: 33.0d
+			x: 30.5d
 			y: -1.0d
 		}
 		{
@@ -487,8 +478,8 @@
 				item: { count: 1, id: "mou_tweaks:dirty_iron_ingot" }
 				type: "item"
 			}]
-			x: 14.5d
-			y: 0.0d
+			x: 13.0d
+			y: -1.0d
 		}
 		{
 			dependencies: ["0172BC6231865BEC"]
@@ -505,7 +496,7 @@
 					type: "item"
 				}
 			]
-			x: 23.5d
+			x: 21.0d
 			y: 0.0d
 		}
 		{
@@ -517,7 +508,7 @@
 				item: { count: 1, id: "minecraft:raw_copper" }
 				type: "item"
 			}]
-			x: 19.0d
+			x: 16.5d
 			y: 0.5d
 		}
 		{
@@ -529,7 +520,7 @@
 				item: { count: 1, id: "minecraft:copper_ingot" }
 				type: "item"
 			}]
-			x: 20.5d
+			x: 18.0d
 			y: 1.5d
 		}
 		{
@@ -544,7 +535,7 @@
 				id: "18E556DF65329423"
 				type: "checkmark"
 			}]
-			x: 34.0d
+			x: 31.5d
 			y: 0.0d
 		}
 		{
@@ -585,8 +576,8 @@
 				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:chests/wooden)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			x: 16.0d
-			y: 2.0d
+			x: 13.5d
+			y: 1.5d
 		}
 		{
 			dependencies: ["639F99061490A756"]
@@ -596,8 +587,8 @@
 				item: { count: 1, id: "sophisticatedbackpacks:backpack" }
 				type: "item"
 			}]
-			x: 16.5d
-			y: 3.5d
+			x: 14.0d
+			y: 3.0d
 		}
 		{
 			dependencies: ["639F99061490A756"]
@@ -619,8 +610,8 @@
 					type: "item"
 				}
 			]
-			x: 15.5d
-			y: 3.5d
+			x: 13.0d
+			y: 3.0d
 		}
 		{
 			dependencies: ["3A1E72B503BE9789"]
@@ -630,7 +621,7 @@
 				item: { count: 1, id: "roots:primal_grove_stone" }
 				type: "item"
 			}]
-			x: 36.0d
+			x: 33.5d
 			y: -1.0d
 		}
 		{
@@ -649,7 +640,7 @@
 					type: "item"
 				}
 			]
-			x: 36.0d
+			x: 33.5d
 			y: 1.0d
 		}
 		{
@@ -663,7 +654,7 @@
 				item: { count: 1, id: "mou_tweaks:mining_tome_lvl1" }
 				type: "item"
 			}]
-			x: 37.0d
+			x: 34.5d
 			y: 0.0d
 		}
 		{
@@ -683,7 +674,7 @@
 					type: "item"
 				}
 			]
-			x: 38.5d
+			x: 36.0d
 			y: 0.0d
 		}
 		{
@@ -695,7 +686,7 @@
 				item: { count: 1, id: "eternal_starlight:thermal_springstone" }
 				type: "item"
 			}]
-			x: 33.0d
+			x: 30.5d
 			y: -3.0d
 		}
 		{
@@ -720,8 +711,8 @@
 				item: { count: 1, id: "mou_tweaks:fire_essence" }
 				type: "item"
 			}]
-			x: 13.0d
-			y: 0.5d
+			x: 12.0d
+			y: -1.0d
 		}
 		{
 			dependencies: ["07608567D3861BC4"]
@@ -730,7 +721,7 @@
 				id: "0B011B5FD59FEBF3"
 				type: "checkmark"
 			}]
-			x: 22.5d
+			x: 19.5d
 			y: 0.0d
 		}
 		{
@@ -743,8 +734,8 @@
 				id: "35CC00A6B2FE39EB"
 				type: "checkmark"
 			}]
-			x: 16.0d
-			y: 5.0d
+			x: 13.5d
+			y: 4.5d
 		}
 		{
 			dependencies: ["2888D8201D01E60C"]
@@ -771,7 +762,7 @@
 					type: "item"
 				}
 			]
-			x: 21.0d
+			x: 18.5d
 			y: 3.0d
 		}
 		{
@@ -827,7 +818,10 @@
 			y: -0.5d
 		}
 		{
-			dependencies: ["765E5BC8B3E0A785"]
+			dependencies: [
+				"765E5BC8B3E0A785"
+				"37B91D69FD3D7EA7"
+			]
 			id: "507FA6202E8786C1"
 			size: 1.0d
 			tasks: [{
@@ -841,8 +835,10 @@
 			dependencies: ["0CEC9DBAD16BC8F1"]
 			id: "765E5BC8B3E0A785"
 			tasks: [{
-				id: "26D3FA7ECE131493"
-				type: "checkmark"
+				count: 4L
+				id: "3ACBF6EC605A3C47"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:foods/cooked_meats)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
 			}]
 			x: 10.0d
 			y: 0.5d
@@ -864,7 +860,7 @@
 				id: "1CEE3A254106FEE2"
 				type: "checkmark"
 			}]
-			x: 31.0d
+			x: 28.5d
 			y: -1.5d
 		}
 		{
@@ -874,7 +870,7 @@
 				id: "1FB7F8658F3B73D5"
 				type: "checkmark"
 			}]
-			x: 31.0d
+			x: 28.5d
 			y: 1.5d
 		}
 		{
@@ -885,7 +881,7 @@
 				id: "091F20AE9C910995"
 				type: "dimension"
 			}]
-			x: 32.5d
+			x: 30.0d
 			y: 2.0d
 		}
 		{
@@ -896,7 +892,7 @@
 				item: { count: 1, id: "minecraft:amethyst_shard" }
 				type: "item"
 			}]
-			x: 33.0d
+			x: 30.5d
 			y: 1.0d
 		}
 		{
@@ -907,7 +903,7 @@
 				item: { count: 1, id: "minecraft:echo_shard" }
 				type: "item"
 			}]
-			x: 33.0d
+			x: 30.5d
 			y: 3.0d
 		}
 		{
@@ -917,7 +913,7 @@
 				id: "1CB95C7B940E8CB4"
 				type: "checkmark"
 			}]
-			x: 34.5d
+			x: 32.0d
 			y: 3.0d
 		}
 		{
@@ -950,7 +946,7 @@
 				id: "493C3A934A237DE0"
 				type: "checkmark"
 			}]
-			x: 40.5d
+			x: 38.0d
 			y: 1.0d
 		}
 		{
@@ -960,7 +956,7 @@
 				id: "31A17EBFD8DCCCBD"
 				type: "checkmark"
 			}]
-			x: 41.5d
+			x: 39.0d
 			y: 2.0d
 		}
 		{
@@ -970,7 +966,7 @@
 				id: "3B9ED7E57A55ECCE"
 				type: "checkmark"
 			}]
-			x: 41.5d
+			x: 39.0d
 			y: 3.5d
 		}
 		{
@@ -980,8 +976,29 @@
 				id: "0D80251162F178F2"
 				type: "checkmark"
 			}]
-			x: 40.5d
+			x: 38.0d
 			y: 4.5d
+		}
+		{
+			dependencies: ["05A49A123E4BBBE5"]
+			id: "6A04B9E5A6B3CB2D"
+			tasks: [{
+				id: "46B339D6C17CE1D7"
+				type: "checkmark"
+			}]
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["0CEC9DBAD16BC8F1"]
+			id: "37B91D69FD3D7EA7"
+			tasks: [{
+				id: "1F53A72D9E12FABA"
+				item: { count: 1, id: "minecraft:stone_sword" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: -0.5d
 		}
 	]
 }
