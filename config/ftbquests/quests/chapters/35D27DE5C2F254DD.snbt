@@ -340,7 +340,7 @@
 					type: "item"
 				}
 			]
-			x: 33.0d
+			x: 34.5d
 			y: 0.0d
 		}
 		{
@@ -380,7 +380,7 @@
 					type: "item"
 				}
 			]
-			x: 37.5d
+			x: 39.0d
 			y: 0.0d
 		}
 		{
@@ -393,7 +393,7 @@
 				item: { count: 1, id: "oritech:steel_ingot" }
 				type: "item"
 			}]
-			x: 39.0d
+			x: 40.5d
 			y: 0.0d
 		}
 		{
@@ -404,14 +404,11 @@
 				id: "3821374CF16D872B"
 				type: "dimension"
 			}]
-			x: 30.0d
+			x: 31.5d
 			y: -2.0d
 		}
 		{
-			dependencies: [
-				"245EC0E01AAF5762"
-				"182CFFC1754A58F3"
-			]
+			dependencies: ["43A25C48567CD1E5"]
 			id: "299D7F9988EEAB1A"
 			tasks: [
 				{
@@ -425,7 +422,7 @@
 					type: "item"
 				}
 			]
-			x: 28.0d
+			x: 29.5d
 			y: 0.0d
 		}
 		{
@@ -437,7 +434,7 @@
 				item: { count: 1, id: "eternal_starlight:thermal_springstone_ingot" }
 				type: "item"
 			}]
-			x: 32.0d
+			x: 33.5d
 			y: -3.0d
 		}
 		{
@@ -449,7 +446,7 @@
 				item: { count: 1, id: "eternal_starlight:saltpeter_powder" }
 				type: "item"
 			}]
-			x: 30.5d
+			x: 32.0d
 			y: -1.0d
 		}
 		{
@@ -535,7 +532,7 @@
 				id: "18E556DF65329423"
 				type: "checkmark"
 			}]
-			x: 31.5d
+			x: 33.0d
 			y: 0.0d
 		}
 		{
@@ -621,7 +618,7 @@
 				item: { count: 1, id: "roots:primal_grove_stone" }
 				type: "item"
 			}]
-			x: 33.5d
+			x: 35.0d
 			y: -1.0d
 		}
 		{
@@ -640,7 +637,7 @@
 					type: "item"
 				}
 			]
-			x: 33.5d
+			x: 35.0d
 			y: 1.0d
 		}
 		{
@@ -654,7 +651,7 @@
 				item: { count: 1, id: "mou_tweaks:mining_tome_lvl1" }
 				type: "item"
 			}]
-			x: 34.5d
+			x: 36.0d
 			y: 0.0d
 		}
 		{
@@ -674,7 +671,7 @@
 					type: "item"
 				}
 			]
-			x: 36.0d
+			x: 37.5d
 			y: 0.0d
 		}
 		{
@@ -686,7 +683,7 @@
 				item: { count: 1, id: "eternal_starlight:thermal_springstone" }
 				type: "item"
 			}]
-			x: 30.5d
+			x: 32.0d
 			y: -3.0d
 		}
 		{
@@ -860,7 +857,7 @@
 				id: "1CEE3A254106FEE2"
 				type: "checkmark"
 			}]
-			x: 28.5d
+			x: 30.0d
 			y: -1.5d
 		}
 		{
@@ -870,7 +867,7 @@
 				id: "1FB7F8658F3B73D5"
 				type: "checkmark"
 			}]
-			x: 28.5d
+			x: 30.0d
 			y: 1.5d
 		}
 		{
@@ -881,7 +878,7 @@
 				id: "091F20AE9C910995"
 				type: "dimension"
 			}]
-			x: 30.0d
+			x: 31.5d
 			y: 2.0d
 		}
 		{
@@ -892,7 +889,7 @@
 				item: { count: 1, id: "minecraft:amethyst_shard" }
 				type: "item"
 			}]
-			x: 30.5d
+			x: 32.0d
 			y: 1.0d
 		}
 		{
@@ -903,7 +900,7 @@
 				item: { count: 1, id: "minecraft:echo_shard" }
 				type: "item"
 			}]
-			x: 30.5d
+			x: 32.0d
 			y: 3.0d
 		}
 		{
@@ -913,7 +910,7 @@
 				id: "1CB95C7B940E8CB4"
 				type: "checkmark"
 			}]
-			x: 32.0d
+			x: 33.5d
 			y: 3.0d
 		}
 		{
@@ -946,7 +943,7 @@
 				id: "493C3A934A237DE0"
 				type: "checkmark"
 			}]
-			x: 38.0d
+			x: 39.5d
 			y: 1.0d
 		}
 		{
@@ -956,7 +953,7 @@
 				id: "31A17EBFD8DCCCBD"
 				type: "checkmark"
 			}]
-			x: 39.0d
+			x: 40.5d
 			y: 2.0d
 		}
 		{
@@ -966,7 +963,7 @@
 				id: "3B9ED7E57A55ECCE"
 				type: "checkmark"
 			}]
-			x: 39.0d
+			x: 40.5d
 			y: 3.5d
 		}
 		{
@@ -976,7 +973,7 @@
 				id: "0D80251162F178F2"
 				type: "checkmark"
 			}]
-			x: 38.0d
+			x: 39.5d
 			y: 4.5d
 		}
 		{
@@ -999,6 +996,19 @@
 			}]
 			x: 10.0d
 			y: -0.5d
+		}
+		{
+			dependencies: [
+				"245EC0E01AAF5762"
+				"182CFFC1754A58F3"
+			]
+			id: "43A25C48567CD1E5"
+			tasks: [{
+				id: "515956A32F0EAB9F"
+				type: "checkmark"
+			}]
+			x: 28.0d
+			y: 0.0d
 		}
 	]
 }
