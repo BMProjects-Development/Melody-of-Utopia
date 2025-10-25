@@ -481,6 +481,7 @@
 		{
 			dependencies: ["0172BC6231865BEC"]
 			id: "2DCD3296AAF4518E"
+			size: 1.0d
 			tasks: [
 				{
 					id: "19D87D5E964F8252"

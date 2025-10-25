@@ -1,6 +1,6 @@
 [*]
 background:          ftblibrary:textures/gui/background_squares.png; color=#DCFFFFFF; tile_size=64
-extra_quest_shapes:  diamond, pentagon, hexagon, octagon, heart, gear, eclipse_circle, eclipse_rsquare
+extra_quest_shapes:  diamond, pentagon, hexagon, octagon, heart, gear, eclipse_circle, eclipse_rsquare, arcane_circle, arcane_rsquare
 
 text_color:          #AAAAAA
 hover_text_color:    #AAAAAA
