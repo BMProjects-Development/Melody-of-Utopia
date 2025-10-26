@@ -1,5 +1,6 @@
 [
   {"version":1},
+  {"ingredient":{"id":"undergarden:shiverstone"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"minecraft:leather"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"minecraft:rabbit_hide"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"roots:pelt"},"type":"item_stack","bookmarkType":"INGREDIENT"},

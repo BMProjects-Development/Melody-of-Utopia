@@ -852,9 +852,8 @@
 			dependencies: ["6C99DF985FE8E350"]
 			id: "4C01E52181382CA8"
 			tasks: [{
-				id: "363EAF3ECA9A24AD"
-				item: { count: 1, id: "mou_tweaks:mining_tome_lvl2" }
-				type: "item"
+				id: "29C50B639007B8C4"
+				type: "checkmark"
 			}]
 			x: 6.0d
 			y: -1.5d

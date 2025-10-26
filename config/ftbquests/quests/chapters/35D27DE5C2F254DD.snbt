@@ -648,9 +648,8 @@
 			]
 			id: "46D40484ADE7403A"
 			tasks: [{
-				id: "718D8C0D8E933F6E"
-				item: { count: 1, id: "mou_tweaks:mining_tome_lvl1" }
-				type: "item"
+				id: "33CF19DEB98AAB09"
+				type: "checkmark"
 			}]
 			x: 36.0d
 			y: 0.0d
