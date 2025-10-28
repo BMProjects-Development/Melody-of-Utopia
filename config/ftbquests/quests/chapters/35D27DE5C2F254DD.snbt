@@ -808,8 +808,9 @@
 			id: "7711F8332BECF092"
 			size: 1.0d
 			tasks: [{
-				id: "13FA01C8F23DC150"
-				type: "checkmark"
+				id: "2E31B5DE703963F2"
+				item: { count: 1, id: "coolworktables:stump" }
+				type: "item"
 			}]
 			x: 4.0d
 			y: -0.5d
@@ -844,8 +845,9 @@
 			dependencies: ["2828CEC794A5FDBC"]
 			id: "4C4836E6306182C5"
 			tasks: [{
-				id: "25FEB331360565A1"
-				type: "checkmark"
+				id: "5C6A8D58A45B4643"
+				item: { count: 1, id: "coolworktables:primitive_hammer" }
+				type: "item"
 			}]
 			x: 4.0d
 			y: 0.5d
