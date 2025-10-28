@@ -1,5 +1,10 @@
 [
   {"version":1},
+  {"ingredient":{"id":"eternal_starlight:golem_steel_crate"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"eternal_starlight:oxidized_golem_steel_ingot"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"undergarden:catalyst"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"nautec:aquatic_chip"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"nautec:damaged_aquatic_chip"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"minecraft:villager_spawn_egg"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"everythingcopper:copper_pickaxe"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"undergarden:shiverstone"},"type":"item_stack","bookmarkType":"INGREDIENT"},

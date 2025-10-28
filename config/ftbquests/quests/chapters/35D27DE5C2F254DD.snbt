@@ -113,8 +113,8 @@
 					type: "item"
 				}
 			]
-			x: 16.5d
-			y: -0.5d
+			x: 15.5d
+			y: -1.0d
 		}
 		{
 			dependencies: ["571BE4C9A9816D89"]
@@ -125,7 +125,7 @@
 				item: { count: 1, id: "productivemetalworks:black_fire_bricks" }
 				type: "item"
 			}]
-			x: 17.0d
+			x: 16.5d
 			y: -1.5d
 		}
 		{
@@ -158,8 +158,8 @@
 					type: "item"
 				}
 			]
-			x: 18.0d
-			y: -1.5d
+			x: 17.5d
+			y: -1.0d
 		}
 		{
 			dependencies: [
@@ -173,7 +173,7 @@
 				item: { count: 1, id: "productivemetalworks:liquid_heating_coil" }
 				type: "item"
 			}]
-			x: 18.5d
+			x: 18.0d
 			y: 0.0d
 		}
 		{
@@ -184,8 +184,8 @@
 				item: { count: 1, id: "productivemetalworks:casting_basin" }
 				type: "item"
 			}]
-			x: 18.5d
-			y: -3.0d
+			x: 18.0d
+			y: -2.5d
 		}
 		{
 			dependencies: ["3CC615CC88E197B9"]
@@ -234,7 +234,7 @@
 					type: "item"
 				}
 			]
-			x: 23.5d
+			x: 24.0d
 			y: 0.0d
 		}
 		{
@@ -245,7 +245,7 @@
 				item: { count: 1, id: "refurbished_furniture:workbench" }
 				type: "item"
 			}]
-			x: 24.0d
+			x: 24.5d
 			y: -1.0d
 		}
 		{
@@ -263,7 +263,7 @@
 					type: "item"
 				}
 			]
-			x: 24.0d
+			x: 24.5d
 			y: 1.0d
 		}
 		{
@@ -282,7 +282,7 @@
 				}
 			]
 			x: 26.5d
-			y: -0.5d
+			y: -1.0d
 		}
 		{
 			dependencies: [
@@ -296,7 +296,7 @@
 				item: { count: 1, id: "roots:runestone" }
 				type: "item"
 			}]
-			x: 25.0d
+			x: 25.5d
 			y: 0.0d
 		}
 		{
@@ -321,7 +321,7 @@
 				}
 			]
 			x: 26.5d
-			y: 0.5d
+			y: 1.0d
 		}
 		{
 			dependencies: ["5C604A864EC4E4E5"]
@@ -340,7 +340,7 @@
 					type: "item"
 				}
 			]
-			x: 34.5d
+			x: 33.5d
 			y: 0.0d
 		}
 		{
@@ -380,7 +380,7 @@
 					type: "item"
 				}
 			]
-			x: 39.0d
+			x: 38.0d
 			y: 0.0d
 		}
 		{
@@ -393,7 +393,7 @@
 				item: { count: 1, id: "oritech:steel_ingot" }
 				type: "item"
 			}]
-			x: 40.5d
+			x: 39.5d
 			y: 0.0d
 		}
 		{
@@ -404,11 +404,11 @@
 				id: "3821374CF16D872B"
 				type: "dimension"
 			}]
-			x: 31.5d
+			x: 30.5d
 			y: -2.0d
 		}
 		{
-			dependencies: ["43A25C48567CD1E5"]
+			dependencies: ["4B4EA0031414B02F"]
 			id: "299D7F9988EEAB1A"
 			tasks: [
 				{
@@ -422,7 +422,7 @@
 					type: "item"
 				}
 			]
-			x: 29.5d
+			x: 30.0d
 			y: 0.0d
 		}
 		{
@@ -434,8 +434,8 @@
 				item: { count: 1, id: "eternal_starlight:thermal_springstone_ingot" }
 				type: "item"
 			}]
-			x: 33.5d
-			y: -3.0d
+			x: 32.5d
+			y: -2.5d
 		}
 		{
 			dependencies: ["48748F16856615D1"]
@@ -446,7 +446,7 @@
 				item: { count: 1, id: "eternal_starlight:saltpeter_powder" }
 				type: "item"
 			}]
-			x: 32.0d
+			x: 31.0d
 			y: -1.0d
 		}
 		{
@@ -506,8 +506,8 @@
 				item: { count: 1, id: "minecraft:raw_copper" }
 				type: "item"
 			}]
-			x: 16.5d
-			y: 0.5d
+			x: 15.5d
+			y: 1.0d
 		}
 		{
 			dependencies: ["1A49380B89A3F5F7"]
@@ -518,8 +518,8 @@
 				item: { count: 1, id: "minecraft:copper_ingot" }
 				type: "item"
 			}]
-			x: 18.0d
-			y: 1.5d
+			x: 17.5d
+			y: 1.0d
 		}
 		{
 			dependencies: [
@@ -533,7 +533,7 @@
 				id: "18E556DF65329423"
 				type: "checkmark"
 			}]
-			x: 33.0d
+			x: 32.0d
 			y: 0.0d
 		}
 		{
@@ -619,7 +619,7 @@
 				item: { count: 1, id: "roots:primal_grove_stone" }
 				type: "item"
 			}]
-			x: 35.0d
+			x: 34.0d
 			y: -1.0d
 		}
 		{
@@ -638,7 +638,7 @@
 					type: "item"
 				}
 			]
-			x: 35.0d
+			x: 34.0d
 			y: 1.0d
 		}
 		{
@@ -651,7 +651,7 @@
 				id: "33CF19DEB98AAB09"
 				type: "checkmark"
 			}]
-			x: 36.0d
+			x: 35.0d
 			y: 0.0d
 		}
 		{
@@ -671,7 +671,7 @@
 					type: "item"
 				}
 			]
-			x: 37.5d
+			x: 36.5d
 			y: 0.0d
 		}
 		{
@@ -683,7 +683,7 @@
 				item: { count: 1, id: "eternal_starlight:thermal_springstone" }
 				type: "item"
 			}]
-			x: 32.0d
+			x: 31.0d
 			y: -3.0d
 		}
 		{
@@ -759,8 +759,8 @@
 					type: "item"
 				}
 			]
-			x: 18.5d
-			y: 3.0d
+			x: 18.0d
+			y: 2.5d
 		}
 		{
 			dependencies: ["67A39D30E69F5A1B"]
@@ -851,23 +851,23 @@
 			y: 0.5d
 		}
 		{
-			dependencies: ["299D7F9988EEAB1A"]
+			dependencies: ["4B4EA0031414B02F"]
 			id: "7D0352C17345BB16"
 			tasks: [{
 				id: "1CEE3A254106FEE2"
 				type: "checkmark"
 			}]
-			x: 30.0d
+			x: 29.0d
 			y: -1.5d
 		}
 		{
-			dependencies: ["299D7F9988EEAB1A"]
+			dependencies: ["4B4EA0031414B02F"]
 			id: "1942BADB95CCC1A1"
 			tasks: [{
 				id: "1FB7F8658F3B73D5"
 				type: "checkmark"
 			}]
-			x: 30.0d
+			x: 29.0d
 			y: 1.5d
 		}
 		{
@@ -878,7 +878,7 @@
 				id: "091F20AE9C910995"
 				type: "dimension"
 			}]
-			x: 31.5d
+			x: 30.5d
 			y: 2.0d
 		}
 		{
@@ -889,7 +889,7 @@
 				item: { count: 1, id: "minecraft:amethyst_shard" }
 				type: "item"
 			}]
-			x: 32.0d
+			x: 31.0d
 			y: 1.0d
 		}
 		{
@@ -900,7 +900,7 @@
 				item: { count: 1, id: "minecraft:echo_shard" }
 				type: "item"
 			}]
-			x: 32.0d
+			x: 31.0d
 			y: 3.0d
 		}
 		{
@@ -910,8 +910,8 @@
 				id: "1CB95C7B940E8CB4"
 				type: "checkmark"
 			}]
-			x: 33.5d
-			y: 3.0d
+			x: 32.5d
+			y: 2.5d
 		}
 		{
 			dependencies: ["171754CFAAEB8DE6"]
@@ -943,7 +943,7 @@
 				id: "493C3A934A237DE0"
 				type: "checkmark"
 			}]
-			x: 39.5d
+			x: 38.5d
 			y: 1.0d
 		}
 		{
@@ -953,7 +953,7 @@
 				id: "31A17EBFD8DCCCBD"
 				type: "checkmark"
 			}]
-			x: 40.5d
+			x: 39.5d
 			y: 2.0d
 		}
 		{
@@ -963,7 +963,7 @@
 				id: "3B9ED7E57A55ECCE"
 				type: "checkmark"
 			}]
-			x: 40.5d
+			x: 39.5d
 			y: 3.5d
 		}
 		{
@@ -973,7 +973,7 @@
 				id: "0D80251162F178F2"
 				type: "checkmark"
 			}]
-			x: 39.5d
+			x: 38.5d
 			y: 4.5d
 		}
 		{
@@ -1007,8 +1007,49 @@
 				id: "515956A32F0EAB9F"
 				type: "checkmark"
 			}]
-			x: 28.0d
+			x: 27.0d
 			y: 0.0d
+		}
+		{
+			dependencies: ["3D90551CA2E1D8BF"]
+			id: "310C4716B0F03DE5"
+			tasks: [{
+				id: "65EB282461A95452"
+				type: "checkmark"
+			}]
+			x: 30.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["48748F16856615D1"]
+			id: "3FE17062DB76F043"
+			tasks: [{
+				id: "087A1D00135DE7F8"
+				type: "checkmark"
+			}]
+			x: 30.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["43A25C48567CD1E5"]
+			id: "4B4EA0031414B02F"
+			tasks: [{
+				id: "0D59675A97BD04FA"
+				type: "checkmark"
+			}]
+			x: 28.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4D8F2EB6FF90D551"]
+			id: "6E4C72C68461837E"
+			size: 1.0d
+			tasks: [{
+				id: "52B296B5A8A3C3E1"
+				type: "checkmark"
+			}]
+			x: 37.5d
+			y: 2.0d
 		}
 	]
 }

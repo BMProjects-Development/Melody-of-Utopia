@@ -160,6 +160,7 @@
 	]
 	quest.18AEA608E40CC1C9.quest_subtitle: "Начало механизации!"
 	quest.18AEA608E40CC1C9.title: "Редстоун"
+	quest.1942BADB95CCC1A1.quest_subtitle: "Подготовка к Пещерам!"
 	quest.1A49380B89A3F5F7.quest_desc: ["Теперь мне необходимо спуститься в шахту и добыть немного &6Рудной меди&r, которая также нужна мне для создания моего первого инженерного решения - &aПлавильня&r."]
 	quest.1A49380B89A3F5F7.quest_subtitle: "Спуск в шахту!"
 	quest.1A93E64689281AC9.quest_desc: [
@@ -412,7 +413,7 @@
 	]
 	quest.3CC615CC88E197B9.quest_subtitle: "Начало 1 Главы!"
 	quest.3CC615CC88E197B9.title: "Примитивное начало"
-	quest.3D90551CA2E1D8BF.title: "Посетить измерение Afterdark"
+	quest.3D90551CA2E1D8BF.title: "Посетить измерение: Afterdark"
 	quest.3E36CC31145F75D6.quest_desc: ["Магнитный пылесос с настройками"]
 	quest.404EFC4CD6671B9C.quest_desc: ["Заменяет инстумент на подходящий прямо в руке? НОУ ВЕЙ"]
 	quest.40536A717038959A.quest_desc: ["&oАцки&r много места"]
@@ -468,7 +469,7 @@
 		"&6Eternal Starlight&r - мистическое и звёздное измерение, хранящее множество различных тайн и особенностей. Довольно неплохо для первого путешествия. "
 	]
 	quest.48748F16856615D1.quest_subtitle: "Первое путешествие!"
-	quest.48748F16856615D1.title: "Посетить измерение Eternal Starlight"
+	quest.48748F16856615D1.title: "Посетить измерение: Eternal Starlight"
 	quest.491EEBD77A69AAF9.quest_desc: ["Нужна для разогрева холодца в блюдо"]
 	quest.49A85D7A27FB77E7.quest_desc: ["Больше никакого мусора в сумки, только самый необходимый"]
 	quest.4A67E1707E7FECFE.quest_desc: [
@@ -481,6 +482,14 @@
 	quest.4A67E1707E7FECFE.quest_subtitle: "Объединение!"
 	quest.4AD44DB368314998.quest_subtitle: "Теперь можно добывать Рогдориум!"
 	quest.4B19E901FE08C513.quest_subtitle: "И его повышение за разную еду"
+	quest.4B4EA0031414B02F.quest_desc: [
+		"Прокачав &aнавык 1-го уровня&r, я могу взаимодействовать с &6Разломами мира&r - редкое &dявление разрыва пространства&r, способное перенести мою &aАстральную сущность&r в другое измерение!"
+		""
+		"Но для начала мне необходимо создать:"
+		"- &aАстральные сосуды&r для &bвозможности нахождения в других измерениях&r;"
+		"- &aМировое око&r, &dработающее на вибрациях&r, для &bнахождения опредленного разлома&r. "
+	]
+	quest.4B4EA0031414B02F.quest_subtitle: "Перемещение сквозь пространство!"
 	quest.4B6173ED5D008547.quest_desc: ["Печка в сумке, и удобно, и тепло"]
 	quest.4BB52ED270C36612.title: "Супы и тушенные блюда"
 	quest.4C4836E6306182C5.quest_desc: [
@@ -637,6 +646,7 @@
 	quest.6D8CA79C71E14695.quest_subtitle: "Теперь можно убивать Игниса и Огненную перчатку!"
 	quest.6D9FE2452BCE504A.quest_desc: ["Та жа печь для нагрева, но в 2 раза горячее, и потребляет больше топлива"]
 	quest.6E3D01724E0B902E.quest_desc: ["Как воронка, но не воронка, а сундук"]
+	quest.6E4C72C68461837E.quest_subtitle: "Искусственный интеллект!"
 	quest.6ED44CFC52847C9C.quest_desc: ["Тоже самое, но с фильтрами"]
 	quest.6F2EEAD335A3D5E4.quest_desc: ["Строить из камня еще никогда не было так удобно!"]
 	quest.6F44719C1D6CD7A0.title: "Обогащённое мериловое бревно"
@@ -709,6 +719,7 @@
 	quest.7ABAFAB859C6373B.quest_desc: ["Поилка с фильтрами"]
 	quest.7ADEB2782CD7AE5E.quest_subtitle: "Коллекция!"
 	quest.7BD1FC3AC8F1AAE3.quest_desc: ["Ох, теперь моя сумка болтыхается при ходьбе, но зато могу хранить жидкости."]
+	quest.7D0352C17345BB16.quest_subtitle: "Подготовка к Звездосветью!"
 	quest.7D64DF9649C6546A.quest_desc: ["Я могу вмещать в полтора раза больше!"]
 	quest.7DB0DAD453584BE6.quest_subtitle: "Теперь можно убивать Древнего Ревенанта"
 	quest.7EE070002E9F18CF.quest_subtitle: "Начало 3 Главы!"
@@ -721,10 +732,12 @@
 	task.05AA92C9EB1DB010.title: "Увидеть сильфий"
 	task.075806DCD05CA959.title: "Печки"
 	task.07EC22E2D8A705FD.title: "Any #minecraft:pickaxes"
+	task.087A1D00135DE7F8.title: "Информация про Вечное Звездосветье"
 	task.08B91136193A818C.title: "Any #functionalstorage:drawer"
 	task.09515675C9025ACA.title: "Новое начало..."
 	task.0963B296BD5BBBBC.title: "Медная форма слитка"
 	task.0B011B5FD59FEBF3.title: "Постройка плавильни"
+	task.0D59675A97BD04FA.title: "Разломы мира"
 	task.0D80251162F178F2.title: "Поддержка и Враг"
 	task.0F6B5FC5325E7059.title: "Общая информация"
 	task.0F9A670289CA7907.title: "Прокачка навыка Атака до 17 уровня"
@@ -741,9 +754,9 @@
 	task.1B5860DE28D1ED7D.title: "Прокачка навыка Атака до 32 уровня"
 	task.1C60023DCE004382.title: "Сборщик схем (Мультиблок)"
 	task.1CB95C7B940E8CB4.title: "Пыль эха"
-	task.1CEE3A254106FEE2.title: "Подготовка к новому измерению"
+	task.1CEE3A254106FEE2.title: "Мировое око: Eternal Starlight"
 	task.1D8F0D3DD5A01EE9.title: "Сундук"
-	task.1FB7F8658F3B73D5.title: "Подготовка к пещерам"
+	task.1FB7F8658F3B73D5.title: "Мировое око: The Afterdark"
 	task.1FC136ADA9AC686F.title: "Кора"
 	task.2156F1FF9FF9BC64.title: "Добро пожаловать в мод Caupona"
 	task.21D0017054C4A11B.title: "Прокачка навыка Атака до 23 уровня"
@@ -794,6 +807,7 @@
 	task.4F93BAA44E82D750.title: "Шумовки"
 	task.515956A32F0EAB9F.title: "Очко навыка 1-го уровня"
 	task.526F2A65CA0FB968.title: "Палочка"
+	task.52B296B5A8A3C3E1.title: "Личный психолог"
 	task.52DA4EF035E51E65.title: "Прокачка навыка Атака до 30 уровня"
 	task.578D93553F31DDDB.title: "Нажми на меня!"
 	task.59E84122B7648736.title: "Коллекции"
@@ -805,6 +819,7 @@
 	task.613A6F6DEBD8B999.title: "Плаха"
 	task.617A1457F8D4D240.title: "Постройка дракоьей кузни"
 	task.6468CBA1769605B2.title: "Обречение"
+	task.65EB282461A95452.title: "Информация про Пещеры"
 	task.66C6070EA67AEDD3.title: "Ограниченное здоровье"
 	task.67365AF9D6690F17.title: "Прокачка навыка Атака до 13 уровня"
 	task.6B31C6673A2038CD.title: "Булыжник"
