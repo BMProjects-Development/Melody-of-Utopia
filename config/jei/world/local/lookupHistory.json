@@ -1,5 +1,7 @@
 [
   {"version":1},
+  {"ingredient":{"id":"ftbquests:missing_item","components":{"ftbquests:missing_item":"coolworktables:primitive_hammer"}},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"eternal_starlight:thermal_springstone_ingot"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"eternal_starlight:golem_steel_crate"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"eternal_starlight:oxidized_golem_steel_ingot"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"undergarden:catalyst"},"type":"item_stack","bookmarkType":"INGREDIENT"},
@@ -80,7 +82,6 @@
   {"ingredient":{"id":"modular_machinery_reborn:inputbus_normal"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"modular_machinery_reborn:controller","components":{"modular_machinery_reborn:machine":"mmr:primitve_assembler"}},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"oritech:processing_unit"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"mou_tweaks:mining_tome_lvl2"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"oritech:still_naphtha_bucket"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"oritech:still_oil"},"type":"fluid_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"oritech:still_oil_bucket"},"type":"item_stack","bookmarkType":"INGREDIENT"},
