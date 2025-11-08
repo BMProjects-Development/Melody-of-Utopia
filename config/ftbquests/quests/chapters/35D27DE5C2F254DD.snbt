@@ -13,7 +13,6 @@
 		{
 			dependencies: ["67A39D30E69F5A1B"]
 			id: "3CC615CC88E197B9"
-			shape: "eclipse_circle"
 			size: 1.3d
 			tasks: [
 				{
@@ -386,7 +385,6 @@
 		{
 			dependencies: ["36C013908D7732D6"]
 			id: "295366864C3A8BF1"
-			shape: "eclipse_circle"
 			size: 1.3d
 			tasks: [{
 				id: "4CC5522A342463CC"
@@ -765,7 +763,6 @@
 		{
 			dependencies: ["67A39D30E69F5A1B"]
 			id: "05A49A123E4BBBE5"
-			shape: "eclipse_circle"
 			size: 1.3d
 			tasks: [{
 				id: "2A61C563D75CA7B0"
@@ -939,7 +936,6 @@
 			dependencies: ["295366864C3A8BF1"]
 			hide_dependency_lines: true
 			id: "4D8F2EB6FF90D551"
-			shape: "eclipse_circle"
 			size: 1.3d
 			tasks: [{
 				id: "493C3A934A237DE0"

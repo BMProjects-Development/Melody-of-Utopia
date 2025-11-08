@@ -1,5 +1,13 @@
 [
   {"version":1},
+  {"ingredient":{"id":"cataclysm:lacrima"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"bosses_of_mass_destruction:void_thorn"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"bosses_of_mass_destruction:obsidian_heart"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"bosses_of_mass_destruction:earthdive_spear"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"bosses_of_mass_destruction:brimstone_nectar"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"bosses_of_mass_destruction:void_lily"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"bosses_of_mass_destruction:soul_star"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"bosses_of_mass_destruction:ancient_anima"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"ftbquests:missing_item","components":{"ftbquests:missing_item":"coolworktables:primitive_hammer"}},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"eternal_starlight:thermal_springstone_ingot"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"eternal_starlight:golem_steel_crate"},"type":"item_stack","bookmarkType":"INGREDIENT"},
