@@ -132,6 +132,7 @@
 	quest.11A98FF1161FD3E6.quest_subtitle: "Более горячий!"
 	quest.129E548CE843AFE4.quest_subtitle: "Переход в 3 Главу!"
 	quest.13C4B5C49BA91BA5.quest_desc: ["Ну, похоже это последнее улучшение что я могу сделать, недурно однако, хотя &9незерит&r и не так сложно добыть."]
+	quest.14699069858368D7.quest_desc: ["Впишите её потом в основную прогрессию)"]
 	quest.14F5B5F6068C0DA3.quest_subtitle: "Теперь можно убивать Ночного лича!"
 	quest.15E16262CBF5A57C.quest_desc: ["Нужен для работы с сундуками и прочим хранилищным"]
 	quest.171754CFAAEB8DE6.quest_desc: [
@@ -213,6 +214,7 @@
 	quest.245EC0E01AAF5762.quest_subtitle: "Новое ремесло!"
 	quest.245EC0E01AAF5762.title: "Ритуалы"
 	quest.251DE74CA0F8F2B1.quest_subtitle: "Теперь можно убивать Визера!"
+	quest.2648AC72FBF44C5B.quest_subtitle: "Мам, можно нам печку из TConstruct?"
 	quest.2695206C59573E4D.quest_desc: ["Вкусное, жаренное, да еще и сразу в сумке, мечта гурмана!"]
 	quest.270B0FE6C766BEAF.title: "Подпитка через другие моды"
 	quest.2828CEC794A5FDBC.quest_desc: [
@@ -757,6 +759,7 @@
 	task.1D8F0D3DD5A01EE9.title: "Сундук"
 	task.1FB7F8658F3B73D5.title: "Мировое око: The Afterdark"
 	task.1FC136ADA9AC686F.title: "Кора"
+	task.20EA2CFCAF7ED67B.title: "Основная ветка IU"
 	task.2156F1FF9FF9BC64.title: "Добро пожаловать в мод Caupona"
 	task.21D0017054C4A11B.title: "Прокачка навыка Атака до 23 уровня"
 	task.22E98B11090C319D.title: "Прокачка навыка Атака до 7 уровня"

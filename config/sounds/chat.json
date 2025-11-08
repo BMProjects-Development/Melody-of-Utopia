@@ -21,7 +21,8 @@
 		"soundEvent": "minecraft:block.note_block.chime"
 	},
 	"mentionKeywords": [
-		"@BarMaxx"
+		"@BarMaxx",
+		"@TheHollowHorizon"
 	],
 	"ignoreSystemChats": false,
 	"enableChatSoundCooldown": false,

@@ -4,7 +4,10 @@
 	filename: "6_768A9D4291EF976D"
 	group: "2E4B0EE5C08A026B"
 	icon: {
-		id: "electrodynamics:chemicalreactor"
+		components: {
+			"ftbquests:missing_item": "electrodynamics:chemicalreactor"
+		}
+		id: "ftbquests:missing_item"
 	}
 	id: "768A9D4291EF976D"
 	order_index: 4
@@ -15,7 +18,7 @@
 			id: "544331A15A8A72EC"
 			tasks: [{
 				id: "49735C3AD7790057"
-				item: { count: 1, id: "electrodynamics:circuitultimate" }
+				item: { components: { "ftbquests:missing_item": "electrodynamics:circuitultimate" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 3.5d
@@ -26,7 +29,7 @@
 			id: "57058BAE84082D0E"
 			tasks: [{
 				id: "139AE23BC12BF5DE"
-				item: { count: 1, id: "nuclearscience:particleinjector" }
+				item: { components: { "ftbquests:missing_item": "nuclearscience:particleinjector" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 12.0d
@@ -37,7 +40,7 @@
 			id: "676CF6021515C709"
 			tasks: [{
 				id: "01791E5235FBAE9B"
-				item: { count: 1, id: "nuclearscience:cellantimattersmall" }
+				item: { components: { "ftbquests:missing_item": "nuclearscience:cellantimattersmall" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 12.5d
@@ -48,7 +51,7 @@
 			id: "3DAFF21134E7CD85"
 			tasks: [{
 				id: "1710D970E4DF699F"
-				item: { count: 1, id: "nuclearscience:cellantimatterlarge" }
+				item: { components: { "ftbquests:missing_item": "nuclearscience:cellantimatterlarge" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 14.5d
@@ -59,7 +62,7 @@
 			id: "2599FCFDF61DD30E"
 			tasks: [{
 				id: "5F0A8415468E4502"
-				item: { count: 1, id: "nuclearscience:celldarkmatter" }
+				item: { components: { "ftbquests:missing_item": "nuclearscience:celldarkmatter" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 13.5d
@@ -70,7 +73,7 @@
 			id: "0CEB9069CA03FACD"
 			tasks: [{
 				id: "1568BA54D2F92183"
-				item: { count: 1, id: "electrodynamics:chemicalreactor" }
+				item: { components: { "ftbquests:missing_item": "electrodynamics:chemicalreactor" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 5.0d
@@ -82,12 +85,12 @@
 			tasks: [
 				{
 					id: "7FBD2253492C0054"
-					item: { count: 1, id: "chemicalscience:dust_urea" }
+					item: { components: { "ftbquests:missing_item": "chemicalscience:dust_urea" }, count: 1, id: "ftbquests:missing_item" }
 					type: "item"
 				}
 				{
 					id: "5B3DA875590E27C4"
-					item: { count: 1, id: "electrodynamics:dustaluminum" }
+					item: { components: { "ftbquests:missing_item": "electrodynamics:dustaluminum" }, count: 1, id: "ftbquests:missing_item" }
 					type: "item"
 				}
 			]
@@ -99,7 +102,7 @@
 			id: "3E8D0712731335DD"
 			tasks: [{
 				id: "4D602A7636381AFD"
-				item: { count: 1, id: "chemicalscience:copper_aluminate_catalyst" }
+				item: { components: { "ftbquests:missing_item": "chemicalscience:copper_aluminate_catalyst" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 7.0d
@@ -110,7 +113,7 @@
 			id: "3C67DBA96DE45C8C"
 			tasks: [{
 				id: "3020CE8EF6DDF6DF"
-				item: { count: 1, id: "chemicalscience:polymer_dpp" }
+				item: { components: { "ftbquests:missing_item": "chemicalscience:polymer_dpp" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 9.0d
@@ -121,7 +124,7 @@
 			id: "51DCEEFE47298EDA"
 			tasks: [{
 				id: "1E658D2291865A02"
-				item: { count: 1, id: "chemicalscience:dust_ammoniumcarbonate" }
+				item: { components: { "ftbquests:missing_item": "chemicalscience:dust_ammoniumcarbonate" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 6.0d
@@ -132,7 +135,7 @@
 			id: "4E689DEC68EC77FE"
 			tasks: [{
 				id: "269BA59AD897FBA9"
-				item: { count: 1, id: "chemicalscience:dust_succinimide" }
+				item: { components: { "ftbquests:missing_item": "chemicalscience:dust_succinimide" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 7.0d
@@ -144,12 +147,12 @@
 			tasks: [
 				{
 					id: "6CBF848D0A27368D"
-					item: { count: 1, id: "chemicalscience:dust_nbromosuccinimide" }
+					item: { components: { "ftbquests:missing_item": "chemicalscience:dust_nbromosuccinimide" }, count: 1, id: "ftbquests:missing_item" }
 					type: "item"
 				}
 				{
 					id: "582E8CC17801FA75"
-					item: { count: 1, id: "chemicalscience:dust_magnesium" }
+					item: { components: { "ftbquests:missing_item": "chemicalscience:dust_magnesium" }, count: 1, id: "ftbquests:missing_item" }
 					type: "item"
 				}
 			]
@@ -161,7 +164,7 @@
 			id: "182D0C0ED4FC8009"
 			tasks: [{
 				id: "1C0AA962123BD43E"
-				item: { count: 1, id: "chemicalscience:polymer_dtt" }
+				item: { components: { "ftbquests:missing_item": "chemicalscience:polymer_dtt" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 9.0d
@@ -175,7 +178,7 @@
 			id: "64E136BF61139C30"
 			tasks: [{
 				id: "7E271C4F15F1A26E"
-				item: { count: 1, id: "chemicalscience:polymer_dppdtt" }
+				item: { components: { "ftbquests:missing_item": "chemicalscience:polymer_dppdtt" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 9.5d
@@ -186,7 +189,7 @@
 			id: "4198A06FF2CB8856"
 			tasks: [{
 				id: "469194464749349F"
-				item: { count: 1, id: "chemicalscience:dust_nitrochlorobenzene" }
+				item: { components: { "ftbquests:missing_item": "chemicalscience:dust_nitrochlorobenzene" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 4.5d
@@ -197,7 +200,7 @@
 			id: "3DB045A98B3DBCAE"
 			tasks: [{
 				id: "4D44B9465E88CE92"
-				item: { count: 1, id: "chemicalscience:dust_palladiumchloride" }
+				item: { components: { "ftbquests:missing_item": "chemicalscience:dust_palladiumchloride" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 3.5d
@@ -208,7 +211,7 @@
 			id: "2CD94910F08B2D91"
 			tasks: [{
 				id: "70C83636997CD3E2"
-				item: { count: 1, id: "chemicalscience:palladium_carbon_catalyst" }
+				item: { components: { "ftbquests:missing_item": "chemicalscience:palladium_carbon_catalyst" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 4.0d
@@ -222,7 +225,7 @@
 			id: "1F5259F9DA2CD579"
 			tasks: [{
 				id: "071B3B3D2BCDD109"
-				item: { count: 1, id: "chemicalscience:dust_paraphenylenediamine" }
+				item: { components: { "ftbquests:missing_item": "chemicalscience:dust_paraphenylenediamine" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 7.5d
@@ -233,7 +236,7 @@
 			id: "26A8A5B1E6B8AC5F"
 			tasks: [{
 				id: "0DCBEFF9ABC6BED9"
-				item: { count: 1, id: "chemicalscience:dust_phosphorus" }
+				item: { components: { "ftbquests:missing_item": "chemicalscience:dust_phosphorus" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 5.5d
@@ -244,7 +247,7 @@
 			id: "654889DD3DFA74C3"
 			tasks: [{
 				id: "79CA089D0F9593FE"
-				item: { count: 1, id: "chemicalscience:dust_phosphoruschloride" }
+				item: { components: { "ftbquests:missing_item": "chemicalscience:dust_phosphoruschloride" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 6.5d
@@ -255,7 +258,7 @@
 			id: "563424AEAD397DEA"
 			tasks: [{
 				id: "4416C7E6328B5FB3"
-				item: { count: 1, id: "chemicalscience:dust_terephthaloylchloride" }
+				item: { components: { "ftbquests:missing_item": "chemicalscience:dust_terephthaloylchloride" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 8.0d
@@ -269,7 +272,7 @@
 			id: "5946F2C0955C4C94"
 			tasks: [{
 				id: "266A5EF8FB404E2D"
-				item: { count: 1, id: "chemicalscience:polymer_paraphenyleneterephthalamide" }
+				item: { components: { "ftbquests:missing_item": "chemicalscience:polymer_paraphenyleneterephthalamide" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 10.5d
@@ -280,7 +283,7 @@
 			id: "0022C7EF64B9270B"
 			tasks: [{
 				id: "0B3CF1D241AF3A08"
-				item: { count: 1, id: "chemicalscience:dust_magnesium" }
+				item: { components: { "ftbquests:missing_item": "chemicalscience:dust_magnesium" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 5.0d
@@ -291,7 +294,7 @@
 			id: "70EFB41550B204B3"
 			tasks: [{
 				id: "706FEDD5E5609F3F"
-				item: { count: 1, id: "chemicalscience:crystal_magnesiumchloride" }
+				item: { components: { "ftbquests:missing_item": "chemicalscience:crystal_magnesiumchloride" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 6.0d
@@ -302,7 +305,7 @@
 			id: "065802B662E31A0A"
 			tasks: [{
 				id: "3DFC91D313AF0C0E"
-				item: { count: 1, id: "chemicalscience:titanium_magnesium_catalyst" }
+				item: { components: { "ftbquests:missing_item": "chemicalscience:titanium_magnesium_catalyst" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 10.5d
@@ -313,7 +316,7 @@
 			id: "233C284723239AA8"
 			tasks: [{
 				id: "71E8971DB247638E"
-				item: { count: 1, id: "chemicalscience:polymer_vinylchloride" }
+				item: { components: { "ftbquests:missing_item": "chemicalscience:polymer_vinylchloride" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 11.5d
@@ -324,7 +327,7 @@
 			id: "2BED974E68536729"
 			tasks: [{
 				id: "290D08EAD8BA363B"
-				item: { count: 1, id: "chemicalscience:polymer_styrene" }
+				item: { components: { "ftbquests:missing_item": "chemicalscience:polymer_styrene" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 10.5d
@@ -335,7 +338,7 @@
 			id: "04AEDDF3FF8BFEE1"
 			tasks: [{
 				id: "1DBB6C9B5E054502"
-				item: { count: 1, id: "chemicalscience:polymer_propylene" }
+				item: { components: { "ftbquests:missing_item": "chemicalscience:polymer_propylene" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 9.5d
@@ -362,7 +365,7 @@
 			id: "7238074FAEF35693"
 			tasks: [{
 				id: "16FFF11BF54CA7A9"
-				item: { count: 1, id: "nuclearscience:uranium235" }
+				item: { components: { "ftbquests:missing_item": "nuclearscience:uranium235" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 0.0d
@@ -373,7 +376,7 @@
 			id: "5EA2A3E3C6EFE9DC"
 			tasks: [{
 				id: "3F7DE83EB10D1DDC"
-				item: { count: 1, id: "nuclearscience:fuelleuo2" }
+				item: { components: { "ftbquests:missing_item": "nuclearscience:fuelleuo2" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 0.5d
@@ -384,7 +387,7 @@
 			id: "4845D70325C5D6B8"
 			tasks: [{
 				id: "43413158CE9B6DBD"
-				item: { count: 1, id: "nuclearscience:fissionreactorcore" }
+				item: { components: { "ftbquests:missing_item": "nuclearscience:fissionreactorcore" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 1.5d
@@ -395,7 +398,7 @@
 			id: "3B88A3DB5D253B84"
 			tasks: [{
 				id: "7F4F0CF6C5B11AA1"
-				item: { count: 1, id: "nuclearscience:actinium225" }
+				item: { components: { "ftbquests:missing_item": "nuclearscience:actinium225" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 2.0d

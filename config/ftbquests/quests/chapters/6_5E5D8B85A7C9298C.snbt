@@ -4,7 +4,10 @@
 	filename: "6_5E5D8B85A7C9298C"
 	group: "2E4B0EE5C08A026B"
 	icon: {
-		id: "nautec:aquatic_chip"
+		components: {
+			"ftbquests:missing_item": "nautec:aquatic_chip"
+		}
+		id: "ftbquests:missing_item"
 	}
 	id: "5E5D8B85A7C9298C"
 	order_index: 2
@@ -15,7 +18,7 @@
 			id: "7EE070002E9F18CF"
 			tasks: [{
 				id: "2901844B8CCAB107"
-				item: { count: 1, id: "nautec:polished_prismarine" }
+				item: { components: { "ftbquests:missing_item": "nautec:polished_prismarine" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 0.0d
@@ -27,12 +30,12 @@
 			tasks: [
 				{
 					id: "00388DE807FF3C20"
-					item: { count: 1, id: "nautec:aquatic_catalyst" }
+					item: { components: { "ftbquests:missing_item": "nautec:aquatic_catalyst" }, count: 1, id: "ftbquests:missing_item" }
 					type: "item"
 				}
 				{
 					id: "4C8B7C1B58B54C5D"
-					item: { count: 1, id: "nautec:prismarine_laser_relay" }
+					item: { components: { "ftbquests:missing_item": "nautec:prismarine_laser_relay" }, count: 1, id: "ftbquests:missing_item" }
 					type: "item"
 				}
 			]
@@ -45,17 +48,17 @@
 			tasks: [
 				{
 					id: "280919214599E896"
-					item: { count: 1, id: "nautec:aquarine_steel_ingot" }
+					item: { components: { "ftbquests:missing_item": "nautec:aquarine_steel_ingot" }, count: 1, id: "ftbquests:missing_item" }
 					type: "item"
 				}
 				{
 					id: "72BA5628DCA0217B"
-					item: { count: 1, id: "nautec:gear" }
+					item: { components: { "ftbquests:missing_item": "nautec:gear" }, count: 1, id: "ftbquests:missing_item" }
 					type: "item"
 				}
 				{
 					id: "1104631DD319BED4"
-					item: { count: 1, id: "nautec:whisk" }
+					item: { components: { "ftbquests:missing_item": "nautec:whisk" }, count: 1, id: "ftbquests:missing_item" }
 					type: "item"
 				}
 			]
@@ -67,7 +70,7 @@
 			id: "16B0BF5B7B40D420"
 			tasks: [{
 				id: "36B499ED41913326"
-				item: { count: 1, id: "nautec:mixer" }
+				item: { components: { "ftbquests:missing_item": "nautec:mixer" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 0.0d
@@ -78,7 +81,7 @@
 			id: "3BD13467D522E84D"
 			tasks: [{
 				id: "672FA3B6C0871520"
-				item: { count: 1, id: "nautec:eas_bucket" }
+				item: { components: { "ftbquests:missing_item": "nautec:eas_bucket" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 1.5d
@@ -89,7 +92,7 @@
 			id: "5CD0544457316419"
 			tasks: [{
 				id: "5E1A159F654531B3"
-				item: { count: 1, id: "oritech:enderic_lens" }
+				item: { components: { "ftbquests:missing_item": "oritech:enderic_lens" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 13.0d
@@ -100,7 +103,7 @@
 			id: "571631E476B40498"
 			tasks: [{
 				id: "129A5AA490DE163D"
-				item: { count: 1, id: "oritech:laser_arm_block" }
+				item: { components: { "ftbquests:missing_item": "oritech:laser_arm_block" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 13.5d
@@ -111,7 +114,7 @@
 			id: "469E9AB8E73867C7"
 			tasks: [{
 				id: "33B55073C6B6BC3C"
-				item: { count: 1, id: "oritech:fluxite" }
+				item: { components: { "ftbquests:missing_item": "oritech:fluxite" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 15.0d
@@ -122,7 +125,7 @@
 			id: "13459D73924CCC47"
 			tasks: [{
 				id: "6B29EB7AD80ED4E5"
-				item: { count: 1, id: "oritech:energite_ingot" }
+				item: { components: { "ftbquests:missing_item": "oritech:energite_ingot" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 15.5d
@@ -133,7 +136,7 @@
 			id: "1ED4929A778D5B2A"
 			tasks: [{
 				id: "0590EFD6B758D88A"
-				item: { count: 1, id: "electrodynamics:circuitbasic" }
+				item: { components: { "ftbquests:missing_item": "electrodynamics:circuitbasic" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 29.0d
@@ -157,7 +160,7 @@
 			id: "14D84304D9E3B6CE"
 			tasks: [{
 				id: "6F60E2171889D2F1"
-				item: { count: 1, id: "electrodynamics:wiremill" }
+				item: { components: { "ftbquests:missing_item": "electrodynamics:wiremill" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 29.5d
@@ -169,12 +172,12 @@
 			tasks: [
 				{
 					id: "0334B793AB9B5597"
-					item: { count: 1, id: "electrodynamics:wirecopper" }
+					item: { components: { "ftbquests:missing_item": "electrodynamics:wirecopper" }, count: 1, id: "ftbquests:missing_item" }
 					type: "item"
 				}
 				{
 					id: "66781A2D74FE8AB7"
-					item: { count: 1, id: "electrodynamics:coil" }
+					item: { components: { "ftbquests:missing_item": "electrodynamics:coil" }, count: 1, id: "ftbquests:missing_item" }
 					type: "item"
 				}
 			]
@@ -186,7 +189,7 @@
 			id: "31F6B900AE1DE4CD"
 			tasks: [{
 				id: "5F18EB952E7E25DB"
-				item: { count: 1, id: "electrodynamics:motor" }
+				item: { components: { "ftbquests:missing_item": "electrodynamics:motor" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 31.0d
@@ -197,7 +200,7 @@
 			id: "15911FF54D682CBE"
 			tasks: [{
 				id: "4EEF0318D390C8BF"
-				item: { count: 1, id: "electrodynamics:electricfurnace" }
+				item: { components: { "ftbquests:missing_item": "electrodynamics:electricfurnace" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 32.5d
@@ -208,7 +211,7 @@
 			id: "134DEA1D6762FF9D"
 			tasks: [{
 				id: "57264D83BB7854CE"
-				item: { count: 1, id: "electrodynamics:electricarcfurnace" }
+				item: { components: { "ftbquests:missing_item": "electrodynamics:electricarcfurnace" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 33.5d
@@ -219,7 +222,7 @@
 			id: "265F519580EB6D88"
 			tasks: [{
 				id: "64A7B97B054852B2"
-				item: { count: 1, id: "nautec:cast_iron_ingot" }
+				item: { components: { "ftbquests:missing_item": "nautec:cast_iron_ingot" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 34.0d
@@ -230,7 +233,7 @@
 			id: "7CC2C029B63C79E0"
 			tasks: [{
 				id: "6957A09C146B27BF"
-				item: { count: 1, id: "electrodynamics:circuitadvanced" }
+				item: { components: { "ftbquests:missing_item": "electrodynamics:circuitadvanced" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 43.5d
@@ -263,7 +266,7 @@
 			id: "1E4FCB9689875720"
 			tasks: [{
 				id: "45B5A18A8CF29B1A"
-				item: { count: 1, id: "electrodynamics:mineralcrusher" }
+				item: { components: { "ftbquests:missing_item": "electrodynamics:mineralcrusher" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 45.0d
@@ -275,12 +278,12 @@
 			tasks: [
 				{
 					id: "0730C68F6669D79B"
-					item: { count: 1, id: "electrodynamics:oxidedititanium" }
+					item: { components: { "ftbquests:missing_item": "electrodynamics:oxidedititanium" }, count: 1, id: "ftbquests:missing_item" }
 					type: "item"
 				}
 				{
 					id: "6BA5E3D9BA3A775F"
-					item: { count: 1, id: "electrodynamics:ingottitanium" }
+					item: { components: { "ftbquests:missing_item": "electrodynamics:ingottitanium" }, count: 1, id: "ftbquests:missing_item" }
 					type: "item"
 				}
 			]
@@ -800,12 +803,12 @@
 			tasks: [
 				{
 					id: "041ECE54753657EE"
-					item: { count: 1, id: "nautec:cast_iron_rod" }
+					item: { components: { "ftbquests:missing_item": "nautec:cast_iron_rod" }, count: 1, id: "ftbquests:missing_item" }
 					type: "item"
 				}
 				{
 					id: "2461EDDD685EEBA0"
-					item: { count: 1, id: "nautec:aquarine_steel_pickaxe" }
+					item: { components: { "ftbquests:missing_item": "nautec:aquarine_steel_pickaxe" }, count: 1, id: "ftbquests:missing_item" }
 					type: "item"
 				}
 			]
@@ -818,12 +821,12 @@
 			tasks: [
 				{
 					id: "203BD2A3F035007B"
-					item: { count: 1, id: "nautec:damaged_aquatic_chip" }
+					item: { components: { "ftbquests:missing_item": "nautec:damaged_aquatic_chip" }, count: 1, id: "ftbquests:missing_item" }
 					type: "item"
 				}
 				{
 					id: "7427F053BA00CE08"
-					item: { count: 1, id: "nautec:aquatic_chip" }
+					item: { components: { "ftbquests:missing_item": "nautec:aquatic_chip" }, count: 1, id: "ftbquests:missing_item" }
 					type: "item"
 				}
 			]

@@ -4,7 +4,10 @@
 	filename: "6_2F7E23BEECBD27DA"
 	group: "2E4B0EE5C08A026B"
 	icon: {
-		id: "oritech:magnetic_coil"
+		components: {
+			"ftbquests:missing_item": "oritech:magnetic_coil"
+		}
+		id: "ftbquests:missing_item"
 	}
 	id: "2F7E23BEECBD27DA"
 	order_index: 1
@@ -16,7 +19,7 @@
 			tasks: [{
 				count: 2L
 				id: "0135CDA677437F09"
-				item: { count: 1, id: "oritech:magnetic_coil" }
+				item: { components: { "ftbquests:missing_item": "oritech:magnetic_coil" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 0.0d
@@ -28,13 +31,13 @@
 			tasks: [
 				{
 					id: "6637CCA2F925FF68"
-					item: { count: 1, id: "oritech:basic_generator_block" }
+					item: { components: { "ftbquests:missing_item": "oritech:basic_generator_block" }, count: 1, id: "ftbquests:missing_item" }
 					type: "item"
 				}
 				{
 					count: 4L
 					id: "73CDBF0EDD5D5BBD"
-					item: { count: 1, id: "oritech:energy_pipe" }
+					item: { components: { "ftbquests:missing_item": "oritech:energy_pipe" }, count: 1, id: "ftbquests:missing_item" }
 					type: "item"
 				}
 			]
@@ -50,13 +53,13 @@
 			tasks: [
 				{
 					id: "52A3D6A3C264ED7A"
-					item: { count: 1, id: "oritech:foundry_block" }
+					item: { components: { "ftbquests:missing_item": "oritech:foundry_block" }, count: 1, id: "ftbquests:missing_item" }
 					type: "item"
 				}
 				{
 					count: 3L
 					id: "690A1BF5EAABF363"
-					item: { count: 1, id: "oritech:machine_core_1" }
+					item: { components: { "ftbquests:missing_item": "oritech:machine_core_1" }, count: 1, id: "ftbquests:missing_item" }
 					type: "item"
 				}
 			]
@@ -68,7 +71,7 @@
 			id: "2C79D90125FF1BCA"
 			tasks: [{
 				id: "1AD0452D2F2224CD"
-				item: { count: 1, id: "oritech:adamant_ingot" }
+				item: { components: { "ftbquests:missing_item": "oritech:adamant_ingot" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 8.5d
@@ -79,7 +82,7 @@
 			id: "3756B701E85AFD43"
 			tasks: [{
 				id: "7798D20A29307281"
-				item: { count: 1, id: "oritech:assembler_block" }
+				item: { components: { "ftbquests:missing_item": "oritech:assembler_block" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 9.0d
@@ -93,7 +96,7 @@
 			id: "60203BD5A024FF45"
 			tasks: [{
 				id: "594A3348084230F7"
-				item: { count: 1, id: "oritech:processing_unit" }
+				item: { components: { "ftbquests:missing_item": "oritech:processing_unit" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 10.5d
@@ -104,7 +107,7 @@
 			id: "4B18E1227807C4D5"
 			tasks: [{
 				id: "119C77FF04FD11D9"
-				item: { count: 1, id: "oritech:pulverizer_block" }
+				item: { components: { "ftbquests:missing_item": "oritech:pulverizer_block" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 12.0d
@@ -116,17 +119,17 @@
 			tasks: [
 				{
 					id: "1A30BD262D98857B"
-					item: { count: 1, id: "oritech:biomass" }
+					item: { components: { "ftbquests:missing_item": "oritech:biomass" }, count: 1, id: "ftbquests:missing_item" }
 					type: "item"
 				}
 				{
 					id: "0E66291C08CE70D5"
-					item: { count: 1, id: "oritech:biomass_block" }
+					item: { components: { "ftbquests:missing_item": "oritech:biomass_block" }, count: 1, id: "ftbquests:missing_item" }
 					type: "item"
 				}
 				{
 					id: "3B79EAF2C9DCDCB3"
-					item: { count: 1, id: "oritech:raw_biopolymer" }
+					item: { components: { "ftbquests:missing_item": "oritech:raw_biopolymer" }, count: 1, id: "ftbquests:missing_item" }
 					type: "item"
 				}
 			]
@@ -141,7 +144,7 @@
 			id: "5DF685388B6C811A"
 			tasks: [{
 				id: "3B50207D805EC1B2"
-				item: { count: 1, id: "oritech:biosteel_ingot" }
+				item: { components: { "ftbquests:missing_item": "oritech:biosteel_ingot" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 13.0d
@@ -451,7 +454,7 @@
 			tasks: [{
 				count: 4L
 				id: "4870540E9948F5ED"
-				item: { count: 1, id: "oritech:electrum_ingot" }
+				item: { components: { "ftbquests:missing_item": "oritech:electrum_ingot" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 3.5d
@@ -589,7 +592,7 @@
 			id: "06C70FABB3143298"
 			tasks: [{
 				id: "2AFA52249F99EA4E"
-				item: { count: 1, id: "oritech:motor" }
+				item: { components: { "ftbquests:missing_item": "oritech:motor" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 1.5d
@@ -604,17 +607,17 @@
 			tasks: [
 				{
 					id: "26EE092697857237"
-					item: { count: 1, id: "oritech:centrifuge_block" }
+					item: { components: { "ftbquests:missing_item": "oritech:centrifuge_block" }, count: 1, id: "ftbquests:missing_item" }
 					type: "item"
 				}
 				{
 					id: "0946F02CA55D3808"
-					item: { count: 1, id: "oritech:machine_fluid_addon" }
+					item: { components: { "ftbquests:missing_item": "oritech:machine_fluid_addon" }, count: 1, id: "ftbquests:missing_item" }
 					type: "item"
 				}
 				{
 					id: "3F57672B6C14EFD0"
-					item: { count: 1, id: "oritech:machine_core_1" }
+					item: { components: { "ftbquests:missing_item": "oritech:machine_core_1" }, count: 1, id: "ftbquests:missing_item" }
 					type: "item"
 				}
 			]
@@ -626,7 +629,7 @@
 			id: "541A01BEA9DA6E10"
 			tasks: [{
 				id: "639629C5E263FE4A"
-				item: { count: 1, id: "oritech:polymer_resin" }
+				item: { components: { "ftbquests:missing_item": "oritech:polymer_resin" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 4.5d
@@ -641,12 +644,12 @@
 			tasks: [
 				{
 					id: "1CB6DAEA0A4A34B3"
-					item: { count: 1, id: "oritech:plastic_sheet" }
+					item: { components: { "ftbquests:missing_item": "oritech:plastic_sheet" }, count: 1, id: "ftbquests:missing_item" }
 					type: "item"
 				}
 				{
 					id: "17EA62A2341CE6BA"
-					item: { count: 1, id: "oritech:carbon_fibre_strands" }
+					item: { components: { "ftbquests:missing_item": "oritech:carbon_fibre_strands" }, count: 1, id: "ftbquests:missing_item" }
 					type: "item"
 				}
 			]
@@ -863,7 +866,7 @@
 			id: "5BCFB59A3E06E047"
 			tasks: [{
 				id: "3C539E9C6E9AC20A"
-				item: { count: 1, id: "oritech:still_oil_bucket" }
+				item: { components: { "ftbquests:missing_item": "oritech:still_oil_bucket" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 3.5d
@@ -874,7 +877,7 @@
 			id: "295F2C0DECFDAD74"
 			tasks: [{
 				id: "30DD261C6B23F648"
-				item: { count: 1, id: "integrateddynamics:squeezer" }
+				item: { components: { "ftbquests:missing_item": "integrateddynamics:squeezer" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 5.5d
@@ -885,7 +888,7 @@
 			id: "36B71066D2FF802B"
 			tasks: [{
 				id: "5890157117C2771B"
-				item: { count: 1, id: "oritech:coal_dust" }
+				item: { components: { "ftbquests:missing_item": "oritech:coal_dust" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 7.0d
@@ -951,7 +954,7 @@
 			tasks: [{
 				count: 4L
 				id: "13A1FB5DF008D1F3"
-				item: { count: 1, id: "electrodynamics:plateiron" }
+				item: { components: { "ftbquests:missing_item": "electrodynamics:plateiron" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 7.0d

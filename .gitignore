@@ -12,6 +12,7 @@ launcher_profiles.json
 command_history.txt
 
 .mixin.out/
+config/attributefix/
 backups/
 dynamic-data-pack-cache/
 dynamic-resource-pack-cache/
