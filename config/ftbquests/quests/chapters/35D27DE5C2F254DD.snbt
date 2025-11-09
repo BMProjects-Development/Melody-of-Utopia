@@ -387,8 +387,8 @@
 			id: "295366864C3A8BF1"
 			size: 1.3d
 			tasks: [{
-				id: "4CC5522A342463CC"
-				item: { components: { "ftbquests:missing_item": "oritech:steel_ingot" }, count: 1, id: "ftbquests:missing_item" }
+				id: "1043DD2E40445104"
+				item: { count: 1, id: "oritech:steel_ingot" }
 				type: "item"
 			}]
 			x: 39.5d
@@ -658,14 +658,14 @@
 			tasks: [
 				{
 					count: 3L
-					id: "64429BA4E6AE2AE5"
-					item: { components: { "ftbquests:missing_item": "oritech:raw_nickel" }, count: 1, id: "ftbquests:missing_item" }
+					id: "059C5EB12FAA4763"
+					item: { count: 1, id: "oritech:raw_nickel" }
 					type: "item"
 				}
 				{
 					count: 3L
-					id: "558C7422A78132EB"
-					item: { components: { "ftbquests:missing_item": "oritech:nickel_ingot" }, count: 1, id: "ftbquests:missing_item" }
+					id: "201FCA410E58A215"
+					item: { count: 1, id: "oritech:nickel_ingot" }
 					type: "item"
 				}
 			]

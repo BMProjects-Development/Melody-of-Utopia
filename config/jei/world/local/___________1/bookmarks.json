@@ -1,4 +1,3 @@
 [
-  {"version":2},
-  {"ingredient":{"id":"industrialupgrade:smeltery/smeltery_controller"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+  {"version":2}
 ]

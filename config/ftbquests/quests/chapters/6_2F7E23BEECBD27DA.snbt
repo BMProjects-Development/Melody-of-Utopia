@@ -262,7 +262,7 @@
 			id: "4BD18509B2B40F84"
 			tasks: [{
 				id: "6CD74BB145B56E8A"
-				item: { count: 1, id: "malum:crude_scythe" }
+				item: { components: { "ftbquests:missing_item": "malum:crude_scythe" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 26.0d
@@ -273,7 +273,7 @@
 			id: "4052F04C1F764A3B"
 			tasks: [{
 				id: "150B329D85EDA0B8"
-				item: { count: 1, id: "malum:spirit_altar" }
+				item: { components: { "ftbquests:missing_item": "malum:spirit_altar" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 26.0d
@@ -287,7 +287,7 @@
 			id: "7D59D8CE0744BCE9"
 			tasks: [{
 				id: "33C92B32AA2B6BB2"
-				item: { count: 1, id: "malum:hex_ash" }
+				item: { components: { "ftbquests:missing_item": "malum:hex_ash" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 27.0d
@@ -319,7 +319,7 @@
 			id: "4AE2492ACE20C190"
 			tasks: [{
 				id: "38E5301A1D0E531C"
-				item: { count: 1, id: "malum:refined_soulstone" }
+				item: { components: { "ftbquests:missing_item": "malum:refined_soulstone" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 25.5d
@@ -671,7 +671,7 @@
 			id: "60FD3FC5FE212DDE"
 			tasks: [{
 				id: "622F6972EAB83376"
-				item: { count: 1, id: "malum:raw_soulstone" }
+				item: { components: { "ftbquests:missing_item": "malum:raw_soulstone" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 24.0d
@@ -682,7 +682,7 @@
 			id: "786063A9FD9502CB"
 			tasks: [{
 				id: "618B29FAA1A20ECA"
-				item: { count: 1, id: "malum:tainted_rock" }
+				item: { components: { "ftbquests:missing_item": "malum:tainted_rock" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 28.0d
@@ -694,12 +694,12 @@
 			tasks: [
 				{
 					id: "71E0B9443BA7EA5E"
-					item: { count: 1, id: "malum:spirit_crucible" }
+					item: { components: { "ftbquests:missing_item": "malum:spirit_crucible" }, count: 1, id: "ftbquests:missing_item" }
 					type: "item"
 				}
 				{
 					id: "2DF41532287BE287"
-					item: { count: 1, id: "malum:alchemical_impetus" }
+					item: { components: { "ftbquests:missing_item": "malum:alchemical_impetus" }, count: 1, id: "ftbquests:missing_item" }
 					type: "item"
 				}
 			]
@@ -711,7 +711,7 @@
 			id: "7AE176460ECCA694"
 			tasks: [{
 				id: "1070D36C729CD944"
-				item: { count: 1, id: "malum:twisted_rock" }
+				item: { components: { "ftbquests:missing_item": "malum:twisted_rock" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 26.0d
@@ -722,7 +722,7 @@
 			id: "5097AB98FE834E41"
 			tasks: [{
 				id: "1663F709A4038B65"
-				item: { count: 1, id: "malum:alchemical_calx" }
+				item: { components: { "ftbquests:missing_item": "malum:alchemical_calx" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 27.0d

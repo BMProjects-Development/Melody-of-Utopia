@@ -357,7 +357,7 @@
 			id: "72682631B8BFF43D"
 			tasks: [{
 				id: "7AC16A7A8C3580DD"
-				item: { count: 1, id: "iceandfire:fire_dragon_heart" }
+				item: { components: { "ftbquests:missing_item": "iceandfire:fire_dragon_heart" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 21.5d
@@ -371,7 +371,7 @@
 			id: "0180C5A7B86B0C17"
 			tasks: [{
 				id: "009C3082D4DFB676"
-				item: { count: 1, id: "iceandfire:dragonforge_fire_core_disabled" }
+				item: { components: { "ftbquests:missing_item": "iceandfire:dragonforge_fire_core_disabled" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 23.0d
@@ -382,7 +382,7 @@
 			id: "0D71635CC829EBE9"
 			tasks: [{
 				id: "11E5DCAB5E7244AF"
-				item: { count: 1, id: "iceandfire:dragonscales_red" }
+				item: { components: { "ftbquests:missing_item": "iceandfire:dragonscales_red" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 20.5d
@@ -393,7 +393,7 @@
 			id: "1C073645C724F5DC"
 			tasks: [{
 				id: "0AA632FA1EB831BB"
-				item: { count: 1, id: "iceandfire:dragonscale_red" }
+				item: { components: { "ftbquests:missing_item": "iceandfire:dragonscale_red" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 21.5d
@@ -404,7 +404,7 @@
 			id: "7D15686E90004BB8"
 			tasks: [{
 				id: "48961B7FE199AC56"
-				item: { count: 1, id: "iceandfire:dragonforge_fire_brick" }
+				item: { components: { "ftbquests:missing_item": "iceandfire:dragonforge_fire_brick" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 22.5d
@@ -425,7 +425,7 @@
 			id: "5DF91E93E9D48553"
 			tasks: [{
 				id: "6AD3214D298F2275"
-				item: { count: 1, id: "iceandfire:dragonsteel_fire_ingot" }
+				item: { components: { "ftbquests:missing_item": "iceandfire:dragonsteel_fire_ingot" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 25.0d
@@ -677,7 +677,7 @@
 			id: "570B25B5845441E7"
 			tasks: [{
 				id: "440E38599D518F6E"
-				item: { count: 1, id: "malum:hallowed_gold_ingot" }
+				item: { components: { "ftbquests:missing_item": "malum:hallowed_gold_ingot" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 6.0d
@@ -777,7 +777,7 @@
 			id: "2097CFC356D14F52"
 			tasks: [{
 				id: "784E9EF24077F604"
-				item: { count: 1, id: "malum:convoluted_lens" }
+				item: { components: { "ftbquests:missing_item": "malum:convoluted_lens" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 8.0d
