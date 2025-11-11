@@ -769,7 +769,7 @@
 				type: "checkmark"
 			}]
 			x: 1.0d
-			y: -1.0d
+			y: -1.5d
 		}
 		{
 			dependencies: ["05A49A123E4BBBE5"]
@@ -779,7 +779,7 @@
 				type: "checkmark"
 			}]
 			x: 0.0d
-			y: -2.0d
+			y: -2.5d
 		}
 		{
 			dependencies: ["074E94714B8207EA"]
@@ -920,7 +920,7 @@
 				type: "checkmark"
 			}]
 			x: 1.0d
-			y: -4.5d
+			y: -5.0d
 		}
 		{
 			dependencies: ["6F7FE5EA2D35971B"]
@@ -930,7 +930,7 @@
 				type: "checkmark"
 			}]
 			x: 0.0d
-			y: -3.5d
+			y: -4.0d
 		}
 		{
 			dependencies: ["295366864C3A8BF1"]
@@ -942,7 +942,7 @@
 				type: "checkmark"
 			}]
 			x: 38.5d
-			y: 1.0d
+			y: 1.5d
 		}
 		{
 			dependencies: ["4D8F2EB6FF90D551"]
@@ -952,7 +952,7 @@
 				type: "checkmark"
 			}]
 			x: 39.5d
-			y: 2.0d
+			y: 2.5d
 		}
 		{
 			dependencies: ["1658E1EB397D9E67"]
@@ -962,7 +962,7 @@
 				type: "checkmark"
 			}]
 			x: 39.5d
-			y: 3.5d
+			y: 4.0d
 		}
 		{
 			dependencies: ["750E00E766E69612"]
@@ -972,7 +972,7 @@
 				type: "checkmark"
 			}]
 			x: 38.5d
-			y: 4.5d
+			y: 5.0d
 		}
 		{
 			dependencies: ["05A49A123E4BBBE5"]
@@ -982,7 +982,7 @@
 				type: "checkmark"
 			}]
 			x: 2.0d
-			y: -2.0d
+			y: -2.5d
 		}
 		{
 			dependencies: ["0CEC9DBAD16BC8F1"]
@@ -1047,359 +1047,7 @@
 				type: "checkmark"
 			}]
 			x: 37.5d
-			y: 2.0d
-		}
-		{
-			id: "14699069858368D7"
-			tasks: [{
-				id: "20EA2CFCAF7ED67B"
-				type: "checkmark"
-			}]
-			x: 1.0d
-			y: 8.0d
-		}
-		{
-			dependencies: ["14699069858368D7"]
-			id: "178C2ADD4033CE90"
-			tasks: [
-				{
-					id: "5B0AB0F900D9DF23"
-					item: { count: 1, id: "industrialupgrade:block_anvil/block_anvil" }
-					type: "item"
-				}
-				{
-					id: "596BA8BC9196028E"
-					item: { count: 1, id: "industrialupgrade:forge_hammer" }
-					type: "item"
-				}
-			]
-			x: 2.5d
-			y: 9.0d
-		}
-		{
-			dependencies: ["14699069858368D7"]
-			id: "1069E8974C326D13"
-			tasks: [{
-				count: 16L
-				id: "671E341BFFDE1BB6"
-				item: { count: 1, id: "industrialupgrade:crafting_elements/crafting_773_element" }
-				type: "item"
-			}]
-			x: 2.5d
-			y: 7.0d
-		}
-		{
-			dependencies: [
-				"178C2ADD4033CE90"
-				"1069E8974C326D13"
-			]
-			id: "2648AC72FBF44C5B"
-			tasks: [
-				{
-					id: "0D6C464D8AC6EA6F"
-					item: { count: 1, id: "industrialupgrade:smeltery/smeltery_controller" }
-					type: "item"
-				}
-				{
-					count: 3L
-					id: "2410D37D68435B4B"
-					item: { count: 1, id: "industrialupgrade:smeltery/smeltery_furnace" }
-					type: "item"
-				}
-				{
-					id: "38FE366874F19CEC"
-					item: { count: 1, id: "industrialupgrade:smeltery/smeltery_casting" }
-					type: "item"
-				}
-				{
-					count: 18L
-					id: "300B229DCCD9ECA8"
-					item: { count: 1, id: "industrialupgrade:smeltery/smeltery_tank" }
-					type: "item"
-				}
-				{
-					count: 3L
-					id: "136A2E5C066075D1"
-					item: { count: 1, id: "industrialupgrade:smeltery/smeltery_fuel_tank" }
-					type: "item"
-				}
-				{
-					count: 72L
-					id: "0C0C985A30752AB0"
-					item: { count: 1, id: "industrialupgrade:smeltery/smeltery_casing" }
-					type: "item"
-				}
-			]
-			x: 4.0d
-			y: 8.0d
-		}
-		{
-			dependencies: ["2648AC72FBF44C5B"]
-			id: "5970D052A087257D"
-			tasks: [
-				{
-					id: "5D948463A61F16B3"
-					item: { count: 1, id: "industrialupgrade:crafting_elements/crafting_497_element" }
-					type: "item"
-				}
-				{
-					id: "551C2CB69E031091"
-					item: { count: 1, id: "industrialupgrade:crafting_elements/crafting_496_element" }
-					type: "item"
-				}
-			]
-			x: 5.5d
-			y: 8.0d
-		}
-		{
-			dependencies: ["5970D052A087257D"]
-			id: "75EDF4F8DA62E4EA"
-			tasks: [{
-				count: 8L
-				id: "4CDDA10B43DA8DAD"
-				item: { count: 1, id: "industrialupgrade:itemingots/electrum_ingot" }
-				type: "item"
-			}]
-			x: 7.0d
-			y: 7.0d
-		}
-		{
-			dependencies: ["5970D052A087257D"]
-			id: "0ABF1C8DEF081FB9"
-			tasks: [{
-				count: 8L
-				id: "6D855DA1EA953FC3"
-				item: { count: 1, id: "industrialupgrade:alloyingot/ferromanganese" }
-				type: "item"
-			}]
-			x: 7.0d
-			y: 9.0d
-		}
-		{
-			dependencies: ["75EDF4F8DA62E4EA"]
-			id: "6AD246B731536AC1"
-			tasks: [{
-				id: "09B3C37933224171"
-				item: { count: 1, id: "industrialupgrade:block_squeezer/squeezer" }
-				type: "item"
-			}]
-			x: 7.0d
-			y: 5.5d
-		}
-		{
-			dependencies: ["6AD246B731536AC1"]
-			id: "3B05DD73CE3B866C"
-			tasks: [{
-				id: "765242D467D62796"
-				item: { count: 1, id: "industrialupgrade:dryer/dryer" }
-				type: "item"
-			}]
-			x: 8.5d
-			y: 5.5d
-		}
-		{
-			dependencies: ["3B05DD73CE3B866C"]
-			id: "56D66BCB4DF19FBA"
-			tasks: [
-				{
-					count: 4L
-					id: "7FF5A77104C1268A"
-					item: { count: 1, id: "industrialupgrade:raw_latex" }
-					type: "item"
-				}
-				{
-					count: 4L
-					id: "68BB5845E399C08D"
-					item: { count: 1, id: "industrialupgrade:crafting_elements/crafting_290_element" }
-					type: "item"
-				}
-			]
-			x: 10.0d
-			y: 5.5d
-		}
-		{
-			dependencies: ["56D66BCB4DF19FBA"]
-			id: "7904DB5B4B1534A8"
-			tasks: [{
-				id: "2FFEFFB314FB9F8A"
-				item: { count: 1, id: "industrialupgrade:barrel/barrel" }
-				type: "item"
-			}]
-			x: 11.5d
-			y: 5.5d
-		}
-		{
-			dependencies: [
-				"3B05DD73CE3B866C"
-				"6AD246B731536AC1"
-			]
-			id: "7266E806B181FEE2"
-			tasks: [{
-				count: 4L
-				id: "42D4D47B7DAD1AD3"
-				item: { count: 1, id: "industrialupgrade:crop/crop" }
-				type: "item"
-			}]
-			x: 8.5d
-			y: 4.0d
-		}
-		{
-			dependencies: ["7266E806B181FEE2"]
-			id: "604A6223FC02161E"
-			tasks: [
-				{
-					id: "04BAD8FB9269972F"
-					item: { count: 1, id: "industrialupgrade:hive/forest_hive" }
-					type: "item"
-				}
-				{
-					id: "09670FFF360E993E"
-					item: { count: 1, id: "industrialupgrade:energy/net" }
-					type: "item"
-				}
-				{
-					id: "42D9E882B87A979D"
-					item: { count: 1, id: "industrialupgrade:apiary/apiary" }
-					type: "item"
-				}
-			]
-			x: 10.0d
-			y: 4.0d
-		}
-		{
-			dependencies: ["75EDF4F8DA62E4EA"]
-			id: "490A46F4AB35B7DF"
-			tasks: [{
-				id: "636BCD22233B809B"
-				item: { count: 1, id: "industrialupgrade:primal_fluid_heater/primal_fluid_heater" }
-				type: "item"
-			}]
-			x: 8.5d
-			y: 7.0d
-		}
-		{
-			dependencies: ["0ABF1C8DEF081FB9"]
-			id: "5C19B7009103882B"
-			tasks: [{
-				id: "45F3A13A6500345C"
-				item: { count: 1, id: "industrialupgrade:energy/molot" }
-				type: "item"
-			}]
-			x: 8.5d
-			y: 9.0d
-		}
-		{
-			dependencies: ["5C19B7009103882B"]
-			id: "2F3AAD830CC8756A"
-			tasks: [{
-				id: "20EB0077A9D59107"
-				item: { count: 1, id: "minecraft:diamond" }
-				type: "item"
-			}]
-			x: 10.0d
-			y: 9.0d
-		}
-		{
-			dependencies: ["0ABF1C8DEF081FB9"]
-			id: "2806452B09B55799"
-			tasks: [{
-				id: "25BCF6BCFB12825C"
-				item: { count: 1, id: "industrialupgrade:compressor/compressor" }
-				type: "item"
-			}]
-			x: 10.0d
-			y: 10.5d
-		}
-		{
-			dependencies: ["0ABF1C8DEF081FB9"]
-			id: "29EF8C87F80967F0"
-			tasks: [{
-				id: "5BDF0066121543B9"
-				item: { count: 1, id: "industrialupgrade:basemachine3/rolling_machine" }
-				type: "item"
-			}]
-			x: 8.5d
-			y: 10.5d
-		}
-		{
-			dependencies: ["0ABF1C8DEF081FB9"]
-			id: "3731F2744D772AA4"
-			tasks: [{
-				id: "5CA3A009C7B262DF"
-				item: { count: 1, id: "industrialupgrade:primal_wire_insulator/primal_wire_insulator" }
-				type: "item"
-			}]
-			x: 7.0d
-			y: 10.5d
-		}
-		{
-			dependencies: ["2806452B09B55799"]
-			id: "6463B48A708FAC79"
-			tasks: [{
-				id: "26FEECB9DE554CF2"
-				item: { count: 1, id: "industrialupgrade:energy/iron_hammer" }
-				type: "item"
-			}]
-			x: 10.0d
-			y: 12.0d
-		}
-		{
-			dependencies: ["0ABF1C8DEF081FB9"]
-			id: "6A64C756FA241654"
-			tasks: [{
-				id: "1949EFC24A70EB99"
-				item: { count: 1, id: "industrialupgrade:macerator/macerator" }
-				type: "item"
-			}]
-			x: 5.5d
-			y: 10.5d
-		}
-		{
-			dependencies: ["6A64C756FA241654"]
-			id: "0D6A42A5E3937C95"
-			tasks: [{
-				count: 4L
-				id: "0B1CC589F39F586F"
-				item: { count: 1, id: "industrialupgrade:itemdust/silicon_dust" }
-				type: "item"
-			}]
-			x: 5.5d
-			y: 12.0d
-		}
-		{
-			dependencies: ["0D6A42A5E3937C95"]
-			id: "34927EF98900FFA5"
-			tasks: [{
-				id: "5DC9A7DB9ACDE063"
-				item: { count: 1, id: "industrialupgrade:primal_silicon_crystal_handler/primal_silicon_crystal_handler" }
-				type: "item"
-			}]
-			x: 7.0d
-			y: 12.0d
-		}
-		{
-			dependencies: ["34927EF98900FFA5"]
-			id: "7B7ADC6B504E1FF8"
-			tasks: [{
-				id: "6505D4E46EE1DB16"
-				item: { count: 1, id: "industrialupgrade:primal_fluid_integrator/primal_fluid_integrator" }
-				type: "item"
-			}]
-			x: 7.0d
-			y: 13.5d
-		}
-		{
-			dependencies: ["2806452B09B55799"]
-			id: "73D1B36D8F0EFDC8"
-			shape: "arcane_rsquare"
-			size: 1.5d
-			tasks: [{
-				id: "251D9A7C97E78AB6"
-				item: { count: 1, id: "industrialupgrade:blockresource/steam_machine" }
-				type: "item"
-			}]
-			x: 11.5d
-			y: 10.5d
+			y: 2.5d
 		}
 	]
 }

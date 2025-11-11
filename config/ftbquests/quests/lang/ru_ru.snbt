@@ -132,7 +132,6 @@
 	quest.11A98FF1161FD3E6.quest_subtitle: "Более горячий!"
 	quest.129E548CE843AFE4.quest_subtitle: "Переход в 3 Главу!"
 	quest.13C4B5C49BA91BA5.quest_desc: ["Ну, похоже это последнее улучшение что я могу сделать, недурно однако, хотя &9незерит&r и не так сложно добыть."]
-	quest.14699069858368D7.quest_desc: ["Впишите её потом в основную прогрессию)"]
 	quest.14F5B5F6068C0DA3.quest_subtitle: "Теперь можно убивать Ночного лича!"
 	quest.15E16262CBF5A57C.quest_desc: ["Нужен для работы с сундуками и прочим хранилищным"]
 	quest.171754CFAAEB8DE6.quest_desc: [
@@ -214,7 +213,6 @@
 	quest.245EC0E01AAF5762.quest_subtitle: "Новое ремесло!"
 	quest.245EC0E01AAF5762.title: "Ритуалы"
 	quest.251DE74CA0F8F2B1.quest_subtitle: "Теперь можно убивать Визера!"
-	quest.2648AC72FBF44C5B.quest_subtitle: "Мам, можно нам печку из TConstruct?"
 	quest.2695206C59573E4D.quest_desc: ["Вкусное, жаренное, да еще и сразу в сумке, мечта гурмана!"]
 	quest.270B0FE6C766BEAF.title: "Подпитка через другие моды"
 	quest.2828CEC794A5FDBC.quest_desc: [
@@ -344,7 +342,6 @@
 	]
 	quest.31461F95748CA944.quest_subtitle: "Безумие!"
 	quest.31461F95748CA944.title: "Голос в голове"
-	quest.32308216B127CBDC.quest_desc: ["&9IntegratedDynamics&r - очень сильный мод, позволяет делать вещи пострашнее чем то, что умеет &9AE2&r. Крайне рекомендуем сделать из него первую систему и пару автокрафтов, необычно и забавно. А еще он может &aсделать систему&r &2из всего&r, что умеет хранить предметы... ( не забываем прошлую главу хранилищ ) ^_^"]
 	quest.33A3D100297FF43A.quest_subtitle: "Теперь можно убивать Древнего защитника!"
 	quest.34F025712E0F1C86.quest_desc: ["Да будет свет, внутри сумки"]
 	quest.3655B4AEABB95A39.quest_desc: ["Уничтожитель мусора 2000"]
@@ -651,7 +648,6 @@
 	quest.6E4C72C68461837E.quest_subtitle: "Искусственный интеллект!"
 	quest.6ED44CFC52847C9C.quest_desc: ["Тоже самое, но с фильтрами"]
 	quest.6F2EEAD335A3D5E4.quest_desc: ["Строить из камня еще никогда не было так удобно!"]
-	quest.6F44719C1D6CD7A0.title: "Обогащённое мериловое бревно"
 	quest.6F7FE5EA2D35971B.quest_desc: [
 		"..."
 		""
@@ -757,6 +753,7 @@
 	task.1CB95C7B940E8CB4.title: "Пыль эха"
 	task.1CEE3A254106FEE2.title: "Мировое око: Eternal Starlight"
 	task.1D8F0D3DD5A01EE9.title: "Сундук"
+	task.1E9CAEE695AC6E06.title: "Any #c:dusts/coal"
 	task.1FB7F8658F3B73D5.title: "Мировое око: The Afterdark"
 	task.1FC136ADA9AC686F.title: "Кора"
 	task.20EA2CFCAF7ED67B.title: "Основная ветка IU"
