@@ -1,6 +1,6 @@
 {
 	default_hide_dependency_lines: false
-	default_quest_shape: ""
+	default_quest_shape: "main"
 	filename: "35D27DE5C2F254DD"
 	group: "2E4B0EE5C08A026B"
 	icon: {
@@ -789,6 +789,7 @@
 		{
 			dependencies: ["67A39D30E69F5A1B"]
 			id: "05A49A123E4BBBE5"
+			shape: "story"
 			size: 1.3d
 			tasks: [{
 				id: "2A61C563D75CA7B0"
@@ -800,6 +801,7 @@
 		{
 			dependencies: ["05A49A123E4BBBE5"]
 			id: "6F7FE5EA2D35971B"
+			shape: "story"
 			tasks: [{
 				id: "3A9920E1286C78E8"
 				type: "checkmark"
@@ -941,6 +943,7 @@
 		{
 			dependencies: ["171754CFAAEB8DE6"]
 			id: "31461F95748CA944"
+			shape: "story"
 			tasks: [{
 				id: "578D93553F31DDDB"
 				type: "checkmark"
@@ -951,6 +954,7 @@
 		{
 			dependencies: ["6F7FE5EA2D35971B"]
 			id: "171754CFAAEB8DE6"
+			shape: "story"
 			tasks: [{
 				id: "12B6555B704F798F"
 				type: "checkmark"
@@ -962,6 +966,7 @@
 			dependencies: ["295366864C3A8BF1"]
 			hide_dependency_lines: true
 			id: "4D8F2EB6FF90D551"
+			shape: "story"
 			size: 1.3d
 			tasks: [{
 				id: "493C3A934A237DE0"
@@ -973,6 +978,7 @@
 		{
 			dependencies: ["4D8F2EB6FF90D551"]
 			id: "1658E1EB397D9E67"
+			shape: "story"
 			tasks: [{
 				id: "31A17EBFD8DCCCBD"
 				type: "checkmark"
@@ -983,6 +989,7 @@
 		{
 			dependencies: ["1658E1EB397D9E67"]
 			id: "750E00E766E69612"
+			shape: "story"
 			tasks: [{
 				id: "3B9ED7E57A55ECCE"
 				type: "checkmark"
@@ -993,6 +1000,7 @@
 		{
 			dependencies: ["750E00E766E69612"]
 			id: "0BF0C4495D404421"
+			shape: "story"
 			tasks: [{
 				id: "0D80251162F178F2"
 				type: "checkmark"
@@ -1003,6 +1011,7 @@
 		{
 			dependencies: ["05A49A123E4BBBE5"]
 			id: "6A04B9E5A6B3CB2D"
+			shape: "story"
 			tasks: [{
 				id: "46B339D6C17CE1D7"
 				type: "checkmark"
@@ -1067,6 +1076,7 @@
 		{
 			dependencies: ["4D8F2EB6FF90D551"]
 			id: "6E4C72C68461837E"
+			shape: "story"
 			size: 1.0d
 			tasks: [{
 				id: "52B296B5A8A3C3E1"
