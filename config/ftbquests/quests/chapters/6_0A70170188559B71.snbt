@@ -4,10 +4,7 @@
 	filename: "6_0A70170188559B71"
 	group: "68AC4238A70217F5"
 	icon: {
-		components: {
-			"ftbquests:missing_item": "integrateddynamics:cable"
-		}
-		id: "ftbquests:missing_item"
+		id: "functionalstorage:storage_controller"
 	}
 	id: "0A70170188559B71"
 	order_index: 1
@@ -21,8 +18,8 @@
 				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(functionalstorage:drawer)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			x: -4.5d
-			y: 6.0d
+			x: -2.0d
+			y: -0.5d
 		}
 		{
 			dependencies: ["2D6D76A5F31EB99F"]
@@ -32,8 +29,8 @@
 				item: { count: 1, id: "functionalstorage:compacting_drawer" }
 				type: "item"
 			}]
-			x: -3.0d
-			y: 4.5d
+			x: -1.0d
+			y: -1.5d
 		}
 		{
 			dependencies: ["295F2C0DECFDAD74"]
@@ -44,8 +41,8 @@
 				item: { count: 1, id: "functionalstorage:storage_controller" }
 				type: "item"
 			}]
-			x: -2.5d
-			y: 6.5d
+			x: 0.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["2D6D76A5F31EB99F"]
@@ -55,8 +52,8 @@
 				item: { count: 1, id: "functionalstorage:controller_extension" }
 				type: "item"
 			}]
-			x: -2.0d
-			y: 4.5d
+			x: 0.0d
+			y: -2.0d
 		}
 		{
 			dependencies: ["2D6D76A5F31EB99F"]
@@ -66,8 +63,8 @@
 				item: { count: 1, id: "functionalstorage:linking_tool" }
 				type: "item"
 			}]
-			x: -1.5d
-			y: 5.5d
+			x: 2.0d
+			y: -1.0d
 		}
 		{
 			dependencies: ["2D6D76A5F31EB99F"]
@@ -77,8 +74,8 @@
 				item: { count: 1, id: "functionalstorage:configuration_tool" }
 				type: "item"
 			}]
-			x: -0.5d
-			y: 6.0d
+			x: 2.0d
+			y: 1.0d
 		}
 		{
 			dependencies: ["2D6D76A5F31EB99F"]
@@ -88,8 +85,8 @@
 				item: { count: 1, id: "functionalstorage:copper_upgrade" }
 				type: "item"
 			}]
-			x: -2.0d
-			y: 8.5d
+			x: 2.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["5BE88BD98CF99264"]
@@ -99,8 +96,8 @@
 				item: { count: 1, id: "functionalstorage:gold_upgrade" }
 				type: "item"
 			}]
-			x: -1.0d
-			y: 8.0d
+			x: 3.5d
+			y: -0.5d
 		}
 		{
 			dependencies: ["36B4C456E10B5641"]
@@ -110,8 +107,8 @@
 				item: { count: 1, id: "functionalstorage:diamond_upgrade" }
 				type: "item"
 			}]
-			x: 0.0d
-			y: 8.5d
+			x: 4.5d
+			y: -0.5d
 		}
 		{
 			dependencies: ["7D1DFBAED310DAA5"]
@@ -121,8 +118,8 @@
 				item: { count: 1, id: "functionalstorage:netherite_upgrade" }
 				type: "item"
 			}]
-			x: 1.0d
-			y: 8.0d
+			x: 5.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["5BE88BD98CF99264"]
@@ -132,8 +129,8 @@
 				item: { count: 1, id: "functionalstorage:iron_downgrade" }
 				type: "item"
 			}]
-			x: -1.0d
-			y: 9.0d
+			x: 3.5d
+			y: 0.5d
 		}
 		{
 			dependencies: ["2D6D76A5F31EB99F"]
@@ -143,8 +140,8 @@
 				item: { count: 1, id: "functionalstorage:simple_compacting_drawer" }
 				type: "item"
 			}]
-			x: -3.5d
-			y: 5.5d
+			x: -1.0d
+			y: 1.5d
 		}
 		{
 			dependencies: ["18DCAFE2A48919AC"]
@@ -155,8 +152,8 @@
 				item: { components: { "functionalstorage:direction": "north" }, count: 1, id: "functionalstorage:collector_upgrade" }
 				type: "item"
 			}]
-			x: 7.0d
-			y: 6.5d
+			x: 10.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["18DCAFE2A48919AC"]
@@ -167,8 +164,8 @@
 				item: { components: { "functionalstorage:direction": "north" }, count: 1, id: "functionalstorage:puller_upgrade" }
 				type: "item"
 			}]
-			x: 6.5d
-			y: 7.5d
+			x: 10.0d
+			y: 1.0d
 		}
 		{
 			dependencies: ["18DCAFE2A48919AC"]
@@ -179,8 +176,8 @@
 				item: { components: { "functionalstorage:direction": "north" }, count: 1, id: "functionalstorage:pusher_upgrade" }
 				type: "item"
 			}]
-			x: 4.5d
-			y: 7.5d
+			x: 8.0d
+			y: 1.0d
 		}
 		{
 			dependencies: ["18DCAFE2A48919AC"]
@@ -191,8 +188,8 @@
 				item: { count: 1, id: "functionalstorage:void_upgrade" }
 				type: "item"
 			}]
-			x: 5.5d
-			y: 8.0d
+			x: 9.0d
+			y: 1.5d
 		}
 		{
 			dependencies: ["2D6D76A5F31EB99F"]
@@ -202,8 +199,8 @@
 				item: { count: 1, id: "functionalstorage:ender_drawer" }
 				type: "item"
 			}]
-			x: -0.5d
-			y: 7.0d
+			x: 1.0d
+			y: -1.5d
 		}
 		{
 			dependencies: ["18DCAFE2A48919AC"]
@@ -214,8 +211,8 @@
 				item: { components: { "functionalstorage:slot": 0 }, count: 1, id: "functionalstorage:redstone_upgrade" }
 				type: "item"
 			}]
-			x: 4.5d
-			y: 5.5d
+			x: 8.0d
+			y: -1.0d
 		}
 		{
 			dependencies: ["18DCAFE2A48919AC"]
@@ -226,8 +223,8 @@
 				item: { count: 1, id: "functionalstorage:dripping_upgrade" }
 				type: "item"
 			}]
-			x: 5.5d
-			y: 5.0d
+			x: 9.0d
+			y: -1.5d
 		}
 		{
 			dependencies: ["18DCAFE2A48919AC"]
@@ -238,8 +235,8 @@
 				item: { count: 1, id: "functionalstorage:water_generator_upgrade" }
 				type: "item"
 			}]
-			x: 6.5d
-			y: 5.5d
+			x: 10.0d
+			y: -1.0d
 		}
 		{
 			dependencies: ["18DCAFE2A48919AC"]
@@ -250,8 +247,8 @@
 				item: { count: 1, id: "functionalstorage:obsidian_upgrade" }
 				type: "item"
 			}]
-			x: 4.0d
-			y: 6.5d
+			x: 7.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["2D6D76A5F31EB99F"]
@@ -261,8 +258,8 @@
 				item: { count: 1, id: "functionalstorage:fluid_1" }
 				type: "item"
 			}]
-			x: -4.5d
-			y: 7.0d
+			x: -2.0d
+			y: 0.5d
 		}
 		{
 			dependencies: ["2D6D76A5F31EB99F"]
@@ -272,8 +269,8 @@
 				item: { count: 1, id: "functionalstorage:fluid_2" }
 				type: "item"
 			}]
-			x: -3.0d
-			y: 8.5d
+			x: 1.0d
+			y: 1.5d
 		}
 		{
 			dependencies: ["2D6D76A5F31EB99F"]
@@ -283,8 +280,8 @@
 				item: { count: 1, id: "functionalstorage:fluid_4" }
 				type: "item"
 			}]
-			x: -3.5d
-			y: 7.5d
+			x: 0.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["295F2C0DECFDAD74"]
@@ -294,8 +291,8 @@
 				id: "4B7146CD7E55E4D4"
 				type: "checkmark"
 			}]
-			x: 5.5d
-			y: 6.5d
+			x: 9.0d
+			y: 0.0d
 		}
 	]
 }
