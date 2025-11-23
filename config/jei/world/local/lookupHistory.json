@@ -1,5 +1,6 @@
 [
   {"version":1},
+  {"ingredient":{"id":"coolworktables:primitive_hammer"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"eidolon_repraised:arcane_gold_ingot"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"eidolon_repraised:goblet"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"eidolon_repraised:straw_effigy"},"type":"item_stack","bookmarkType":"INGREDIENT"},
@@ -52,7 +53,6 @@
   {"ingredient":{"id":"eidolon_repraised:pewter_blend"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"eidolon_repraised:pewter_ingot"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"mifa:speed_addon_8","components":{"titanium:augments":{"Speed":9.0}}},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"coolworktables:primitive_hammer"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"appflux:printed_energy_processor"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"appflux:energy_processor"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"industrialforegoing:dryrubber"},"type":"item_stack","bookmarkType":"INGREDIENT"},

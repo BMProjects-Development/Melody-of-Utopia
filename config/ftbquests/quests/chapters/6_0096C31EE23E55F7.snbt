@@ -1,6 +1,6 @@
 {
 	default_hide_dependency_lines: false
-	default_quest_shape: ""
+	default_quest_shape: "main"
 	filename: "6_0096C31EE23E55F7"
 	group: "68AC4238A70217F5"
 	icon: {
@@ -26,7 +26,6 @@
 		{
 			dependencies: ["0B4CF6A2E6510469"]
 			id: "76CEBF2E8AB3C3CC"
-			shape: "eclipse_circle"
 			size: 1.3d
 			tasks: [{
 				id: "1CA84422FBDDC9D9"
@@ -39,7 +38,6 @@
 		{
 			dependencies: ["76CEBF2E8AB3C3CC"]
 			id: "5661D0AA51704E1C"
-			shape: "eclipse_circle"
 			size: 1.3d
 			tasks: [{
 				id: "34C257F544B298A7"
@@ -52,7 +50,6 @@
 		{
 			dependencies: ["5661D0AA51704E1C"]
 			id: "36A7558E23164135"
-			shape: "eclipse_circle"
 			size: 1.3d
 			tasks: [{
 				id: "188004594D44F35F"
@@ -65,7 +62,6 @@
 		{
 			dependencies: ["36A7558E23164135"]
 			id: "414B96E0D9FEC773"
-			shape: "eclipse_circle"
 			size: 1.3d
 			tasks: [{
 				id: "3C426912213381B0"
@@ -78,7 +74,6 @@
 		{
 			dependencies: ["414B96E0D9FEC773"]
 			id: "13C4B5C49BA91BA5"
-			shape: "eclipse_circle"
 			size: 1.3d
 			tasks: [{
 				id: "0CF6AF6080FD56A1"
@@ -411,7 +406,6 @@
 				"583395C7181B9108"
 			]
 			id: "7D64DF9649C6546A"
-			shape: "eclipse_circle"
 			size: 1.3d
 			tasks: [{
 				id: "47CC5DE02624E2B8"
@@ -427,7 +421,6 @@
 				"5661D0AA51704E1C"
 			]
 			id: "3C73E284A7B70771"
-			shape: "eclipse_circle"
 			size: 1.3d
 			tasks: [{
 				id: "365EBDDEEE9BCBA1"
@@ -443,7 +436,6 @@
 				"36A7558E23164135"
 			]
 			id: "2098A593E35E2CD9"
-			shape: "eclipse_circle"
 			size: 1.3d
 			tasks: [{
 				id: "3D86AD43102F4FA7"
@@ -459,7 +451,6 @@
 				"414B96E0D9FEC773"
 			]
 			id: "706224FAEA0561C6"
-			shape: "eclipse_circle"
 			size: 1.3d
 			tasks: [{
 				id: "778F2AE7984BBE8E"
@@ -475,7 +466,6 @@
 				"13C4B5C49BA91BA5"
 			]
 			id: "732DB933486F8DB6"
-			shape: "eclipse_circle"
 			size: 1.3d
 			tasks: [{
 				id: "48D38C0A39BE2A3A"
@@ -524,7 +514,6 @@
 		{
 			dependencies: ["732DB933486F8DB6"]
 			id: "62754C979004F195"
-			shape: "eclipse_circle"
 			size: 1.3d
 			tasks: [{
 				id: "3C1DEAF5523E7E2A"
@@ -936,7 +925,6 @@
 		{
 			dependencies: ["61B2294E5B9CB3B8"]
 			id: "395F6A493D68B54A"
-			shape: "eclipse_circle"
 			size: 1.3d
 			tasks: [{
 				id: "5BFDB38F85E4997D"
@@ -952,7 +940,6 @@
 				"36E529F74BD98ED8"
 			]
 			id: "01E48032489CD6A1"
-			shape: "eclipse_circle"
 			size: 1.3d
 			tasks: [{
 				id: "42D5D323ED2D2805"
@@ -968,7 +955,6 @@
 				"6B1690CA644BEAA9"
 			]
 			id: "5D181330E8C825F9"
-			shape: "eclipse_circle"
 			size: 1.3d
 			tasks: [{
 				id: "6137F2E4447813AB"
@@ -984,7 +970,6 @@
 				"20917E0B85A7D98B"
 			]
 			id: "70B310F93C1151CF"
-			shape: "eclipse_circle"
 			size: 1.3d
 			tasks: [{
 				id: "0C45DE419F7B91AA"
@@ -1000,7 +985,6 @@
 				"0F2D17B268C4D9A4"
 			]
 			id: "6CB84A0CB6F90905"
-			shape: "eclipse_circle"
 			size: 1.3d
 			tasks: [{
 				id: "457EC615B58EDB84"
@@ -1016,7 +1000,6 @@
 				"40536A717038959A"
 			]
 			id: "38C7CEFCD80A6045"
-			shape: "eclipse_circle"
 			size: 1.3d
 			tasks: [{
 				id: "7E03AA2F3D175DAC"
@@ -1065,7 +1048,6 @@
 		{
 			dependencies: ["38C7CEFCD80A6045"]
 			id: "2B604FD6A4CFED33"
-			shape: "eclipse_circle"
 			size: 1.3d
 			tasks: [{
 				id: "4C18862B1D71DDB7"
@@ -1204,7 +1186,6 @@
 		{
 			dependencies: ["06A22CF7B11B3026"]
 			id: "36E529F74BD98ED8"
-			shape: "eclipse_circle"
 			size: 1.4d
 			tasks: [{
 				id: "56D9EFB8B302F533"
@@ -1217,7 +1198,6 @@
 		{
 			dependencies: ["36E529F74BD98ED8"]
 			id: "6B1690CA644BEAA9"
-			shape: "eclipse_circle"
 			size: 1.4d
 			tasks: [{
 				id: "215AB2DA9521A473"
@@ -1230,7 +1210,6 @@
 		{
 			dependencies: ["6B1690CA644BEAA9"]
 			id: "20917E0B85A7D98B"
-			shape: "eclipse_circle"
 			size: 1.4d
 			tasks: [{
 				id: "754C53FC9CD4248E"
@@ -1243,7 +1222,6 @@
 		{
 			dependencies: ["20917E0B85A7D98B"]
 			id: "0F2D17B268C4D9A4"
-			shape: "eclipse_circle"
 			size: 1.3d
 			tasks: [{
 				id: "0972D42A2B3E1868"
@@ -1256,7 +1234,6 @@
 		{
 			dependencies: ["0F2D17B268C4D9A4"]
 			id: "40536A717038959A"
-			shape: "eclipse_circle"
 			size: 1.3d
 			tasks: [{
 				id: "49F3706D034EC8CC"
