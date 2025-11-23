@@ -5,9 +5,9 @@ ServerEvents.recipes(event => {
 	event.shaped(
 	  Item.of('2x oritech:magnetic_coil'), 
 	  [
-	    'BBB',
-		'CAC',
-		'BBB'
+	    'BCB',
+		'BAB',
+		'BCB'
 	  ], 
 	  {
 		A: 'eternal_starlight:aethersent_nugget',

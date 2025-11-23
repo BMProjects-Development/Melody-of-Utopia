@@ -7,12 +7,21 @@
 		id: "oritech:magnetic_coil"
 	}
 	id: "2F7E23BEECBD27DA"
+	images: [{
+		height: 7.0d
+		image: "forbidden_arcanus:textures/gui/research/background_stars.png"
+		rotation: 0.0d
+		width: 7.0d
+		x: -0.5d
+		y: 4.0d
+	}]
 	order_index: 1
 	quest_links: [ ]
 	quests: [
 		{
 			dependencies: ["295366864C3A8BF1"]
 			id: "67BD6A73E50D5E6B"
+			size: 1.3d
 			tasks: [{
 				count: 2L
 				id: "62058C08445F4369"
@@ -250,7 +259,7 @@
 			y: 4.5d
 		}
 		{
-			dependencies: ["693853BAF768F27F"]
+			dependencies: ["0CFB532B6B49BA1A"]
 			id: "4F2581E963AA8864"
 			tasks: [
 				{
@@ -264,7 +273,7 @@
 					type: "item"
 				}
 			]
-			x: 22.0d
+			x: 23.5d
 			y: 6.0d
 		}
 		{
@@ -616,18 +625,19 @@
 				item: { count: 1, id: "eidolon_repraised:crucible" }
 				type: "item"
 			}]
-			x: 23.0d
+			x: 24.5d
 			y: 5.5d
 		}
 		{
 			dependencies: ["4DC7222C1A8FDEB1"]
 			id: "129E548CE843AFE4"
+			size: 1.3d
 			tasks: [{
 				id: "4969A284E240DD00"
 				item: { count: 1, id: "eidolon_repraised:worktable" }
 				type: "item"
 			}]
-			x: 30.0d
+			x: 32.0d
 			y: 0.0d
 		}
 		{
@@ -641,36 +651,26 @@
 			y: -1.5d
 		}
 		{
-			dependencies: ["5E1466AD5AA1FFAB"]
+			dependencies: ["64872E6FF8AED30F"]
 			id: "70FAC6024CAE53B1"
 			tasks: [{
 				id: "570089D616AD477C"
 				item: { count: 1, id: "bosses_of_mass_destruction:soul_star" }
 				type: "item"
 			}]
-			x: 27.5d
-			y: 0.0d
+			x: 28.0d
+			y: 0.5d
 		}
 		{
-			dependencies: ["14F5B5F6068C0DA3"]
+			dependencies: ["5E1466AD5AA1FFAB"]
 			id: "4DC7222C1A8FDEB1"
 			tasks: [{
 				id: "6109692F586C2F1F"
 				item: { count: 1, id: "bosses_of_mass_destruction:ancient_anima" }
 				type: "item"
 			}]
-			x: 29.5d
-			y: -1.5d
-		}
-		{
-			dependencies: ["70FAC6024CAE53B1"]
-			id: "14F5B5F6068C0DA3"
-			tasks: [{
-				id: "40E5BD6722CECB44"
-				type: "checkmark"
-			}]
-			x: 28.0d
-			y: -1.5d
+			x: 30.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["3D1CB4DFA4251B6C"]
@@ -850,13 +850,11 @@
 			dependencies: ["0A0E4D598AF4A877"]
 			id: "31F855982BB915CA"
 			tasks: [{
-				count: 4L
-				id: "13A1FB5DF008D1F3"
-				item: { components: { "ftbquests:missing_item": "electrodynamics:plateiron" }, count: 1, id: "ftbquests:missing_item" }
-				type: "item"
+				id: "6E053A441831AC43"
+				type: "checkmark"
 			}]
 			x: 5.5d
-			y: -6.5d
+			y: -4.5d
 		}
 		{
 			dependencies: ["31F855982BB915CA"]
@@ -866,8 +864,8 @@
 				item: { count: 1, id: "minecraft:iron_pickaxe" }
 				type: "item"
 			}]
-			x: 6.0d
-			y: -8.0d
+			x: 7.0d
+			y: -5.0d
 		}
 		{
 			dependencies: ["31F855982BB915CA"]
@@ -894,8 +892,8 @@
 					type: "item"
 				}
 			]
-			x: 5.0d
-			y: -8.0d
+			x: 4.0d
+			y: -5.0d
 		}
 		{
 			dependencies: ["4F2581E963AA8864"]
@@ -912,7 +910,7 @@
 					type: "item"
 				}
 			]
-			x: 22.5d
+			x: 24.0d
 			y: 7.0d
 		}
 		{
@@ -923,7 +921,7 @@
 				item: { count: 1, id: "eidolon_repraised:soul_shard" }
 				type: "item"
 			}]
-			x: 23.5d
+			x: 25.0d
 			y: 7.0d
 		}
 		{
@@ -937,7 +935,7 @@
 				item: { count: 1, id: "eidolon_repraised:lesser_soul_gem" }
 				type: "item"
 			}]
-			x: 24.0d
+			x: 25.5d
 			y: 6.0d
 		}
 		{
@@ -955,7 +953,7 @@
 					type: "item"
 				}
 			]
-			x: 25.5d
+			x: 27.0d
 			y: 6.0d
 		}
 		{
@@ -965,7 +963,7 @@
 				id: "464C8EA129EFF452"
 				type: "checkmark"
 			}]
-			x: 25.0d
+			x: 26.5d
 			y: 4.5d
 		}
 		{
@@ -976,7 +974,7 @@
 				item: { count: 1, id: "eidolon_repraised:arcane_gold_ingot" }
 				type: "item"
 			}]
-			x: 26.0d
+			x: 27.5d
 			y: 4.5d
 		}
 		{
@@ -990,7 +988,7 @@
 				item: { count: 1, id: "eidolon_repraised:goblet" }
 				type: "item"
 			}]
-			x: 25.5d
+			x: 27.0d
 			y: 3.0d
 		}
 		{
@@ -1001,18 +999,75 @@
 				item: { count: 1, id: "eidolon_repraised:unholy_symbol" }
 				type: "item"
 			}]
-			x: 25.5d
+			x: 27.0d
 			y: 1.5d
 		}
 		{
-			dependencies: ["64872E6FF8AED30F"]
+			dependencies: ["70FAC6024CAE53B1"]
 			id: "5E1466AD5AA1FFAB"
 			tasks: [{
 				id: "3BFD06CD5214BE1C"
 				type: "checkmark"
 			}]
-			x: 26.0d
+			x: 29.0d
 			y: 0.0d
+		}
+		{
+			dependencies: ["0BF0C4495D404421"]
+			id: "594044EFF57E8DFF"
+			shape: "story"
+			size: 1.3d
+			tasks: [{
+				id: "1BEF272536001BB7"
+				type: "checkmark"
+			}]
+			x: -0.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["1DCE3BE041FCB333"]
+			id: "48A57838C2106F2B"
+			tasks: [{
+				id: "758152C57FFEA6E4"
+				item: { count: 1, id: "enchanted:poppet_shelf" }
+				type: "item"
+			}]
+			x: 23.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["1DCE3BE041FCB333"]
+			id: "0A47FAC609517074"
+			tasks: [{
+				id: "58640260711A7AA9"
+				item: { count: 1, id: "enchanted:spinning_wheel" }
+				type: "item"
+			}]
+			x: 24.5d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"48A57838C2106F2B"
+				"0A47FAC609517074"
+			]
+			id: "728919296F5D9E14"
+			tasks: [{
+				id: "5CE9EE91F6C1EE50"
+				type: "checkmark"
+			}]
+			x: 25.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["693853BAF768F27F"]
+			id: "0CFB532B6B49BA1A"
+			tasks: [{
+				id: "75C0CD92415C7B7B"
+				type: "checkmark"
+			}]
+			x: 22.0d
+			y: 6.0d
 		}
 	]
 }
