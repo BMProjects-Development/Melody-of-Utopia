@@ -552,6 +552,9 @@
 				"742AE7EBA3B37517"
 				"7DBF46AF8B2CDBA3"
 			]
+			icon: {
+				id: "mou_tweaks:modularium_ore"
+			}
 			id: "5C604A864EC4E4E5"
 			tasks: [{
 				id: "18E556DF65329423"
@@ -848,8 +851,9 @@
 			id: "507FA6202E8786C1"
 			size: 1.0d
 			tasks: [{
-				id: "3C41A3B880D4D233"
-				type: "checkmark"
+				id: "7DAE48C88F01BBD5"
+				item: { count: 1, id: "mou_tweaks:note_seal_1" }
+				type: "item"
 			}]
 			x: 11.5d
 			y: 0.0d
@@ -1013,8 +1017,9 @@
 			id: "6A04B9E5A6B3CB2D"
 			shape: "story"
 			tasks: [{
-				id: "46B339D6C17CE1D7"
-				type: "checkmark"
+				id: "1170A38AF9561ED2"
+				item: { count: 1, id: "mou_tweaks:note_seal_1" }
+				type: "item"
 			}]
 			x: 2.0d
 			y: -3.0d
@@ -1084,6 +1089,17 @@
 			}]
 			x: 37.5d
 			y: 3.0d
+		}
+		{
+			dependencies: ["05A49A123E4BBBE5"]
+			id: "297FCC1E7A2A6D41"
+			shape: "story"
+			tasks: [{
+				id: "27DF327F4C80B8E6"
+				type: "checkmark"
+			}]
+			x: 1.0d
+			y: -3.5d
 		}
 	]
 }
