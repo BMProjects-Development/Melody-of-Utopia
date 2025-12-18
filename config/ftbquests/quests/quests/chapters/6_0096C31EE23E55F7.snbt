@@ -1,0 +1,1434 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "main"
+	filename: "6_0096C31EE23E55F7"
+	group: "68AC4238A70217F5"
+	icon: {
+		id: "sophisticatedbackpacks:backpack"
+	}
+	id: "0096C31EE23E55F7"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["02E52B10E972A817"]
+			hide_until_deps_complete: true
+			id: "0B4CF6A2E6510469"
+			size: 1.3d
+			tasks: [{
+				id: "7B84AD85C516C951"
+				item: { count: 1, id: "sophisticatedbackpacks:backpack" }
+				type: "item"
+			}]
+			x: -6.500000000000001d
+			y: 1.3d
+		}
+		{
+			dependencies: ["0B4CF6A2E6510469"]
+			id: "76CEBF2E8AB3C3CC"
+			size: 1.3d
+			tasks: [{
+				id: "1CA84422FBDDC9D9"
+				item: { count: 1, id: "sophisticatedbackpacks:copper_backpack" }
+				type: "item"
+			}]
+			x: -2.6d
+			y: 1.3d
+		}
+		{
+			dependencies: ["76CEBF2E8AB3C3CC"]
+			id: "5661D0AA51704E1C"
+			size: 1.3d
+			tasks: [{
+				id: "34C257F544B298A7"
+				item: { count: 1, id: "sophisticatedbackpacks:iron_backpack" }
+				type: "item"
+			}]
+			x: 1.9500000000000002d
+			y: 3.2500000000000004d
+		}
+		{
+			dependencies: ["5661D0AA51704E1C"]
+			id: "36A7558E23164135"
+			size: 1.3d
+			tasks: [{
+				id: "188004594D44F35F"
+				item: { count: 1, id: "sophisticatedbackpacks:gold_backpack" }
+				type: "item"
+			}]
+			x: 5.8500000000000005d
+			y: 5.8500000000000005d
+		}
+		{
+			dependencies: ["36A7558E23164135"]
+			id: "414B96E0D9FEC773"
+			size: 1.3d
+			tasks: [{
+				id: "3C426912213381B0"
+				item: { count: 1, id: "sophisticatedbackpacks:diamond_backpack" }
+				type: "item"
+			}]
+			x: 7.15d
+			y: 9.75d
+		}
+		{
+			dependencies: ["414B96E0D9FEC773"]
+			id: "13C4B5C49BA91BA5"
+			size: 1.3d
+			tasks: [{
+				id: "0CF6AF6080FD56A1"
+				item: { count: 1, id: "sophisticatedbackpacks:netherite_backpack" }
+				type: "item"
+			}]
+			x: 5.2d
+			y: 14.3d
+		}
+		{
+			dependencies: ["76CEBF2E8AB3C3CC"]
+			id: "3840DA0F597F0955"
+			tasks: [{
+				id: "3AA1D602C735D0DD"
+				item: { count: 1, id: "sophisticatedbackpacks:pickup_upgrade" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["3840DA0F597F0955"]
+			id: "2E95315B2153506B"
+			tasks: [{
+				id: "79A179016726B6F4"
+				item: { count: 1, id: "sophisticatedbackpacks:advanced_pickup_upgrade" }
+				type: "item"
+			}]
+			x: -5.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["02E52B10E972A817"]
+			hide_until_deps_complete: true
+			id: "2115651225B387E6"
+			tasks: [{
+				id: "2FE61785C51E8740"
+				item: { count: 1, id: "sophisticatedbackpacks:filter_upgrade" }
+				type: "item"
+			}]
+			x: -18.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["2115651225B387E6"]
+			id: "5157D3BF9D68335F"
+			tasks: [{
+				id: "186BB7716E2BE2DB"
+				item: { count: 1, id: "sophisticatedbackpacks:advanced_filter_upgrade" }
+				type: "item"
+			}]
+			x: -18.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["5661D0AA51704E1C"]
+			id: "0B90526A7B105124"
+			tasks: [{
+				id: "24C6054E946EA1BC"
+				item: { count: 1, id: "sophisticatedbackpacks:magnet_upgrade" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["0B90526A7B105124"]
+			id: "3E36CC31145F75D6"
+			tasks: [{
+				id: "021A5A41B68FB705"
+				item: { count: 1, id: "sophisticatedbackpacks:advanced_magnet_upgrade" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5661D0AA51704E1C"]
+			id: "1FF10011666F12BF"
+			tasks: [{
+				id: "2BE405F5163E586E"
+				item: { count: 1, id: "sophisticatedbackpacks:feeding_upgrade" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1FF10011666F12BF"]
+			id: "03219FD0744EA989"
+			tasks: [{
+				id: "6A9F5DF392F69B0A"
+				item: { count: 1, id: "sophisticatedbackpacks:advanced_feeding_upgrade" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["76CEBF2E8AB3C3CC"]
+			id: "04D9FE80E51583DC"
+			tasks: [{
+				id: "763B5339786D7F14"
+				item: { count: 1, id: "sophisticatedbackpacks:compacting_upgrade" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"04D9FE80E51583DC"
+				"5661D0AA51704E1C"
+			]
+			id: "0E0087ABCCAC3AD4"
+			tasks: [{
+				id: "1C7FEDF707220D48"
+				item: { count: 1, id: "sophisticatedbackpacks:advanced_compacting_upgrade" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["36A7558E23164135"]
+			id: "49A85D7A27FB77E7"
+			tasks: [{
+				id: "3606B46E77600E9E"
+				item: { count: 1, id: "sophisticatedbackpacks:void_upgrade" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["49A85D7A27FB77E7"]
+			id: "3655B4AEABB95A39"
+			tasks: [{
+				id: "057B8DACB8D5EDB4"
+				item: { count: 1, id: "sophisticatedbackpacks:advanced_void_upgrade" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["02E52B10E972A817"]
+			hide_until_deps_complete: true
+			id: "5D5626B89D7EB8A6"
+			tasks: [{
+				id: "445BD8BAD984EC57"
+				item: { count: 1, id: "sophisticatedbackpacks:restock_upgrade" }
+				type: "item"
+			}]
+			x: -13.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["5D5626B89D7EB8A6"]
+			id: "4209888A83E29638"
+			tasks: [{
+				id: "549D69EF8D8F9CE1"
+				item: { count: 1, id: "sophisticatedbackpacks:advanced_restock_upgrade" }
+				type: "item"
+			}]
+			x: -13.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["02E52B10E972A817"]
+			hide_until_deps_complete: true
+			id: "5DCE55CD77FDA07D"
+			tasks: [{
+				id: "7FB0AA6E4017CEB7"
+				item: { count: 1, id: "sophisticatedbackpacks:deposit_upgrade" }
+				type: "item"
+			}]
+			x: -13.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5DCE55CD77FDA07D"]
+			id: "6ED44CFC52847C9C"
+			tasks: [{
+				id: "349273DFB2B6441E"
+				item: { count: 1, id: "sophisticatedbackpacks:advanced_deposit_upgrade" }
+				type: "item"
+			}]
+			x: -13.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["02E52B10E972A817"]
+			hide_until_deps_complete: true
+			id: "2387C405BA0A44F7"
+			tasks: [{
+				id: "5AB60E989896BC5D"
+				item: { count: 1, id: "sophisticatedbackpacks:refill_upgrade" }
+				type: "item"
+			}]
+			x: -15.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["2387C405BA0A44F7"]
+			id: "4F0FDDF9BD1C9F90"
+			tasks: [{
+				id: "3EBCEA44E55AA84C"
+				item: { count: 1, id: "sophisticatedbackpacks:advanced_refill_upgrade" }
+				type: "item"
+			}]
+			x: -15.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["414B96E0D9FEC773"]
+			id: "3CA7F93F92F552E8"
+			tasks: [{
+				id: "4510AD8A474C34F0"
+				item: { count: 1, id: "sophisticatedbackpacks:inception_upgrade" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 10.0d
+		}
+		{
+			dependencies: ["13C4B5C49BA91BA5"]
+			id: "1C6748450E4835C0"
+			tasks: [{
+				id: "5D2CA7D651DAFAC2"
+				item: { count: 1, id: "sophisticatedbackpacks:everlasting_upgrade" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["76CEBF2E8AB3C3CC"]
+			id: "4B6173ED5D008547"
+			tasks: [{
+				id: "32001272A83832B1"
+				item: { count: 1, id: "sophisticatedbackpacks:smelting_upgrade" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4B6173ED5D008547"]
+			id: "6A79E3143CF262A4"
+			tasks: [{
+				id: "2551C558F8D3919D"
+				item: { count: 1, id: "sophisticatedbackpacks:auto_smelting_upgrade" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["02E52B10E972A817"]
+			hide_until_deps_complete: true
+			id: "2695206C59573E4D"
+			tasks: [{
+				id: "6CFF12FEC39606E4"
+				item: { count: 1, id: "sophisticatedbackpacks:smoking_upgrade" }
+				type: "item"
+			}]
+			x: -17.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["2695206C59573E4D"]
+			id: "5EA6EBFAFA888B41"
+			tasks: [{
+				id: "0B6D9B028DC2D3A8"
+				item: { count: 1, id: "sophisticatedbackpacks:auto_smoking_upgrade" }
+				type: "item"
+			}]
+			x: -17.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["5661D0AA51704E1C"]
+			id: "541BBC492CCA152D"
+			tasks: [{
+				id: "565953D4B9456FE0"
+				item: { count: 1, id: "sophisticatedbackpacks:blasting_upgrade" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["541BBC492CCA152D"]
+			id: "62DA066C455406C1"
+			tasks: [{
+				id: "7ACD13C29A778051"
+				item: { count: 1, id: "sophisticatedbackpacks:auto_blasting_upgrade" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["76CEBF2E8AB3C3CC"]
+			id: "470F03D61119DAEF"
+			tasks: [{
+				id: "69D1E5D2EF176DCE"
+				item: { count: 1, id: "sophisticatedbackpacks:crafting_upgrade" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["02E52B10E972A817"]
+			hide_until_deps_complete: true
+			id: "6F2EEAD335A3D5E4"
+			tasks: [{
+				id: "7A2DB182B7645967"
+				item: { count: 1, id: "sophisticatedbackpacks:stonecutter_upgrade" }
+				type: "item"
+			}]
+			x: -17.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"76CEBF2E8AB3C3CC"
+				"583395C7181B9108"
+			]
+			id: "7D64DF9649C6546A"
+			size: 1.3d
+			tasks: [{
+				id: "47CC5DE02624E2B8"
+				item: { count: 1, id: "sophisticatedbackpacks:stack_upgrade_starter_tier" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"7D64DF9649C6546A"
+				"5661D0AA51704E1C"
+			]
+			id: "3C73E284A7B70771"
+			size: 1.3d
+			tasks: [{
+				id: "365EBDDEEE9BCBA1"
+				item: { count: 1, id: "sophisticatedbackpacks:stack_upgrade_tier_1" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"3C73E284A7B70771"
+				"36A7558E23164135"
+			]
+			id: "2098A593E35E2CD9"
+			size: 1.3d
+			tasks: [{
+				id: "3D86AD43102F4FA7"
+				item: { count: 1, id: "sophisticatedbackpacks:stack_upgrade_tier_2" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: -0.5d
+		}
+		{
+			dependencies: [
+				"2098A593E35E2CD9"
+				"414B96E0D9FEC773"
+			]
+			id: "706224FAEA0561C6"
+			size: 1.3d
+			tasks: [{
+				id: "778F2AE7984BBE8E"
+				item: { count: 1, id: "sophisticatedbackpacks:stack_upgrade_tier_3" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 7.0d
+		}
+		{
+			dependencies: [
+				"706224FAEA0561C6"
+				"13C4B5C49BA91BA5"
+			]
+			id: "732DB933486F8DB6"
+			size: 1.3d
+			tasks: [{
+				id: "48D38C0A39BE2A3A"
+				item: { count: 1, id: "sophisticatedbackpacks:stack_upgrade_tier_4" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 14.0d
+		}
+		{
+			dependencies: ["02E52B10E972A817"]
+			hide_until_deps_complete: true
+			id: "38E6A66A5195DFE1"
+			tasks: [{
+				id: "0210D876EAA9A2C9"
+				item: { count: 1, id: "sophisticatedbackpacks:stack_downgrade_tier_1" }
+				type: "item"
+			}]
+			x: -14.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["02E52B10E972A817"]
+			hide_until_deps_complete: true
+			id: "3B35AE021C942E8A"
+			tasks: [{
+				id: "02A2E3BFB0102730"
+				item: { count: 1, id: "sophisticatedbackpacks:stack_downgrade_tier_2" }
+				type: "item"
+			}]
+			x: -13.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["02E52B10E972A817"]
+			hide_until_deps_complete: true
+			id: "032736B2AC806B8C"
+			tasks: [{
+				id: "563B612B115B8ABB"
+				item: { count: 1, id: "sophisticatedbackpacks:stack_downgrade_tier_3" }
+				type: "item"
+			}]
+			x: -11.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["732DB933486F8DB6"]
+			id: "62754C979004F195"
+			size: 1.3d
+			tasks: [{
+				id: "3C1DEAF5523E7E2A"
+				item: { count: 1, id: "sophisticatedbackpacks:stack_upgrade_omega_tier" }
+				type: "item"
+			}]
+			x: 5.2d
+			y: 17.55d
+		}
+		{
+			dependencies: ["02E52B10E972A817"]
+			hide_until_deps_complete: true
+			id: "743AB66A1EA24309"
+			tasks: [{
+				id: "4A50FEEEFF62BF4C"
+				item: { count: 1, id: "sophisticatedbackpacks:jukebox_upgrade" }
+				type: "item"
+			}]
+			x: -18.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["743AB66A1EA24309"]
+			id: "1FB350F338F6F9B7"
+			tasks: [{
+				id: "59BA489A34212A05"
+				item: { count: 1, id: "sophisticatedbackpacks:advanced_jukebox_upgrade" }
+				type: "item"
+			}]
+			x: -18.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["02E52B10E972A817"]
+			hide_until_deps_complete: true
+			id: "404EFC4CD6671B9C"
+			tasks: [{
+				id: "17C020EAA1DAF246"
+				item: { count: 1, id: "sophisticatedbackpacks:tool_swapper_upgrade" }
+				type: "item"
+			}]
+			x: -17.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["404EFC4CD6671B9C"]
+			id: "572992814DC92434"
+			tasks: [{
+				id: "581352026F6F3CB6"
+				item: { count: 1, id: "sophisticatedbackpacks:advanced_tool_swapper_upgrade" }
+				type: "item"
+			}]
+			x: -17.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["36A7558E23164135"]
+			id: "7BD1FC3AC8F1AAE3"
+			tasks: [{
+				id: "3327AC8571DCB07D"
+				item: { count: 1, id: "sophisticatedbackpacks:tank_upgrade" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["5661D0AA51704E1C"]
+			id: "34F025712E0F1C86"
+			tasks: [{
+				id: "2B58143653BCBE73"
+				item: { count: 1, id: "sophisticatedbackpacks:battery_upgrade" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["02E52B10E972A817"]
+			hide_until_deps_complete: true
+			id: "461A6B9C34DA680F"
+			tasks: [{
+				id: "24C709472DB87BD5"
+				item: { count: 1, id: "sophisticatedbackpacks:pump_upgrade" }
+				type: "item"
+			}]
+			x: -15.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["461A6B9C34DA680F"]
+			id: "6FE3B01F7D37DC9F"
+			tasks: [{
+				id: "398035FBA87B6972"
+				item: { count: 1, id: "sophisticatedbackpacks:advanced_pump_upgrade" }
+				type: "item"
+			}]
+			x: -15.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7BD1FC3AC8F1AAE3"]
+			id: "6554690240713872"
+			tasks: [{
+				id: "3034D24C0D1FBA4C"
+				item: { count: 1, id: "sophisticatedbackpacks:xp_pump_upgrade" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["36A7558E23164135"]
+			id: "220A75604451673C"
+			tasks: [{
+				id: "7149E870FC4CB847"
+				item: { count: 1, id: "sophisticatedbackpacks:anvil_upgrade" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["02E52B10E972A817"]
+			hide_until_deps_complete: true
+			id: "7A33D43A29D2416A"
+			tasks: [{
+				id: "0CB4D71234A15E14"
+				item: { count: 1, id: "sophisticatedbackpacks:smithing_upgrade" }
+				type: "item"
+			}]
+			x: -14.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["02E52B10E972A817"]
+			hide_until_deps_complete: true
+			id: "46ED2E674C3D13F5"
+			tasks: [{
+				id: "68D7349782FAE063"
+				item: { count: 1, id: "sophisticatedbackpacks:alchemy_upgrade" }
+				type: "item"
+			}]
+			x: -14.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["46ED2E674C3D13F5"]
+			id: "7ABAFAB859C6373B"
+			tasks: [{
+				id: "4A8B67B25BD87A32"
+				item: { count: 1, id: "sophisticatedbackpacks:advanced_alchemy_upgrade" }
+				type: "item"
+			}]
+			x: -14.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["02E52B10E972A817"]
+			hide_until_deps_complete: true
+			id: "583395C7181B9108"
+			tasks: [{
+				id: "44A562B996B0C6F5"
+				item: { count: 1, id: "sophisticatedbackpacks:upgrade_base" }
+				type: "item"
+			}]
+			x: -8.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["547BA909E494C520"]
+			id: "06A22CF7B11B3026"
+			tasks: [{
+				id: "4150049DC5AAA6BD"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(sophisticatedstorage:base_tier_wooden_storage)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -8.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["20917E0B85A7D98B"]
+			id: "438AF1EC9E0B6966"
+			tasks: [{
+				id: "1F23BB6D36681706"
+				item: { count: 1, id: "sophisticatedstorage:pickup_upgrade" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 11.0d
+		}
+		{
+			dependencies: ["438AF1EC9E0B6966"]
+			id: "126767473B509242"
+			tasks: [{
+				id: "008FDF97201FF280"
+				item: { count: 1, id: "sophisticatedstorage:advanced_pickup_upgrade" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 12.0d
+		}
+		{
+			dependencies: ["02E52B10E972A817"]
+			hide_until_deps_complete: true
+			id: "494E1EB36355643A"
+			tasks: [{
+				id: "7EAF8BB7945C2951"
+				item: { count: 1, id: "sophisticatedstorage:filter_upgrade" }
+				type: "item"
+			}]
+			x: -16.5d
+			y: 13.5d
+		}
+		{
+			dependencies: ["494E1EB36355643A"]
+			id: "2F68752E84FC7BD9"
+			tasks: [{
+				id: "004A7CD0BCDDDA82"
+				item: { count: 1, id: "sophisticatedstorage:advanced_filter_upgrade" }
+				type: "item"
+			}]
+			x: -16.5d
+			y: 14.5d
+		}
+		{
+			dependencies: ["438AF1EC9E0B6966"]
+			id: "00F4B0A1DC2D5198"
+			tasks: [{
+				id: "78AD1CFF317FC86E"
+				item: { count: 1, id: "sophisticatedstorage:magnet_upgrade" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 12.0d
+		}
+		{
+			dependencies: ["00F4B0A1DC2D5198"]
+			id: "5D95FB61499DA611"
+			tasks: [{
+				id: "5335A178388C850D"
+				item: { count: 1, id: "sophisticatedstorage:advanced_magnet_upgrade" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 13.0d
+		}
+		{
+			dependencies: ["02E52B10E972A817"]
+			hide_until_deps_complete: true
+			id: "4DED4601563C7F54"
+			tasks: [{
+				id: "3EDC73BB08086903"
+				item: { count: 1, id: "sophisticatedstorage:feeding_upgrade" }
+				type: "item"
+			}]
+			x: -12.5d
+			y: 13.5d
+		}
+		{
+			dependencies: ["4DED4601563C7F54"]
+			id: "140219689537D984"
+			tasks: [{
+				id: "6A2BF2431F079CAB"
+				item: { count: 1, id: "sophisticatedstorage:advanced_feeding_upgrade" }
+				type: "item"
+			}]
+			x: -12.5d
+			y: 14.5d
+		}
+		{
+			dependencies: ["20917E0B85A7D98B"]
+			id: "4F211D3E531D89E6"
+			tasks: [{
+				id: "4BBE7E3AAAD997D6"
+				item: { count: 1, id: "sophisticatedstorage:compacting_upgrade" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["4F211D3E531D89E6"]
+			id: "2749CF012EA89B44"
+			tasks: [{
+				id: "0E4404C93B2313DE"
+				item: { count: 1, id: "sophisticatedstorage:advanced_compacting_upgrade" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["02E52B10E972A817"]
+			hide_until_deps_complete: true
+			id: "43F66441EB6942B3"
+			tasks: [{
+				id: "4E74DC7939D6452B"
+				item: { count: 1, id: "sophisticatedstorage:void_upgrade" }
+				type: "item"
+			}]
+			x: -16.5d
+			y: 15.5d
+		}
+		{
+			dependencies: ["43F66441EB6942B3"]
+			id: "1A4C6EF7097A392F"
+			tasks: [{
+				id: "1789CFBD4EF8C00D"
+				item: { count: 1, id: "sophisticatedstorage:advanced_void_upgrade" }
+				type: "item"
+			}]
+			x: -16.0d
+			y: 16.5d
+		}
+		{
+			dependencies: ["02E52B10E972A817"]
+			hide_until_deps_complete: true
+			id: "343CA75073B7A30D"
+			tasks: [{
+				id: "247C4D94E56CA2C5"
+				item: { count: 1, id: "sophisticatedstorage:smelting_upgrade" }
+				type: "item"
+			}]
+			x: -13.5d
+			y: 15.5d
+		}
+		{
+			dependencies: ["343CA75073B7A30D"]
+			id: "10C46D3DA26F2340"
+			tasks: [{
+				id: "720D73D021EAA92F"
+				item: { count: 1, id: "sophisticatedstorage:auto_smelting_upgrade" }
+				type: "item"
+			}]
+			x: -14.0d
+			y: 16.5d
+		}
+		{
+			dependencies: ["02E52B10E972A817"]
+			hide_until_deps_complete: true
+			id: "5F8D7A9C4DB02A83"
+			tasks: [{
+				id: "46C0E409C05FC6C6"
+				item: { count: 1, id: "sophisticatedstorage:smoking_upgrade" }
+				type: "item"
+			}]
+			x: -17.5d
+			y: 13.5d
+		}
+		{
+			dependencies: ["5F8D7A9C4DB02A83"]
+			id: "250425EA421C0B3D"
+			tasks: [{
+				id: "17EA4F74192B990A"
+				item: { count: 1, id: "sophisticatedstorage:auto_smoking_upgrade" }
+				type: "item"
+			}]
+			x: -17.5d
+			y: 14.5d
+		}
+		{
+			dependencies: ["02E52B10E972A817"]
+			hide_until_deps_complete: true
+			id: "5EECAB92F808C64A"
+			tasks: [{
+				id: "28FA77FA651CA276"
+				item: { count: 1, id: "sophisticatedstorage:blasting_upgrade" }
+				type: "item"
+			}]
+			x: -13.5d
+			y: 13.5d
+		}
+		{
+			dependencies: ["5EECAB92F808C64A"]
+			id: "3002DC67FD32F81F"
+			tasks: [{
+				id: "407F7893397D53FA"
+				item: { count: 1, id: "sophisticatedstorage:auto_blasting_upgrade" }
+				type: "item"
+			}]
+			x: -13.5d
+			y: 14.5d
+		}
+		{
+			dependencies: ["02E52B10E972A817"]
+			hide_until_deps_complete: true
+			id: "7AB62014A581D4F3"
+			tasks: [{
+				id: "54C5998EF27DC088"
+				item: { count: 1, id: "sophisticatedstorage:crafting_upgrade" }
+				type: "item"
+			}]
+			x: -15.5d
+			y: 13.5d
+		}
+		{
+			dependencies: ["02E52B10E972A817"]
+			hide_until_deps_complete: true
+			id: "59C1EFEF8CB1612E"
+			tasks: [{
+				id: "690EB27D20D0ABB8"
+				item: { count: 1, id: "sophisticatedstorage:stonecutter_upgrade" }
+				type: "item"
+			}]
+			x: -15.5d
+			y: 14.5d
+		}
+		{
+			dependencies: ["61B2294E5B9CB3B8"]
+			id: "395F6A493D68B54A"
+			size: 1.3d
+			tasks: [{
+				id: "5BFDB38F85E4997D"
+				item: { count: 1, id: "sophisticatedstorage:stack_upgrade_tier_1" }
+				type: "item"
+			}]
+			x: -7.15d
+			y: 13.65d
+		}
+		{
+			dependencies: [
+				"395F6A493D68B54A"
+				"36E529F74BD98ED8"
+			]
+			id: "01E48032489CD6A1"
+			size: 1.3d
+			tasks: [{
+				id: "42D5D323ED2D2805"
+				item: { count: 1, id: "sophisticatedstorage:stack_upgrade_tier_1_plus" }
+				type: "item"
+			}]
+			x: -6.5d
+			y: 11.5d
+		}
+		{
+			dependencies: [
+				"01E48032489CD6A1"
+				"6B1690CA644BEAA9"
+			]
+			id: "5D181330E8C825F9"
+			size: 1.3d
+			tasks: [{
+				id: "6137F2E4447813AB"
+				item: { count: 1, id: "sophisticatedstorage:stack_upgrade_tier_2" }
+				type: "item"
+			}]
+			x: -3.9000000000000004d
+			y: 10.4d
+		}
+		{
+			dependencies: [
+				"5D181330E8C825F9"
+				"20917E0B85A7D98B"
+			]
+			id: "70B310F93C1151CF"
+			size: 1.3d
+			tasks: [{
+				id: "0C45DE419F7B91AA"
+				item: { count: 1, id: "sophisticatedstorage:stack_upgrade_tier_3" }
+				type: "item"
+			}]
+			x: -1.3d
+			y: 11.05d
+		}
+		{
+			dependencies: [
+				"70B310F93C1151CF"
+				"0F2D17B268C4D9A4"
+			]
+			id: "6CB84A0CB6F90905"
+			size: 1.3d
+			tasks: [{
+				id: "457EC615B58EDB84"
+				item: { count: 1, id: "sophisticatedstorage:stack_upgrade_tier_4" }
+				type: "item"
+			}]
+			x: -0.65d
+			y: 13.65d
+		}
+		{
+			dependencies: [
+				"6CB84A0CB6F90905"
+				"40536A717038959A"
+			]
+			id: "38C7CEFCD80A6045"
+			size: 1.3d
+			tasks: [{
+				id: "7E03AA2F3D175DAC"
+				item: { count: 1, id: "sophisticatedstorage:stack_upgrade_tier_5" }
+				type: "item"
+			}]
+			x: -3.2500000000000004d
+			y: 15.600000000000001d
+		}
+		{
+			dependencies: ["02E52B10E972A817"]
+			hide_until_deps_complete: true
+			id: "55F75FA6A0AE9FE2"
+			tasks: [{
+				id: "2A41ABA593A66773"
+				item: { count: 1, id: "sophisticatedstorage:stack_downgrade_tier_1" }
+				type: "item"
+			}]
+			x: -14.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["02E52B10E972A817"]
+			hide_until_deps_complete: true
+			id: "33E80DF2A4D2C0D9"
+			tasks: [{
+				id: "402F21B5C68C4BAA"
+				item: { count: 1, id: "sophisticatedstorage:stack_downgrade_tier_2" }
+				type: "item"
+			}]
+			x: -13.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["02E52B10E972A817"]
+			hide_until_deps_complete: true
+			id: "51260351CE66A788"
+			tasks: [{
+				id: "1F1D1CB6E8DBB900"
+				item: { count: 1, id: "sophisticatedstorage:stack_downgrade_tier_3" }
+				type: "item"
+			}]
+			x: -11.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["38C7CEFCD80A6045"]
+			id: "2B604FD6A4CFED33"
+			size: 1.3d
+			tasks: [{
+				id: "4C18862B1D71DDB7"
+				item: { count: 1, id: "sophisticatedstorage:stack_upgrade_omega_tier" }
+				type: "item"
+			}]
+			x: -4.550000000000001d
+			y: 13.000000000000002d
+		}
+		{
+			dependencies: ["02E52B10E972A817"]
+			hide_until_deps_complete: true
+			id: "5D7FB36EA105182F"
+			tasks: [{
+				id: "5887018A3A7AC406"
+				item: { count: 1, id: "sophisticatedstorage:jukebox_upgrade" }
+				type: "item"
+			}]
+			x: -18.5d
+			y: 13.5d
+		}
+		{
+			dependencies: ["5D7FB36EA105182F"]
+			id: "1231DE0CC8BDF751"
+			tasks: [{
+				id: "1ABF8274F8DE32B1"
+				item: { count: 1, id: "sophisticatedstorage:advanced_jukebox_upgrade" }
+				type: "item"
+			}]
+			x: -18.5d
+			y: 14.5d
+		}
+		{
+			dependencies: ["02E52B10E972A817"]
+			hide_until_deps_complete: true
+			id: "400A8699F391B7A1"
+			tasks: [{
+				id: "603E3F26E5BB765A"
+				item: { count: 1, id: "sophisticatedstorage:pump_upgrade" }
+				type: "item"
+			}]
+			x: -11.5d
+			y: 13.5d
+		}
+		{
+			dependencies: ["400A8699F391B7A1"]
+			id: "5A192DA630FBE2FF"
+			tasks: [{
+				id: "51D204D3238027CD"
+				item: { count: 1, id: "sophisticatedstorage:advanced_pump_upgrade" }
+				type: "item"
+			}]
+			x: -11.5d
+			y: 14.5d
+		}
+		{
+			dependencies: ["02E52B10E972A817"]
+			hide_until_deps_complete: true
+			id: "5CC40D6CA4424FC8"
+			tasks: [{
+				id: "05828CE9EF94DCC3"
+				item: { count: 1, id: "sophisticatedstorage:xp_pump_upgrade" }
+				type: "item"
+			}]
+			x: -15.0d
+			y: 15.5d
+		}
+		{
+			dependencies: ["6B1690CA644BEAA9"]
+			id: "7F953A172CB39F5C"
+			tasks: [{
+				id: "7E49E7DB2DCFE660"
+				item: { count: 1, id: "sophisticatedstorage:compression_upgrade" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["6B1690CA644BEAA9"]
+			id: "6E3D01724E0B902E"
+			tasks: [{
+				id: "51C117D88CB40395"
+				item: { count: 1, id: "sophisticatedstorage:hopper_upgrade" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["6E3D01724E0B902E"]
+			id: "0C7C54DFA7E183A4"
+			tasks: [{
+				id: "39D803F1CA36E4F2"
+				item: { count: 1, id: "sophisticatedstorage:advanced_hopper_upgrade" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 9.5d
+		}
+		{
+			dependencies: ["02E52B10E972A817"]
+			hide_until_deps_complete: true
+			id: "451A31DA4969D879"
+			tasks: [{
+				id: "2C28EB4D6D43D5D2"
+				item: { count: 1, id: "sophisticatedstorage:alchemy_upgrade" }
+				type: "item"
+			}]
+			x: -14.5d
+			y: 13.5d
+		}
+		{
+			dependencies: ["451A31DA4969D879"]
+			id: "5882AC9E86EF31DD"
+			tasks: [{
+				id: "66C25C2B29F4A3B8"
+				item: { count: 1, id: "sophisticatedstorage:advanced_alchemy_upgrade" }
+				type: "item"
+			}]
+			x: -14.5d
+			y: 14.5d
+		}
+		{
+			dependencies: ["02E52B10E972A817"]
+			hide_until_deps_complete: true
+			id: "547BA909E494C520"
+			tasks: [{
+				id: "3AF38489AA826785"
+				item: { count: 1, id: "sophisticatedstorage:basic_tier_upgrade" }
+				type: "item"
+			}]
+			x: -11.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["06A22CF7B11B3026"]
+			id: "36E529F74BD98ED8"
+			size: 1.4d
+			tasks: [{
+				id: "56D9EFB8B302F533"
+				item: { count: 1, id: "sophisticatedstorage:basic_to_copper_tier_upgrade" }
+				type: "item"
+			}]
+			x: -7.15d
+			y: 6.500000000000001d
+		}
+		{
+			dependencies: ["36E529F74BD98ED8"]
+			id: "6B1690CA644BEAA9"
+			size: 1.4d
+			tasks: [{
+				id: "215AB2DA9521A473"
+				item: { count: 1, id: "sophisticatedstorage:basic_to_iron_tier_upgrade" }
+				type: "item"
+			}]
+			x: -1.4000000000000004d
+			y: 6.500000000000001d
+		}
+		{
+			dependencies: ["6B1690CA644BEAA9"]
+			id: "20917E0B85A7D98B"
+			size: 1.4d
+			tasks: [{
+				id: "754C53FC9CD4248E"
+				item: { count: 1, id: "sophisticatedstorage:basic_to_gold_tier_upgrade" }
+				type: "item"
+			}]
+			x: 1.3d
+			y: 10.4d
+		}
+		{
+			dependencies: ["20917E0B85A7D98B"]
+			id: "0F2D17B268C4D9A4"
+			size: 1.3d
+			tasks: [{
+				id: "0972D42A2B3E1868"
+				item: { count: 1, id: "sophisticatedstorage:basic_to_diamond_tier_upgrade" }
+				type: "item"
+			}]
+			x: 1.3d
+			y: 15.600000000000001d
+		}
+		{
+			dependencies: ["0F2D17B268C4D9A4"]
+			id: "40536A717038959A"
+			size: 1.3d
+			tasks: [{
+				id: "49F3706D034EC8CC"
+				item: { count: 1, id: "sophisticatedstorage:basic_to_netherite_tier_upgrade" }
+				type: "item"
+			}]
+			x: -1.3d
+			y: 16.900000000000002d
+		}
+		{
+			dependencies: ["36E529F74BD98ED8"]
+			id: "7BBC90A0AE4B5C96"
+			optional: true
+			tasks: [{
+				id: "2E7612E8565F5B84"
+				item: { count: 1, id: "sophisticatedstorage:copper_to_iron_tier_upgrade" }
+				type: "item"
+			}]
+			x: -8.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["36E529F74BD98ED8"]
+			id: "1044B825887F2388"
+			optional: true
+			tasks: [{
+				id: "4AE1D1D649C9DD69"
+				item: { count: 1, id: "sophisticatedstorage:copper_to_gold_tier_upgrade" }
+				type: "item"
+			}]
+			x: -9.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["36E529F74BD98ED8"]
+			id: "58502C57B0455D1A"
+			optional: true
+			tasks: [{
+				id: "732FF170DC07A3C9"
+				item: { count: 1, id: "sophisticatedstorage:copper_to_diamond_tier_upgrade" }
+				type: "item"
+			}]
+			x: -9.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["36E529F74BD98ED8"]
+			id: "1365055F00B2A828"
+			optional: true
+			tasks: [{
+				id: "12A6CE170ABD54B8"
+				item: { count: 1, id: "sophisticatedstorage:copper_to_netherite_tier_upgrade" }
+				type: "item"
+			}]
+			x: -8.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["6B1690CA644BEAA9"]
+			id: "348C99071D4808D8"
+			tasks: [{
+				id: "2905DB1CA4E76C0C"
+				item: { count: 1, id: "sophisticatedstorage:iron_to_gold_tier_upgrade" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["6B1690CA644BEAA9"]
+			id: "78B8EF033D472E3A"
+			tasks: [{
+				id: "43D76F88A53F22F8"
+				item: { count: 1, id: "sophisticatedstorage:iron_to_diamond_tier_upgrade" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["6B1690CA644BEAA9"]
+			id: "4CC2E2E5DFB2BDAD"
+			tasks: [{
+				id: "6C2D630698BA359D"
+				item: { count: 1, id: "sophisticatedstorage:iron_to_netherite_tier_upgrade" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["20917E0B85A7D98B"]
+			id: "31C5D01379C45FFE"
+			tasks: [{
+				id: "273B9F8296AB3D4F"
+				item: { count: 1, id: "sophisticatedstorage:gold_to_diamond_tier_upgrade" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["20917E0B85A7D98B"]
+			id: "2D704721C4BDAF3F"
+			tasks: [{
+				id: "41B7F88E536D62BA"
+				item: { count: 1, id: "sophisticatedstorage:gold_to_netherite_tier_upgrade" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["0F2D17B268C4D9A4"]
+			id: "7B8DA7E5A8C52593"
+			tasks: [{
+				id: "46B76EC31749323A"
+				item: { count: 1, id: "sophisticatedstorage:diamond_to_netherite_tier_upgrade" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 17.5d
+		}
+		{
+			dependencies: [
+				"02E52B10E972A817"
+				"06A22CF7B11B3026"
+			]
+			hide_until_deps_complete: true
+			id: "02C29886D663A8D8"
+			size: 2.0d
+			tasks: [{
+				id: "52B0ABD5B557E119"
+				item: { count: 1, id: "sophisticatedstorage:controller" }
+				type: "item"
+			}]
+			x: -18.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["15E16262CBF5A57C"]
+			id: "178A69E323185026"
+			tasks: [{
+				id: "40F200DA2A4ADECD"
+				item: { count: 1, id: "sophisticatedstorage:storage_link" }
+				type: "item"
+			}]
+			x: -20.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["02C29886D663A8D8"]
+			id: "68540CB140E6DCA2"
+			tasks: [
+				{
+					id: "52F9DB061E91F0B3"
+					item: { count: 1, id: "sophisticatedstorage:storage_output" }
+					type: "item"
+				}
+				{
+					id: "689E432C0D3A62C7"
+					item: { count: 1, id: "sophisticatedstorage:storage_input" }
+					type: "item"
+				}
+				{
+					id: "03135E2F7093E7B4"
+					item: { count: 1, id: "sophisticatedstorage:storage_io" }
+					type: "item"
+				}
+			]
+			x: -20.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["02E52B10E972A817"]
+			hide_until_deps_complete: true
+			id: "61B2294E5B9CB3B8"
+			tasks: [{
+				id: "659671599E5B1378"
+				item: { count: 1, id: "sophisticatedstorage:upgrade_base" }
+				type: "item"
+			}]
+			x: -6.5d
+			y: 15.5d
+		}
+		{
+			dependencies: ["02C29886D663A8D8"]
+			id: "15E16262CBF5A57C"
+			tasks: [{
+				id: "4E4BF5C65ECAE9C3"
+				item: { count: 1, id: "sophisticatedstorage:storage_tool" }
+				type: "item"
+			}]
+			x: -18.5d
+			y: 6.0d
+		}
+	]
+}

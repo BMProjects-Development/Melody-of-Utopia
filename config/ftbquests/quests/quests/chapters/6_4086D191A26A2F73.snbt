@@ -1,0 +1,1858 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "main"
+	filename: "6_4086D191A26A2F73"
+	group: "68AC4238A70217F5"
+	icon: {
+		id: "ae2:controller"
+	}
+	id: "4086D191A26A2F73"
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["451918E8911A0ACC"]
+			id: "42F97E96754B6A63"
+			optional: true
+			tasks: [{
+				id: "32DE89A5F6F2281A"
+				item: { count: 1, id: "ae2:meteorite_compass" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 1.0d
+		}
+		{
+			id: "451918E8911A0ACC"
+			tasks: [{
+				id: "53EB217B4A534839"
+				item: { count: 1, id: "ae2:charger" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["451918E8911A0ACC"]
+			id: "5757D0BFA92F5F73"
+			optional: true
+			tasks: [{
+				id: "4EAB0CC4E92F7EE6"
+				item: { count: 1, id: "ae2:crank" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: 2.5d
+		}
+		{
+			id: "79598F214E3F34BF"
+			tasks: [
+				{
+					id: "04F51802C7117635"
+					observe_type: 0
+					timer: 0L
+					to_observe: "ae2:mysterious_cube"
+					type: "observation"
+				}
+				{
+					id: "1DB78FE0C93D8399"
+					item: { count: 1, id: "ae2:calculation_processor_press" }
+					type: "item"
+				}
+				{
+					id: "3F33AA406837C504"
+					item: { count: 1, id: "ae2:engineering_processor_press" }
+					type: "item"
+				}
+				{
+					id: "54BE9E3D13434108"
+					item: { count: 1, id: "ae2:logic_processor_press" }
+					type: "item"
+				}
+				{
+					id: "4F7003539F65CF32"
+					item: { count: 1, id: "ae2:silicon_press" }
+					type: "item"
+				}
+			]
+			x: 5.5d
+			y: -8.5d
+		}
+		{
+			dependencies: ["79598F214E3F34BF"]
+			id: "584F90CB61F9EDD8"
+			optional: true
+			tasks: [{
+				id: "4E2ADD7D3C9745B5"
+				item: { count: 1, id: "ae2:guide" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: -9.5d
+		}
+		{
+			icon: {
+				id: "ae2:damaged_budding_quartz"
+			}
+			id: "21B9C72B90E9C520"
+			optional: true
+			tasks: [{
+				id: "0BAAE29CDD5A344D"
+				observe_type: 0
+				timer: 0L
+				to_observe: "ae2:damaged_budding_quartz"
+				type: "observation"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "ae2:chipped_budding_quartz"
+			}
+			id: "1694D945FA9BD345"
+			optional: true
+			tasks: [{
+				id: "7411A780BEEFBFD8"
+				observe_type: 0
+				timer: 0L
+				to_observe: "ae2:chipped_budding_quartz"
+				type: "observation"
+			}]
+			x: -2.0d
+			y: -2.0d
+		}
+		{
+			icon: {
+				id: "ae2:flawed_budding_quartz"
+			}
+			id: "3F1E7564E9BC9D66"
+			optional: true
+			tasks: [{
+				id: "4D607302E28EF76C"
+				observe_type: 0
+				timer: 0L
+				to_observe: "ae2:flawed_budding_quartz"
+				type: "observation"
+			}]
+			x: -2.5d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"169E541E90FDE60A"
+				"51D046B2CC4EB3F2"
+			]
+			icon: {
+				id: "ae2:flawless_budding_quartz"
+			}
+			id: "3D83AD33561C594D"
+			optional: true
+			tasks: [{
+				id: "2B2E7A4DBC2885DC"
+				observe_type: 0
+				timer: 0L
+				to_observe: "ae2:flawless_budding_quartz"
+				type: "observation"
+			}]
+			x: 25.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["3A8082ACAC0A8EAD"]
+			hide_until_deps_complete: true
+			id: "51D046B2CC4EB3F2"
+			optional: true
+			tasks: [{
+				id: "6A50A310A814B027"
+				item: { count: 1, id: "ae2:growth_accelerator" }
+				type: "item"
+			}]
+			x: 24.5d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"3F1E7564E9BC9D66"
+				"21B9C72B90E9C520"
+				"1694D945FA9BD345"
+			]
+			id: "594622A144C3B879"
+			tasks: [{
+				id: "04D0D4AFC5CCC23E"
+				item: { count: 1, id: "ae2:certus_quartz_crystal" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["4A055B9B8BB5EEF9"]
+			id: "32EAB276BF1F45B0"
+			tasks: [{
+				id: "38D7D783FBFCF2FD"
+				item: { count: 1, id: "appflux:energy_processor" }
+				type: "item"
+			}]
+			x: 13.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["7DA8374F322E107B"]
+			id: "6DD140F8C8B40470"
+			tasks: [{
+				id: "2153398F9C2ADFE8"
+				item: { count: 1, id: "ae2:engineering_processor" }
+				type: "item"
+			}]
+			x: 14.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["46EF758A293589A0"]
+			id: "5B6405A5D785F42E"
+			tasks: [{
+				id: "0181C267BF36D4D5"
+				item: { count: 1, id: "ae2:calculation_processor" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["4287971A120B81C5"]
+			id: "1E0241BCA7089B1A"
+			tasks: [{
+				id: "573FDCFD324C4DEA"
+				item: { count: 1, id: "ae2:logic_processor" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: -7.0d
+		}
+		{
+			dependencies: [
+				"7F336CA419F7B3F9"
+				"0A5BB7FDCB2FD349"
+			]
+			hide_until_deps_complete: true
+			id: "3EF7A564C3EAA1D8"
+			tasks: [{
+				id: "3E8569F220244E3B"
+				item: { count: 1, id: "ae2:printed_silicon" }
+				type: "item"
+			}]
+			x: 12.5d
+			y: -9.5d
+		}
+		{
+			dependencies: ["3EF7A564C3EAA1D8"]
+			hide_until_deps_complete: true
+			id: "4A055B9B8BB5EEF9"
+			optional: true
+			tasks: [{
+				id: "6FBFFC3CC100F70D"
+				item: { count: 1, id: "appflux:printed_energy_processor" }
+				type: "item"
+			}]
+			x: 13.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["3EF7A564C3EAA1D8"]
+			hide_until_deps_complete: true
+			id: "4287971A120B81C5"
+			optional: true
+			tasks: [{
+				id: "1843FDC661D677BD"
+				item: { count: 1, id: "ae2:printed_logic_processor" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: -8.5d
+		}
+		{
+			dependencies: ["3EF7A564C3EAA1D8"]
+			hide_until_deps_complete: true
+			id: "7DA8374F322E107B"
+			optional: true
+			tasks: [{
+				id: "18268C1DF0C91E89"
+				item: { count: 1, id: "ae2:printed_engineering_processor" }
+				type: "item"
+			}]
+			x: 14.0d
+			y: -8.5d
+		}
+		{
+			dependencies: ["3EF7A564C3EAA1D8"]
+			hide_until_deps_complete: true
+			id: "46EF758A293589A0"
+			optional: true
+			tasks: [{
+				id: "5D6BEEA4266761AD"
+				item: { count: 1, id: "ae2:printed_calculation_processor" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["79598F214E3F34BF"]
+			hide_dependent_lines: true
+			id: "0A5BB7FDCB2FD349"
+			tasks: [{
+				id: "531122B8FEF841D5"
+				item: { count: 1, id: "ae2:inscriber" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["3A8082ACAC0A8EAD"]
+			hide_until_deps_complete: true
+			id: "071F30665693A8BF"
+			optional: true
+			tasks: [{
+				id: "76C80DDB9D08DC28"
+				item: { count: 1, id: "ae2:vibration_chamber" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["3A8082ACAC0A8EAD"]
+			hide_until_deps_complete: true
+			id: "5581EB0D6D232450"
+			optional: true
+			tasks: [{
+				id: "6BD99BC7E92BD5C1"
+				item: { count: 1, id: "ae2:crystal_resonance_generator" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["451918E8911A0ACC"]
+			id: "7510BBDE45646AC6"
+			optional: true
+			tasks: [{
+				id: "2161165EB6DB52E4"
+				item: { count: 1, id: "minecraft:compass" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"451918E8911A0ACC"
+				"594622A144C3B879"
+			]
+			id: "6A61AD1023EE7F6E"
+			tasks: [{
+				id: "50BF7D1A507CF473"
+				item: { count: 1, id: "ae2:charged_certus_quartz_crystal" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["6A61AD1023EE7F6E"]
+			hide_until_deps_complete: true
+			id: "04FAF306F3B260B0"
+			tasks: [{
+				id: "4A936F8B244638E4"
+				item: { count: 1, id: "ae2:fluix_crystal" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["04FAF306F3B260B0"]
+			id: "409A24BCD1CCA352"
+			tasks: [{
+				id: "6D3FBF9F75418A00"
+				item: { count: 1, id: "ae2:fluix_dust" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["04FAF306F3B260B0"]
+			hide_dependency_lines: true
+			id: "781BE8A7313CBE56"
+			tasks: [{
+				id: "793C9AF8FFC5E47A"
+				item: { count: 1, id: "ae2:fluix_pearl" }
+				type: "item"
+			}]
+			x: 22.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["409A24BCD1CCA352"]
+			id: "2EDBDAA3C4C65BDE"
+			tasks: [
+				{
+					id: "0EBECEA563CCCC77"
+					item: { count: 1, id: "ae2:formation_core" }
+					type: "item"
+				}
+				{
+					id: "3CA1B43BC5F29C17"
+					item: { count: 1, id: "ae2:annihilation_core" }
+					type: "item"
+				}
+			]
+			x: 3.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["594622A144C3B879"]
+			hide_until_deps_complete: true
+			id: "42AEAC479394526A"
+			optional: true
+			tasks: [
+				{
+					id: "58EFCE7BA725B3AF"
+					item: { count: 1, id: "ae2:nether_quartz_wrench" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "5BEC67371933909F"
+					item: { count: 1, id: "ae2:certus_quartz_wrench" }
+					type: "item"
+				}
+			]
+			x: 0.5d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"2ECE7E3C54667208"
+				"53C82FBE080030E1"
+			]
+			id: "4B080AD4D49ADB7B"
+			tasks: [{
+				id: "500E5510AC2320F9"
+				item: { count: 1, id: "ae2wtlib:wireless_pattern_encoding_terminal" }
+				type: "item"
+			}]
+			x: 21.0d
+			y: -7.5d
+		}
+		{
+			dependencies: [
+				"2ECE7E3C54667208"
+				"53C82FBE080030E1"
+			]
+			id: "62A074A111C08400"
+			tasks: [{
+				id: "0E340486B5A480C6"
+				item: { count: 1, id: "ae2:wireless_crafting_terminal" }
+				type: "item"
+			}]
+			x: 23.0d
+			y: -7.5d
+		}
+		{
+			dependencies: [
+				"2ECE7E3C54667208"
+				"53C82FBE080030E1"
+			]
+			id: "1076E4665D93B30E"
+			tasks: [{
+				id: "20DF3589C4403C9E"
+				item: { count: 1, id: "ae2wtlib:wireless_pattern_access_terminal" }
+				type: "item"
+			}]
+			x: 23.0d
+			y: -5.5d
+		}
+		{
+			dependencies: [
+				"62A074A111C08400"
+				"124EF45F056F6915"
+				"4B080AD4D49ADB7B"
+				"1076E4665D93B30E"
+			]
+			hide_until_deps_complete: true
+			id: "753E22415A3247DE"
+			tasks: [{
+				id: "6DF843AA35E84F27"
+				item: { count: 1, id: "ae2wtlib:wireless_universal_terminal" }
+				type: "item"
+			}]
+			x: 22.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["753E22415A3247DE"]
+			id: "3EFCC1352CC92917"
+			tasks: [{
+				id: "7FAC2DA3C2F5F9EF"
+				item: { count: 1, id: "ae2wtlib:quantum_bridge_card" }
+				type: "item"
+			}]
+			x: 22.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["71A3BF530C7A1057"]
+			id: "7F47E1FC62144BAB"
+			tasks: [{
+				id: "11A6F35D9EFDFC11"
+				item: { count: 1, id: "ae2wtlib:magnet_card" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["71A3BF530C7A1057"]
+			id: "52BA1176440419E6"
+			tasks: [{
+				id: "358B8BB16667B522"
+				item: { count: 1, id: "ae2importexportcard:import_card" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["71A3BF530C7A1057"]
+			id: "61B7B567342929C3"
+			tasks: [{
+				id: "3D506CC814F5081F"
+				item: { count: 1, id: "ae2importexportcard:export_card" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["46B9B7E72A08E47A"]
+			hide_until_deps_complete: true
+			id: "3FCFBF51A2A226CC"
+			tasks: [{
+				id: "4897064485014A47"
+				item: { count: 1, id: "ae2:quartz_glass" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"594622A144C3B879"
+				"0A5BB7FDCB2FD349"
+			]
+			id: "46B9B7E72A08E47A"
+			tasks: [{
+				id: "74BFAB93D236C2F3"
+				item: { count: 1, id: "ae2:certus_quartz_dust" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["4D1E57FD84C2785F"]
+			hide_until_deps_complete: true
+			id: "70CD6BE60B3AAF06"
+			optional: true
+			tasks: [{
+				id: "7D1D0B3C22A5CE65"
+				item: { count: 1, id: "ae2:entropy_manipulator" }
+				type: "item"
+			}]
+			x: 14.0d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"2ECE7E3C54667208"
+				"53C82FBE080030E1"
+			]
+			id: "124EF45F056F6915"
+			tasks: [{
+				id: "4D439D933F99EEE5"
+				item: { count: 1, id: "ae2:wireless_terminal" }
+				type: "item"
+			}]
+			x: 21.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["4D1E57FD84C2785F"]
+			hide_until_deps_complete: true
+			id: "45D255ED9DD95F37"
+			optional: true
+			tasks: [{
+				id: "6C27EE49A7090445"
+				item: { count: 1, id: "ae2:matter_cannon" }
+				type: "item"
+			}]
+			x: 13.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["21634FD0C4DE63EB"]
+			hide_until_deps_complete: true
+			id: "0540D51D93204039"
+			tasks: [{
+				id: "42EE8870F75E5076"
+				item: { count: 1, id: "ae2:portable_item_cell_1k" }
+				type: "item"
+			}]
+			x: 16.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["21634FD0C4DE63EB"]
+			hide_until_deps_complete: true
+			id: "0EC0E4C9460A3295"
+			tasks: [{
+				id: "4E84B32BFEDBB1B2"
+				item: { count: 1, id: "ae2:portable_fluid_cell_1k" }
+				type: "item"
+			}]
+			x: 17.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["237CF18D9396CC77"]
+			id: "37FDCB4428FECB26"
+			optional: true
+			tasks: [{
+				id: "45327429314D1157"
+				item: { count: 1, id: "ae2:network_tool" }
+				type: "item"
+			}]
+			x: 16.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["237CF18D9396CC77"]
+			hide_until_deps_complete: true
+			id: "6F1F2B98F865825C"
+			optional: true
+			tasks: [{
+				id: "2FEE2A2400E7DCDD"
+				item: { count: 1, id: "ae2:memory_card" }
+				type: "item"
+			}]
+			x: 19.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"3FCFBF51A2A226CC"
+				"4A3DFE92E5560063"
+			]
+			dependency_requirement: "one_started"
+			hide_dependency_lines: true
+			id: "195B56C5E9FB397B"
+			tasks: [{
+				id: "737FD206F8A95C54"
+				item: { count: 1, id: "ae2:blank_pattern" }
+				type: "item"
+			}]
+			x: 12.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["46B9B7E72A08E47A"]
+			hide_dependent_lines: true
+			hide_until_deps_complete: true
+			id: "7F336CA419F7B3F9"
+			tasks: [{
+				id: "72AC9D7836D18703"
+				item: { count: 1, id: "ae2:silicon" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["5B6405A5D785F42E"]
+			hide_dependency_lines: true
+			hide_until_deps_complete: true
+			id: "636B67D2043856DB"
+			tasks: [{
+				id: "1F6A3102DF76E075"
+				item: { count: 1, id: "ae2:basic_card" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["636B67D2043856DB"]
+			id: "74D0C47B32D6B1FE"
+			tasks: [{
+				id: "1652316A70CB7166"
+				item: { count: 1, id: "ae2:redstone_card" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["636B67D2043856DB"]
+			id: "2644700AE7AA829A"
+			tasks: [{
+				id: "5CDC3542E8CEDA19"
+				item: { count: 1, id: "ae2:capacity_card" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["636B67D2043856DB"]
+			id: "088A577C094DBFB4"
+			tasks: [{
+				id: "05B0953A5608772B"
+				item: { count: 1, id: "ae2:void_card" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["71A3BF530C7A1057"]
+			id: "7F99BC78E251EDFD"
+			tasks: [{
+				id: "3914DCEBFA963F6A"
+				item: { count: 1, id: "ae2:fuzzy_card" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["71A3BF530C7A1057"]
+			id: "212FB85D21A0ECCA"
+			tasks: [{
+				id: "63FA0E9BEF07FDB5"
+				item: { count: 1, id: "ae2:speed_card" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["71A3BF530C7A1057"]
+			id: "0848201F3BBBA324"
+			tasks: [{
+				id: "41FC5E2D171ED909"
+				item: { count: 1, id: "ae2:inverter_card" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["636B67D2043856DB"]
+			id: "4E2E01F2BB80764D"
+			tasks: [{
+				id: "21B7F32A0CDD5C18"
+				item: { count: 1, id: "ae2:crafting_card" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["71A3BF530C7A1057"]
+			id: "4AC06D08B7BCCD1E"
+			tasks: [{
+				id: "550D52686378EA59"
+				item: { count: 1, id: "ae2:equal_distribution_card" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["71A3BF530C7A1057"]
+			id: "3CBB6BAC178A397A"
+			tasks: [{
+				id: "0F7B2414A4A491BC"
+				item: { count: 1, id: "ae2:energy_card" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["781BE8A7313CBE56"]
+			hide_dependent_lines: true
+			hide_until_deps_complete: true
+			id: "53C82FBE080030E1"
+			tasks: [{
+				id: "4BEA23666003384E"
+				item: { count: 1, id: "ae2:wireless_receiver" }
+				type: "item"
+			}]
+			x: 23.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["781BE8A7313CBE56"]
+			id: "599FA38FAE4F151D"
+			tasks: [{
+				id: "10FBC37D0234061E"
+				item: { count: 1, id: "ae2:quantum_link" }
+				type: "item"
+			}]
+			x: 25.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["781BE8A7313CBE56"]
+			hide_until_deps_complete: true
+			id: "4F3517EBEB18F6D8"
+			tasks: [{
+				id: "0BE1CD158AECC90C"
+				item: { count: 1, id: "ae2:spatial_cell_component_2" }
+				type: "item"
+			}]
+			x: 21.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["46B9B7E72A08E47A"]
+			hide_until_deps_complete: true
+			id: "7DA7118F91D29AD0"
+			tasks: [{
+				id: "3A9A0D6F49DA995D"
+				item: { count: 1, id: "ae2:quartz_fiber" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["7DA7118F91D29AD0"]
+			id: "08A00F371458DA0C"
+			tasks: [{
+				id: "0A1932146B35ABFC"
+				item: { count: 1, id: "ae2:fluix_glass_cable" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["197B590E2AE49D06"]
+			hide_until_deps_complete: true
+			id: "4F45178BE4BBA078"
+			tasks: [{
+				id: "1931A2365D6AD1FB"
+				item: { count: 1, id: "ae2:wireless_booster" }
+				type: "item"
+			}]
+			x: 28.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["61DB49979187B0A1"]
+			hide_until_deps_complete: true
+			id: "5AD2F8F08AB86F35"
+			tasks: [{
+				id: "18DB90EFCD7777B4"
+				item: { count: 1, id: "ae2:singularity" }
+				type: "item"
+			}]
+			x: 27.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"599FA38FAE4F151D"
+				"0E77644FAF4871D8"
+				"5AD2F8F08AB86F35"
+				"5A6C2456D57EB4B8"
+				"7E118973A983C505"
+			]
+			hide_until_deps_complete: true
+			id: "68F749E2E51B1631"
+			tasks: [{
+				id: "27DAD4AAE8CB3D04"
+				item: { count: 1, id: "ae2:quantum_entangled_singularity" }
+				type: "item"
+			}]
+			x: 28.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["78FFBBFB557998C9"]
+			hide_until_deps_complete: true
+			id: "41E39A2120B7C7F1"
+			tasks: [{
+				id: "1D1D7EDA5F39EE29"
+				item: { count: 1, id: "ae2:item_storage_cell_1k" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["45B55F692903CFEC"]
+			id: "78FFBBFB557998C9"
+			tasks: [{
+				id: "6C0759CC52A1295B"
+				item: { count: 1, id: "ae2:item_cell_housing" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["45B55F692903CFEC"]
+			id: "0FEC77D69982E865"
+			tasks: [{
+				id: "5273F285EB5574F5"
+				item: { count: 1, id: "ae2:fluid_cell_housing" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["50A548825F3A3E0D"]
+			id: "6393A343DDEB2BBE"
+			tasks: [{
+				id: "54B3F9F6786965A2"
+				item: { count: 1, id: "ae2:fluix_covered_dense_cable" }
+				type: "item"
+			}]
+			x: 15.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["08A00F371458DA0C"]
+			id: "74029CEB758949AD"
+			optional: true
+			tasks: [{
+				id: "7DEF5C18787CCDCC"
+				item: { count: 1, id: "ae2:storage_bus" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["50A548825F3A3E0D"]
+			id: "1A66B284C73BD9EF"
+			tasks: [{
+				id: "633A0015B09232DA"
+				item: { count: 1, id: "ae2:import_bus" }
+				type: "item"
+			}]
+			x: 14.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["50A548825F3A3E0D"]
+			id: "4E433589CD2F8F18"
+			tasks: [{
+				id: "58D43FF2B8FC6BA8"
+				item: { count: 1, id: "ae2:export_bus" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["53C82FBE080030E1"]
+			id: "197B590E2AE49D06"
+			tasks: [{
+				id: "70FF3DECB91B903A"
+				item: { count: 1, id: "ae2:wireless_access_point" }
+				type: "item"
+			}]
+			x: 26.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["46B9B7E72A08E47A"]
+			hide_dependency_lines: true
+			hide_until_deps_complete: true
+			id: "5A6C2456D57EB4B8"
+			optional: true
+			tasks: [{
+				id: "3BF0C373BABBA31F"
+				item: { count: 1, id: "ae2:tiny_tnt" }
+				type: "item"
+			}]
+			x: 28.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["237CF18D9396CC77"]
+			hide_until_deps_complete: true
+			id: "0E77644FAF4871D8"
+			tasks: [{
+				id: "524F384976592F52"
+				item: { count: 1, id: "ae2:quantum_ring" }
+				type: "item"
+			}]
+			x: 23.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["237CF18D9396CC77"]
+			hide_until_deps_complete: true
+			icon: {
+				id: "ae2:inverted_toggle_bus"
+			}
+			id: "1EA56C8DE1906593"
+			optional: true
+			tasks: [
+				{
+					id: "1FB4FCC7A4B8C823"
+					item: { count: 1, id: "ae2:toggle_bus" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "325A344DA91ACC80"
+					item: { count: 1, id: "ae2:inverted_toggle_bus" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "6088620DB26ADE2D"
+					item: { count: 1, id: "ae2:cable_anchor" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "1E56CA4D45083F4B"
+					item: { count: 1, id: "ae2:level_emitter" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "05FE18FFFE232FF7"
+					item: { count: 1, id: "ae2:energy_level_emitter" }
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["169E541E90FDE60A"]
+			id: "69A9D40AEAC2ED0F"
+			tasks: [{
+				id: "120EC22D0BAD053F"
+				item: { count: 1, id: "ae2:spatial_pylon" }
+				type: "item"
+			}]
+			x: 22.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["35801DF61B2B9D66"]
+			hide_dependency_lines: true
+			hide_until_deps_complete: true
+			id: "169E541E90FDE60A"
+			tasks: [{
+				id: "391334B59892AA09"
+				item: { count: 1, id: "ae2:spatial_io_port" }
+				type: "item"
+			}]
+			x: 23.5d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"08A00F371458DA0C"
+				"694A4CD73B12D255"
+				"3A8082ACAC0A8EAD"
+			]
+			hide_until_deps_complete: true
+			id: "50A548825F3A3E0D"
+			progression_mode: "flexible"
+			tasks: [{
+				id: "74751F86849E89E6"
+				item: { count: 1, id: "ae2:controller" }
+				type: "item"
+			}]
+			x: 13.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["50A548825F3A3E0D"]
+			id: "45B55F692903CFEC"
+			tasks: [{
+				id: "51FBBC3EFDA46597"
+				item: { count: 1, id: "ae2:drive" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["50A548825F3A3E0D"]
+			id: "21634FD0C4DE63EB"
+			tasks: [{
+				id: "516ED456A40CB72F"
+				item: { count: 1, id: "ae2:chest" }
+				type: "item"
+			}]
+			x: 16.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["50A548825F3A3E0D"]
+			id: "7C64BA2C57EBFB0B"
+			optional: true
+			tasks: [{
+				id: "12BD20AD935C333B"
+				item: { count: 1, id: "ae2:interface" }
+				type: "item"
+			}]
+			x: 12.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["50A548825F3A3E0D"]
+			hide_dependency_lines: true
+			id: "64F53287641ECA8C"
+			optional: true
+			tasks: [{
+				id: "34768B74D69B1834"
+				item: { count: 1, id: "ae2:cell_workbench" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["45B55F692903CFEC"]
+			id: "35801DF61B2B9D66"
+			optional: true
+			tasks: [{
+				id: "5529E22AD1D75AF4"
+				item: { count: 1, id: "ae2:io_port" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"409A24BCD1CCA352"
+				"237CF18D9396CC77"
+			]
+			hide_dependency_lines: true
+			id: "61DB49979187B0A1"
+			tasks: [{
+				id: "598964BE8E45A874"
+				item: { count: 1, id: "ae2:condenser" }
+				type: "item"
+			}]
+			x: 25.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["3A8082ACAC0A8EAD"]
+			hide_until_deps_complete: true
+			id: "270B0FE6C766BEAF"
+			tasks: [{
+				id: "56359327A398067E"
+				item: { count: 1, id: "ae2:energy_acceptor" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["50A548825F3A3E0D"]
+			hide_until_deps_complete: true
+			id: "4D1E57FD84C2785F"
+			tasks: [{
+				id: "69901B7BF215C533"
+				item: { count: 1, id: "ae2:energy_cell" }
+				type: "item"
+			}]
+			x: 13.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["4D1E57FD84C2785F"]
+			hide_dependent_lines: true
+			hide_until_deps_complete: true
+			id: "2ECE7E3C54667208"
+			tasks: [{
+				id: "1DD02E75232B76C1"
+				item: { count: 1, id: "ae2:dense_energy_cell" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["22162338D947DC9F"]
+			id: "01F42E1883E0927E"
+			tasks: [{
+				id: "185A8306257F3BD1"
+				item: { count: 1, id: "ae2:crafting_unit" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["01F42E1883E0927E"]
+			hide_until_deps_complete: true
+			id: "0F17542EC024F29C"
+			tasks: [{
+				id: "236FB946D2B2C2AE"
+				item: { count: 1, id: "ae2:crafting_accelerator" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["01F42E1883E0927E"]
+			hide_until_deps_complete: true
+			id: "7BF56E4BA4101C20"
+			tasks: [{
+				id: "666AE6B6926E0A20"
+				item: { count: 1, id: "ae2:1k_crafting_storage" }
+				type: "item"
+			}]
+			x: 13.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["01F42E1883E0927E"]
+			hide_until_deps_complete: true
+			id: "0CF5D1330D4ED758"
+			optional: true
+			tasks: [{
+				id: "0FA3A5FBE7A825F2"
+				item: { count: 1, id: "ae2:crafting_monitor" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"50A548825F3A3E0D"
+				"7C64BA2C57EBFB0B"
+			]
+			id: "4A3DFE92E5560063"
+			tasks: [
+				{
+					id: "4F64F6C73DF25EC5"
+					item: { count: 1, id: "ae2:pattern_provider" }
+					type: "item"
+				}
+				{
+					id: "6D4D3572BD30F143"
+					item: { count: 1, id: "ae2:cable_pattern_provider" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "7BB92B52251FE9DD"
+					item: { count: 1, id: "ae2:pattern_access_terminal" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "6015B195AAD1B3A1"
+					item: { count: 1, id: "ae2:pattern_encoding_terminal" }
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: 14.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["4A3DFE92E5560063"]
+			id: "22162338D947DC9F"
+			tasks: [{
+				id: "23645D1F303AD00C"
+				item: { count: 1, id: "ae2:molecular_assembler" }
+				type: "item"
+			}]
+			x: 14.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["237CF18D9396CC77"]
+			id: "6C73D7E7141F623D"
+			optional: true
+			tasks: [{
+				id: "5DFB8C9FB8F2C454"
+				item: { count: 1, id: "ae2:spatial_anchor" }
+				type: "item"
+			}]
+			x: 16.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4F45178BE4BBA078"]
+			id: "338FB949F709BFBB"
+			tasks: [{
+				id: "454FBC9FDBDA07C7"
+				item: { count: 1, id: "aeinfinitybooster:infinity_card" }
+				type: "item"
+			}]
+			x: 28.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["338FB949F709BFBB"]
+			id: "653A2F2D0144A853"
+			tasks: [{
+				id: "4AB69C11528CB84A"
+				item: { count: 1, id: "aeinfinitybooster:dimension_card" }
+				type: "item"
+			}]
+			x: 28.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["237CF18D9396CC77"]
+			id: "07072C068FB3C6E2"
+			optional: true
+			tasks: [{
+				id: "26E0E5D9BF6A71BD"
+				item: { count: 1, id: "ae2netanalyser:network_analyser" }
+				type: "item"
+			}]
+			x: 17.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["237CF18D9396CC77"]
+			hide_until_deps_complete: true
+			id: "2DE6059DA633D28D"
+			optional: true
+			tasks: [{
+				id: "484F65CAC22F00FC"
+				item: { count: 1, id: "ae2:me_p2p_tunnel" }
+				type: "item"
+			}]
+			x: 18.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"3DA3376FDE7B1EB3"
+				"2EDBDAA3C4C65BDE"
+			]
+			hide_until_deps_complete: true
+			id: "25B4CE14F3FBAEC9"
+			tasks: [{
+				id: "319B9093D7AF29A1"
+				item: { count: 1, id: "ae2:terminal" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 0.5d
+		}
+		{
+			dependencies: [
+				"25B4CE14F3FBAEC9"
+				"74029CEB758949AD"
+			]
+			id: "694A4CD73B12D255"
+			optional: true
+			tasks: [{
+				id: "45760CFDECDBB0BC"
+				item: { count: 1, id: "ae2:crafting_terminal" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["3FCFBF51A2A226CC"]
+			id: "3DA3376FDE7B1EB3"
+			tasks: [{
+				id: "345CDF2F0F7AD7D2"
+				item: { count: 1, id: "ae2:semi_dark_monitor" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["74029CEB758949AD"]
+			hide_dependent_lines: true
+			id: "3A8082ACAC0A8EAD"
+			tasks: [{
+				id: "382E4CDA025E2C80"
+				type: "checkmark"
+			}]
+			x: 9.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["6393A343DDEB2BBE"]
+			id: "237CF18D9396CC77"
+			tasks: [
+				{
+					id: "4F8E2D9175EBFD28"
+					item: { count: 1, id: "ae2:fluix_smart_cable" }
+					type: "item"
+				}
+				{
+					id: "6B83942028D01C3A"
+					item: { count: 1, id: "ae2:fluix_smart_dense_cable" }
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: 17.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["7BF56E4BA4101C20"]
+			id: "367F401E770DDC33"
+			tasks: [{
+				id: "1E23348B4EACDA27"
+				item: { count: 1, id: "ae2:4k_crafting_storage" }
+				type: "item"
+			}]
+			x: 13.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["367F401E770DDC33"]
+			id: "0F924F7DB7E4DE05"
+			tasks: [{
+				id: "03EBCCB045A11042"
+				item: { count: 1, id: "ae2:16k_crafting_storage" }
+				type: "item"
+			}]
+			x: 14.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["0F924F7DB7E4DE05"]
+			id: "33BA16D21E6E6434"
+			tasks: [{
+				id: "32B67B72BF47FBEE"
+				item: { count: 1, id: "ae2:64k_crafting_storage" }
+				type: "item"
+			}]
+			x: 13.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["33BA16D21E6E6434"]
+			id: "7E9CB79849183EE2"
+			tasks: [{
+				id: "66EA4689AAC6E2D2"
+				item: { count: 1, id: "ae2:256k_crafting_storage" }
+				type: "item"
+			}]
+			x: 14.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["169E541E90FDE60A"]
+			hide_until_deps_complete: true
+			id: "02DE886BAD578E2A"
+			tasks: [{
+				id: "16FA89339BA42C54"
+				item: { count: 1, id: "ae2:spatial_storage_cell_2" }
+				type: "item"
+			}]
+			x: 24.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["02DE886BAD578E2A"]
+			id: "1A35FB5FA1A350C0"
+			tasks: [{
+				id: "250A7DE66F6DBE3D"
+				item: { count: 1, id: "ae2:spatial_storage_cell_16" }
+				type: "item"
+			}]
+			x: 25.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["1A35FB5FA1A350C0"]
+			id: "057A4EDE6AB81BA0"
+			tasks: [{
+				id: "6F75EF2A24DDA41D"
+				item: { count: 1, id: "ae2:spatial_storage_cell_128" }
+				type: "item"
+			}]
+			x: 26.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["4F3517EBEB18F6D8"]
+			id: "67DBFE9AE8E5BE79"
+			tasks: [{
+				id: "5E1ECCDE6D8D1089"
+				item: { count: 1, id: "ae2:spatial_cell_component_16" }
+				type: "item"
+			}]
+			x: 20.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["67DBFE9AE8E5BE79"]
+			id: "2E7CA2640667CFA7"
+			tasks: [{
+				id: "616B6C748C6D6A02"
+				item: { count: 1, id: "ae2:spatial_cell_component_128" }
+				type: "item"
+			}]
+			x: 20.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["0540D51D93204039"]
+			id: "33FA4A3563C6DB58"
+			tasks: [{
+				id: "4EBED272DC38045C"
+				item: { count: 1, id: "ae2:portable_item_cell_4k" }
+				type: "item"
+			}]
+			x: 15.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["33FA4A3563C6DB58"]
+			id: "7A2003A579F89853"
+			tasks: [{
+				id: "1FD940A62A4D8B22"
+				item: { count: 1, id: "ae2:portable_item_cell_16k" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7A2003A579F89853"]
+			id: "41636D9621EEF9E5"
+			tasks: [{
+				id: "16536B81092E2237"
+				item: { count: 1, id: "ae2:portable_item_cell_64k" }
+				type: "item"
+			}]
+			x: 15.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["41636D9621EEF9E5"]
+			id: "60179B4D4200D17C"
+			tasks: [{
+				id: "254B3ECE1078C153"
+				item: { count: 1, id: "ae2:portable_item_cell_256k" }
+				type: "item"
+			}]
+			x: 16.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["0EC0E4C9460A3295"]
+			id: "2B0D6FE85604556B"
+			tasks: [{
+				id: "487F422342BFEF96"
+				item: { count: 1, id: "ae2:portable_fluid_cell_4k" }
+				type: "item"
+			}]
+			x: 17.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["2B0D6FE85604556B"]
+			id: "64C623668D2F8A7B"
+			tasks: [{
+				id: "65A64E108BE16B95"
+				item: { count: 1, id: "ae2:portable_fluid_cell_16k" }
+				type: "item"
+			}]
+			x: 16.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["64C623668D2F8A7B"]
+			id: "1BDD586DD37B066A"
+			tasks: [{
+				id: "2BF9FC38C3068141"
+				item: { count: 1, id: "ae2:portable_fluid_cell_64k" }
+				type: "item"
+			}]
+			x: 17.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["1BDD586DD37B066A"]
+			id: "524FC9F5CD835A18"
+			tasks: [{
+				id: "04A3D26523AA8CCD"
+				item: { count: 1, id: "ae2:portable_fluid_cell_256k" }
+				type: "item"
+			}]
+			x: 17.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["21634FD0C4DE63EB"]
+			hide_until_deps_complete: true
+			id: "38B289D269BB221E"
+			tasks: [{
+				id: "06337C9B09D0BF9C"
+				item: { count: 1, id: "appflux:fe_1k_portable_cell" }
+				type: "item"
+			}]
+			x: 19.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["38B289D269BB221E"]
+			id: "0ED9AD11690844CF"
+			tasks: [{
+				id: "2180E1AAB520188C"
+				item: { count: 1, id: "appflux:fe_4k_portable_cell" }
+				type: "item"
+			}]
+			x: 18.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["0ED9AD11690844CF"]
+			id: "58605F150F98303A"
+			tasks: [{
+				id: "1C42205B3A8ED4A7"
+				item: { count: 1, id: "appflux:fe_16k_portable_cell" }
+				type: "item"
+			}]
+			x: 18.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["58605F150F98303A"]
+			id: "2963A965214F5ECE"
+			tasks: [{
+				id: "16D14621EEE3C1AF"
+				item: { count: 1, id: "appflux:fe_64k_portable_cell" }
+				type: "item"
+			}]
+			x: 18.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["2963A965214F5ECE"]
+			id: "0FD9E44D43DFB955"
+			tasks: [{
+				id: "37C1D92BF0BE30DE"
+				item: { count: 1, id: "appflux:fe_256k_portable_cell" }
+				type: "item"
+			}]
+			x: 19.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["0FD9E44D43DFB955"]
+			hide_until_deps_complete: true
+			id: "04F0B98AC898B884"
+			tasks: [{
+				id: "61CD289702227B06"
+				item: { count: 1, id: "appflux:fe_1m_portable_cell" }
+				type: "item"
+			}]
+			x: 20.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["04F0B98AC898B884"]
+			id: "44682892CFA1A672"
+			tasks: [{
+				id: "6BEFDC259C9FF0F2"
+				item: { count: 1, id: "appflux:fe_4m_portable_cell" }
+				type: "item"
+			}]
+			x: 20.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["44682892CFA1A672"]
+			id: "7BA515F8331639D2"
+			tasks: [{
+				id: "213A6287ED3B5A81"
+				item: { count: 1, id: "appflux:fe_16m_portable_cell" }
+				type: "item"
+			}]
+			x: 19.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7BA515F8331639D2"]
+			id: "078C6C101CC7A9C9"
+			tasks: [{
+				id: "7BD24052E186185D"
+				item: { count: 1, id: "appflux:fe_64m_portable_cell" }
+				type: "item"
+			}]
+			x: 20.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["078C6C101CC7A9C9"]
+			id: "311292027BA671F3"
+			tasks: [{
+				id: "2E09B4FD7D0916FB"
+				item: { count: 1, id: "appflux:fe_256m_portable_cell" }
+				type: "item"
+			}]
+			x: 20.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["5B6405A5D785F42E"]
+			hide_dependency_lines: true
+			hide_until_deps_complete: true
+			id: "71A3BF530C7A1057"
+			tasks: [{
+				id: "5454F228270A5AC0"
+				item: { count: 1, id: "ae2:advanced_card" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["41E39A2120B7C7F1"]
+			id: "79EBCE6426C0890E"
+			tasks: [{
+				id: "53572B72FCBBD4C1"
+				item: { count: 1, id: "ae2:item_storage_cell_4k" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["79EBCE6426C0890E"]
+			id: "340DFA68CEABB8D8"
+			tasks: [{
+				id: "200C2EF15520707B"
+				item: { count: 1, id: "ae2:item_storage_cell_16k" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["340DFA68CEABB8D8"]
+			id: "17E6742B46BD8ADF"
+			tasks: [{
+				id: "5C3225207EB6C0B3"
+				item: { count: 1, id: "ae2:item_storage_cell_64k" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["17E6742B46BD8ADF"]
+			id: "163BE5BFD0AE2A99"
+			tasks: [{
+				id: "1AEA296343B3B1CB"
+				item: { count: 1, id: "ae2:item_storage_cell_256k" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["0FEC77D69982E865"]
+			hide_until_deps_complete: true
+			id: "57908E57FFF73DCC"
+			tasks: [{
+				id: "602F6CA19CDEE505"
+				item: { count: 1, id: "ae2:fluid_storage_cell_1k" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["57908E57FFF73DCC"]
+			id: "354600B62F9A74B4"
+			tasks: [{
+				id: "1F063C24CE2DEE9F"
+				item: { count: 1, id: "ae2:fluid_storage_cell_4k" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["354600B62F9A74B4"]
+			id: "34823613C59CF667"
+			tasks: [{
+				id: "29BECE1185275484"
+				item: { count: 1, id: "ae2:fluid_storage_cell_16k" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["34823613C59CF667"]
+			id: "4B24186672343F9B"
+			tasks: [{
+				id: "0D6AF3059B93FAB9"
+				item: { count: 1, id: "ae2:fluid_storage_cell_64k" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["4B24186672343F9B"]
+			id: "1D5DFB8E77F89F0A"
+			tasks: [{
+				id: "7DFCC68CBBAD6CCA"
+				item: { count: 1, id: "ae2:fluid_storage_cell_256k" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["0A5BB7FDCB2FD349"]
+			hide_until_deps_complete: true
+			id: "7E118973A983C505"
+			tasks: [{
+				id: "4C41C49AA00E267C"
+				item: { count: 1, id: "ae2:ender_dust" }
+				type: "item"
+			}]
+			x: 28.0d
+			y: 0.5d
+		}
+	]
+}
