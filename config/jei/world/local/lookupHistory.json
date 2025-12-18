@@ -1,5 +1,7 @@
 [
   {"version":1},
+  {"ingredient":{"id":"ftbquests:missing_item","components":{"ftbquests:missing_item":"iceandfire:sapphire_gem"}},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"geore:monazite_shard"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"oritech:biomass"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"oritech:biosteel_dust"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"oritech:biosteel_ingot"},"type":"item_stack","bookmarkType":"INGREDIENT"},
@@ -68,7 +70,6 @@
   {"ingredient":{"id":"eidolon_repraised:goblet"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"eidolon_repraised:straw_effigy"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"eidolon_repraised:research_notes","components":{"eidolon_repraised:research":{"research":"eidolon_repraised:frost","stepsDone":5,"seed":-4937102361233114254}}},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"ftbquests:missing_item","components":{"ftbquests:missing_item":"nautec:aquatic_chip"}},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"eidolon_repraised:merammer_root"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"eidolon_repraised:enchanted_ash"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"eidolon_repraised:ender_calx"},"type":"item_stack","bookmarkType":"INGREDIENT"},
@@ -98,6 +99,5 @@
   {"ingredient":{"id":"oritech:assembler_block"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"oritech:powered_furnace_block"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"roots:wild_roots"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"minecraft:rotten_flesh"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"minecraft:wooden_pickaxe"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+  {"ingredient":{"id":"minecraft:rotten_flesh"},"type":"item_stack","bookmarkType":"INGREDIENT"}
 ]

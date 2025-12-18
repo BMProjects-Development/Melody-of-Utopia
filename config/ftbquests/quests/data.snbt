@@ -5,7 +5,7 @@
 	default_quest_shape: ""
 	default_reward_team: false
 	detection_delay: 20
-	disable_gui: false
+	disable_gui: true
 	drop_book_on_death: false
 	drop_loot_crates: false
 	emergency_items_cooldown: 300

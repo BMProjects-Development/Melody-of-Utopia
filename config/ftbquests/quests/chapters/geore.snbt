@@ -359,19 +359,11 @@
 			}]
 			shape: "main"
 			size: 1.0d
-			tasks: [
-				{
-					id: "13513FF70FADFF9D"
-					item: { count: 1, id: "geore:sapphire_shard" }
-					type: "item"
-				}
-				{
-					count: 6L
-					id: "2BD623F6A67A5387"
-					item: { count: 1, id: "iceandfire:sapphire_gem" }
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "13513FF70FADFF9D"
+				item: { count: 1, id: "geore:sapphire_shard" }
+				type: "item"
+			}]
 			x: 9.0d
 			y: 8.5d
 		}
@@ -467,7 +459,7 @@
 				{
 					count: 16L
 					id: "2E8E69163EFC7AFD"
-					item: { count: 1, id: "chemicalscience:ingot_platinum" }
+					item: { components: { "ftbquests:missing_item": "chemicalscience:ingot_platinum" }, count: 1, id: "ftbquests:missing_item" }
 					type: "item"
 				}
 			]
@@ -558,19 +550,11 @@
 			}]
 			shape: "main"
 			size: 1.0d
-			tasks: [
-				{
-					id: "375A2F0DD85A4657"
-					item: { count: 1, id: "geore:zinc_shard" }
-					type: "item"
-				}
-				{
-					count: 16L
-					id: "38D4C506B22C2DFD"
-					item: { count: 1, id: "chemicalscience:ingot_zinc" }
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "375A2F0DD85A4657"
+				item: { count: 1, id: "geore:zinc_shard" }
+				type: "item"
+			}]
 			x: 8.5d
 			y: 3.5d
 		}
@@ -591,19 +575,11 @@
 			}]
 			shape: "main"
 			size: 1.0d
-			tasks: [
-				{
-					id: "4DCB839DE334B14B"
-					item: { count: 1, id: "geore:tungsten_shard" }
-					type: "item"
-				}
-				{
-					count: 16L
-					id: "70A85CADA59B6728"
-					item: { count: 1, id: "chemicalscience:ingot_tungsten" }
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "4DCB839DE334B14B"
+				item: { count: 1, id: "geore:tungsten_shard" }
+				type: "item"
+			}]
 			x: 4.5d
 			y: 3.5d
 		}
@@ -624,19 +600,11 @@
 			}]
 			shape: "main"
 			size: 1.0d
-			tasks: [
-				{
-					id: "7B2F39050F76A661"
-					item: { count: 1, id: "geore:monazite_shard" }
-					type: "item"
-				}
-				{
-					count: 16L
-					id: "40CDB0805E0E5CB9"
-					item: { count: 1, id: "chemicalscience:dust_monazite" }
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "7B2F39050F76A661"
+				item: { count: 1, id: "geore:monazite_shard" }
+				type: "item"
+			}]
 			x: 4.0d
 			y: 4.5d
 		}
@@ -665,8 +633,8 @@
 				}
 				{
 					count: 16L
-					id: "2FE95A94BC4B83D0"
-					item: { count: 1, id: "chemicalscience:ingot_nickel" }
+					id: "6F00EE7D79E63CE9"
+					item: { count: 1, id: "oritech:nickel_ingot" }
 					type: "item"
 				}
 			]
@@ -691,19 +659,11 @@
 			}]
 			shape: "main"
 			size: 1.0d
-			tasks: [
-				{
-					id: "77904C83EBB33EBE"
-					item: { count: 1, id: "geore:aluminum_shard" }
-					type: "item"
-				}
-				{
-					count: 16L
-					id: "389E251463EEB1C5"
-					item: { count: 1, id: "electrodynamics:ingotaluminum" }
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "77904C83EBB33EBE"
+				item: { count: 1, id: "geore:aluminum_shard" }
+				type: "item"
+			}]
 			x: 9.5d
 			y: 5.5d
 		}
@@ -732,8 +692,8 @@
 				}
 				{
 					count: 16L
-					id: "0DD6C39627922369"
-					item: { count: 1, id: "iceandfire:silver_ingot" }
+					id: "54F142411E5E19CC"
+					item: { count: 1, id: "eidolon_repraised:silver_ingot" }
 					type: "item"
 				}
 			]
