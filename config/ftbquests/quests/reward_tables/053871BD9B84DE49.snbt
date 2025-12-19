@@ -13,21 +13,13 @@
 		{ id: "0FF2B1B3B8BF9622", item: { count: 1, id: "geore:budding_quartz" } }
 		{ id: "39594D7B67D1EAF7", item: { count: 1, id: "geore:budding_redstone" } }
 		{ id: "5D170CB28298444A", item: { count: 1, id: "geore:budding_ancient_debris" } }
-		{ id: "5025F53CF6F1D03F", item: { count: 1, id: "geore:budding_ruby" } }
-		{ id: "6DB0EEAF1C3B69C4", item: { count: 1, id: "geore:budding_sapphire" } }
-		{ id: "007E7A8C6E6CD2FC", item: { count: 1, id: "geore:budding_topaz" } }
-		{ id: "3EF35AC21ED4BB2F", item: { count: 1, id: "geore:budding_zinc" } }
 		{ id: "1512A66D1A5C9F50", item: { count: 1, id: "geore:budding_uraninite" } }
-		{ id: "132E3283D684A5E4", item: { count: 1, id: "geore:budding_black_quartz" } }
-		{ id: "033B709328455955", item: { count: 1, id: "geore:budding_monazite" } }
-		{ id: "6343ED7CE0FD03A3", item: { count: 1, id: "geore:budding_aluminum" } }
 		{ id: "23862F156B3C0484", item: { count: 1, id: "geore:budding_lead" } }
 		{ id: "6773CC1EAB29D259", item: { count: 1, id: "geore:budding_nickel" } }
 		{ id: "2637166B8E93145C", item: { count: 1, id: "geore:budding_osmium" } }
 		{ id: "792CB4546DE0F87A", item: { count: 1, id: "geore:budding_platinum" } }
 		{ id: "2E117913DEA92273", item: { count: 1, id: "geore:budding_silver" } }
 		{ id: "46827C03D741109B", item: { count: 1, id: "geore:budding_tin" } }
-		{ id: "4B520C07294F7F46", item: { count: 1, id: "geore:budding_tungsten" } }
 		{ id: "6A016ACF6A913E04", item: { count: 1, id: "geore:budding_uranium" } }
 	]
 }

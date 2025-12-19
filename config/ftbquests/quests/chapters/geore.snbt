@@ -18,14 +18,24 @@
 				id: "geore:copper_shard"
 			}
 			id: "771974693FD77C4D"
-			rewards: [{
-				id: "7F987C3F921BF787"
-				item: {
-					count: 1
-					id: "geore:budding_copper"
+			rewards: [
+				{
+					id: "7F987C3F921BF787"
+					item: {
+						count: 1
+						id: "geore:budding_copper"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "64C565366A6A85A1"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:basic_to_copper_tier_upgrade"
+					}
+					type: "item"
+				}
+			]
 			shape: "main"
 			size: 1.0d
 			tasks: [
@@ -41,7 +51,7 @@
 					type: "item"
 				}
 			]
-			x: 4.5d
+			x: 5.0d
 			y: 12.5d
 		}
 		{
@@ -84,14 +94,24 @@
 				id: "geore:iron_shard"
 			}
 			id: "26194469B7895720"
-			rewards: [{
-				id: "7B22F1A6F4C99F0C"
-				item: {
-					count: 1
-					id: "geore:budding_iron"
+			rewards: [
+				{
+					id: "7B22F1A6F4C99F0C"
+					item: {
+						count: 1
+						id: "geore:budding_iron"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "33F6A24481C118B7"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:copper_to_iron_tier_upgrade"
+					}
+					type: "item"
+				}
+			]
 			shape: "main"
 			size: 1.0d
 			tasks: [
@@ -107,7 +127,7 @@
 					type: "item"
 				}
 			]
-			x: 8.5d
+			x: 8.0d
 			y: 12.5d
 		}
 		{
@@ -140,8 +160,8 @@
 					type: "item"
 				}
 			]
-			x: 9.5d
-			y: 11.5d
+			x: 9.0d
+			y: 10.5d
 		}
 		{
 			dependencies: ["21C34B171E4AC939"]
@@ -150,14 +170,25 @@
 				id: "geore:gold_shard"
 			}
 			id: "262F09F528E6BC3B"
-			rewards: [{
-				id: "37C10505D0DEFEB0"
-				item: {
-					count: 1
-					id: "geore:budding_gold"
+			rewards: [
+				{
+					id: "37C10505D0DEFEB0"
+					item: {
+						count: 1
+						id: "geore:budding_gold"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					count: 2
+					id: "487BE8391E05F1C6"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+			]
 			shape: "main"
 			size: 1.0d
 			tasks: [
@@ -173,7 +204,7 @@
 					type: "item"
 				}
 			]
-			x: 3.5d
+			x: 9.5d
 			y: 11.5d
 		}
 		{
@@ -207,7 +238,7 @@
 				}
 			]
 			x: 10.5d
-			y: 10.5d
+			y: 10.0d
 		}
 		{
 			dependencies: ["21C34B171E4AC939"]
@@ -216,14 +247,25 @@
 				id: "geore:quartz_shard"
 			}
 			id: "2F0FBCDDF5CFC698"
-			rewards: [{
-				id: "21A16A169DF6B5FB"
-				item: {
-					count: 1
-					id: "geore:budding_quartz"
+			rewards: [
+				{
+					id: "21A16A169DF6B5FB"
+					item: {
+						count: 1
+						id: "geore:budding_quartz"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					count: 4
+					id: "6C48DE6C608B4796"
+					item: {
+						count: 1
+						id: "ae2:charged_certus_quartz_crystal"
+					}
+					type: "item"
+				}
+			]
 			shape: "main"
 			size: 1.0d
 			tasks: [
@@ -239,8 +281,8 @@
 					type: "item"
 				}
 			]
-			x: 8.5d
-			y: 9.5d
+			x: 4.0d
+			y: 10.5d
 		}
 		{
 			dependencies: ["21C34B171E4AC939"]
@@ -273,7 +315,7 @@
 				}
 			]
 			x: 2.5d
-			y: 10.5d
+			y: 10.0d
 		}
 		{
 			dependencies: ["21C34B171E4AC939"]
@@ -282,14 +324,24 @@
 				id: "geore:diamond_shard"
 			}
 			id: "1BC838CFDF352F21"
-			rewards: [{
-				id: "3F838B3799CFBF41"
-				item: {
-					count: 1
-					id: "geore:budding_diamond"
+			rewards: [
+				{
+					id: "3F838B3799CFBF41"
+					item: {
+						count: 1
+						id: "geore:budding_diamond"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "5556CB7F45548262"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:gold_to_diamond_tier_upgrade"
+					}
+					type: "item"
+				}
+			]
 			shape: "main"
 			size: 1.0d
 			tasks: [
@@ -305,8 +357,8 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: 10.5d
+			x: 3.5d
+			y: 11.5d
 		}
 		{
 			dependencies: ["21C34B171E4AC939"]
@@ -339,33 +391,8 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: 8.5d
-		}
-		{
-			dependencies: ["21C34B171E4AC939"]
-			hide_until_deps_complete: true
-			icon: {
-				id: "geore:sapphire_shard"
-			}
-			id: "21A7AEB351A8DC26"
-			rewards: [{
-				id: "4FB7AF0628A6477E"
-				item: {
-					count: 1
-					id: "geore:budding_sapphire"
-				}
-				type: "item"
-			}]
-			shape: "main"
-			size: 1.0d
-			tasks: [{
-				id: "13513FF70FADFF9D"
-				item: { count: 1, id: "geore:sapphire_shard" }
-				type: "item"
-			}]
-			x: 9.0d
-			y: 8.5d
+			x: 3.5d
+			y: 8.0d
 		}
 		{
 			dependencies: ["21C34B171E4AC939"]
@@ -398,7 +425,7 @@
 				}
 			]
 			x: 4.5d
-			y: 9.5d
+			y: 9.0d
 		}
 		{
 			dependencies: ["21C34B171E4AC939"]
@@ -430,8 +457,8 @@
 					type: "item"
 				}
 			]
-			x: 3.5d
-			y: 7.5d
+			x: 5.0d
+			y: 3.5d
 		}
 		{
 			dependencies: ["21C34B171E4AC939"]
@@ -458,13 +485,13 @@
 				}
 				{
 					count: 16L
-					id: "2E8E69163EFC7AFD"
-					item: { components: { "ftbquests:missing_item": "chemicalscience:ingot_platinum" }, count: 1, id: "ftbquests:missing_item" }
+					id: "443AD9BA1BB65670"
+					item: { count: 1, id: "oritech:platinum_ingot" }
 					type: "item"
 				}
 			]
-			x: 7.5d
-			y: 2.5d
+			x: 8.0d
+			y: 3.5d
 		}
 		{
 			dependencies: ["21C34B171E4AC939"]
@@ -497,8 +524,8 @@
 					type: "item"
 				}
 			]
-			x: 3.5d
-			y: 5.5d
+			x: 4.0d
+			y: 5.0d
 		}
 		{
 			dependencies: ["21C34B171E4AC939"]
@@ -530,83 +557,8 @@
 					type: "item"
 				}
 			]
-			x: 5.5d
+			x: 6.5d
 			y: 2.5d
-		}
-		{
-			dependencies: ["21C34B171E4AC939"]
-			hide_until_deps_complete: true
-			icon: {
-				id: "geore:zinc_shard"
-			}
-			id: "7B365D9A6A10AD4F"
-			rewards: [{
-				id: "42E63D86D729109A"
-				item: {
-					count: 1
-					id: "geore:budding_zinc"
-				}
-				type: "item"
-			}]
-			shape: "main"
-			size: 1.0d
-			tasks: [{
-				id: "375A2F0DD85A4657"
-				item: { count: 1, id: "geore:zinc_shard" }
-				type: "item"
-			}]
-			x: 8.5d
-			y: 3.5d
-		}
-		{
-			dependencies: ["21C34B171E4AC939"]
-			hide_until_deps_complete: true
-			icon: {
-				id: "geore:tungsten_shard"
-			}
-			id: "31C96AE83A8713BC"
-			rewards: [{
-				id: "5C625299573C2296"
-				item: {
-					count: 1
-					id: "geore:budding_tungsten"
-				}
-				type: "item"
-			}]
-			shape: "main"
-			size: 1.0d
-			tasks: [{
-				id: "4DCB839DE334B14B"
-				item: { count: 1, id: "geore:tungsten_shard" }
-				type: "item"
-			}]
-			x: 4.5d
-			y: 3.5d
-		}
-		{
-			dependencies: ["21C34B171E4AC939"]
-			hide_until_deps_complete: true
-			icon: {
-				id: "geore:monazite_shard"
-			}
-			id: "1CE411924DB8AC84"
-			rewards: [{
-				id: "7E98A918A29BD5ED"
-				item: {
-					count: 1
-					id: "geore:budding_monazite"
-				}
-				type: "item"
-			}]
-			shape: "main"
-			size: 1.0d
-			tasks: [{
-				id: "7B2F39050F76A661"
-				item: { count: 1, id: "geore:monazite_shard" }
-				type: "item"
-			}]
-			x: 4.0d
-			y: 4.5d
 		}
 		{
 			dependencies: ["21C34B171E4AC939"]
@@ -639,33 +591,7 @@
 				}
 			]
 			x: 9.5d
-			y: 7.5d
-		}
-		{
-			dependencies: ["21C34B171E4AC939"]
-			hide_until_deps_complete: true
-			hide_until_deps_visible: false
-			icon: {
-				id: "geore:aluminum_shard"
-			}
-			id: "1ABFA9951ECC5935"
-			rewards: [{
-				id: "7BD340D7600C6FDC"
-				item: {
-					count: 1
-					id: "geore:budding_aluminum"
-				}
-				type: "item"
-			}]
-			shape: "main"
-			size: 1.0d
-			tasks: [{
-				id: "77904C83EBB33EBE"
-				item: { count: 1, id: "geore:aluminum_shard" }
-				type: "item"
-			}]
-			x: 9.5d
-			y: 5.5d
+			y: 8.0d
 		}
 		{
 			dependencies: ["21C34B171E4AC939"]
@@ -698,7 +624,7 @@
 				}
 			]
 			x: 9.0d
-			y: 4.5d
+			y: 5.0d
 		}
 		{
 			dependencies: ["21C34B171E4AC939"]
@@ -731,8 +657,8 @@
 					type: "item"
 				}
 			]
-			x: 9.0d
-			y: 10.5d
+			x: 8.5d
+			y: 9.0d
 		}
 		{
 			dependencies: ["21C34B171E4AC939"]
@@ -747,8 +673,8 @@
 			shape: "main"
 			size: 1.0d
 			tasks: [{
-				id: "531AF2D0FC891643"
-				item: { components: { "ftbfiltersystem:filter": "only_one(item(geore:coal_spyglass)item(geore:copper_spyglass)item(geore:diamond_spyglass)item(geore:emerald_spyglass)item(geore:gold_spyglass)item(geore:iron_spyglass)item(geore:lapis_spyglass)item(geore:quartz_spyglass)item(geore:redstone_spyglass)item(geore:ancient_debris_spyglass)item(geore:ruby_spyglass)item(geore:sapphire_spyglass)item(geore:topaz_spyglass)item(geore:zinc_spyglass)item(geore:uraninite_spyglass)item(geore:black_quartz_spyglass)item(geore:monazite_spyglass)item(geore:aluminum_spyglass)item(geore:lead_spyglass)item(geore:nickel_spyglass)item(geore:osmium_spyglass)item(geore:platinum_spyglass)item(geore:silver_spyglass)item(geore:tin_spyglass)item(geore:tungsten_spyglass)item(geore:uranium_spyglass))", "minecraft:custom_name": "\"Spyglass\"" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				id: "6AF09A200331B6BA"
+				item: { components: { "ftbfiltersystem:filter": "only_one(item(geore:coal_spyglass)item(geore:copper_spyglass)item(geore:diamond_spyglass)item(geore:emerald_spyglass)item(geore:gold_spyglass)item(geore:iron_spyglass)item(geore:lapis_spyglass)item(geore:quartz_spyglass)item(geore:redstone_spyglass)item(geore:ancient_debris_spyglass)item(geore:uraninite_spyglass)item(geore:lead_spyglass)item(geore:nickel_spyglass)item(geore:osmium_spyglass)item(geore:platinum_spyglass)item(geore:silver_spyglass)item(geore:tin_spyglass)item(geore:uranium_spyglass))", "minecraft:custom_name": "\"Подзорная труба\"" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
 			x: 10.0d
@@ -757,12 +683,9 @@
 		{
 			dependencies: [
 				"78E5FFAD586AE003"
-				"1ABFA9951ECC5935"
 				"42B1D2DA71673F68"
-				"7B365D9A6A10AD4F"
 				"735B2E289DB9502D"
 				"03FEE110DAEB2A2F"
-				"21A7AEB351A8DC26"
 				"2F0FBCDDF5CFC698"
 				"4181F69C57953884"
 				"6EA0C9B2EF63CDC3"
@@ -777,11 +700,10 @@
 				"1BC838CFDF352F21"
 				"582DD102E8D163EC"
 				"081A109CFAAD2631"
-				"1CE411924DB8AC84"
-				"31C96AE83A8713BC"
 				"56E60C929680B465"
 				"21C34B171E4AC939"
 				"724BE515DC41BE32"
+				"021D6493E8EA1315"
 			]
 			dependency_requirement: "all_started"
 			hide_dependency_lines: true
@@ -822,7 +744,7 @@
 				type: "checkmark"
 			}]
 			x: 6.5d
-			y: 2.0d
+			y: 9.0d
 		}
 		{
 			dependencies: ["21C34B171E4AC939"]
@@ -836,15 +758,19 @@
 			}]
 			shape: "main"
 			tasks: [{
-				id: "38713A3B13AE723A"
-				item: { components: { "ftbfiltersystem:filter": "only_one(item(geore:redstone_tinted_glass)item(geore:aluminum_tinted_glass)item(geore:coal_tinted_glass)item(geore:ancient_debris_tinted_glass)item(geore:lead_tinted_glass)item(geore:copper_tinted_glass)item(geore:ruby_tinted_glass)item(geore:nickel_tinted_glass)item(geore:diamond_tinted_glass)item(geore:sapphire_tinted_glass)item(geore:osmium_tinted_glass)item(geore:emerald_tinted_glass)item(geore:topaz_tinted_glass)item(geore:platinum_tinted_glass)item(geore:gold_tinted_glass)item(geore:zinc_tinted_glass)item(geore:silver_tinted_glass)item(geore:iron_tinted_glass)item(geore:uraninite_tinted_glass)item(geore:tin_tinted_glass)item(geore:lapis_tinted_glass)item(geore:quartz_tinted_glass)item(geore:black_quartz_tinted_glass)item(geore:monazite_tinted_glass)item(geore:tungsten_tinted_glass)item(geore:uranium_tinted_glass))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				id: "33637218DF9C3D1C"
+				item: { components: { "ftbfiltersystem:filter": "only_one(item(geore:redstone_tinted_glass)item(geore:aluminum_tinted_glass)item(geore:coal_tinted_glass)item(geore:lead_tinted_glass)item(geore:copper_tinted_glass)item(geore:nickel_tinted_glass)item(geore:diamond_tinted_glass)item(geore:osmium_tinted_glass)item(geore:emerald_tinted_glass)item(geore:platinum_tinted_glass)item(geore:gold_tinted_glass)item(geore:silver_tinted_glass)item(geore:iron_tinted_glass)item(geore:uraninite_tinted_glass)item(geore:tin_tinted_glass)item(geore:lapis_tinted_glass)item(geore:quartz_tinted_glass)item(geore:uranium_tinted_glass))", "minecraft:custom_name": "\"Тонированное стекло\"" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
 			x: 3.0d
 			y: 6.5d
 		}
 		{
-			dependencies: ["21C34B171E4AC939"]
+			dependencies: [
+				"21C34B171E4AC939"
+				"724BE515DC41BE32"
+				"735B2E289DB9502D"
+			]
 			dependency_requirement: "one_completed"
 			hide_dependency_lines: true
 			hide_dependent_lines: true
@@ -876,7 +802,7 @@
 				type: "checkmark"
 			}]
 			x: 6.5d
-			y: 9.5d
+			y: 4.5d
 		}
 	]
 }
