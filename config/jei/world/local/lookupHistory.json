@@ -1,5 +1,10 @@
 [
   {"version":1},
+  {"ingredient":{"id":"appflux:insulating_resin"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"coolmadness:charm_of_melody"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:stick"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"roots:wildroot"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:crafting_table"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"ftbquests:missing_item","components":{"ftbquests:missing_item":"iceandfire:sapphire_gem"}},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"geore:monazite_shard"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"oritech:biomass"},"type":"item_stack","bookmarkType":"INGREDIENT"},
@@ -94,10 +99,5 @@
   {"ingredient":{"id":"oritech:raw_biopolymer"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"oritech:biomass_block"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"oritech:pulverizer_block"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"functionalstorage:storage_controller"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"oritech:processing_unit"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"oritech:assembler_block"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"oritech:powered_furnace_block"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"roots:wild_roots"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"minecraft:rotten_flesh"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+  {"ingredient":{"id":"functionalstorage:storage_controller"},"type":"item_stack","bookmarkType":"INGREDIENT"}
 ]
