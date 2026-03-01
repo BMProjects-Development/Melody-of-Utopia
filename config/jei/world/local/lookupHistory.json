@@ -1,5 +1,12 @@
 [
   {"version":1},
+  {"ingredient":{"id":"mekanism:alloy_infused"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"amendments:dragon_charge"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"industrialforegoing:fluid_laser_base"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"industrialforegoing:ether_gas"},"type":"fluid_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"industrialforegoing:machine_frame_supreme"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"industrialforegoing:diamond_gear"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"industrialforegoing:washing_factory"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"appflux:insulating_resin"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"coolmadness:charm_of_melody"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"minecraft:stick"},"type":"item_stack","bookmarkType":"INGREDIENT"},
@@ -92,12 +99,5 @@
   {"ingredient":{"id":"eidolon_repraised:crucible"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"eidolon_repraised:worktable"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"eidolon_repraised:pewter_inlay"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"eidolon_repraised:notetaking_tools"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"eidolon_repraised:magic_ink"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"eidolon_repraised:brazier"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"eidolon_repraised:stone_hand"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"oritech:raw_biopolymer"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"oritech:biomass_block"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"oritech:pulverizer_block"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"functionalstorage:storage_controller"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+  {"ingredient":{"id":"eidolon_repraised:notetaking_tools"},"type":"item_stack","bookmarkType":"INGREDIENT"}
 ]
