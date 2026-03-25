@@ -47,6 +47,10 @@
 		# Default: 20.0
 		# Range: 0.0 ~ 1000.0
 		shooterWeightFactor = 20.0
+		#Durability of the launcher
+		# Default: 300
+		# Range: 0 ~ 65535
+		durability = 300
 
 	[Pudge.Rope]
 		#Maximal rope length
@@ -114,6 +118,10 @@
 		# Default: 4.0
 		# Range: 0.0 ~ 1000.0
 		shooterWeightFactor = 4.0
+		#Durability of the launcher
+		# Default: 180
+		# Range: 0 ~ 65535
+		durability = 180
 
 	[Spear.Rope]
 		#Maximal rope length
@@ -181,6 +189,10 @@
 		# Default: 0.5
 		# Range: 0.0 ~ 1000.0
 		shooterWeightFactor = 0.5
+		#Durability of the launcher
+		# Default: 240
+		# Range: 0 ~ 65535
+		durability = 240
 
 	[Web.Rope]
 		#Maximal rope length

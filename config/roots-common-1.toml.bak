@@ -164,3 +164,10 @@
 	# Default: 0.1
 	# Range: 0.0 ~ 1.0
 	elemental_crop_extra_drops_chance = 0.1
+
+#Configuration options relating to the mortar & pestle
+[mortar]
+	#the cooldown in ticks after using a pestle on a mortar, -1 for no cooldown
+	# Default: 20
+	# Range: > -1
+	pestle_cooldown = 20

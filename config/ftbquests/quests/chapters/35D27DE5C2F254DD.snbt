@@ -221,12 +221,6 @@
 					item: { count: 1, id: "roots:wooden_knife" }
 					type: "item"
 				}
-				{
-					count: 3L
-					id: "1FC136ADA9AC686F"
-					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(roots:barks)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-					type: "item"
-				}
 			]
 			x: 0.5d
 			y: 1.0d

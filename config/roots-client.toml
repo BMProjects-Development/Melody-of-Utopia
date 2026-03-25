@@ -24,3 +24,12 @@
 	force_custom_particle_shader = false
 	#if true, all Roots particles will be disabled
 	disable_particles = false
+
+#options for insert/delete messages and block highlights
+[messages_and_highlights]
+	#if false, disables the 'press keybind to view eligible recipes' HUD message
+	show_insert_message = true
+	#if false, disables the 'press keybind to clear block' HUD message
+	show_delete_message = true
+	#if true, the current 'eligible block' for interaction (view recipes or clear container) will be highlighted
+	highlight_last_block = true

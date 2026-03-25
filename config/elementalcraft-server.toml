@@ -89,6 +89,10 @@
 					# Default: 10
 					# Range: 0 ~ 100
 					elementBeamRange = 10
+					#The max amount of runes an element beam can have.
+					# Default: 1
+					# Range: 0 ~ 10
+					elementBeamMaxRunes = 1
 
 				[elementalcraft.fireFurnace.elementPipe.upgrade.elementPump]
 					#The amount of element pumped by the element pump.

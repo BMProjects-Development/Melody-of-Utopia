@@ -186,7 +186,7 @@
 	[functional.urn]
 		enabled = false
 		#Chance for an urn to spawn a critter from the urn_spawn tag
-		# Default: 0
+		# Default: 0.01
 		# Range: 0.0 ~ 1.0
 		critter_spawn_chance = 0
 		cave_urns = false

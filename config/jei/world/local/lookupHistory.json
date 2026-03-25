@@ -1,5 +1,8 @@
 [
   {"version":1},
+  {"ingredient":{"id":"roots:wildroot"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"roots:wooden_knife"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"roots:runic_dust"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"mekanism:alloy_infused"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"amendments:dragon_charge"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"industrialforegoing:fluid_laser_base"},"type":"item_stack","bookmarkType":"INGREDIENT"},
@@ -8,9 +11,7 @@
   {"ingredient":{"id":"industrialforegoing:diamond_gear"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"industrialforegoing:washing_factory"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"appflux:insulating_resin"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"coolmadness:charm_of_melody"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"minecraft:stick"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"roots:wildroot"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"minecraft:crafting_table"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"ftbquests:missing_item","components":{"ftbquests:missing_item":"iceandfire:sapphire_gem"}},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"geore:monazite_shard"},"type":"item_stack","bookmarkType":"INGREDIENT"},
@@ -98,6 +99,5 @@
   {"ingredient":{"id":"eidolon_repraised:crimson_essence"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"eidolon_repraised:crucible"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"eidolon_repraised:worktable"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"eidolon_repraised:pewter_inlay"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"eidolon_repraised:notetaking_tools"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+  {"ingredient":{"id":"eidolon_repraised:pewter_inlay"},"type":"item_stack","bookmarkType":"INGREDIENT"}
 ]
