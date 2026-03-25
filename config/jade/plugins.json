@@ -113,6 +113,10 @@
   "jadeaddons": {
     "equipment_requirement": ""
   },
+  "exposure": {
+    "lightroom": true,
+    "photograph_frame": true
+  },
   "jadeaddons.lootr": {
     "info": true
   },
@@ -131,6 +135,14 @@
   },
   "waystones": {
     "waystone": true
+  },
+  "cookingforblockheads": {
+    "fridge": true,
+    "oven": true,
+    "sink": true,
+    "preservation_chamber": true,
+    "milk_jar": true,
+    "toaster": true
   },
   "modular_machinery_reborn": {
     "machine_component_provider": true

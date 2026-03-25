@@ -1,5 +1,12 @@
 [
   {"version":1},
+  {"ingredient":{"id":"roots:blooming"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"eternal_starlight:alloy_furnace"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"eternal_starlight:golem_steel_nugget"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"eternal_starlight:golem_steel_ingot"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"eternal_starlight:oxidized_alloy_furnace"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"eternal_starlight:waxed_alloy_furnace"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"eternal_starlight:crystalborn_catalyst"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"roots:wildroot"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"roots:wooden_knife"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"roots:runic_dust"},"type":"item_stack","bookmarkType":"INGREDIENT"},
@@ -92,12 +99,5 @@
   {"ingredient":{"id":"eidolon_repraised:parchment"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"eidolon_repraised:wooden_altar"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"eidolon_repraised:stone_altar"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"eidolon_repraised:holy_symbol"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"eidolon_repraised:unholy_symbol"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"eidolon_repraised:gold_inlay"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"eidolon_repraised:soul_shard"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"eidolon_repraised:crimson_essence"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"eidolon_repraised:crucible"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"eidolon_repraised:worktable"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"eidolon_repraised:pewter_inlay"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+  {"ingredient":{"id":"eidolon_repraised:holy_symbol"},"type":"item_stack","bookmarkType":"INGREDIENT"}
 ]

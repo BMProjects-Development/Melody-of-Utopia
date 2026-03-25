@@ -27,9 +27,13 @@
 
 #options for insert/delete messages and block highlights
 [messages_and_highlights]
-	#if false, disables the 'press keybind to view eligible recipes' HUD message
-	show_insert_message = true
 	#if false, disables the 'press keybind to clear block' HUD message
 	show_delete_message = true
-	#if true, the current 'eligible block' for interaction (view recipes or clear container) will be highlighted
+	#if true, the most recent 'eligible block' for interaction (view recipes or clear container) will be visually highlighted
 	highlight_last_block = true
+	#if false, disables the 'press keybind to view eligible recipes' HUD message
+	show_insert_overlay_message = false
+	#if false, disables the 'press keybind to view eligible recipes' message that appears over eligible block entities when targeted
+	show_insert_in_game_message = true
+	#if false, disables the 'press keybind to clear block' message that appears over eligible block entities when targeted
+	show_delete_in_game_message = true
