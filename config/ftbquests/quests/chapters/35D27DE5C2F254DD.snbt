@@ -215,13 +215,11 @@
 		{
 			dependencies: ["3CC615CC88E197B9"]
 			id: "78B779581AD7F88A"
-			tasks: [
-				{
-					id: "50AA7E6A6A446658"
-					item: { count: 1, id: "roots:wooden_knife" }
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "50AA7E6A6A446658"
+				item: { count: 1, id: "roots:wooden_knife" }
+				type: "item"
+			}]
 			x: 0.5d
 			y: 1.0d
 		}
@@ -846,7 +844,7 @@
 			size: 1.0d
 			tasks: [{
 				id: "7DAE48C88F01BBD5"
-				item: { count: 1, id: "mou_tweaks:note_seal_1" }
+				item: { components: { "ftbquests:missing_item": "mou_tweaks:note_seal_1" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 11.5d
@@ -1012,7 +1010,7 @@
 			shape: "story"
 			tasks: [{
 				id: "1170A38AF9561ED2"
-				item: { count: 1, id: "mou_tweaks:note_seal_1" }
+				item: { components: { "ftbquests:missing_item": "mou_tweaks:note_seal_1" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 2.0d
