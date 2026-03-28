@@ -1,5 +1,8 @@
 [
   {"version":1},
+  {"ingredient":{"id":"coolmadness:charm_of_melody"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"coolworktables:stump"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"mou_tweaks:fire_essence"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"undergarden:catalyst"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"eidolon_repraised:pewter_inlay"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"eidolon_repraised:worktable"},"type":"item_stack","bookmarkType":"INGREDIENT"},
@@ -96,8 +99,5 @@
   {"ingredient":{"id":"eidolon_repraised:arcane_gold_ingot"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"eidolon_repraised:goblet"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"eidolon_repraised:straw_effigy"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"eidolon_repraised:research_notes","components":{"eidolon_repraised:research":{"research":"eidolon_repraised:frost","stepsDone":5,"seed":-4937102361233114254}}},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"eidolon_repraised:merammer_root"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"eidolon_repraised:enchanted_ash"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"eidolon_repraised:ender_calx"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+  {"ingredient":{"id":"eidolon_repraised:research_notes","components":{"eidolon_repraised:research":{"research":"eidolon_repraised:frost","stepsDone":5,"seed":-4937102361233114254}}},"type":"item_stack","bookmarkType":"INGREDIENT"}
 ]

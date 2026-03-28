@@ -843,8 +843,8 @@
 			id: "507FA6202E8786C1"
 			size: 1.0d
 			tasks: [{
-				id: "7DAE48C88F01BBD5"
-				item: { components: { "ftbquests:missing_item": "mou_tweaks:note_seal_1" }, count: 1, id: "ftbquests:missing_item" }
+				id: "3BA45B080DA91E41"
+				item: { count: 1, id: "mou_tweaks:note_seal_1" }
 				type: "item"
 			}]
 			x: 11.5d
@@ -1009,8 +1009,8 @@
 			id: "6A04B9E5A6B3CB2D"
 			shape: "story"
 			tasks: [{
-				id: "1170A38AF9561ED2"
-				item: { components: { "ftbquests:missing_item": "mou_tweaks:note_seal_1" }, count: 1, id: "ftbquests:missing_item" }
+				id: "006F4FE5875EF32A"
+				item: { count: 1, id: "mou_tweaks:note_seal_1" }
 				type: "item"
 			}]
 			x: 2.0d
@@ -1092,6 +1092,17 @@
 			}]
 			x: 1.0d
 			y: -3.5d
+		}
+		{
+			dependencies: ["61DBA42A6871FC33"]
+			id: "4B67AB4602C078CD"
+			tasks: [{
+				id: "42349DB7D231ADB7"
+				item: { count: 1, id: "coolmadness:charm_of_melody" }
+				type: "item"
+			}]
+			x: 36.5d
+			y: -1.5d
 		}
 	]
 }

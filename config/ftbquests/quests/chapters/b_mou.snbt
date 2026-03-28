@@ -28,7 +28,7 @@
 				type: "checkmark"
 			}]
 			x: 0.0d
-			y: 1.5d
+			y: 2.0d
 		}
 		{
 			dependencies: ["7CA614F154527BE8"]
@@ -38,7 +38,7 @@
 				type: "checkmark"
 			}]
 			x: 0.0d
-			y: -1.5d
+			y: -2.0d
 		}
 		{
 			dependencies: ["7CA614F154527BE8"]
@@ -47,7 +47,7 @@
 				id: "79E8C71C158F3F0B"
 				type: "checkmark"
 			}]
-			x: 1.5d
+			x: 2.0d
 			y: 0.0d
 		}
 		{
@@ -67,7 +67,7 @@
 				id: "460C44FE8BF89E26"
 				type: "checkmark"
 			}]
-			x: -1.5d
+			x: -2.0d
 			y: 0.0d
 		}
 		{
@@ -89,6 +89,16 @@
 			}]
 			x: 1.0d
 			y: 1.0d
+		}
+		{
+			dependencies: ["7CA614F154527BE8"]
+			id: "1B16B8B3C7C8E59C"
+			tasks: [{
+				id: "54DE0833C685FC17"
+				type: "checkmark"
+			}]
+			x: -1.0d
+			y: -1.0d
 		}
 	]
 }
