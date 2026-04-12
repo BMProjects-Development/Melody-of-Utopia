@@ -1,10 +1,10 @@
 [
   {"version":1},
+  {"ingredient":{"id":"coolmadness:charm_of_melody"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"reanimal:glow_stick_lime"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"reanimal:butterfly_spawn_egg"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"mou_tweaks:copper_pickaxe_head"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"mou_tweaks:fire_essence"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"coolmadness:charm_of_melody"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"coolworktables:stump"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"undergarden:catalyst"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"eidolon_repraised:pewter_inlay"},"type":"item_stack","bookmarkType":"INGREDIENT"},
