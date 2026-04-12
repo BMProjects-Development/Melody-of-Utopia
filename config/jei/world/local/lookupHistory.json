@@ -1,5 +1,12 @@
 [
   {"version":1},
+  {"ingredient":{"id":"fdbosses:geburah_explosive_crystal","components":{"forbidden_arcanus:modifier":"forbidden_arcanus:eternal","minecraft:item_name":"{\"extra\":[\" \",{\"translate\":\"item.fdbosses.geburah_explosive_crystal\"}],\"translate\":\"modifier.forbidden_arcanus.eternal\"}","!minecraft:damage":{},"!minecraft:max_damage":{}}},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"fdbosses:geburah_explosive_crystal"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"enchanted:witch_oven"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"enchanted:fume_funnel"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"cataclysm:gauntlet_of_bulwark"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"caupona:iron_skimmer"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"caupona:lateres"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"coolmadness:charm_of_melody"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"reanimal:glow_stick_lime"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"reanimal:butterfly_spawn_egg"},"type":"item_stack","bookmarkType":"INGREDIENT"},
@@ -92,12 +99,5 @@
   {"ingredient":{"id":"modular_machinery_reborn:outputbus_small"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"modular_machinery_reborn:inputbus_normal"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"elementalcraft:inert_crystal"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"elementalcraft:infuser"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"elementalcraft:rudimentary_element_extractor"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"elementalcraft:small_container"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"elementalcraft:contained_crystal"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"elementalcraft:elementpipe_rudimentary"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"mou_tweaks:iron_pickaxe_head"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"minecraft:iron_pickaxe"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"eidolon_repraised:arcane_gold_ingot"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+  {"ingredient":{"id":"elementalcraft:infuser"},"type":"item_stack","bookmarkType":"INGREDIENT"}
 ]

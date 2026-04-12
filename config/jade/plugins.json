@@ -127,6 +127,9 @@
     "energy": true,
     "tooltip_renderer": true
   },
+  "pipez": {
+    "pipe": true
+  },
   "productivemetalworks": {
     "casting": true
   },

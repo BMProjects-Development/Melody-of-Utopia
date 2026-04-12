@@ -32,3 +32,7 @@ saves/
 xaero/
 XaeroWaypoints_**
 libraries/
+
+.curseclient
+options.txt
+minecraftinstance.json
