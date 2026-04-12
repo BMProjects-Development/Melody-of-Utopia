@@ -1,5 +1,9 @@
 [
   {"version":1},
+  {"ingredient":{"id":"coolworktables:stump"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"bosses_of_mass_destruction:ancient_anima"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"elementalcraft:inert_crystal"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"oritech:nickel_ingot"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"fdbosses:geburah_explosive_crystal","components":{"forbidden_arcanus:modifier":"forbidden_arcanus:eternal","minecraft:item_name":"{\"extra\":[\" \",{\"translate\":\"item.fdbosses.geburah_explosive_crystal\"}],\"translate\":\"modifier.forbidden_arcanus.eternal\"}","!minecraft:damage":{},"!minecraft:max_damage":{}}},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"fdbosses:geburah_explosive_crystal"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"enchanted:witch_oven"},"type":"item_stack","bookmarkType":"INGREDIENT"},
@@ -12,7 +16,6 @@
   {"ingredient":{"id":"reanimal:butterfly_spawn_egg"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"mou_tweaks:copper_pickaxe_head"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"mou_tweaks:fire_essence"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"coolworktables:stump"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"undergarden:catalyst"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"eidolon_repraised:pewter_inlay"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"eidolon_repraised:worktable"},"type":"item_stack","bookmarkType":"INGREDIENT"},
@@ -54,7 +57,6 @@
   {"ingredient":{"id":"mou_tweaks:raw_modularium"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"modular_machinery_reborn:modularium"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"bosses_of_mass_destruction:soul_star"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"bosses_of_mass_destruction:ancient_anima"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"enchanted:attuned_stone_charged"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"eidolon_repraised:lesser_soul_gem"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"enchanted:poppet"},"type":"item_stack","bookmarkType":"INGREDIENT"},
@@ -97,7 +99,5 @@
   {"ingredient":{"id":"modular_machinery_reborn:experienceinputhatch_tiny"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"modular_machinery_reborn:energyinputhatch_small"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"modular_machinery_reborn:outputbus_small"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"modular_machinery_reborn:inputbus_normal"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"elementalcraft:inert_crystal"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"elementalcraft:infuser"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+  {"ingredient":{"id":"modular_machinery_reborn:inputbus_normal"},"type":"item_stack","bookmarkType":"INGREDIENT"}
 ]
