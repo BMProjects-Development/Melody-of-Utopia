@@ -140,10 +140,12 @@
 		entity_icon: {
 			"minecraft:creeper": true
 			"endermanoverhaul:end_islands_enderman": true
+			"reanimal:capybara": true
 			"quark:shiba": true
 			"livingthings:mantaray": true
 			"minecraft:vindicator": true
 			"iceandfire:hippogryph": true
+			"reanimal:penguin": true
 			"minecraft:polar_bear": true
 			"iceandfire:cyclops": true
 			"cataclysm:the_harbinger": true
