@@ -1,5 +1,11 @@
 [
   {"version":1},
+  {"ingredient":{"id":"spectrum:onyx_powder"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"spectrum:pedestal_onyx"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"spectrum:pedestal_moonstone"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"spectrum:pedestal_basic_topaz"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"fieldguide:page"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"malum:wind_nucleus"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"coolworktables:stump"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"bosses_of_mass_destruction:ancient_anima"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"elementalcraft:inert_crystal"},"type":"item_stack","bookmarkType":"INGREDIENT"},
@@ -93,11 +99,5 @@
   {"ingredient":{"id":"oritech:magnetic_coil"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"oritech:basic_generator_block"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"oritech:motor"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"minecraft:compass"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"naturescompass:naturescompass"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"bosses_of_mass_destruction:void_lily"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"modular_machinery_reborn:experienceinputhatch_tiny"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"modular_machinery_reborn:energyinputhatch_small"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"modular_machinery_reborn:outputbus_small"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"modular_machinery_reborn:inputbus_normal"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+  {"ingredient":{"id":"minecraft:compass"},"type":"item_stack","bookmarkType":"INGREDIENT"}
 ]

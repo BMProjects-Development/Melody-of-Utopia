@@ -139,6 +139,10 @@
   "waystones": {
     "waystone": true
   },
+  "item_descriptions": {
+    "block_descriptions": true,
+    "entity_descriptions": true
+  },
   "cookingforblockheads": {
     "fridge": true,
     "oven": true,
