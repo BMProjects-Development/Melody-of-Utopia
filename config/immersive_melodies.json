@@ -4,8 +4,7 @@
   "maxAudibleDistance": 48,
   "instrumentVolumeFactor": 1.0,
   "perceivedLoudnessAdjustmentFactor": 0.5,
-  "mobInstrumentFactors": {
-  },
+  "mobInstrumentFactors": {},
   "mobInstrumentDropFactor": 0.085,
   "showOtherPlayersMelodies": true,
   "forceMobsToPickUp": true,
