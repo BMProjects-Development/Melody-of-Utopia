@@ -200,6 +200,7 @@
 			"ecologics:squirrel": true
 			"roots:jerboa": true
 			"livingthings:raccoon": true
+			"reanimal:kiwi": true
 			"endermanoverhaul:nether_wastes_enderman": true
 			"minecraft:stray": true
 			"cataclysm:the_watcher": true
@@ -300,6 +301,7 @@
 			"cataclysm:kobolediator": true
 			"cataclysm:maledictus": true
 			"endermanoverhaul:swamp_enderman": true
+			"variantsandventures:thicket": true
 			"iceandfire:hippogryph": true
 			"roots:snow_sprout": true
 			"livingthings:penguin": true
