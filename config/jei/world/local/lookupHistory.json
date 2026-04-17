@@ -1,12 +1,17 @@
 [
   {"version":1},
+  {"ingredient":{"id":"toxony:empty_tox_pot"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"toxony:silver_steel_ingot"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"toxony:silver_steel_blend"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"toxony:silver_scrap"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"toxony:ancient_silver"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"toxony:alchemical_forge_part"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"toxony:toxin"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"yo_hooks:diamond_grappling_hook"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"royalvariations:royal_bone"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"royalvariations:royal_bone_meal"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"justdirethings:upgrade_negatefalldamage"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"toxony:bone_saw"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"toxony:silver_steel_blend"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"toxony:silver_steel_ingot"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"thaumic_decoration:simple_arcane_mechanism"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"simplybows:vine_bow/vine_bow"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"enderzoology:ender_fragment"},"type":"item_stack","bookmarkType":"INGREDIENT"},
@@ -94,10 +99,5 @@
   {"ingredient":{"id":"enchanted:arthana"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"enchanted:creeper_heart"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"enchanted:witch_cauldron"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"ae2:silicon"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"oritech:pump_block"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"oritech:laser_arm_block"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"oritech:steam_engine_block"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"oritech:enderic_lens"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"oritech:fuel_generator_block"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+  {"ingredient":{"id":"ae2:silicon"},"type":"item_stack","bookmarkType":"INGREDIENT"}
 ]
