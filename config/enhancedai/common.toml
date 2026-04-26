@@ -106,6 +106,12 @@
 	"Enable Miner mobs" = true
 	#Only entity types in the enhancedai:mobs/air_stealer tag are affected by this feature.
 	"Enable Air steal" = true
+	#Use `config/enhancedai/Custom targeting` to set custom targeting
+	"Enable Custom targeting" = true
+	#Makes mobs throw a web at a player, slowing them. Only entity types in the `enhancedai:mobs/throwing_web/can_throw_webs` tag will be affected. Entity types in `enhancedai:mobs/throwing_web/poisonous_webs` will throw poisonous webs and apply poison the same way as when a cave spider attacks an entity.
+	"Enable Web thrower" = true
+	#Let mobs use Fishing Rods, reeling players in. Either put a Fishing Rod in main or off hand and when near enough from the target they will use it. Only mobs in enhancedai:mobs/can_equip_fishing_rod entity type tag are affected by this feature.
+	"Enable Fisher mobs" = true
 
 	#Makes mobs be able to climb ladders and similar blocks. Only entity types in `enhancedai:mobs/can_climb` tag are affected by this feature.
 	[Mobs.Climbing]
@@ -494,6 +500,117 @@
 		# Default: 40
 		# Range: 0 ~ 128
 		"Stolen ticks" = 40
+
+	#Makes mobs throw a web at a player, slowing them. Only entity types in the `enhancedai:mobs/throwing_web/can_throw_webs` tag will be affected. Entity types in `enhancedai:mobs/throwing_web/poisonous_webs` will throw poisonous webs and apply poison the same way as when a cave spider attacks an entity.
+	[Mobs."Web thrower"]
+		#Chance for a mob to spawn with the ability to throw webs at the target. Only entity types in the `enhancedai:mobs/throwing_web/can_throw_webs` tag are affected.
+		# Default: 0.1
+		# Range: 0.0 ~ 1.0
+		Chance = 0.1
+		"Place web on block hit" = false
+		"Place web on entity hit" = false
+		#If true, entity types in `enhancedai:mobs/throwing_web/poisonous_webs` tag thrown webs' will poison entities hit like when cave spiders hit entity in melee.
+		"Poisonous webs" = true
+		#After how many ticks will the cobweb placed by the web projectile be destroyed? Setting to -1 will prevent the cobweb from being destroyed.
+		# Default: 100
+		# Range: -1 ~ 6000
+		"Destroy web after" = 100
+		#Damage when the projectiles hits a mob. The damage is set for normal difficulty. Hard difficulty gets +50% damage and Easy gets (-50% + 1) damage.
+		# Default: 3.0
+		# Range: 0.0 ~ 128.0
+		Damage = 3.0
+		#If true, throwers will gain a speed boost when they hit the target but 5 seconds will be added to to cooldown.
+		"Apply speed" = true
+
+		#Every how many ticks do mobs throw the projectile
+		[Mobs."Web thrower".Cooldown]
+			# Default: 40.0
+			# Range: 1.0 ~ 1200.0
+			Minimum = 40.0
+			# Default: 60.0
+			# Range: 1.0 ~ 1200.0
+			Maximum = 60.0
+
+		#Distance Required for the mobs to throw webs. Setting 'Minimum' to 0 will make the mob throw webs even when attacking the player.
+		[Mobs."Web thrower".Distance]
+			# Default: 2.5
+			# Range: 0.0 ~ 64.0
+			Minimum = 2.5
+			# Default: 32.0
+			# Range: 0.0 ~ 64.0
+			Maximum = 32.0
+
+		[Mobs."Web thrower".Slowness]
+			#If true entities will get slowness when hit.
+			Enable = true
+			#How many ticks of slowness are applied to the target hit by the web?
+			# Default: 120
+			# Range: 0 ~ 6000
+			Duration = 120
+			#How many levels of slowness are applied to the target hit by the web?
+			# Default: 0
+			# Range: 0 ~ 128
+			Amplifier = 0
+			#Should multiple hits on a target with slowness increase the level of Slowness? (This works with any type of slowness)
+			"Stack amplifier" = false
+			#How many max levels of slowness can be applied to the target if Staking amplifier is enabled?
+			# Default: 2
+			# Range: 0 ~ 128
+			"Max slowness amplifier" = 2
+
+	#Let mobs use Fishing Rods, reeling players in. Either put a Fishing Rod in main or off hand and when near enough from the target they will use it. Only mobs in enhancedai:mobs/can_equip_fishing_rod entity type tag are affected by this feature.
+	[Mobs."Fisher mobs"]
+		#Chance for entity types in the enhancedai:fisher_mobs/can_equip_rod tag to spawn with a Fishing Rod in the offhand.
+		#If you require more control, use Mobs Properties Randomness
+		# Default: 0.07
+		# Range: 0.0 ~ 1.0
+		"Equip fishing rod chance" = 0.07
+		#Chance for a fisher mob to steal an entity item in the hands instead of reeling the player.
+		# Default: 0.4
+		# Range: 0.0 ~ 1.0
+		"Hook hands chance" = 0.4
+		#After how many ticks a mob will be forced to reel in the bobber.
+		# Default: 60
+		# Range: > 0
+		"Force reel in" = 60
+		#Range at which the mob will fish targets
+		# Default: 24.0
+		# Range: 0.0 ~ 30.0
+		"Fish range" = 24.0
+		#Range at which the mob will stop fishing and attack the target
+		# Default: 5.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		"Attack range" = 5.0
+		# Default: 4.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		"Max pull strength" = 4.0
+		# Default: 1
+		# Range: > 0
+		Inaccuracy = 1
+
+		#How fast will a mob reel in the hooked entity (or if the hook is on the ground).
+		[Mobs."Fisher mobs"."Reel in ticks"]
+			# Default: 30.0
+			# Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
+			"Easy/Peaceful" = 30.0
+			# Default: 30.0
+			# Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
+			Normal = 30.0
+			# Default: 20.0
+			# Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
+			Hard = 20.0
+
+		#How much will a mob wait before casting the bobber again. The cooldown is doubled if successfully reels in someone.
+		[Mobs."Fisher mobs".Cooldown]
+			# Default: 80.0
+			# Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
+			"Easy/Peaceful" = 80.0
+			# Default: 80.0
+			# Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
+			Normal = 80.0
+			# Default: 60.0
+			# Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
+			Hard = 60.0
 
 [Shulkers]
 	#Shulker bullets' levitation duration and amplifier based off owner's data
@@ -1132,6 +1249,9 @@
 			# Default: 4.0
 			# Range: 0.0 ~ 12.0
 			"Explosion power" = 4.0
+			#The special sound effect that the Angry Creeper plays
+			#Allowed Values: NONE, CENA, WTF_BOOM, OLD
+			Sounds = "CENA"
 
 	#Creepers will ignite when they take explosion damage. Only entity types in the enhancedai:creeper/tnt_like tag will be affected by this feature.
 	[Creepers."Tnt like creepers"]
