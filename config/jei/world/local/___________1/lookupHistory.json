@@ -1,4 +1,7 @@
 [
   {"version":1},
+  {"ingredient":{"id":"toxony:flintlock"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"toxony:flintlock_components"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"eidolon_repraised:spawn_slimy_slug"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"minecraft:birch_wood"},"type":"item_stack","bookmarkType":"INGREDIENT"}
 ]
