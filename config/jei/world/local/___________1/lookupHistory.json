@@ -1,5 +1,9 @@
 [
   {"version":1},
+  {"ingredient":{"id":"oritech:steel_ingot"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"modular_machinery_reborn:controller","components":{"modular_machinery_reborn:machine":"mmr:smelter"}},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"modular_machinery_reborn:modularium"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"modular_machinery_reborn:blueprint"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"roots:augmentation"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"roots:crafting"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"roots:blooming"},"type":"item_stack","bookmarkType":"INGREDIENT"},
