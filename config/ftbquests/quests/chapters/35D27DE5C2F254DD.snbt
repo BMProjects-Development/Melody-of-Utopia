@@ -907,11 +907,18 @@
 		{
 			dependencies: ["3D90551CA2E1D8BF"]
 			id: "742AE7EBA3B37517"
-			tasks: [{
-				id: "54252073EE2CE87B"
-				item: { count: 1, id: "minecraft:amethyst_shard" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "54252073EE2CE87B"
+					item: { count: 1, id: "minecraft:amethyst_shard" }
+					type: "item"
+				}
+				{
+					id: "6B547658C81459EB"
+					item: { count: 1, id: "mou_tweaks:amethyst_dust" }
+					type: "item"
+				}
+			]
 			x: 31.0d
 			y: 1.0d
 		}
@@ -930,8 +937,9 @@
 			dependencies: ["151E221208768B1C"]
 			id: "7DBF46AF8B2CDBA3"
 			tasks: [{
-				id: "1CB95C7B940E8CB4"
-				type: "checkmark"
+				id: "3B5A1E48325CD6BB"
+				item: { count: 1, id: "mou_tweaks:sculk_dust" }
+				type: "item"
 			}]
 			x: 32.5d
 			y: 2.5d

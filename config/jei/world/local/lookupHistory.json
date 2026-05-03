@@ -1,5 +1,13 @@
 [
   {"version":1},
+  {"ingredient":{"id":"knightlib:great_chalice"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"knightlib:great_essence"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"mou_tweaks:fire_essence"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"mou_tweaks:dirty_iron_ingot"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"roots:mortar"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"toxony:mortar_pestle"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"enderzoology:confusing_powder"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"simulated:creative_physics_staff"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"toxony:empty_tox_pot"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"toxony:silver_steel_ingot"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"toxony:silver_steel_blend"},"type":"item_stack","bookmarkType":"INGREDIENT"},
@@ -36,7 +44,6 @@
   {"ingredient":{"id":"reanimal:glow_stick_lime"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"reanimal:butterfly_spawn_egg"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"mou_tweaks:copper_pickaxe_head"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"mou_tweaks:fire_essence"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"undergarden:catalyst"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"eidolon_repraised:pewter_inlay"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"eidolon_repraised:worktable"},"type":"item_stack","bookmarkType":"INGREDIENT"},
@@ -92,12 +99,5 @@
   {"ingredient":{"id":"enchanted:infinity_egg"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"enchanted:circle_talisman","components":{"enchanted:circle_magic_shape_map":{"enchanted:large_circle":"enchanted:otherwhere_chalk"}}},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"enchanted:armour_poppet"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"enchanted:taglock_kit"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"enchanted:ritual_chalk"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"enchanted:golden_chalk"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"enchanted:happenstance_oil"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"enchanted:arthana"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"enchanted:creeper_heart"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"enchanted:witch_cauldron"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"ae2:silicon"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+  {"ingredient":{"id":"enchanted:taglock_kit"},"type":"item_stack","bookmarkType":"INGREDIENT"}
 ]
