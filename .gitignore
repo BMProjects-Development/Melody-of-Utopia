@@ -1,4 +1,9 @@
-.minecraft/options.txt
+bivrik
+.sable
+config/fabric/indigo-renderer.properties
+iris.properties
+packetfixer.properties
+ponders_watched.json
 patchouli_data.json
 enigmatic_persistence.dat
 usercache.json
