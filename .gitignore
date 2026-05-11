@@ -21,6 +21,7 @@ fieldguide_cache
 .mixin.out/
 config/attributefix/
 backups/
+ftbbackups3
 dynamic-data-pack-cache/
 dynamic-resource-pack-cache/
 ESM/
