@@ -4,6 +4,7 @@ config/fabric/indigo-renderer.properties
 config/iris.properties
 config/packetfixer.properties
 config/ftbchunks-client.snbt
+config/jei/world
 ponders_watched.json
 patchouli_data.json
 enigmatic_persistence.dat

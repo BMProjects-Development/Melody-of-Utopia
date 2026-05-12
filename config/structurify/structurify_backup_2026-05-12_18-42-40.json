@@ -1,6 +1,6 @@
 {
   "config_version": "2.0.22",
-  "config_datetime": "2026-05-01_19-53-12",
+  "config_datetime": "2026-05-12_18-42-23",
   "general": {
     "disable_all_structures": false,
     "prevent_structure_overlap": false,
@@ -43,7 +43,7 @@
     },
     {
       "name": "minecraft:desert_pyramid",
-      "is_disabled": false,
+      "is_disabled": true,
       "whitelisted_biomes": [],
       "blacklisted_biomes": [],
       "step": "surface_structures",
@@ -75,7 +75,7 @@
     },
     {
       "name": "minecraft:jungle_pyramid",
-      "is_disabled": false,
+      "is_disabled": true,
       "whitelisted_biomes": [],
       "blacklisted_biomes": [],
       "step": "surface_structures",
@@ -203,7 +203,7 @@
     },
     {
       "name": "minecraft:ruined_portal",
-      "is_disabled": false,
+      "is_disabled": true,
       "whitelisted_biomes": [],
       "blacklisted_biomes": [],
       "step": "surface_structures",
@@ -219,7 +219,7 @@
     },
     {
       "name": "minecraft:ruined_portal_desert",
-      "is_disabled": false,
+      "is_disabled": true,
       "whitelisted_biomes": [],
       "blacklisted_biomes": [],
       "step": "surface_structures",
@@ -235,7 +235,7 @@
     },
     {
       "name": "minecraft:ruined_portal_jungle",
-      "is_disabled": false,
+      "is_disabled": true,
       "whitelisted_biomes": [],
       "blacklisted_biomes": [],
       "step": "surface_structures",
@@ -251,7 +251,7 @@
     },
     {
       "name": "minecraft:ruined_portal_mountain",
-      "is_disabled": false,
+      "is_disabled": true,
       "whitelisted_biomes": [],
       "blacklisted_biomes": [],
       "step": "surface_structures",
@@ -267,7 +267,7 @@
     },
     {
       "name": "minecraft:ruined_portal_nether",
-      "is_disabled": false,
+      "is_disabled": true,
       "whitelisted_biomes": [],
       "blacklisted_biomes": [],
       "step": "surface_structures",
@@ -283,7 +283,7 @@
     },
     {
       "name": "minecraft:ruined_portal_ocean",
-      "is_disabled": false,
+      "is_disabled": true,
       "whitelisted_biomes": [],
       "blacklisted_biomes": [],
       "step": "surface_structures",
@@ -299,7 +299,7 @@
     },
     {
       "name": "minecraft:ruined_portal_swamp",
-      "is_disabled": false,
+      "is_disabled": true,
       "whitelisted_biomes": [],
       "blacklisted_biomes": [],
       "step": "surface_structures",
@@ -363,7 +363,7 @@
     },
     {
       "name": "minecraft:swamp_hut",
-      "is_disabled": false,
+      "is_disabled": true,
       "whitelisted_biomes": [],
       "blacklisted_biomes": [],
       "step": "surface_structures",
@@ -379,7 +379,7 @@
     },
     {
       "name": "minecraft:trail_ruins",
-      "is_disabled": false,
+      "is_disabled": true,
       "whitelisted_biomes": [],
       "blacklisted_biomes": [],
       "step": "underground_structures",
@@ -395,7 +395,7 @@
     },
     {
       "name": "minecraft:trial_chambers",
-      "is_disabled": false,
+      "is_disabled": true,
       "whitelisted_biomes": [],
       "blacklisted_biomes": [],
       "step": "underground_structures",
@@ -459,7 +459,7 @@
     },
     {
       "name": "minecraft:village_snowy",
-      "is_disabled": false,
+      "is_disabled": true,
       "whitelisted_biomes": [],
       "blacklisted_biomes": [],
       "step": "surface_structures",
@@ -523,7 +523,7 @@
     },
     {
       "name": "biomeswevegone:aspen_manor_1",
-      "is_disabled": false,
+      "is_disabled": true,
       "whitelisted_biomes": [],
       "blacklisted_biomes": [],
       "step": "surface_structures",
@@ -539,7 +539,7 @@
     },
     {
       "name": "biomeswevegone:aspen_manor_2",
-      "is_disabled": false,
+      "is_disabled": true,
       "whitelisted_biomes": [],
       "blacklisted_biomes": [],
       "step": "surface_structures",
@@ -555,7 +555,7 @@
     },
     {
       "name": "biomeswevegone:bog_trial",
-      "is_disabled": false,
+      "is_disabled": true,
       "whitelisted_biomes": [],
       "blacklisted_biomes": [],
       "step": "surface_structures",
@@ -571,7 +571,7 @@
     },
     {
       "name": "biomeswevegone:dripstone_arch",
-      "is_disabled": false,
+      "is_disabled": true,
       "whitelisted_biomes": [],
       "blacklisted_biomes": [],
       "step": "raw_generation",
@@ -587,7 +587,7 @@
     },
     {
       "name": "biomeswevegone:ironwood_gour_plateau",
-      "is_disabled": false,
+      "is_disabled": true,
       "whitelisted_biomes": [],
       "blacklisted_biomes": [],
       "step": "raw_generation",
@@ -603,7 +603,7 @@
     },
     {
       "name": "biomeswevegone:large_cold_lake",
-      "is_disabled": false,
+      "is_disabled": true,
       "whitelisted_biomes": [],
       "blacklisted_biomes": [],
       "step": "raw_generation",
@@ -619,7 +619,7 @@
     },
     {
       "name": "biomeswevegone:lush_arch",
-      "is_disabled": false,
+      "is_disabled": true,
       "whitelisted_biomes": [],
       "blacklisted_biomes": [],
       "step": "raw_generation",
@@ -651,7 +651,7 @@
     },
     {
       "name": "biomeswevegone:red_rock_arch",
-      "is_disabled": false,
+      "is_disabled": true,
       "whitelisted_biomes": [],
       "blacklisted_biomes": [],
       "step": "raw_generation",
@@ -667,7 +667,7 @@
     },
     {
       "name": "biomeswevegone:rugged_fossil",
-      "is_disabled": false,
+      "is_disabled": true,
       "whitelisted_biomes": [],
       "blacklisted_biomes": [],
       "step": "surface_structures",
@@ -683,7 +683,7 @@
     },
     {
       "name": "biomeswevegone:sharpened_rock",
-      "is_disabled": false,
+      "is_disabled": true,
       "whitelisted_biomes": [],
       "blacklisted_biomes": [],
       "step": "raw_generation",
@@ -792,30 +792,6 @@
         "#is_ocean",
         "#is_beach"
       ]
-    },
-    {
-      "name": "block_factorys_bosses:dragon_tower",
-      "is_disabled": true,
-      "whitelisted_biomes": [],
-      "blacklisted_biomes": [],
-      "step": "surface_structures",
-      "terrain_adaptation": "none"
-    },
-    {
-      "name": "block_factorys_bosses:sandworm_nest",
-      "is_disabled": true,
-      "whitelisted_biomes": [],
-      "blacklisted_biomes": [],
-      "step": "surface_structures",
-      "terrain_adaptation": "beard_box"
-    },
-    {
-      "name": "block_factorys_bosses:yeti_hideout",
-      "is_disabled": true,
-      "whitelisted_biomes": [],
-      "blacklisted_biomes": [],
-      "step": "surface_structures",
-      "terrain_adaptation": "beard_thin"
     },
     {
       "name": "bosses_of_mass_destruction:gauntlet_arena",
@@ -1102,14 +1078,6 @@
       ]
     },
     {
-      "name": "caupona:fumarole",
-      "is_disabled": true,
-      "whitelisted_biomes": [],
-      "blacklisted_biomes": [],
-      "step": "surface_structures",
-      "terrain_adaptation": "none"
-    },
-    {
       "name": "eidolon_repraised:catacomb",
       "is_disabled": true,
       "whitelisted_biomes": [],
@@ -1156,6 +1124,14 @@
         "#is_ocean",
         "#is_beach"
       ]
+    },
+    {
+      "name": "elementalcraft:source_altar",
+      "is_disabled": true,
+      "whitelisted_biomes": [],
+      "blacklisted_biomes": [],
+      "step": "surface_structures",
+      "terrain_adaptation": "none"
     },
     {
       "name": "eternal_starlight:portal_ruins_cold",
@@ -1475,230 +1451,6 @@
       "whitelisted_biomes": [],
       "blacklisted_biomes": [],
       "step": "strongholds",
-      "terrain_adaptation": "beard_thin"
-    },
-    {
-      "name": "terralith:desert_outpost",
-      "is_disabled": true,
-      "whitelisted_biomes": [],
-      "blacklisted_biomes": [],
-      "step": "surface_structures",
-      "terrain_adaptation": "beard_thin"
-    },
-    {
-      "name": "terralith:fortified_desert_village",
-      "is_disabled": true,
-      "whitelisted_biomes": [],
-      "blacklisted_biomes": [],
-      "step": "surface_structures",
-      "terrain_adaptation": "beard_thin"
-    },
-    {
-      "name": "terralith:fortified_village",
-      "is_disabled": true,
-      "whitelisted_biomes": [],
-      "blacklisted_biomes": [],
-      "step": "surface_structures",
-      "terrain_adaptation": "beard_thin"
-    },
-    {
-      "name": "terralith:glacial_hut",
-      "is_disabled": true,
-      "whitelisted_biomes": [],
-      "blacklisted_biomes": [],
-      "step": "surface_structures",
-      "terrain_adaptation": "beard_thin"
-    },
-    {
-      "name": "terralith:igloo",
-      "is_disabled": true,
-      "whitelisted_biomes": [],
-      "blacklisted_biomes": [],
-      "step": "surface_structures",
-      "terrain_adaptation": "beard_thin"
-    },
-    {
-      "name": "terralith:mage_complex",
-      "is_disabled": true,
-      "whitelisted_biomes": [],
-      "blacklisted_biomes": [],
-      "step": "surface_structures",
-      "terrain_adaptation": "beard_thin"
-    },
-    {
-      "name": "terralith:mage_tower",
-      "is_disabled": true,
-      "whitelisted_biomes": [],
-      "blacklisted_biomes": [],
-      "step": "surface_structures",
-      "terrain_adaptation": "beard_thin"
-    },
-    {
-      "name": "terralith:mage_tower_autumn",
-      "is_disabled": true,
-      "whitelisted_biomes": [],
-      "blacklisted_biomes": [],
-      "step": "fluid_springs",
-      "terrain_adaptation": "beard_thin"
-    },
-    {
-      "name": "terralith:mage_tower_spring",
-      "is_disabled": true,
-      "whitelisted_biomes": [],
-      "blacklisted_biomes": [],
-      "step": "fluid_springs",
-      "terrain_adaptation": "beard_thin"
-    },
-    {
-      "name": "terralith:mage_tower_summer",
-      "is_disabled": true,
-      "whitelisted_biomes": [],
-      "blacklisted_biomes": [],
-      "step": "fluid_springs",
-      "terrain_adaptation": "beard_thin"
-    },
-    {
-      "name": "terralith:mage_tower_winter",
-      "is_disabled": true,
-      "whitelisted_biomes": [],
-      "blacklisted_biomes": [],
-      "step": "fluid_springs",
-      "terrain_adaptation": "beard_thin"
-    },
-    {
-      "name": "terralith:rubble_desert",
-      "is_disabled": true,
-      "whitelisted_biomes": [],
-      "blacklisted_biomes": [],
-      "step": "surface_structures",
-      "terrain_adaptation": "beard_thin"
-    },
-    {
-      "name": "terralith:rubble_forest",
-      "is_disabled": true,
-      "whitelisted_biomes": [],
-      "blacklisted_biomes": [],
-      "step": "surface_structures",
-      "terrain_adaptation": "beard_thin"
-    },
-    {
-      "name": "terralith:rubble_jungle",
-      "is_disabled": true,
-      "whitelisted_biomes": [],
-      "blacklisted_biomes": [],
-      "step": "surface_structures",
-      "terrain_adaptation": "beard_thin"
-    },
-    {
-      "name": "terralith:rubble_mesa",
-      "is_disabled": true,
-      "whitelisted_biomes": [],
-      "blacklisted_biomes": [],
-      "step": "surface_structures",
-      "terrain_adaptation": "beard_thin"
-    },
-    {
-      "name": "terralith:rubble_mountain",
-      "is_disabled": true,
-      "whitelisted_biomes": [],
-      "blacklisted_biomes": [],
-      "step": "surface_structures",
-      "terrain_adaptation": "beard_thin"
-    },
-    {
-      "name": "terralith:rubble_taiga",
-      "is_disabled": true,
-      "whitelisted_biomes": [],
-      "blacklisted_biomes": [],
-      "step": "surface_structures",
-      "terrain_adaptation": "beard_thin"
-    },
-    {
-      "name": "terralith:spire",
-      "is_disabled": true,
-      "whitelisted_biomes": [],
-      "blacklisted_biomes": [],
-      "step": "surface_structures",
-      "terrain_adaptation": "none"
-    },
-    {
-      "name": "terralith:underground/frosted_dungeon",
-      "is_disabled": true,
-      "whitelisted_biomes": [],
-      "blacklisted_biomes": [],
-      "step": "surface_structures",
-      "terrain_adaptation": "beard_box"
-    },
-    {
-      "name": "terralith:underground/giant_bee_hive",
-      "is_disabled": true,
-      "whitelisted_biomes": [],
-      "blacklisted_biomes": [],
-      "step": "surface_structures",
-      "terrain_adaptation": "bury"
-    },
-    {
-      "name": "terralith:underground/mining_outpost",
-      "is_disabled": true,
-      "whitelisted_biomes": [],
-      "blacklisted_biomes": [],
-      "step": "surface_structures",
-      "terrain_adaptation": "beard_box"
-    },
-    {
-      "name": "terralith:underground/oak_cabin",
-      "is_disabled": true,
-      "whitelisted_biomes": [],
-      "blacklisted_biomes": [],
-      "step": "surface_structures",
-      "terrain_adaptation": "beard_box"
-    },
-    {
-      "name": "terralith:underground/old_refinery",
-      "is_disabled": true,
-      "whitelisted_biomes": [],
-      "blacklisted_biomes": [],
-      "step": "surface_structures",
-      "terrain_adaptation": "beard_box"
-    },
-    {
-      "name": "terralith:underground/sunken_tower",
-      "is_disabled": true,
-      "whitelisted_biomes": [],
-      "blacklisted_biomes": [],
-      "step": "surface_structures",
-      "terrain_adaptation": "beard_box"
-    },
-    {
-      "name": "terralith:underground/witch_hut",
-      "is_disabled": true,
-      "whitelisted_biomes": [],
-      "blacklisted_biomes": [],
-      "step": "surface_structures",
-      "terrain_adaptation": "beard_thin"
-    },
-    {
-      "name": "terralith:underground_cabin",
-      "is_disabled": true,
-      "whitelisted_biomes": [],
-      "blacklisted_biomes": [],
-      "step": "surface_structures",
-      "terrain_adaptation": "beard_box"
-    },
-    {
-      "name": "terralith:valley_lodge",
-      "is_disabled": true,
-      "whitelisted_biomes": [],
-      "blacklisted_biomes": [],
-      "step": "surface_structures",
-      "terrain_adaptation": "beard_thin"
-    },
-    {
-      "name": "terralith:witch_hut",
-      "is_disabled": true,
-      "whitelisted_biomes": [],
-      "blacklisted_biomes": [],
-      "step": "surface_structures",
       "terrain_adaptation": "beard_thin"
     },
     {
