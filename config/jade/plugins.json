@@ -1,4 +1,8 @@
 {
+  "framedblocks": {
+    "framed_item_frame": true,
+    "framed_block_generic": true
+  },
   "minecraft": {
     "item_storage.show_name_amount": 5,
     "furnace": true,
@@ -57,18 +61,21 @@
     "show_tree_block_counts": true,
     "show_num_chops_remaining": true
   },
-  "jadeaddons.create": {
-    "filter": true,
-    "backtank_capacity": true,
-    "goggles.requires_goggles": true,
-    "goggles": false,
-    "blaze_burner": true,
-    "exact_block": true,
-    "goggles.detailed": false,
-    "placard": true
+  "champions": {
+    "enable_affix_compact": true
   },
   "entangled": {
     "entangled_block_component": true
+  },
+  "jade_access": {
+    "held_item": true,
+    "sign": true,
+    "block": true,
+    "entity": true,
+    "entity_variant": true
+  },
+  "oritech": {
+    "machine_core_controller": true
   },
   "ftbquests": {
     "barrier": true
@@ -88,6 +95,17 @@
     "jade_chamber": true,
     "jade_wireless": true
   },
+  "occultism": {
+    "foliot": true,
+    "sacrificial": true
+  },
+  "balm": {
+    "jade": true
+  },
+  "functionalstorage": {
+    "armory": true,
+    "drawer": true
+  },
   "ae2": {
     "part_icon": true,
     "charger": true,
@@ -99,6 +117,16 @@
     "power_storage": true,
     "crafting_monitor": true,
     "part_name": true
+  },
+  "jadeaddons": {
+    "equipment_requirement": ""
+  },
+  "exposure": {
+    "lightroom": true,
+    "photograph_frame": true
+  },
+  "jadeaddons.lootr": {
+    "info": true
   },
   "mekanism": {
     "chemical": true,
@@ -113,6 +141,9 @@
   "productivemetalworks": {
     "casting": true
   },
+  "supplementaries": {
+    "hat_stand": true
+  },
   "waystones": {
     "waystone": true
   },
@@ -123,54 +154,6 @@
     "preservation_chamber": true,
     "milk_jar": true,
     "toaster": true
-  },
-  "securitycraft": {
-    "showowner": true,
-    "showmodules": true,
-    "entity_info": true,
-    "block_info": true,
-    "showcustomname": true
-  },
-  "framedblocks": {
-    "framed_item_frame": true,
-    "framed_block_generic": true
-  },
-  "champions": {
-    "enable_affix_compact": true
-  },
-  "jade_access": {
-    "held_item": true,
-    "sign": true,
-    "block": true,
-    "entity": true,
-    "entity_variant": true
-  },
-  "oritech": {
-    "machine_core_controller": true
-  },
-  "balm": {
-    "jade": true
-  },
-  "functionalstorage": {
-    "armory": true,
-    "drawer": true
-  },
-  "jadeaddons": {
-    "equipment_requirement": ""
-  },
-  "exposure": {
-    "lightroom": true,
-    "photograph_frame": true
-  },
-  "jadeaddons.lootr": {
-    "info": true
-  },
-  "supplementaries": {
-    "hat_stand": true
-  },
-  "item_descriptions": {
-    "block_descriptions": true,
-    "entity_descriptions": true
   },
   "modular_machinery_reborn": {
     "machine_component_provider": true,
