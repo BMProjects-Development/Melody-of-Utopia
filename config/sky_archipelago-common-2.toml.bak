@@ -8,18 +8,18 @@ islandDensity = 0.4
 minIslandRadius = 24
 #Maximum horizontal island radius in blocks.
 # Default: 75
-# Range: 8 ~ 192
+# Range: 8 ~ 500
 maxIslandRadius = 75
 #How island radius sizes are selected. RANDOM preserves global min/max behavior, SPECIFIC uses small/medium/large bands.
 #Allowed Values: RANDOM, SPECIFIC
 islandSizeMode = "RANDOM"
 #Specific mode: minimum radius for small islands.
 # Default: 24
-# Range: 8 ~ 192
+# Range: 8 ~ 500
 smallIslandMinRadius = 24
 #Specific mode: maximum radius for small islands.
 # Default: 41
-# Range: 8 ~ 192
+# Range: 8 ~ 500
 smallIslandMaxRadius = 41
 #Specific mode: spawn weight for small islands.
 # Default: 0.34
@@ -27,11 +27,11 @@ smallIslandMaxRadius = 41
 smallIslandWeight = 0.34
 #Specific mode: minimum radius for medium islands.
 # Default: 42
-# Range: 8 ~ 192
+# Range: 8 ~ 500
 mediumIslandMinRadius = 42
 #Specific mode: maximum radius for medium islands.
 # Default: 58
-# Range: 8 ~ 192
+# Range: 8 ~ 500
 mediumIslandMaxRadius = 58
 #Specific mode: spawn weight for medium islands.
 # Default: 0.33
@@ -39,11 +39,11 @@ mediumIslandMaxRadius = 58
 mediumIslandWeight = 0.33
 #Specific mode: minimum radius for large islands.
 # Default: 59
-# Range: 8 ~ 192
+# Range: 8 ~ 500
 largeIslandMinRadius = 59
 #Specific mode: maximum radius for large islands.
 # Default: 75
-# Range: 8 ~ 192
+# Range: 8 ~ 500
 largeIslandMaxRadius = 75
 #Specific mode: spawn weight for large islands.
 # Default: 0.33
@@ -79,7 +79,7 @@ lowBandCenterOffset = -18
 veryHighBandCenterOffset = 12
 #Average spacing between island clusters in blocks.
 # Default: 96
-# Range: 32 ~ 512
+# Range: 32 ~ 2000
 clusterSpacing = 96
 #Multiplier for island top-surface height variation. Higher values create rougher, less flat tops.
 # Default: 1.0
@@ -251,3 +251,38 @@ skyStructureDenylist = []
 #Optional per-structure placement categories in the form modid:structure=CATEGORY.
 #Supported categories: DEFAULT, SURFACE_SKY, SMALL_SKY, HAMLET_SKY, DEFERRED.
 skyStructureCategoryOverrides = ["minecraft:pillager_outpost=SURFACE_SKY", "minecraft:ruined_portal_desert=SMALL_SKY", "valhelsia_structures:desert_house=SMALL_SKY", "repurposed_structures:outpost_oak=SURFACE_SKY", "valhelsia_structures:player_house=SMALL_SKY", "valhelsia_structures:forge=SMALL_SKY", "valhelsia_structures:tower_ruin=SMALL_SKY", "valhelsia_structures:big_tree=SMALL_SKY", "mostructures:villager_tower=SURFACE_SKY", "mostructures:villager_market=SURFACE_SKY", "sky_archipelago:sky_hamlet_plains=HAMLET_SKY", "sky_archipelago:sky_hamlet_desert=HAMLET_SKY", "sky_archipelago:sky_hamlet_savanna=HAMLET_SKY", "sky_archipelago:sky_hamlet_snowy=HAMLET_SKY", "sky_archipelago:sky_hamlet_taiga=HAMLET_SKY"]
+#Cluster spacing mode. CONSISTENT uses fixed spacing. DYNAMIC picks deterministic per-world spacing from min/max.
+#Allowed Values: CONSISTENT, DYNAMIC
+clusterSpacingMode = "CONSISTENT"
+#Dynamic spacing mode: minimum cluster spacing in blocks.
+# Default: 96
+# Range: 32 ~ 2000
+minClusterSpacing = 96
+#Dynamic spacing mode: maximum cluster spacing in blocks.
+# Default: 96
+# Range: 32 ~ 2000
+maxClusterSpacing = 96
+#Whether Sky Archipelago custom structure placement/support rules are enabled.
+customStructureRulesEnabled = true
+#Whether satellite/spire companion islands generate around anchor islands.
+clusterCompanionIslandsEnabled = true
+#Whether anchor islands use extra fragmentation features that create small outcroppings/debris.
+anchorFragmentationEnabled = true
+#Island interior below or at this Y uses deepslate substrate.
+# Default: 16
+# Range: -64 ~ 320
+deepslateStartY = 16
+#Whether strongholds can retry placement by injecting a temporary host island after initial support failure.
+strongholdHostIslandEnabled = true
+#How many nearest strongholds to origin are eligible for host-island retry.
+# Default: 8
+# Range: 1 ~ 128
+strongholdHostIslandClosestN = 8
+#Minimum radius for injected stronghold host islands.
+# Default: 192
+# Range: 8 ~ 256
+strongholdHostIslandRadiusMin = 192
+#Maximum radius for injected stronghold host islands.
+# Default: 256
+# Range: 8 ~ 256
+strongholdHostIslandRadiusMax = 256
