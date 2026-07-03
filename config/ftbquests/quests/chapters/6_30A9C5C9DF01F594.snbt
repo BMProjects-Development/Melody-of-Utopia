@@ -311,6 +311,7 @@
 			id: "0548DAE5D972C20F"
 			tasks: [{
 				id: "14559E24A10AFB97"
+				observation_type: "block"
 				observe_type: 0
 				optional_task: true
 				timer: 0L
@@ -329,6 +330,7 @@
 					id: "caupona:fig_fruits"
 				}
 				id: "7A2BD98CE402A0C2"
+				observation_type: "block"
 				observe_type: 0
 				timer: 0L
 				to_observe: "caupona:fig_fruits"
@@ -346,6 +348,7 @@
 					id: "caupona:wolfberry_fruits"
 				}
 				id: "7FF089E69404ECB0"
+				observation_type: "block"
 				observe_type: 0
 				timer: 0L
 				to_observe: "caupona:wolfberry_fruits"
@@ -431,6 +434,7 @@
 					id: "caupona:silphium_block"
 				}
 				id: "7648B948F06AFD88"
+				observation_type: "block"
 				observe_type: 0
 				timer: 0L
 				to_observe: "caupona:silphium_block"
@@ -449,6 +453,7 @@
 					id: "caupona:fumarole_vent"
 				}
 				id: "35D6A17C19549F5C"
+				observation_type: "block"
 				observe_type: 0
 				timer: 0L
 				to_observe: "caupona:fumarole_vent"
@@ -467,6 +472,7 @@
 					id: "caupona:litharge_fumarole_vent"
 				}
 				id: "02955923AA21F8A0"
+				observation_type: "block"
 				observe_type: 0
 				timer: 0L
 				to_observe: "caupona:litharge_fumarole_vent"
@@ -483,6 +489,7 @@
 					id: "caupona:fumarole_boulder"
 				}
 				id: "4CB429084E9B93AD"
+				observation_type: "block"
 				observe_type: 0
 				timer: 0L
 				to_observe: "caupona:fumarole_boulder"
@@ -499,6 +506,7 @@
 					id: "caupona:litharge_fumarole_boulder"
 				}
 				id: "111AD3B977C5F8EB"
+				observation_type: "block"
 				observe_type: 0
 				timer: 0L
 				to_observe: "caupona:litharge_fumarole_boulder"
@@ -515,6 +523,7 @@
 					id: "caupona:pumice_bloom"
 				}
 				id: "612B7777D446F7F8"
+				observation_type: "block"
 				observe_type: 0
 				timer: 0L
 				to_observe: "caupona:pumice_bloom"

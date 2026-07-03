@@ -49,6 +49,7 @@
 			tasks: [
 				{
 					id: "04F51802C7117635"
+					observation_type: "block"
 					observe_type: 0
 					timer: 0L
 					to_observe: "ae2:mysterious_cube"
@@ -98,6 +99,7 @@
 			optional: true
 			tasks: [{
 				id: "0BAAE29CDD5A344D"
+				observation_type: "block"
 				observe_type: 0
 				timer: 0L
 				to_observe: "ae2:damaged_budding_quartz"
@@ -114,6 +116,7 @@
 			optional: true
 			tasks: [{
 				id: "7411A780BEEFBFD8"
+				observation_type: "block"
 				observe_type: 0
 				timer: 0L
 				to_observe: "ae2:chipped_budding_quartz"
@@ -130,6 +133,7 @@
 			optional: true
 			tasks: [{
 				id: "4D607302E28EF76C"
+				observation_type: "block"
 				observe_type: 0
 				timer: 0L
 				to_observe: "ae2:flawed_budding_quartz"
@@ -150,6 +154,7 @@
 			optional: true
 			tasks: [{
 				id: "2B2E7A4DBC2885DC"
+				observation_type: "block"
 				observe_type: 0
 				timer: 0L
 				to_observe: "ae2:flawless_budding_quartz"
