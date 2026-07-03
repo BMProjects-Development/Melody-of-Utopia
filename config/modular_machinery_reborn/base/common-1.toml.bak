@@ -47,6 +47,12 @@
 	missingBlockMessage = true
 	#Defines if should sent a message to the player for each error on place block. Default: true
 	errorMessage = true
+	#Determines if structure tools should force air as block or change it to ANY state. Default: true
+	force_air = true
+	#Defines the max value that can be chained in vein mode in structure tool. Use at your own risk. Default: 64
+	# Default: 64
+	# Range: > 1
+	max_vein_number = 64
 
 [Rendering]
 	#The time in milliseconds the structure requirement

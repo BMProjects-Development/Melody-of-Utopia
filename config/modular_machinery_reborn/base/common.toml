@@ -1,18 +1,22 @@
 [Logs]
 	#If true, all missing optional properties
 	#and their default values will be logged
-	#when parsing custom machines jsons.
+	#when parsing custom multiblock jsons.
 	log_missing_optional = false
 	#When parsing custom machines json files,
 	#some properties can be read with 2 serializers.
 	#Set this to true to log when the first serializer throw an error,
 	#even if the second succeed.
 	log_first_either_error = false
-	#Configure what logs will be printed in the custommachinery.log file.
+	#Configure what logs will be printed in the modular_machinery_reborn/mmr.log file.
 	#Only logs with level higher or equal than selected will be printed.
 	#FATAL > ERROR > WARN > INFO > DEBUG > ALL
 	#Allowed Values: FATAL, ERROR, WARN, INFO, DEBUG, ALL
 	debug_level = "INFO"
+	#If true and debugLevel is DEBUG or ALL, this will log the full parsed structure in the modular_machinery_reborn/mmr.log file
+	log_debug_structure = false
+	#If true and debugLevel is DEBUG or ALL, this will log the full parsed recipe in the modular_machinery_reborn/mmr.log file
+	logDebugRecipe = true
 
 [General]
 	#Defines the _default_ color for machine casings as items or blocks. (Hex color with alpha at start) Has to be defined both server and clientside!
