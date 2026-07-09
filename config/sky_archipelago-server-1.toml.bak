@@ -36,3 +36,11 @@ adaptiveColumnCacheHighPressureMissRateThreshold = 4000.0
 # Default: 0.85
 # Range: 0.0 ~ 1.0
 adaptiveColumnCacheTargetHitRate = 0.85
+#Guard per-structure feature placement failures so one bad structure cannot crash chunk generation.
+structurePlacementCrashShieldEnabled = true
+#Strict mode for structure placement crash shield. When true, guarded placement failures are rethrown.
+structurePlacementCrashShieldStrict = false
+#Rate limit window in seconds for repeating crash-shield warning logs per structure id.
+# Default: 30
+# Range: 1 ~ 3600
+structurePlacementCrashShieldRateLimitSeconds = 30
