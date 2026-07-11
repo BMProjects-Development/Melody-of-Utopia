@@ -877,8 +877,9 @@
 			dependencies: ["4B4EA0031414B02F"]
 			id: "7D0352C17345BB16"
 			tasks: [{
-				id: "1CEE3A254106FEE2"
-				type: "checkmark"
+				id: "2BEA10A546AFBFE3"
+				item: { count: 1, id: "mou_tweaks:starlight_world_eye" }
+				type: "item"
 			}]
 			x: 29.0d
 			y: -1.5d
