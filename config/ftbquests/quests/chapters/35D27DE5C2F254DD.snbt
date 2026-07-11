@@ -7,32 +7,14 @@
 		id: "minecraft:crafting_table"
 	}
 	id: "35D27DE5C2F254DD"
-	images: [
-		{
-			height: 1.5d
-			image: "mou_tweaks:item/dimension_bar"
-			rotation: 0.0d
-			width: 1.5d
-			x: 30.0d
-			y: 0.0d
-		}
-		{
-			height: 7.0d
-			image: "forbidden_arcanus:textures/gui/research/background_stars.png"
-			rotation: 0.0d
-			width: 7.0d
-			x: 1.0d
-			y: -4.0d
-		}
-		{
-			height: 7.0d
-			image: "forbidden_arcanus:textures/gui/research/background_stars.png"
-			rotation: 0.0d
-			width: 7.0d
-			x: 38.5d
-			y: 4.0d
-		}
-	]
+	images: [{
+		height: 1.5d
+		image: "mou_tweaks:item/dimension_bar"
+		rotation: 0.0d
+		width: 1.5d
+		x: 30.0d
+		y: 0.0d
+	}]
 	order_index: 0
 	quest_links: [ ]
 	quests: [
