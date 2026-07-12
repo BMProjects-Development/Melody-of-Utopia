@@ -21,11 +21,13 @@ const float NEBULA_CLOUD_DETAIL_FREQ = 1.3;
 const float NEBULA_CLOUD_BREATH_SPEED = 0.0009;
 const float NEBULA_CLOUD_WANDER_SPEED = 0.0022;
 const float NEBULA_CLOUD_WANDER_FACTOR = 0.18;
-const float NEBULA_CLOUD_MIN_LIFE = 8400.0;
-const float NEBULA_CLOUD_MAX_LIFE = 12000.0;
-const float NEBULA_CLOUD_GRID_PERIOD_1 = 13000.0;
-const float NEBULA_CLOUD_GRID_PERIOD_2 = 15400.0;
-const float NEBULA_CLOUD_GRID_PERIOD_3 = 17800.0;
+const float NEBULA_CLOUD_DUTY_MIN = 0.65;
+const float NEBULA_CLOUD_DUTY_MAX = 0.85;
+const float NEBULA_CLOUD_GRID_PERIOD_1 = 11000.0;
+const float NEBULA_CLOUD_GRID_PERIOD_2 = 13000.0;
+const float NEBULA_CLOUD_GRID_PERIOD_3 = 15400.0;
+const float NEBULA_CLOUD_GRID_PERIOD_4 = 17800.0;
+const float NEBULA_CLOUD_GRID_PERIOD_5 = 20200.0;
 
 const float FLOW_SPEED_X = 0.0018;
 const float FLOW_SPEED_Y = -0.0009;
@@ -147,13 +149,13 @@ float noise(vec2 st)
 float fbmLight(vec2 p)
 {
     float value = 0.0;
-    float amp = 0.6;
+    float amp = 0.55;
 
-    for (int i = 0; i < 2; i++)
+    for (int i = 0; i < 3; i++)
     {
         value += amp * noise(p);
-        p *= 2.1;
-        amp *= 0.5;
+        p *= 2.05;
+        amp *= 0.55;
     }
 
     return value;
@@ -199,8 +201,9 @@ vec3 nebulaCloud(vec2 uv, float t, float aspect, float seed, float gridPeriod)
 
     vec2 seedVec = vec2(gridId, seed);
 
-    float lifeDuration = NEBULA_CLOUD_MIN_LIFE + random(seedVec + vec2(20.0, 0.0)) * (NEBULA_CLOUD_MAX_LIFE - NEBULA_CLOUD_MIN_LIFE);
-    float startDelay = random(seedVec + vec2(21.0, 0.0)) * max(gridPeriod - lifeDuration, 0.0) * 0.6;
+    float dutyCycle = NEBULA_CLOUD_DUTY_MIN + random(seedVec + vec2(20.0, 0.0)) * (NEBULA_CLOUD_DUTY_MAX - NEBULA_CLOUD_DUTY_MIN);
+    float lifeDuration = gridPeriod * dutyCycle;
+    float startDelay = random(seedVec + vec2(21.0, 0.0)) * max(gridPeriod - lifeDuration, 0.0);
 
     if (gridPhase < startDelay || gridPhase > startDelay + lifeDuration)
         return vec3(0.0);
@@ -344,10 +347,19 @@ vec3 streakEvent(vec2 uv, float t, float aspect, float seed, float gridPeriod, f
     vec2 dp = segmentDistParam(uv, startPos, headPos);
 
     float tailFade = pow(dp.y, 1.6);
-    float sparkle = 0.75 + 0.25 * fbmLight(uv * 30.0 + headPos * 10.0 + t * 0.02);
-    float core = smoothstep(width, 0.0, dp.x) * tailFade * sparkle;
 
-    float headDist = length(uv - headPos);
+    float widthNoise = fbmLight(vec2(dp.y * 16.0 + seed * 9.0, t * 0.01));
+    float dynWidth = width * (0.55 + widthNoise * 0.9);
+
+    float sparkle = 0.7 + 0.3 * fbmLight(uv * 34.0 + headPos * 12.0 + t * 0.02);
+    float core = smoothstep(dynWidth, 0.0, dp.x) * tailFade * sparkle;
+
+    vec2 headWarp = vec2(
+        fbmLight(headPos * 22.0 + t * 0.02 + seed),
+        fbmLight(headPos * 22.0 + t * 0.02 - seed)
+    ) * width * 4.0;
+
+    float headDist = length(uv - headPos - headWarp);
     float head = exp(-headDist * headDist / (width * width * 40.0)) * headGlow;
 
     float appearFade = smoothstep(0.0, 0.08, progress) * (1.0 - smoothstep(0.85, 1.0, progress));
@@ -386,14 +398,22 @@ vec3 magicFlashEvent(vec2 uv, float t, float aspect, float seed, float gridPerio
         ? progress / 0.12
         : exp(-(progress - 0.12) * 6.0);
 
-    float dist = length(uv - flashPos);
+    vec2 delta = uv - flashPos;
 
-    float shimmer = 0.8 + 0.2 * fbmLight(uv * 20.0 + flashPos * 8.0 + t * 0.015);
+    vec2 warp = vec2(
+        fbmLight(delta * 9.0 + seed * 3.0 + t * 0.010),
+        fbmLight(delta * 9.0 + seed * 7.0 - t * 0.008)
+    ) * 0.40;
 
-    float core = exp(-dist * dist * coreFalloff) * envelope * shimmer;
+    vec2 warpedDelta = delta + warp;
 
+    float dist = length(warpedDelta);
+
+    float core = exp(-dist * dist * coreFalloff) * envelope;
+
+    float ringDist = length(delta + warp * 0.5);
     float ringRadius = progress * maxRadius;
-    float ring = smoothstep(ringWidth, 0.0, abs(dist - ringRadius)) * (1.0 - progress);
+    float ring = smoothstep(ringWidth, 0.0, abs(ringDist - ringRadius)) * (1.0 - progress);
 
     vec3 color = mix(tintA, tintB, 0.5 + 0.5 * sin(t * 0.01 + seed));
 
@@ -476,7 +496,16 @@ vec3 starDeathEvent(vec2 uv, float t, float aspect, float seed, float gridPeriod
     float size = 0.03 + random(seedVec + vec2(7.0, 0.0)) * 0.05;
 
     vec2 delta = uv - pos;
-    float dist = length(delta);
+    float cleanDist = length(delta);
+
+    vec2 turbWarp = vec2(
+        fbmLight(delta * 7.0 + seed * 4.0 + t * 0.008),
+        fbmLight(delta * 7.0 + seed * 9.0 - t * 0.006)
+    ) * size * 3.2;
+
+    float dist = length(delta + turbWarp);
+
+    float turbulence = 0.65 + 0.35 * fbmLight(delta * 12.0 + seed * 2.0 + t * 0.012);
 
     vec3 result = vec3(0.0);
 
@@ -498,18 +527,17 @@ vec3 starDeathEvent(vec2 uv, float t, float aspect, float seed, float gridPeriod
         else
             burstEnvelope = exp(-(progress - buildFrac) * 5.0);
 
-        float core = exp(-dist * dist / (size * size * 5.0)) * burstEnvelope;
+        float core = exp(-cleanDist * cleanDist / (size * size * 5.0)) * burstEnvelope;
 
         float angle = atan(delta.y, delta.x);
         float spikes = pow(abs(cos(angle * 4.0 + seed)), 10.0);
-        float spikeGlow = spikes * exp(-dist * 7.0) * burstEnvelope;
+        float spikeGlow = spikes * exp(-cleanDist * 7.0) * burstEnvelope;
 
         float puffStart = buildFrac + 0.15;
         float puffFrac = clamp((progress - puffStart) / (1.0 - puffStart), 0.0, 1.0);
         float puffRadius = size * (3.0 + force * 4.0) * puffFrac;
-        float puffNoise = fbmLight(uv * 6.0 + pos * 4.0 + seed * 3.0);
         float puffDensity = smoothstep(puffRadius, puffRadius * 0.3, dist) * (1.0 - puffFrac) * 0.5;
-        puffDensity *= 0.6 + puffNoise * 0.6;
+        puffDensity *= turbulence;
 
         result = starColor * (core * force * 1.5 + spikeGlow * force) + remnantColor * puffDensity;
     }
@@ -521,7 +549,7 @@ vec3 starDeathEvent(vec2 uv, float t, float aspect, float seed, float gridPeriod
         {
             float pulseSpeed = 1.2 + progress * 6.0;
             float pulse = 0.5 + 0.5 * sin(t * pulseSpeed);
-            float core = exp(-dist * dist / (size * size * 5.0)) * (0.4 + pulse * 0.6);
+            float core = exp(-cleanDist * cleanDist / (size * size * 5.0)) * (0.4 + pulse * 0.6);
 
             result = starColor * core * force;
         }
@@ -530,16 +558,15 @@ vec3 starDeathEvent(vec2 uv, float t, float aspect, float seed, float gridPeriod
             float burstProgress = (progress - buildFrac) / (1.0 - buildFrac);
             float burstEnvelope = burstProgress < 0.15 ? burstProgress / 0.15 : exp(-(burstProgress - 0.15) * 4.5);
 
-            float core = exp(-dist * dist / (size * size * 6.0)) * burstEnvelope;
+            float core = exp(-cleanDist * cleanDist / (size * size * 6.0)) * burstEnvelope;
 
             float angle = atan(delta.y, delta.x);
             float spikes = pow(abs(cos(angle * 5.0 + seed)), 10.0);
-            float spikeGlow = spikes * exp(-dist * 6.0) * burstEnvelope;
+            float spikeGlow = spikes * exp(-cleanDist * 6.0) * burstEnvelope;
 
             float puffRadius = size * (3.5 + force * 4.0) * burstProgress;
-            float puffNoise = fbmLight(uv * 6.0 + pos * 4.0 + seed * 3.0);
             float puffDensity = smoothstep(puffRadius, puffRadius * 0.3, dist) * (1.0 - burstProgress) * 0.55;
-            puffDensity *= 0.6 + puffNoise * 0.6;
+            puffDensity *= turbulence;
 
             result = starColor * (core * force * 1.8 + spikeGlow * force) + remnantColor * puffDensity;
         }
@@ -548,22 +575,23 @@ vec3 starDeathEvent(vec2 uv, float t, float aspect, float seed, float gridPeriod
     {
         float burstEnvelope = progress < 0.10 ? progress / 0.10 : exp(-(progress - 0.10) * 2.8);
 
-        float core = exp(-dist * dist / (size * size * 7.0)) * burstEnvelope;
+        float core = exp(-cleanDist * cleanDist / (size * size * 7.0)) * burstEnvelope;
 
         float angle = atan(delta.y, delta.x);
         float spikes = pow(abs(cos(angle * 6.0 + seed)), 12.0);
-        float spikeGlow = spikes * exp(-dist * 5.0) * burstEnvelope;
+        float spikeGlow = spikes * exp(-cleanDist * 5.0) * burstEnvelope;
 
         float ring1 = progress * size * (8.0 + force * 6.0);
         float ring2 = max(progress - 0.15, 0.0) * size * (7.0 + force * 5.0);
 
-        float shock1 = smoothstep(0.02, 0.0, abs(dist - ring1)) * (1.0 - progress);
-        float shock2 = smoothstep(0.025, 0.0, abs(dist - ring2)) * (1.0 - progress) * 0.7;
+        float ringDist = length(delta + turbWarp * 0.5);
 
-        float puffNoise = fbmLight(uv * 5.0 + pos * 4.0 + seed * 3.0);
+        float shock1 = smoothstep(0.02, 0.0, abs(ringDist - ring1)) * (1.0 - progress);
+        float shock2 = smoothstep(0.025, 0.0, abs(ringDist - ring2)) * (1.0 - progress) * 0.7;
+
         float puffRadius = size * (5.0 + force * 6.0) * progress;
         float puffDensity = smoothstep(puffRadius, puffRadius * 0.25, dist) * (1.0 - progress) * 0.65;
-        puffDensity *= 0.6 + puffNoise * 0.6;
+        puffDensity *= turbulence;
 
         result = starColor * (core * force * 2.2 + spikeGlow * force) + remnantColor * (shock1 + shock2) * 1.2 + remnantColor * puffDensity;
     }
@@ -605,7 +633,14 @@ void exoticEvent(vec2 uv, float t, float aspect, float seed, float gridPeriod, f
 
     float envelope = smoothstep(0.0, 0.15, progress) * (1.0 - smoothstep(0.8, 1.0, progress));
 
-    float dist = length(uv - pos);
+    vec2 delta = uv - pos;
+
+    vec2 warp = vec2(
+        fbmLight(delta * 14.0 + seed * 5.0 + t * 0.02),
+        fbmLight(delta * 14.0 + seed * 8.0 - t * 0.015)
+    ) * 0.018;
+
+    float dist = length(delta + warp);
 
     if (typeRoll < 0.5)
     {
@@ -614,8 +649,7 @@ void exoticEvent(vec2 uv, float t, float aspect, float seed, float gridPeriod, f
 
         darkAmount = smoothstep(coreRadius, 0.0, dist) * envelope;
 
-        float shimmer = 0.85 + 0.15 * fbmLight(uv * 25.0 + pos * 8.0 + t * 0.01);
-        float ring = smoothstep(0.008, 0.0, abs(dist - ringRadius)) * envelope * shimmer;
+        float ring = smoothstep(0.008, 0.0, abs(dist - ringRadius)) * envelope;
         addColor = vec3(1.0, 0.75, 0.35) * ring * 1.4;
     }
     else
@@ -629,8 +663,11 @@ void exoticEvent(vec2 uv, float t, float aspect, float seed, float gridPeriod, f
         vec2 p1 = segmentDistParam(uv, pos, pos + dir * 0.18);
         vec2 p2 = segmentDistParam(uv, pos, pos - dir * 0.18);
 
-        float beam1 = smoothstep(0.004, 0.0, p1.x) * (1.0 - p1.y * 0.6);
-        float beam2 = smoothstep(0.004, 0.0, p2.x) * (1.0 - p2.y * 0.6);
+        float beamTurb1 = 0.6 + 0.4 * fbmLight(vec2(p1.y * 14.0 + seed * 3.0, t * 0.02));
+        float beamTurb2 = 0.6 + 0.4 * fbmLight(vec2(p2.y * 14.0 + seed * 6.0, t * 0.02));
+
+        float beam1 = smoothstep(0.004, 0.0, p1.x) * (1.0 - p1.y * 0.6) * beamTurb1;
+        float beam2 = smoothstep(0.004, 0.0, p2.x) * (1.0 - p2.y * 0.6) * beamTurb2;
 
         float beamGlow = (beam1 + beam2) * pulse * envelope;
 
@@ -702,21 +739,30 @@ vec3 binaryMergerEvent(vec2 uv, float t, float aspect, float seed, float gridPer
         float burstProgress = (progress - inspiralFrac) / (1.0 - inspiralFrac);
         float burstEnvelope = burstProgress < 0.12 ? burstProgress / 0.12 : exp(-(burstProgress - 0.12) * 3.0);
 
-        float dist = length(uv - center);
+        vec2 delta = uv - center;
+
+        vec2 warp = vec2(
+            fbmLight(delta * 9.0 + seed * 4.0 + t * 0.01),
+            fbmLight(delta * 9.0 + seed * 7.0 - t * 0.008)
+        ) * 0.03;
+
+        float dist = length(delta + warp);
+        float cleanDist = length(delta);
 
         float core = exp(-dist * dist / (0.02 * 0.02 * 8.0)) * burstEnvelope;
 
-        float angleUv = atan(uv.y - center.y, uv.x - center.x);
+        float angleUv = atan(delta.y, delta.x);
         float spikes = pow(abs(cos(angleUv * 5.0 + seed)), 10.0);
-        float spikeGlow = spikes * exp(-dist * 5.0) * burstEnvelope;
+        float spikeGlow = spikes * exp(-cleanDist * 5.0) * burstEnvelope;
 
         float ringRadius = burstProgress * 0.22;
         float shock = smoothstep(0.025, 0.0, abs(dist - ringRadius)) * (1.0 - burstProgress);
 
-        float puffNoise = fbmLight(uv * 5.0 + center * 4.0 + seed * 3.0);
+        float turbulence = 0.6 + 0.4 * fbmLight(delta * 12.0 + seed * 2.0 + t * 0.012);
+
         float puffRadius = 0.16 * burstProgress;
         float puffDensity = smoothstep(puffRadius, puffRadius * 0.25, dist) * (1.0 - burstProgress) * 0.6;
-        puffDensity *= 0.6 + puffNoise * 0.6;
+        puffDensity *= turbulence;
 
         result = mix(colorA, colorB, 0.5) * (core * 2.5 + spikeGlow) + remnantColor * (shock * 1.3 + puffDensity);
     }
@@ -774,6 +820,8 @@ void main()
     color += nebulaCloud(uv, time, aspect, 21.0, NEBULA_CLOUD_GRID_PERIOD_1) * NEBULA_CLOUD_INTENSITY;
     color += nebulaCloud(uv, time, aspect, 22.0, NEBULA_CLOUD_GRID_PERIOD_2) * NEBULA_CLOUD_INTENSITY;
     color += nebulaCloud(uv, time, aspect, 23.0, NEBULA_CLOUD_GRID_PERIOD_3) * NEBULA_CLOUD_INTENSITY;
+    color += nebulaCloud(uv, time, aspect, 24.0, NEBULA_CLOUD_GRID_PERIOD_4) * NEBULA_CLOUD_INTENSITY;
+    color += nebulaCloud(uv, time, aspect, 25.0, NEBULA_CLOUD_GRID_PERIOD_5) * NEBULA_CLOUD_INTENSITY;
 
     vec3 stars = vec3(0.0);
 
