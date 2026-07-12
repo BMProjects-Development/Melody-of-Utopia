@@ -1,0 +1,100 @@
+{
+  "id": "mou_skills:first_chapter",
+  "title": "mou_skills.first_chapter",
+  "nodes": [
+    {
+      "id": "mou_skills:eternal_access",
+      "icon": "eternal_starlight:starlight_flower",
+      "x": 62,
+      "y": 82,
+      "cost": 2,
+      "point_category": "main",
+      "title": "mou_skills.eternal_access.title",
+      "description": "mou_skills.eternal_access.description",
+      "parents": [],
+      "effects": [
+        {
+          "type": "coolskills:dimension_access",
+          "dimensions": [
+            "eternal_starlight:starlight"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mou_skills:nickel_mining",
+      "icon": "oritech:nickel_ingot",
+      "x": 142,
+      "y": 82,
+      "cost": 1,
+      "point_category": "main",
+      "title": "mou_skills:nickel_mining.title",
+      "description": "mou_skills:nickel_mining.description",
+      "parents": [
+        "mou_skills:eternal_access"
+      ],
+      "effects": [
+        {
+          "type": "coolskills:block_break",
+          "blocks": [
+            "oritech:nickel_ore",
+            "oritech:deepslate_nickel_ore",
+			"oritech:resource_node_nickel"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mou_skills:monster_hunter",
+      "icon": "minecraft:iron_sword",
+      "x": 222,
+      "y": 82,
+      "cost": 1,
+      "point_category": "additional",
+      "title": "Monster hunter",
+      "description": "Allows killing zombies and skeletons.",
+      "parents": [],
+      "effects": [
+        {
+          "type": "coolskills:entity_kill",
+          "entities": [
+            "minecraft:zombie",
+            "minecraft:skeleton"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mou_skills:end_mastery",
+      "icon": "minecraft:ender_eye",
+      "x": 302,
+      "y": 82,
+      "cost": 2,
+      "point_category": "additional",
+      "title": "End mastery",
+      "description": "Combines dimension, entity and command effects in one skill.",
+      "parents": [
+        "mou_skills:nickel_mining",
+        "mou_skills:monster_hunter"
+      ],
+      "effects": [
+        {
+          "type": "coolskills:dimension_access",
+          "dimensions": [
+            "minecraft:the_end"
+          ]
+        },
+        {
+          "type": "coolskills:entity_kill",
+          "entities": [
+            "minecraft:enderman"
+          ]
+        },
+        {
+          "type": "coolskills:command",
+          "command": "advancement grant @s only minecraft:end/root"
+        }
+      ]
+    }
+  ]
+}
