@@ -80,6 +80,15 @@ const float BREATH_AMOUNT = 0.015;
 
 const float BASE_BRIGHTNESS = 0.88;
 
+const float DUST_DENSITY = 0.80;
+const float DUST_GLOW = 0.55;
+const float DUST_INTENSITY = 0.12;
+const vec2 DUST_DRIFT = vec2(0.35, -0.12);
+
+const float GRADE_CONTRAST = 0.18;
+const vec3 GRADE_WARM_TINT = vec3(1.03, 1.00, 0.97);
+const vec3 GRADE_COOL_TINT = vec3(0.95, 0.98, 1.04);
+
 in vec2 texCoord0;
 out vec4 fragColor;
 
@@ -880,6 +889,49 @@ void main()
 
     color += stars;
 
+    vec3 dust = vec3(0.0);
+
+    for (float dustSize = 6.0; dustSize > 4.0; dustSize -= 1.0)
+    {
+        float cellSize = dustSize * 220.0;
+        float ratio = dustSize / cellSize;
+
+        float c = random(vec2(dustSize + 50.0)) * 500.0;
+
+        vec2 dustDrift = DUST_DRIFT * time * (dustSize / 6.0);
+
+        vec2 coord =
+            zoomedFrag +
+            vec2(c) +
+            dustDrift +
+            (scrollPos * dustSize * 80.0 * PARALLAX_INTENSITY) / scale;
+
+        vec2 luv = mod(coord, cellSize) / cellSize;
+        vec2 cell = floor(coord / cellSize);
+
+        float r1 = random(cell);
+        float r2 = random(cell + vec2(1.0));
+
+        if (r1 < DUST_DENSITY)
+            continue;
+
+        vec2 p =
+            luv -
+            clamp(vec2(r1, r2), ratio, 1.0 - ratio);
+
+        p /= ratio * 0.7;
+
+        float l = dot(p, p);
+
+        float intensity = exp(-l * 0.6) * DUST_GLOW;
+
+        vec3 dustColor = mix(vec3(0.85, 0.88, 0.95), vec3(0.55, 0.60, 0.75), random(cell + vec2(2.0)));
+
+        dust += dustColor * intensity * DUST_INTENSITY;
+    }
+
+    color += dust;
+
     color += streakEvent(uv, time, aspect, 1.0, SHOOTING_STAR_GRID_PERIOD, SHOOTING_STAR_SPAWN_CHANCE, SHOOTING_STAR_DURATION, SHOOTING_STAR_LENGTH, SHOOTING_STAR_WIDTH, SHOOTING_STAR_HEAD_GLOW, vec3(0.95, 0.97, 1.0));
 
     color += streakEvent(uv, time, aspect, 2.0, COMET_GRID_PERIOD, COMET_SPAWN_CHANCE, COMET_DURATION, COMET_LENGTH, COMET_WIDTH, COMET_HEAD_GLOW, vec3(0.75, 0.90, 1.0));
@@ -913,6 +965,12 @@ void main()
         1.0 + sin(time * BREATH_SPEED) * BREATH_AMOUNT;
 
     color *= BASE_BRIGHTNESS * breath;
+
+    vec3 clampedColor = clamp(color, 0.0, 1.0);
+    vec3 sCurve = clampedColor * clampedColor * (3.0 - 2.0 * clampedColor);
+    color = mix(color, sCurve, GRADE_CONTRAST);
+
+    color *= mix(GRADE_COOL_TINT, GRADE_WARM_TINT, vignette);
 
     fragColor = vec4(color, 1.0);
 }
