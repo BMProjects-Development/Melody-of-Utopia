@@ -103,6 +103,9 @@
   "productivemetalworks": {
     "casting": true
   },
+  "quark": {
+    "oretoise_eating_cooldown": true
+  },
   "waystones": {
     "waystone": true
   },
@@ -154,10 +157,6 @@
   },
   "supplementaries": {
     "hat_stand": true
-  },
-  "item_descriptions": {
-    "block_descriptions": true,
-    "entity_descriptions": true
   },
   "modular_machinery_reborn": {
     "machine_component_provider": true,
