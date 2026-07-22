@@ -1,0 +1,35 @@
+{
+  "type": "ytech:workspace_crafting",
+  "key": {
+    "A": {
+      "tag": "minecraft:logs"
+    },
+    "B": {
+      "tag": "minecraft:planks"
+    }
+  },
+  "pattern": {
+    "bottom": [
+      "AAA",
+      "AAA",
+      "AAA"
+    ],
+    "middle": [
+      "AAA",
+      "A A",
+      "A A"
+    ],
+    "top": [
+      "BBB",
+      "BBB",
+      "BBB"
+    ]
+  },
+  "result": {
+    "count": 1,
+    "id": "coolworktables:stump"
+  },
+  "tool": {
+    "tag": "minecraft:axes"
+  }
+}

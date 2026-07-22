@@ -1,0 +1,12 @@
+{
+	"version": 100,
+	"tooltipStyle": {
+		"backgroundColor": "#0B1116",
+		"borderColor": [
+			"#58E5FF",
+			"#45C6FF",
+			"#1C5364",
+			"#143948"
+		]
+	}
+}
