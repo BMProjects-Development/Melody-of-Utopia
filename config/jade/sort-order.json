@@ -155,5 +155,17 @@
   "supplementaries:safe": null,
   "theurgy:mercury_flux": null,
   "treechop:plugin": null,
-  "waystones:waystone": null
+  "waystones:waystone": null,
+  "ytech:amphora": null,
+  "ytech:bronze_anvil": null,
+  "ytech:drying_racks": null,
+  "ytech:fire_pit": null,
+  "ytech:irrigation": null,
+  "ytech:millstone": null,
+  "ytech:potters_wheel": null,
+  "ytech:primitive_machines": null,
+  "ytech:tanning_racks": null,
+  "ytech:tool_rack": null,
+  "ytech:tree_stump": null,
+  "ytech:wooden_box": null
 }

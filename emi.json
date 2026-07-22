@@ -1,0 +1,18 @@
+{
+  "favorites": [],
+  "lookup_history": [
+    "item:modular_machinery_reborn:controller{\"modular_machinery_reborn:machine\":\"mmr:smelter\"}",
+    "item:modular_machinery_reborn:modularium",
+    "item:coolworktables:stump",
+    "item:cognition:cognitive_pickaxe",
+    "item:minecraft:wooden_pickaxe"
+  ],
+  "craft_history": [],
+  "recipe_defaults": {
+    "added": [],
+    "tags": {},
+    "resolutions": {},
+    "disabled": []
+  },
+  "hidden_stacks": []
+}

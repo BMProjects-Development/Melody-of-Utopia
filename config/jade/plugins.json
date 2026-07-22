@@ -90,6 +90,20 @@
     "crafting_monitor": true,
     "part_name": true
   },
+  "ytech": {
+    "tree_stump": true,
+    "bronze_anvil": true,
+    "drying_racks": true,
+    "irrigation": true,
+    "tanning_racks": true,
+    "wooden_box": true,
+    "fire_pit": true,
+    "amphora": true,
+    "tool_rack": true,
+    "potters_wheel": true,
+    "primitive_machines": true,
+    "millstone": true
+  },
   "mekanism": {
     "chemical": true,
     "remove_builtin": true,
