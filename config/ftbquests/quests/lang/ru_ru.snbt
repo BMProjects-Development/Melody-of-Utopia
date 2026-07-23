@@ -1,22 +1,27 @@
 {
 	chapter.0096C31EE23E55F7.title: "&6Примитивное хранилище"
 	chapter.0A70170188559B71.title: "&6Функциональное хранилище"
-	chapter.156B50091C01E8F4.title: "&66. Ля"
+	chapter.156B50091C01E8F4.chapter_subtitle: ["Конец тоже является песней."]
+	chapter.156B50091C01E8F4.title: "&6Лямент Угасающего Мира"
 	chapter.240FA241E2D5AFA6.title: "&bВступление"
 	chapter.25E12BD00AC9ECE8.title: "&bСоветы и Подсказки"
-	chapter.2F7E23BEECBD27DA.chapter_subtitle: ["Новый горизонт технологий!"]
-	chapter.2F7E23BEECBD27DA.title: "&62. Ре"
+	chapter.2F7E23BEECBD27DA.chapter_subtitle: ["Каждый звук оставляет след."]
+	chapter.2F7E23BEECBD27DA.title: "&6Резонанс Реальности"
 	chapter.30A9C5C9DF01F594.title: "&6Кулинария"
-	chapter.35D27DE5C2F254DD.chapter_subtitle: ["&aБорьба за жизнь!"]
-	chapter.35D27DE5C2F254DD.title: "&61. До"
+	chapter.35D27DE5C2F254DD.chapter_subtitle: ["Первый шаг определяет весь путь."]
+	chapter.35D27DE5C2F254DD.title: "&6Дорога к Истине"
 	chapter.4086D191A26A2F73.title: "&6Прикладное хранилище"
 	chapter.5D8461A3B8B25D48.title: "&bНавигация по MoU"
-	chapter.5E5D8B85A7C9298C.title: "&63. Ми"
-	chapter.5F07DD8D5ACB6E5D.title: "&67. Си"
-	chapter.768A9D4291EF976D.title: "&65. Соль"
+	chapter.5E5D8B85A7C9298C.chapter_subtitle: ["Истина редко имеет один облик."]
+	chapter.5E5D8B85A7C9298C.title: "&6Мираж Сознания"
+	chapter.5F07DD8D5ACB6E5D.chapter_subtitle: ["Каждая нота нашла своё место."]
+	chapter.5F07DD8D5ACB6E5D.title: "&6Симфония Утопии"
+	chapter.768A9D4291EF976D.chapter_subtitle: ["Память исчезает, мелодия остаётся."]
+	chapter.768A9D4291EF976D.title: "&6Соль Забвения"
 	chapter.7A043F0617D9DA14.title: "&6Мелодичность"
 	chapter.7E99BD5DF271AE39.title: "&6Кристаллы"
-	chapter.7F7F58AF7618DF4F.title: "&64. Фа"
+	chapter.7F7F58AF7618DF4F.chapter_subtitle: ["Даже тишина умеет говорить."]
+	chapter.7F7F58AF7618DF4F.title: "&6Фантомы Безмолвия"
 	chapter_group.2E4B0EE5C08A026B.title: "&2Возвращение домой"
 	chapter_group.653EBAFA7691976A.title: "&2Дополнительно"
 	chapter_group.68AC4238A70217F5.title: "&2Хранение ресурсов"
@@ -841,7 +846,6 @@
 	task.1C60023DCE004382.title: "Сборщик схем (Мультиблок)"
 	task.1D8F0D3DD5A01EE9.title: "Сундук"
 	task.1E9CAEE695AC6E06.title: "Any #c:dusts/coal"
-	task.1FB7F8658F3B73D5.title: "Мировое око: The Afterdark"
 	task.1FC136ADA9AC686F.title: "Кора"
 	task.20EA2CFCAF7ED67B.title: "Основная ветка IU"
 	task.2156F1FF9FF9BC64.title: "Добро пожаловать в мод Caupona"
@@ -888,7 +892,6 @@
 	task.460C44FE8BF89E26.title: "Мультиблочные механизмы"
 	task.464C8EA129EFF452.title: "Получение знаний"
 	task.493C3A934A237DE0.title: "Исправный передатчик"
-	task.4A8A2E6E42372CA7.title: "форма кирки"
 	task.4B7146CD7E55E4D4.title: "Полезные улучшения"
 	task.4CB429084E9B93AD.title: "Найти фумарольный валун"
 	task.4F93BAA44E82D750.title: "Шумовки"

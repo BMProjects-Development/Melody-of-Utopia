@@ -170,7 +170,7 @@
 			y: -2.0d
 		}
 		{
-			dependencies: ["384A8B65ED3A3713"]
+			dependencies: ["7FB227245ACAC0D2"]
 			id: "4A67E1707E7FECFE"
 			tasks: [{
 				id: "63A48EF72FA7B164"
@@ -500,14 +500,15 @@
 			y: -1.5d
 		}
 		{
+			dependencies: ["252AC08682C22B4F"]
 			id: "639F99061490A756"
 			tasks: [{
 				id: "1D8F0D3DD5A01EE9"
 				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:chests/wooden)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			x: 28.0d
-			y: 4.0d
+			x: 30.5d
+			y: 5.0d
 		}
 		{
 			dependencies: ["639F99061490A756"]
@@ -517,8 +518,8 @@
 				item: { count: 1, id: "sophisticatedbackpacks:backpack" }
 				type: "item"
 			}]
-			x: 27.0d
-			y: 5.0d
+			x: 29.5d
+			y: 6.0d
 		}
 		{
 			dependencies: ["639F99061490A756"]
@@ -540,8 +541,8 @@
 					type: "item"
 				}
 			]
-			x: 29.0d
-			y: 5.0d
+			x: 31.5d
+			y: 6.0d
 		}
 		{
 			dependencies: ["3A1E72B503BE9789"]
@@ -649,8 +650,8 @@
 				id: "35CC00A6B2FE39EB"
 				type: "checkmark"
 			}]
-			x: 28.0d
-			y: 5.5d
+			x: 30.5d
+			y: 6.5d
 		}
 		{
 			dependencies: ["7CE6C09FF378B953"]
@@ -761,8 +762,9 @@
 			dependencies: ["4B4EA0031414B02F"]
 			id: "1942BADB95CCC1A1"
 			tasks: [{
-				id: "1FB7F8658F3B73D5"
-				type: "checkmark"
+				id: "23DCB86F9D7A30DC"
+				item: { count: 1, id: "mou_tweaks:afterdark_world_eye" }
+				type: "item"
 			}]
 			x: 38.5d
 			y: 1.5d
@@ -1375,16 +1377,6 @@
 			y: -2.0d
 		}
 		{
-			dependencies: ["0172BC6231865BEC"]
-			id: "384A8B65ED3A3713"
-			tasks: [{
-				id: "4A8A2E6E42372CA7"
-				type: "checkmark"
-			}]
-			x: 30.5d
-			y: -0.5d
-		}
-		{
 			dependencies: ["14B40C274CE4ED64"]
 			id: "1EAB3424A123D282"
 			tasks: [{
@@ -1432,7 +1424,7 @@
 				type: "item"
 			}]
 			x: 30.5d
-			y: 0.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["7FB227245ACAC0D2"]
@@ -1448,13 +1440,110 @@
 		{
 			dependencies: ["517C0380107947E9"]
 			id: "252AC08682C22B4F"
-			tasks: [{
-				id: "2E0D79718264DD51"
-				item: { count: 1, id: "ytech:iron_rod" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "2E0D79718264DD51"
+					item: { count: 1, id: "ytech:iron_rod" }
+					type: "item"
+				}
+				{
+					id: "445AFB8187226400"
+					item: { count: 1, id: "ytech:iron_bolt" }
+					type: "item"
+				}
+				{
+					id: "609473A035E6090C"
+					item: { count: 1, id: "ytech:iron_plate" }
+					type: "item"
+				}
+			]
 			x: 30.5d
 			y: 3.5d
+		}
+		{
+			dependencies: ["0D79D1A8DD1FF956"]
+			id: "5E588300FA8B6C01"
+			tasks: [{
+				id: "266BF4CF7846839D"
+				item: { count: 1, id: "ytech:tool_rack" }
+				type: "item"
+			}]
+			x: 20.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["55A8CA7B0418DE7F"]
+			id: "472CE8C4DBE8417B"
+			tasks: [{
+				id: "1D239B7CC42C062B"
+				item: { count: 1, id: "ytech:wooden_box" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["252AC08682C22B4F"]
+			id: "1C142DED348A5236"
+			tasks: [
+				{
+					id: "70838AF483FC7C1D"
+					item: { count: 1, id: "yo_hooks:iron_hook_head" }
+					type: "item"
+				}
+				{
+					id: "43508BF0714B3ECB"
+					item: { count: 1, id: "yo_hooks:iron_grappling_hook" }
+					type: "item"
+				}
+			]
+			x: 32.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["252AC08682C22B4F"]
+			id: "2C9887F600018F3F"
+			tasks: [
+				{
+					id: "6BE0CA4479E6F9A7"
+					item: { count: 1, id: "hangglider:glider_framework" }
+					type: "item"
+				}
+				{
+					id: "09B8D7CAA287D0A8"
+					item: { count: 1, id: "hangglider:glider_wing" }
+					type: "item"
+				}
+				{
+					id: "40C532FD897F7941"
+					item: { count: 1, id: "hangglider:hang_glider" }
+					type: "item"
+				}
+			]
+			x: 28.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["55A8CA7B0418DE7F"]
+			id: "4F652787E222C6B3"
+			tasks: [{
+				id: "2783CCF0322FC4B7"
+				item: { count: 1, id: "ytech:oak_drying_rack" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4F652787E222C6B3"]
+			id: "0B0062FFC98C8172"
+			tasks: [{
+				id: "387AAAE4143EB1A3"
+				item: { count: 1, id: "minecraft:paper" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -3.5d
 		}
 	]
 }
