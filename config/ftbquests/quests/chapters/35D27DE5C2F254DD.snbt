@@ -56,20 +56,13 @@
 		{
 			dependencies: ["6F7558A351C3F7D5"]
 			id: "074E94714B8207EA"
-			tasks: [
-				{
-					id: "63C6144953F71547"
-					item: { count: 1, id: "minecraft:wooden_pickaxe" }
-					type: "item"
-				}
-				{
-					id: "1BCEA6335E68D27F"
-					item: { count: 1, id: "minecraft:wooden_axe" }
-					type: "item"
-				}
-			]
-			x: 4.0d
-			y: 1.5d
+			tasks: [{
+				id: "63C6144953F71547"
+				item: { count: 1, id: "minecraft:wooden_pickaxe" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 2.0d
 		}
 		{
 			dependencies: ["2CFDCE14A89CF8E6"]
@@ -751,8 +744,8 @@
 				id: "2A61C563D75CA7B0"
 				type: "checkmark"
 			}]
-			x: 1.0d
-			y: -3.5d
+			x: -2.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["05A49A123E4BBBE5"]
@@ -762,8 +755,8 @@
 				id: "3A9920E1286C78E8"
 				type: "checkmark"
 			}]
-			x: 0.0d
-			y: -4.5d
+			x: -3.5d
+			y: -1.0d
 		}
 		{
 			dependencies: ["55A8CA7B0418DE7F"]
@@ -774,7 +767,7 @@
 				item: { count: 1, id: "coolworktables:stump" }
 				type: "item"
 			}]
-			x: 8.0d
+			x: 7.5d
 			y: -0.5d
 		}
 		{
@@ -812,7 +805,7 @@
 				item: { count: 1, id: "coolworktables:primitive_hammer" }
 				type: "item"
 			}]
-			x: 8.0d
+			x: 7.5d
 			y: 0.5d
 		}
 		{
@@ -895,8 +888,8 @@
 				id: "578D93553F31DDDB"
 				type: "checkmark"
 			}]
-			x: 1.0d
-			y: -7.0d
+			x: -2.5d
+			y: -3.5d
 		}
 		{
 			dependencies: ["6F7FE5EA2D35971B"]
@@ -906,8 +899,8 @@
 				id: "12B6555B704F798F"
 				type: "checkmark"
 			}]
-			x: 0.0d
-			y: -6.0d
+			x: -3.5d
+			y: -2.5d
 		}
 		{
 			dependencies: ["295366864C3A8BF1"]
@@ -964,8 +957,8 @@
 				item: { count: 1, id: "mou_tweaks:note_seal_1" }
 				type: "item"
 			}]
-			x: 2.0d
-			y: -4.5d
+			x: -1.5d
+			y: -1.0d
 		}
 		{
 			dependencies: ["0CEC9DBAD16BC8F1"]
@@ -1041,8 +1034,8 @@
 				id: "27DF327F4C80B8E6"
 				type: "checkmark"
 			}]
-			x: 1.0d
-			y: -5.0d
+			x: -2.5d
+			y: -1.5d
 		}
 		{
 			dependencies: ["61DBA42A6871FC33"]
@@ -1089,19 +1082,22 @@
 				item: { count: 1, id: "ytech:sharp_flint" }
 				type: "item"
 			}]
-			x: 2.0d
+			x: 1.5d
 			y: 0.0d
 		}
 		{
-			dependencies: ["0C1C387763643F0F"]
+			dependencies: [
+				"0C1C387763643F0F"
+				"6F7558A351C3F7D5"
+			]
 			id: "643F77F2472215AB"
 			tasks: [{
 				id: "43134F354F5F68A6"
 				item: { count: 1, id: "ytech:crafting_workspace" }
 				type: "item"
 			}]
-			x: 4.0d
-			y: -1.5d
+			x: 3.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["2F431ECF179E0760"]
@@ -1118,8 +1114,8 @@
 					type: "item"
 				}
 			]
-			x: 2.5d
-			y: -1.5d
+			x: 2.0d
+			y: -1.0d
 		}
 		{
 			dependencies: ["2F431ECF179E0760"]
@@ -1128,13 +1124,14 @@
 				id: "2182ADB1940637A4"
 				type: "checkmark"
 			}]
-			x: 2.5d
-			y: 1.5d
+			x: 2.0d
+			y: 1.0d
 		}
 		{
 			dependencies: [
 				"643F77F2472215AB"
-				"074E94714B8207EA"
+				"51063B299B535611"
+				"16D4C825B39426E0"
 			]
 			id: "70F267B8A3ECCDE2"
 			tasks: [{
@@ -1155,6 +1152,68 @@
 			}]
 			x: 6.0d
 			y: 0.0d
+		}
+		{
+			dependencies: ["0C1C387763643F0F"]
+			id: "71D8738F2FD75334"
+			tasks: [{
+				id: "1F27B6DF49F2A86B"
+				item: { count: 1, id: "ytech:flint_axe" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["71D8738F2FD75334"]
+			id: "51063B299B535611"
+			tasks: [{
+				id: "2CA5AB5EE015E16C"
+				item: { count: 1, id: "minecraft:oak_log" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["074E94714B8207EA"]
+			id: "16D4C825B39426E0"
+			tasks: [{
+				id: "0F2812CF769D6A7F"
+				item: { count: 1, id: "minecraft:cobblestone" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["0C1C387763643F0F"]
+			id: "41A6AAE22137B870"
+			tasks: [
+				{
+					id: "14496981630395D7"
+					item: { count: 1, id: "ytech:thatch" }
+					type: "item"
+				}
+				{
+					id: "603DC5CA27A787FA"
+					item: { count: 1, id: "ytech:thatch_slab" }
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["41A6AAE22137B870"]
+			id: "2139C65FE024FAEA"
+			tasks: [{
+				id: "205089DFC0A1EF6A"
+				item: { count: 1, id: "ytech:grass_bed" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -4.0d
 		}
 	]
 }
