@@ -917,9 +917,19 @@
 				"182CFFC1754A58F3"
 			]
 			id: "43A25C48567CD1E5"
+			rewards: [{
+				count: 2
+				id: "10D30B31F4EF6765"
+				item: {
+					count: 1
+					id: "coolskills:skill_orb"
+				}
+				type: "item"
+			}]
 			tasks: [{
-				id: "515956A32F0EAB9F"
-				type: "checkmark"
+				id: "24B67A18CF44CD96"
+				item: { count: 1, id: "coolskills:skill_book" }
+				type: "item"
 			}]
 			x: 36.5d
 			y: 0.0d
