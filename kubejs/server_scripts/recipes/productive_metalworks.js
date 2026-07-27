@@ -11,7 +11,7 @@ ServerEvents.recipes(event => {
 	  ], 
 	  {
 		A: 'mou_tweaks:dirty_iron_ingot',
-		B: 'minecraft:copper_ingot',
+		B: '#c:ingots/bronze',
 		C: 'productivemetalworks:fire_brick'
 	  }
 	)

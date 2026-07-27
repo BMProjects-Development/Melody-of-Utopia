@@ -1,0 +1,12 @@
+{
+  "type": "toxony:mortar_pestle",
+  "ingredients": [
+    {
+      "item": "ytech:raw_cassiterite"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "ytech:crushed_cassiterite"
+  }
+}

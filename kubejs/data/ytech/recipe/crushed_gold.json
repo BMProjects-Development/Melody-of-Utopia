@@ -1,0 +1,12 @@
+{
+  "type": "toxony:mortar_pestle",
+  "ingredients": [
+    {
+      "item": "minecraft:raw_gold"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "ytech:crushed_gold"
+  }
+}

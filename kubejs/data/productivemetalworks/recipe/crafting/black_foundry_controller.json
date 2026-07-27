@@ -1,0 +1,35 @@
+{
+  "type": "ytech:workspace_crafting",
+  "key": {
+    "A": {
+      "item": "productivemetalworks:black_fire_bricks"
+    },
+    "B": {
+      "item": "mou_tweaks:fire_essence"
+    }
+  },
+  "pattern": {
+    "bottom": [
+      "AAA",
+      "AAA",
+      "AAA"
+    ],
+    "middle": [
+      "AAA",
+      "ABA",
+      "AAA"
+    ],
+    "top": [
+      "AAA",
+      "AAA",
+      "AAA"
+    ]
+  },
+  "result": {
+    "count": 1,
+    "id": "productivemetalworks:black_foundry_controller"
+  },
+  "tool": {
+    "tag": "minecraft:pickaxes"
+  }
+}

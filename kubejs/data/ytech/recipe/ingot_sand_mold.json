@@ -1,0 +1,21 @@
+{
+  "type": "ytech:remaining_shaped_crafting",
+  "category": "misc",
+  "key": {
+    "A": {
+      "tag": "ytech:brick_molds"
+    },
+    "B": {
+      "item": "minecraft:sand"
+    }
+  },
+  "pattern": [
+    " B ",
+    "BAB",
+    " B "
+  ],
+  "result": {
+    "count": 1,
+    "id": "ytech:ingot_sand_mold"
+  }
+}

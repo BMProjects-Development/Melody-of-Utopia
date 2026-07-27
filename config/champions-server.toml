@@ -1,24 +1,14 @@
-[mobSplitSetting]
-	#Set to true to allow slime like mob when splitting, inherit this parentMob's affix and ranks.
-	mobInherit = false
-	#Set the children mob reduce rank when split, 0 means disable
-	# Default: 1
-	# Range: > 0
-	rankReduce = 1
-	#Set the children mob can have Infested Affix, avoid the server splited too much entity
-	canHaveInfestedAffix = false
-
 [loot]
-	#Set to true to allow fake players to generate champion loot
-	fakeLoot = false
-	#Set the source of champion mob drops
-	#Allowed Values: CONFIG, LOOT_TABLE, CONFIG_AND_LOOT_TABLE
-	lootSource = "LOOT_TABLE"
 	#List of loot drops from champions if sourced from config
 	#Format: [tier];[modid:name];[amount];[enchant(true/false)];[weight]
 	lootDrops = []
 	#Set to true to scale amount of loot drops from champions to tier if sourced from config
 	lootScaling = false
+	#Set to true to allow fake players to generate champion loot
+	fakeLoot = false
+	#Set the source of champion mob drops
+	#Allowed Values: CONFIG, LOOT_TABLE, CONFIG_AND_LOOT_TABLE
+	lootSource = "LOOT_TABLE"
 
 [growth]
 	#The increase in experience multiplied by the growth factor
@@ -51,12 +41,6 @@
 		# Default: 1
 		# Range: 1 ~ 100
 		arcticAttackInterval = 1
-
-	[affixes.dampened]
-		#The amount of damage reduction to apply to indirect attacks
-		# Default: 0.8
-		# Range: 0.0 ~ 1.0
-		dampenedDamageReduction = 0.8
 
 	[affixes.desecrating]
 		#How long (in seconds) between cloud placements
@@ -182,6 +166,22 @@
 		# Default: 0.5
 		# Range: 0.0 ~ 1.0
 		shieldingChance = 0.5
+
+	[affixes.dampened]
+		#The amount of damage reduction to apply to indirect attacks
+		# Default: 0.8
+		# Range: 0.0 ~ 1.0
+		dampenedDamageReduction = 0.8
+
+[mobSplitSetting]
+	#Set to true to allow slime like mob when splitting, inherit this parentMob's affix and ranks.
+	mobInherit = false
+	#Set the children mob reduce rank when split, 0 means disable
+	# Default: 1
+	# Range: > 0
+	rankReduce = 1
+	#Set the children mob can have Infested Affix, avoid the server splited too much entity
+	canHaveInfestedAffix = false
 
 [integrations]
 	#Scaling Health

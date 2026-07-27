@@ -1,0 +1,35 @@
+{
+  "type": "ytech:workspace_crafting",
+  "key": {
+    "A": {
+      "tag": "c:stones"
+    },
+    "B": {
+      "tag": "c:rods"
+    }
+  },
+  "pattern": {
+    "bottom": [
+      "AAA",
+      "ABA",
+      "AAA"
+    ],
+    "middle": [
+      "   ",
+      "   ",
+      "   "
+    ],
+    "top": [
+      "   ",
+      "   ",
+      "   "
+    ]
+  },
+  "result": {
+    "count": 1,
+    "id": "toxony:mortar_pestle"
+  },
+  "tool": {
+    "tag": "minecraft:pickaxes"
+  }
+}
