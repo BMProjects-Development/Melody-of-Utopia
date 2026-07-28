@@ -7,6 +7,7 @@
 		id: "spectrum:enchantment_canvas"
 	}
 	id: "25E12BD00AC9ECE8"
+	images: [ ]
 	order_index: 2
 	quest_links: [ ]
 	quests: [ ]
