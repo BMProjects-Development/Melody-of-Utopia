@@ -1,0 +1,35 @@
+{
+  "type": "ytech:workspace_crafting",
+  "key": {
+    "A": {
+      "item": "productivemetalworks:black_fire_bricks"
+    },
+    "B": {
+      "tag": "c:glass_blocks"
+    }
+  },
+  "pattern": {
+    "bottom": [
+      "AAA",
+      "AAA",
+      "AAA"
+    ],
+    "middle": [
+      "ABA",
+      "BBB",
+      "ABA"
+    ],
+    "top": [
+      "AAA",
+      "AAA",
+      "AAA"
+    ]
+  },
+  "result": {
+    "count": 1,
+    "id": "productivemetalworks:black_foundry_tank"
+  },
+  "tool": {
+    "tag": "minecraft:pickaxes"
+  }
+}

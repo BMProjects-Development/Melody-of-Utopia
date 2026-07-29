@@ -1,0 +1,44 @@
+{
+  "type": "ytech:workspace_crafting",
+  "key": {
+    "A": {
+      "tag": "minecraft:planks"
+    },
+    "B": {
+      "tag": "minecraft:slabs"
+    },
+    "C": {
+      "item": "minecraft:iron_block"
+    },
+    "D": {
+      "item": "minecraft:redstone_block"
+    },
+    "E": {
+      "item": "ytech:iron_saw_blade"
+    }
+  },
+  "pattern": {
+    "bottom": [
+      "AAA",
+      "ACA",
+      "AAA"
+    ],
+    "middle": [
+      "AAA",
+      "ADA",
+      "AAA"
+    ],
+    "top": [
+      "BBB",
+      "BEB",
+      "BBB"
+    ]
+  },
+  "result": {
+    "count": 1,
+    "id": "refurbished_furniture:workbench"
+  },
+  "tool": {
+    "tag": "c:hammers"
+  }
+}

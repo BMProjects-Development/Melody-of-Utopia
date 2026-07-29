@@ -1,0 +1,34 @@
+ServerEvents.recipes(event => {
+
+	
+	event.remove({output: 'yo_hooks:iron_hook_head'})
+	event.shaped(
+	  Item.of('yo_hooks:iron_hook_head'), 
+	  [
+	    'AA ',
+		'AB ',
+		'  B'
+	  ], 
+	  {
+		A: '#c:plates/iron',
+		B: '#c:bolts/iron'
+	  }
+	)
+	
+	
+	event.remove({output: 'yo_hooks:gold_hook_head'})
+	event.shaped(
+	  Item.of('yo_hooks:gold_hook_head'), 
+	  [
+	    'AA ',
+		'AB ',
+		'  B'
+	  ], 
+	  {
+		A: '#c:plates/gold',
+		B: '#c:bolts/gold'
+	  }
+	)
+	
+	
+})

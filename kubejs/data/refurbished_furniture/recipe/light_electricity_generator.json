@@ -1,0 +1,38 @@
+{
+  "type": "ytech:workspace_crafting",
+  "key": {
+    "A": {
+      "item": "minecraft:iron_ingot"
+    },
+    "B": {
+      "item": "minecraft:blast_furnace"
+    },
+    "C": {
+      "item": "minecraft:redstone_block"
+    }
+  },
+  "pattern": {
+    "bottom": [
+      "AAA",
+      "ABA",
+      "AAA"
+    ],
+    "middle": [
+      "AAA",
+      "ACA",
+      "AAA"
+    ],
+    "top": [
+      "AAA",
+      "AAA",
+      "AAA"
+    ]
+  },
+  "result": {
+    "count": 1,
+    "id": "refurbished_furniture:light_electricity_generator"
+  },
+  "tool": {
+    "tag": "c:hammers"
+  }
+}
