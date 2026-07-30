@@ -8,12 +8,20 @@ item_ids:
   - ytech:crafting_workspace
 ---
 
-# Начало работы
+# Новый способ создания
 
-В данном руководстве расписаны основные начальные элементы мода [YTech](index.md).
+В данном руководстве расписана основная информация про <ItemLink id="ytech:crafting_workspace" /> из мода [YTech](index.md).
 
-## <Color id="green">Первый инструмент</Color>
+***
 
-Для начала вам необходимо создать <ItemLink id="ytech:sharp_flint" components="rarity=rare" />.
+Пространство для крафта - небольшая сетка, которую необходимо поставить на землю и дальше расположить предметы по рецепту из JEI. 
 
-Необходимо всего-то кликнуть по любому камню, держа в руке <ItemLink id="minecraft:flint" components="rarity=common" />.
+После необходимо нажать ПКМ, держа в руке инструмент, который требуется по рецепту.
+
+<BlockImage id="ytech:crafting_workspace" scale="5" />
+
+***
+
+## <Color id="green">Рецепт</Color>
+
+<RecipeFor id="ytech:crafting_workspace" />

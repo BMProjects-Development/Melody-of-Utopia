@@ -1,6 +1,6 @@
 ---
 navigation:
-  title: Первая наковальня
+  title: Бронзовая наковальня
   icon: "ytech:bronze_anvil"
   parent: index.md
   position: 7
@@ -14,9 +14,13 @@ item_ids:
   - ytech:bronze_plate
 ---
 
-# Первая наковальня
+# Бронзовая наковальня
 
 В данном руководстве расписана основная информация про <ItemLink id="ytech:bronze_anvil" /> из мода [YTech](index.md).
+
+***
+
+Для создания пластин на <ItemLink id="ytech:bronze_anvil" /> необходимо положить слиток на наковальню и затем несколько раз нажать ПКМ, используя любой молот.
 
 <BlockImage id="ytech:bronze_anvil" scale="5" />
 
@@ -26,7 +30,7 @@ item_ids:
 
 Основная задача <ItemLink id="ytech:bronze_anvil" /> в создании <ItemLink id="mou_tweaks:dirty_iron_ingot" />.
 
-![Logo](assets/dirty_iron_ingot_recipe_example.png)
+![Image](assets/image/dirty_iron_ingot_recipe_example.png)
 
 ***
 

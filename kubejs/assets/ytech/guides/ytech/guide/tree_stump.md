@@ -18,6 +18,10 @@ item_ids:
 
 В данном руководстве расписана основная информация про <ItemLink id="ytech:tree_stump" /> из мода [YTech](index.md).
 
+***
+
+Пень необходим для создания досок, используя топор.
+
 <BlockImage id="ytech:tree_stump" scale="5" />
 
 ***

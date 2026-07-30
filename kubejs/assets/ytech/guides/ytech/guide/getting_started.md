@@ -1,6 +1,6 @@
 ---
 navigation:
-  title: Начало развития в YTech
+  title: Начало развития
   icon: "ytech:sharp_flint"
   parent: index.md
   position: 1
@@ -8,9 +8,11 @@ item_ids:
   - ytech:sharp_flint
 ---
 
-# Начало работы
+# Начало развития
 
 В данном руководстве расписаны основные начальные элементы мода [YTech](index.md).
+
+***
 
 ## <Color id="green">Первый инструмент</Color>
 

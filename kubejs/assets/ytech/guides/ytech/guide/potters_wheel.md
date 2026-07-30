@@ -1,19 +1,36 @@
 ---
 navigation:
-  title: Работа с глиной
+  title: Гончарный круг
   icon: "ytech:potters_wheel"
   parent: index.md
   position: 5
 item_ids:
   - ytech:potters_wheel
+  - ytech:unfired_clay_bucket
+  - ytech:unfired_decoration_pot
+  - ytech:unfired_amphora
+  - ytech:unfired_flower_pot
 ---
 
-# Начало работы
+# Гончарный круг
 
-В данном руководстве расписаны основные начальные элементы мода [YTech](index.md).
+В данном руководстве расписана основная информация про <ItemLink id="ytech:potters_wheel" /> из мода [YTech](index.md).
 
-## <Color id="green">Первый инструмент</Color>
+***
 
-Для начала вам необходимо создать <ItemLink id="ytech:sharp_flint" components="rarity=rare" />.
+Гончарный круг необходим для создания нескольких предметов из глины.
 
-Необходимо всего-то кликнуть по любому камню, держа в руке <ItemLink id="minecraft:flint" components="rarity=common" />.
+<BlockImage id="ytech:potters_wheel" scale="5" />
+
+***
+
+## <Color id="green">Предметы, создаваемые на гончарном круге</Color>
+
+<ItemGrid>
+  <ItemIcon id="ytech:unfired_clay_bucket" />
+  <ItemIcon id="ytech:unfired_decoration_pot" />
+  <ItemIcon id="ytech:unfired_amphora" />
+  <ItemIcon id="ytech:unfired_flower_pot" />
+</ItemGrid>
+
+Для переплавки необходимо использовать [Примитивную плавильню](primitive_smelter.md).

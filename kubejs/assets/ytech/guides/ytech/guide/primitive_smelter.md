@@ -23,6 +23,8 @@ item_ids:
 
 В данном руководстве расписана основная информация про <ItemLink id="ytech:primitive_smelter" /> из мода [YTech](index.md).
 
+***
+
 Примитивная печь необходима для выплавки некоторых предметов в начале игры. 
 
 <BlockImage id="ytech:primitive_smelter" scale="5" />
@@ -43,7 +45,7 @@ item_ids:
 ## <Color id="green">Структура примитивной печи</Color>
 
 <GameScene zoom="3" interactive={true}>
-    <ImportStructure src="assets/primitive_smelter.nbt" />
+    <ImportStructure src="assets/nbt/primitive_smelter.nbt" />
 </GameScene>
 </Column>
 
