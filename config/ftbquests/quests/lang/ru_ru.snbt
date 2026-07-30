@@ -814,6 +814,7 @@
 	quest.7D64DF9649C6546A.quest_desc: ["Я могу вмещать в полтора раза больше!"]
 	quest.7F953A172CB39F5C.quest_desc: ["Я СОЖМУ ВСЁ ЧТО ВИЖУ"]
 	reward_table.053871BD9B84DE49.title: "geOre"
+	reward_table.51524F96B499CD6A.title: "Тест"
 	task.008CFF996D46FFD7.title: "Прокачка навыка Атака до 25 уровня"
 	task.02955923AA21F8A0.title: "Найти свинцовистое жерло фумарола"
 	task.038C4FAF22413B99.title: "Автономная геология"
@@ -838,6 +839,7 @@
 	task.14559E24A10AFB97.title: "Грецкий орех"
 	task.15E0B9D3B66090ED.title: "Ограничения посещения данжей"
 	task.167C5136976B650F.title: "Хитин"
+	task.18C1A8E2D3B93169.title: "111"
 	task.18E556DF65329423.title: "Нажми на меня!"
 	task.1ACE4A148B73FFD9.title: "тест"
 	task.1AF5882B73475ADE.title: "Прокачка навыка Атака до 27 уровня"

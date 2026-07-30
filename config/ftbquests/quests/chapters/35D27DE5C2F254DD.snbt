@@ -1555,5 +1555,21 @@
 			x: 6.5d
 			y: -2.5d
 		}
+		{
+			id: "2D23F4CC8E9123FD"
+			rewards: [{
+				exclude_from_claim_all: true
+				"gachaaddiction:gacha_type": "gachaaddiction:empty"
+				id: "23DF4F3AB10B8D48"
+				table_id: 5859833573856103786L
+				type: "loot"
+			}]
+			tasks: [{
+				id: "18C1A8E2D3B93169"
+				type: "checkmark"
+			}]
+			x: 14.5d
+			y: 3.5d
+		}
 	]
 }
