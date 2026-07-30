@@ -1,6 +1,6 @@
 ---
 navigation:
-  title: Первая плавильня
+  title: Примитивная плавильня
   icon: "ytech:primitive_alloy_smelter"
   parent: index.md
   position: 6
@@ -8,7 +8,7 @@ item_ids:
   - ytech:primitive_alloy_smelter
 ---
 
-# Начало работы
+# Примитивная плавильня
 
 В данном руководстве расписаны основные начальные элементы мода [YTech](index.md).
 

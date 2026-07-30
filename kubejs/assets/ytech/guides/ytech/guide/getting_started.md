@@ -14,9 +14,11 @@ item_ids:
 
 ## <Color id="green">Первый инструмент</Color>
 
-Для начала вам необходимо создать <ItemLink id="ytech:sharp_flint" components="rarity=rare" />.
+Для начала вам необходимо создать <ItemLink id="ytech:sharp_flint" />.
 
-Необходимо всего-то кликнуть по любому камню, держа в руке <ItemLink id="minecraft:flint" components="rarity=common" />.
+<ItemImage id="ytech:sharp_flint" scale="2" />
+
+Необходимо всего-то кликнуть по любому камню, держа в руке <ItemLink id="minecraft:flint" />.
 
 
 
