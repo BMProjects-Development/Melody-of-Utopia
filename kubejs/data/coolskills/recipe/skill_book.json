@@ -1,0 +1,27 @@
+{
+  "type": "roots:pyre",
+  "data": {
+    "ingredients": [
+      {
+        "item": "minecraft:writable_book"
+      },
+      {
+        "item": "ytech:leather_strips"
+      },
+      {
+        "item": "minecraft:redstone"
+      },
+      {
+        "item": "roots:runic_dust"
+      },
+      {
+        "item": "roots:runic_dust"
+      }
+    ],
+    "priority": 0,
+    "result": {
+      "count": 1,
+      "id": "coolskills:skill_book"
+    }
+  }
+}
