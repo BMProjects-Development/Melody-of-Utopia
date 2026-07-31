@@ -30,12 +30,12 @@ mod_parents = []
 	modify_game_menu = true
 	#Will only show mods with config available
 	config_mode = false
+	#Allows to edit mod badges and parents ingame by dragging or button
+	editor_mode = false
 	#Disables drag and drop mods adding
 	disable_drag_and_drop = false
 	#Will use catalogue's icon if present
 	use_catalogue_icon = true
-	#Allows to edit mod badges and parents ingame by dragging or button
-	editor_mode = false
 
 [hide]
 	#Shows mods with library badge
