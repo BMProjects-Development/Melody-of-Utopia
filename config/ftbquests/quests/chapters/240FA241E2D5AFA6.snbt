@@ -9,13 +9,26 @@
 	id: "240FA241E2D5AFA6"
 	order_index: 0
 	quest_links: [ ]
-	quests: [{
-		id: "67A39D30E69F5A1B"
-		tasks: [{
-			id: "09515675C9025ACA"
-			type: "checkmark"
-		}]
-		x: 0.0d
-		y: 0.0d
-	}]
+	quests: [
+		{
+			id: "67A39D30E69F5A1B"
+			size: 2.0d
+			tasks: [{
+				id: "09515675C9025ACA"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["67A39D30E69F5A1B"]
+			id: "7D911ED39C4CE0E2"
+			tasks: [{
+				id: "56D57D114A91CACA"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -2.0d
+		}
+	]
 }

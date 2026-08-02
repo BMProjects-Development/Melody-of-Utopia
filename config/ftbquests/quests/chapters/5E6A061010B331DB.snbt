@@ -1,0 +1,146 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "other"
+	filename: "5E6A061010B331DB"
+	group: "653EBAFA7691976A"
+	icon: {
+		id: "immersive_melodies:lute"
+	}
+	id: "5E6A061010B331DB"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["7711F8332BECF092"]
+			id: "3EB7B82D6134AB27"
+			size: 2.0d
+			tasks: [{
+				id: "35999ADC06F2BB25"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3EB7B82D6134AB27"]
+			id: "07061D564C8D625F"
+			tasks: [{
+				id: "68B99F4C77DC4E93"
+				item: { count: 1, id: "immersive_melodies:ender_bass" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["3EB7B82D6134AB27"]
+			id: "101C5F67AC7932B4"
+			tasks: [{
+				id: "7DDA8F0580B6EA7E"
+				item: { count: 1, id: "immersive_melodies:lute" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3EB7B82D6134AB27"]
+			id: "63978D988723CA2A"
+			tasks: [{
+				id: "2F51E427328EC14C"
+				item: { count: 1, id: "immersive_melodies:piano" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3EB7B82D6134AB27"]
+			id: "51D4A08262F70986"
+			tasks: [{
+				id: "2FDB6631B638D191"
+				item: { count: 1, id: "immersive_melodies:bagpipe" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3EB7B82D6134AB27"]
+			id: "7FDB8B69B8F8380E"
+			tasks: [{
+				id: "760C5EED67D1F601"
+				item: { count: 1, id: "immersive_melodies:flute" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3EB7B82D6134AB27"]
+			id: "313CC56604F30734"
+			tasks: [{
+				id: "12295BD89B1D500E"
+				item: { count: 1, id: "immersive_melodies:handpan" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3EB7B82D6134AB27"]
+			id: "0E0B38845D6EDD20"
+			tasks: [{
+				id: "3C336EDF65B43B29"
+				item: { count: 1, id: "immersive_melodies:triangle" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["3EB7B82D6134AB27"]
+			id: "138C4DB12CC0C492"
+			tasks: [{
+				id: "7829C926427A54AD"
+				item: { count: 1, id: "immersive_melodies:tiny_drum" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["3EB7B82D6134AB27"]
+			id: "5272A8AED21D410E"
+			tasks: [{
+				id: "63EF30C78DDFF95A"
+				item: { count: 1, id: "immersive_melodies:didgeridoo" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3EB7B82D6134AB27"]
+			id: "5679CBB3487D57BA"
+			tasks: [{
+				id: "01EAF55C4972EE06"
+				item: { count: 1, id: "immersive_melodies:vielle" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["3EB7B82D6134AB27"]
+			id: "616F866D98A60AB4"
+			tasks: [{
+				id: "3B1C75A03F27466D"
+				item: { count: 1, id: "immersive_melodies:trumpet" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -2.5d
+		}
+	]
+}

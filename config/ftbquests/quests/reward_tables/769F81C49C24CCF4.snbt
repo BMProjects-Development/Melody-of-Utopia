@@ -1,0 +1,23 @@
+{
+	hide_tooltip: true
+	icon: {
+		id: "immersive_melodies:lute"
+	}
+	id: "769F81C49C24CCF4"
+	loot_size: 1
+	order_index: 0
+	rewards: [
+		{ id: "27CD969CBF4FD7DD", item: { count: 1, id: "immersive_melodies:ender_bass" } }
+		{ id: "0926810C066455CD", item: { count: 1, id: "immersive_melodies:lute" } }
+		{ id: "7A7FCAD481E2259A", item: { count: 1, id: "immersive_melodies:piano" } }
+		{ id: "3B811AC70A170D0B", item: { count: 1, id: "immersive_melodies:bagpipe" } }
+		{ id: "59FDE4F8AB41F4B4", item: { count: 1, id: "immersive_melodies:flute" } }
+		{ id: "7BF94B8331D2B97F", item: { count: 1, id: "immersive_melodies:handpan" } }
+		{ id: "0607BC1210D9C855", item: { count: 1, id: "immersive_melodies:triangle" } }
+		{ id: "7FC6E314AB520CB6", item: { count: 1, id: "immersive_melodies:tiny_drum" } }
+		{ id: "728C3C1B1F11D332", item: { count: 1, id: "immersive_melodies:didgeridoo" } }
+		{ id: "0F01FAB06663AC7B", item: { count: 1, id: "immersive_melodies:vielle" } }
+		{ id: "4C0DD22FE2846F5F", item: { count: 1, id: "immersive_melodies:trumpet" } }
+	]
+	use_title: true
+}

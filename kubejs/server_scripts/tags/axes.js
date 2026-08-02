@@ -8,7 +8,6 @@ ServerEvents.tags('item', event => {
 	event.add('forge:axes', 'minecraft:diamond_axe')
 	event.add('forge:axes', 'minecraft:netherite_axe')
 	event.add('forge:axes', 'everythingcopper:copper_axe')
-	event.add('forge:axes', 'stellaris:steel_axe')
 	event.add('forge:axes', 'eternal_starlight:thermal_springstone_axe')
 	event.add('forge:axes', 'eternal_starlight:glacite_axe')
 	event.add('forge:axes', 'eternal_starlight:swamp_silver_axe')
@@ -21,6 +20,7 @@ ServerEvents.tags('item', event => {
 	event.add('forge:axes', 'roots:copper_axe')
 	event.add('forge:axes', 'roots:living_axe')
 	event.add('forge:axes', 'oritech:promethium_axe')
+	event.add('forge:axes', 'ytech:flint_axe')
   
   
 })

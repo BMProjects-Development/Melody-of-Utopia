@@ -12,7 +12,7 @@
 		image: "mou_tweaks:item/dimension_bar"
 		rotation: 0.0d
 		width: 1.5d
-		x: 39.5d
+		x: 42.5d
 		y: 0.0d
 	}]
 	order_index: 0
@@ -92,7 +92,7 @@
 					type: "item"
 				}
 			]
-			x: 23.5d
+			x: 26.5d
 			y: 2.0d
 		}
 		{
@@ -104,7 +104,7 @@
 				item: { count: 1, id: "productivemetalworks:black_fire_bricks" }
 				type: "item"
 			}]
-			x: 27.0d
+			x: 30.0d
 			y: 2.0d
 		}
 		{
@@ -113,6 +113,13 @@
 				"4F362418A327B953"
 			]
 			id: "0A40F39FA68CB9C5"
+			rewards: [{
+				exclude_from_claim_all: true
+				"gachaaddiction:gacha_type": "gachaaddiction:empty"
+				id: "22B00D09B5813DC5"
+				table_id: 8547693299205721332L
+				type: "loot"
+			}]
 			tasks: [
 				{
 					id: "0BCE3241EA85FEBB"
@@ -140,14 +147,11 @@
 					type: "item"
 				}
 			]
-			x: 27.5d
+			x: 30.5d
 			y: 0.0d
 		}
 		{
-			dependencies: [
-				"14B40C274CE4ED64"
-				"417463D48E12DACB"
-			]
+			dependencies: ["417463D48E12DACB"]
 			id: "07608567D3861BC4"
 			tasks: [{
 				count: 9L
@@ -155,7 +159,7 @@
 				item: { count: 1, id: "productivemetalworks:liquid_heating_coil" }
 				type: "item"
 			}]
-			x: 23.5d
+			x: 26.5d
 			y: -2.0d
 		}
 		{
@@ -166,7 +170,7 @@
 				item: { count: 1, id: "productivemetalworks:casting_basin" }
 				type: "item"
 			}]
-			x: 27.0d
+			x: 30.0d
 			y: -2.0d
 		}
 		{
@@ -177,7 +181,7 @@
 				item: { count: 1, id: "everythingcopper:copper_pickaxe" }
 				type: "item"
 			}]
-			x: 32.0d
+			x: 35.0d
 			y: 0.0d
 		}
 		{
@@ -197,7 +201,7 @@
 					type: "item"
 				}
 			]
-			x: 33.5d
+			x: 36.5d
 			y: 0.0d
 		}
 		{
@@ -208,7 +212,7 @@
 				item: { count: 1, id: "refurbished_furniture:workbench" }
 				type: "item"
 			}]
-			x: 34.0d
+			x: 37.0d
 			y: -1.0d
 		}
 		{
@@ -226,7 +230,7 @@
 					type: "item"
 				}
 			]
-			x: 34.0d
+			x: 37.0d
 			y: 1.0d
 		}
 		{
@@ -244,7 +248,7 @@
 					type: "item"
 				}
 			]
-			x: 36.0d
+			x: 39.0d
 			y: -1.0d
 		}
 		{
@@ -259,7 +263,7 @@
 				item: { count: 1, id: "roots:runestone" }
 				type: "item"
 			}]
-			x: 35.0d
+			x: 38.0d
 			y: 0.0d
 		}
 		{
@@ -283,7 +287,7 @@
 					type: "item"
 				}
 			]
-			x: 36.0d
+			x: 39.0d
 			y: 1.0d
 		}
 		{
@@ -303,12 +307,19 @@
 					type: "item"
 				}
 			]
-			x: 43.0d
+			x: 46.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["61DBA42A6871FC33"]
 			id: "36C013908D7732D6"
+			rewards: [{
+				exclude_from_claim_all: true
+				"gachaaddiction:gacha_type": "gachaaddiction:empty"
+				id: "2177C8F013251E66"
+				table_id: 8547693299205721332L
+				type: "loot"
+			}]
 			tasks: [
 				{
 					id: "01E961668BA55EF2"
@@ -343,7 +354,7 @@
 					type: "item"
 				}
 			]
-			x: 47.5d
+			x: 50.5d
 			y: 0.0d
 		}
 		{
@@ -355,7 +366,7 @@
 				item: { count: 1, id: "oritech:steel_ingot" }
 				type: "item"
 			}]
-			x: 49.0d
+			x: 52.0d
 			y: 0.0d
 		}
 		{
@@ -366,7 +377,7 @@
 				id: "3821374CF16D872B"
 				type: "dimension"
 			}]
-			x: 40.0d
+			x: 43.0d
 			y: -2.0d
 		}
 		{
@@ -384,7 +395,7 @@
 					type: "item"
 				}
 			]
-			x: 39.5d
+			x: 42.5d
 			y: 0.0d
 		}
 		{
@@ -396,7 +407,7 @@
 				item: { count: 1, id: "eternal_starlight:thermal_springstone_ingot" }
 				type: "item"
 			}]
-			x: 42.0d
+			x: 45.0d
 			y: -2.5d
 		}
 		{
@@ -408,7 +419,7 @@
 				item: { count: 1, id: "eternal_starlight:saltpeter_powder" }
 				type: "item"
 			}]
-			x: 40.5d
+			x: 43.5d
 			y: -1.0d
 		}
 		{
@@ -423,17 +434,14 @@
 			y: 0.5d
 		}
 		{
-			dependencies: [
-				"5C42D0297A5C6B80"
-				"409FB499AEFF44EC"
-			]
+			dependencies: ["1EAB3424A123D282"]
 			id: "417463D48E12DACB"
 			tasks: [{
 				id: "29656877BF27639F"
 				item: { count: 1, id: "mou_tweaks:dirty_iron_ingot" }
 				type: "item"
 			}]
-			x: 23.0d
+			x: 26.0d
 			y: 0.0d
 		}
 		{
@@ -481,11 +489,18 @@
 				id: "mou_tweaks:modularium_ore"
 			}
 			id: "5C604A864EC4E4E5"
+			rewards: [{
+				exclude_from_claim_all: true
+				"gachaaddiction:gacha_type": "gachaaddiction:empty"
+				id: "3B59AD7ACD03F6D9"
+				table_id: 8547693299205721332L
+				type: "loot"
+			}]
 			tasks: [{
 				id: "18E556DF65329423"
 				type: "checkmark"
 			}]
-			x: 41.5d
+			x: 44.5d
 			y: 0.0d
 		}
 		{
@@ -507,7 +522,7 @@
 				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:chests/wooden)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			x: 30.5d
+			x: 33.5d
 			y: 5.0d
 		}
 		{
@@ -518,7 +533,7 @@
 				item: { count: 1, id: "sophisticatedbackpacks:backpack" }
 				type: "item"
 			}]
-			x: 29.5d
+			x: 32.5d
 			y: 6.0d
 		}
 		{
@@ -541,7 +556,7 @@
 					type: "item"
 				}
 			]
-			x: 31.5d
+			x: 34.5d
 			y: 6.0d
 		}
 		{
@@ -552,7 +567,7 @@
 				item: { count: 1, id: "roots:primal_grove_stone" }
 				type: "item"
 			}]
-			x: 43.5d
+			x: 46.5d
 			y: -1.0d
 		}
 		{
@@ -571,7 +586,7 @@
 					type: "item"
 				}
 			]
-			x: 43.5d
+			x: 46.5d
 			y: 1.0d
 		}
 		{
@@ -584,7 +599,7 @@
 				id: "33CF19DEB98AAB09"
 				type: "checkmark"
 			}]
-			x: 44.5d
+			x: 47.5d
 			y: 0.0d
 		}
 		{
@@ -604,7 +619,7 @@
 					type: "item"
 				}
 			]
-			x: 46.0d
+			x: 49.0d
 			y: 0.0d
 		}
 		{
@@ -616,7 +631,7 @@
 				item: { count: 1, id: "eternal_starlight:thermal_springstone" }
 				type: "item"
 			}]
-			x: 40.5d
+			x: 43.5d
 			y: -3.0d
 		}
 		{
@@ -627,7 +642,7 @@
 				item: { count: 1, id: "mou_tweaks:fire_essence" }
 				type: "item"
 			}]
-			x: 26.0d
+			x: 29.0d
 			y: 0.0d
 		}
 		{
@@ -637,7 +652,7 @@
 				id: "0B011B5FD59FEBF3"
 				type: "checkmark"
 			}]
-			x: 29.0d
+			x: 32.0d
 			y: 0.0d
 		}
 		{
@@ -650,7 +665,7 @@
 				id: "35CC00A6B2FE39EB"
 				type: "checkmark"
 			}]
-			x: 30.5d
+			x: 33.5d
 			y: 6.5d
 		}
 		{
@@ -707,6 +722,13 @@
 		{
 			dependencies: ["55A8CA7B0418DE7F"]
 			id: "7711F8332BECF092"
+			rewards: [{
+				exclude_from_claim_all: true
+				"gachaaddiction:gacha_type": "gachaaddiction:empty"
+				id: "2DF6296C7A1FB0E5"
+				table_id: 8547693299205721332L
+				type: "loot"
+			}]
 			size: 1.0d
 			tasks: [
 				{
@@ -726,13 +748,20 @@
 		{
 			dependencies: ["417463D48E12DACB"]
 			id: "507FA6202E8786C1"
+			rewards: [{
+				exclude_from_claim_all: true
+				"gachaaddiction:gacha_type": "gachaaddiction:empty"
+				id: "287C4200522E123D"
+				table_id: 8547693299205721332L
+				type: "loot"
+			}]
 			size: 1.0d
 			tasks: [{
 				id: "3BA45B080DA91E41"
 				item: { count: 1, id: "mou_tweaks:note_seal_1" }
 				type: "item"
 			}]
-			x: 24.5d
+			x: 27.5d
 			y: 0.0d
 		}
 		{
@@ -755,7 +784,7 @@
 				item: { count: 1, id: "mou_tweaks:starlight_world_eye" }
 				type: "item"
 			}]
-			x: 38.5d
+			x: 41.5d
 			y: -1.5d
 		}
 		{
@@ -766,7 +795,7 @@
 				item: { count: 1, id: "mou_tweaks:afterdark_world_eye" }
 				type: "item"
 			}]
-			x: 38.5d
+			x: 41.5d
 			y: 1.5d
 		}
 		{
@@ -777,7 +806,7 @@
 				id: "091F20AE9C910995"
 				type: "dimension"
 			}]
-			x: 40.0d
+			x: 43.0d
 			y: 2.0d
 		}
 		{
@@ -795,7 +824,7 @@
 					type: "item"
 				}
 			]
-			x: 40.5d
+			x: 43.5d
 			y: 1.0d
 		}
 		{
@@ -806,7 +835,7 @@
 				item: { count: 1, id: "minecraft:echo_shard" }
 				type: "item"
 			}]
-			x: 40.5d
+			x: 43.5d
 			y: 3.0d
 		}
 		{
@@ -817,7 +846,7 @@
 				item: { count: 1, id: "mou_tweaks:sculk_dust" }
 				type: "item"
 			}]
-			x: 42.0d
+			x: 45.0d
 			y: 2.5d
 		}
 		{
@@ -852,7 +881,7 @@
 				id: "493C3A934A237DE0"
 				type: "checkmark"
 			}]
-			x: 48.0d
+			x: 51.0d
 			y: 2.0d
 		}
 		{
@@ -863,7 +892,7 @@
 				id: "31A17EBFD8DCCCBD"
 				type: "checkmark"
 			}]
-			x: 49.0d
+			x: 52.0d
 			y: 3.0d
 		}
 		{
@@ -874,7 +903,7 @@
 				id: "3B9ED7E57A55ECCE"
 				type: "checkmark"
 			}]
-			x: 49.0d
+			x: 52.0d
 			y: 4.5d
 		}
 		{
@@ -885,7 +914,7 @@
 				id: "0D80251162F178F2"
 				type: "checkmark"
 			}]
-			x: 48.0d
+			x: 51.0d
 			y: 5.5d
 		}
 		{
@@ -917,21 +946,30 @@
 				"182CFFC1754A58F3"
 			]
 			id: "43A25C48567CD1E5"
-			rewards: [{
-				count: 2
-				id: "10D30B31F4EF6765"
-				item: {
-					count: 1
-					id: "coolskills:skill_orb"
+			rewards: [
+				{
+					count: 2
+					id: "10D30B31F4EF6765"
+					item: {
+						count: 1
+						id: "coolskills:skill_orb"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					exclude_from_claim_all: true
+					"gachaaddiction:gacha_type": "gachaaddiction:empty"
+					id: "2A6D0D3FB824A6C0"
+					table_id: 8547693299205721332L
+					type: "loot"
+				}
+			]
 			tasks: [{
 				id: "24B67A18CF44CD96"
 				item: { count: 1, id: "coolskills:skill_book" }
 				type: "item"
 			}]
-			x: 36.5d
+			x: 39.5d
 			y: 0.0d
 		}
 		{
@@ -941,7 +979,7 @@
 				id: "65EB282461A95452"
 				type: "checkmark"
 			}]
-			x: 39.5d
+			x: 42.5d
 			y: 3.5d
 		}
 		{
@@ -951,7 +989,7 @@
 				id: "087A1D00135DE7F8"
 				type: "checkmark"
 			}]
-			x: 39.5d
+			x: 42.5d
 			y: -3.5d
 		}
 		{
@@ -961,7 +999,7 @@
 				id: "0D59675A97BD04FA"
 				type: "checkmark"
 			}]
-			x: 38.0d
+			x: 41.0d
 			y: 0.0d
 		}
 		{
@@ -973,7 +1011,7 @@
 				id: "52B296B5A8A3C3E1"
 				type: "checkmark"
 			}]
-			x: 47.0d
+			x: 50.0d
 			y: 3.0d
 		}
 		{
@@ -995,7 +1033,7 @@
 				item: { count: 1, id: "coolmadness:charm_of_melody" }
 				type: "item"
 			}]
-			x: 46.0d
+			x: 49.0d
 			y: -1.5d
 		}
 		{
@@ -1361,7 +1399,7 @@
 				item: { count: 1, id: "ytech:unfired_clay_bucket" }
 				type: "item"
 			}]
-			x: 17.5d
+			x: 19.0d
 			y: -4.0d
 		}
 		{
@@ -1372,30 +1410,40 @@
 				item: { count: 1, id: "ytech:clay_bucket" }
 				type: "item"
 			}]
-			x: 18.0d
-			y: -5.0d
+			x: 19.0d
+			y: -5.5d
 		}
 		{
-			dependencies: ["409FB499AEFF44EC"]
+			dependencies: [
+				"409FB499AEFF44EC"
+				"5C42D0297A5C6B80"
+			]
 			id: "14B40C274CE4ED64"
 			tasks: [{
 				id: "6F59D071D3972A73"
 				item: { count: 1, id: "ytech:bronze_ingot" }
 				type: "item"
 			}]
-			x: 21.5d
-			y: -2.0d
+			x: 23.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["14B40C274CE4ED64"]
 			id: "1EAB3424A123D282"
+			rewards: [{
+				exclude_from_claim_all: true
+				"gachaaddiction:gacha_type": "gachaaddiction:empty"
+				id: "08F2DE32532793EE"
+				table_id: 8547693299205721332L
+				type: "loot"
+			}]
 			tasks: [{
 				id: "73615CF855BC90C5"
 				item: { count: 1, id: "ytech:bronze_anvil" }
 				type: "item"
 			}]
-			x: 22.0d
-			y: -3.5d
+			x: 24.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["14B40C274CE4ED64"]
@@ -1422,8 +1470,8 @@
 					type: "item"
 				}
 			]
-			x: 21.0d
-			y: -3.5d
+			x: 23.0d
+			y: -1.5d
 		}
 		{
 			dependencies: ["0172BC6231865BEC"]
@@ -1433,7 +1481,7 @@
 				item: { count: 1, id: "productivemetalworks:ingot_cast" }
 				type: "item"
 			}]
-			x: 30.5d
+			x: 33.5d
 			y: 0.0d
 		}
 		{
@@ -1444,7 +1492,7 @@
 				item: { count: 1, id: "minecraft:iron_ingot" }
 				type: "item"
 			}]
-			x: 30.5d
+			x: 33.5d
 			y: 2.0d
 		}
 		{
@@ -1467,7 +1515,7 @@
 					type: "item"
 				}
 			]
-			x: 30.5d
+			x: 33.5d
 			y: 3.5d
 		}
 		{
@@ -1507,7 +1555,7 @@
 					type: "item"
 				}
 			]
-			x: 32.5d
+			x: 35.5d
 			y: 3.5d
 		}
 		{
@@ -1530,7 +1578,7 @@
 					type: "item"
 				}
 			]
-			x: 28.5d
+			x: 31.5d
 			y: 3.5d
 		}
 		{
@@ -1554,22 +1602,6 @@
 			}]
 			x: 6.5d
 			y: -2.5d
-		}
-		{
-			id: "2D23F4CC8E9123FD"
-			rewards: [{
-				exclude_from_claim_all: true
-				"gachaaddiction:gacha_type": "gachaaddiction:empty"
-				id: "23DF4F3AB10B8D48"
-				table_id: 5859833573856103786L
-				type: "loot"
-			}]
-			tasks: [{
-				id: "18C1A8E2D3B93169"
-				type: "checkmark"
-			}]
-			x: 14.5d
-			y: 3.5d
 		}
 	]
 }

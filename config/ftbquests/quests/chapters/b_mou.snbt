@@ -100,5 +100,68 @@
 			x: -1.0d
 			y: -1.0d
 		}
+		{
+			id: "7E79E613FD08A9B2"
+			tasks: [{
+				id: "70092E44E369CFC1"
+				type: "checkmark"
+			}]
+			x: 3.5d
+			y: 0.0d
+		}
+		{
+			id: "158BC2CCE405065E"
+			tasks: [{
+				id: "55A2CDAD5C74B68D"
+				type: "checkmark"
+			}]
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			id: "4EBB100F93D3F57B"
+			tasks: [{
+				id: "0634D2A72A673854"
+				type: "checkmark"
+			}]
+			x: 6.5d
+			y: 0.0d
+		}
+		{
+			id: "27F1381AF8454BED"
+			tasks: [{
+				id: "417F40C91F270D08"
+				type: "checkmark"
+			}]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			id: "6AE94F79A1D64397"
+			tasks: [{
+				id: "1686BD6CF1ADBD47"
+				type: "checkmark"
+			}]
+			x: 3.5d
+			y: 1.5d
+		}
+		{
+			id: "45911C532F2F7F03"
+			tasks: [{
+				id: "0B3473BAE4BD54B6"
+				type: "checkmark"
+			}]
+			x: 5.0d
+			y: 1.5d
+		}
+		{
+			id: "5711EC4B52CA8BD6"
+			tasks: [{
+				id: "0FF261EE0D312F0F"
+				type: "checkmark"
+			}]
+			x: 6.5d
+			y: 1.5d
+		}
 	]
 }
