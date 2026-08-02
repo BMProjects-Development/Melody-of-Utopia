@@ -4,7 +4,7 @@
 	filename: "b_mou"
 	group: ""
 	icon: {
-		id: "minecraft:compass"
+		id: "minecraft:recovery_compass"
 	}
 	id: "5D8461A3B8B25D48"
 	order_index: 1

@@ -4,10 +4,7 @@
 	filename: "b"
 	group: ""
 	icon: {
-		components: {
-			"ftbquests:missing_item": "spectrum:enchantment_canvas"
-		}
-		id: "ftbquests:missing_item"
+		id: "mou_tweaks:undergarden_world_eye"
 	}
 	id: "25E12BD00AC9ECE8"
 	order_index: 2
