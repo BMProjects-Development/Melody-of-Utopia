@@ -12,6 +12,7 @@ item_ids:
   - ytech:tin_plate
   - ytech:lead_plate
   - ytech:bronze_plate
+  - mou_tweaks:dirty_iron_ingot
 ---
 
 # Бронзовая наковальня

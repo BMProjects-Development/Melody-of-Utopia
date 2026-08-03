@@ -1,0 +1,8 @@
+{
+    "type": "lychee:item_inside",
+    "item_in": "minecraft:sugar_cane",
+    "block_in": "minecraft:water",
+    "post": [
+        "drop mou_tweaks:wet_paper"
+    ]
+}

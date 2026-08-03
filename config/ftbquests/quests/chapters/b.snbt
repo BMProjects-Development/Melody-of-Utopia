@@ -9,5 +9,26 @@
 	id: "25E12BD00AC9ECE8"
 	order_index: 2
 	quest_links: [ ]
-	quests: [ ]
+	quests: [
+		{
+			dependencies: ["67A39D30E69F5A1B"]
+			id: "115828F4854C6D8B"
+			size: 2.0d
+			tasks: [{
+				id: "3C232EB5310CCCA4"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "6255D594BE77DCBE"
+			tasks: [{
+				id: "64935689E2F4829D"
+				type: "checkmark"
+			}]
+			x: 2.5d
+			y: 0.0d
+		}
+	]
 }

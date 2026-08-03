@@ -684,7 +684,7 @@
 				id: "2A61C563D75CA7B0"
 				type: "checkmark"
 			}]
-			x: -2.5d
+			x: -4.0d
 			y: 0.0d
 		}
 		{
@@ -695,7 +695,7 @@
 				id: "3A9920E1286C78E8"
 				type: "checkmark"
 			}]
-			x: -3.5d
+			x: -5.0d
 			y: -1.0d
 		}
 		{
@@ -822,7 +822,7 @@
 				id: "578D93553F31DDDB"
 				type: "checkmark"
 			}]
-			x: -2.5d
+			x: -4.0d
 			y: -3.5d
 		}
 		{
@@ -833,7 +833,7 @@
 				id: "12B6555B704F798F"
 				type: "checkmark"
 			}]
-			x: -3.5d
+			x: -5.0d
 			y: -2.5d
 		}
 		{
@@ -846,8 +846,8 @@
 				id: "493C3A934A237DE0"
 				type: "checkmark"
 			}]
-			x: 51.0d
-			y: 2.0d
+			x: 55.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["4D8F2EB6FF90D551"]
@@ -857,8 +857,8 @@
 				id: "31A17EBFD8DCCCBD"
 				type: "checkmark"
 			}]
-			x: 52.0d
-			y: 3.0d
+			x: 56.5d
+			y: 1.0d
 		}
 		{
 			dependencies: ["1658E1EB397D9E67"]
@@ -868,8 +868,8 @@
 				id: "3B9ED7E57A55ECCE"
 				type: "checkmark"
 			}]
-			x: 52.0d
-			y: 4.5d
+			x: 56.5d
+			y: 2.5d
 		}
 		{
 			dependencies: ["750E00E766E69612"]
@@ -879,8 +879,8 @@
 				id: "0D80251162F178F2"
 				type: "checkmark"
 			}]
-			x: 51.0d
-			y: 5.5d
+			x: 55.5d
+			y: 3.5d
 		}
 		{
 			dependencies: ["05A49A123E4BBBE5"]
@@ -891,7 +891,7 @@
 				item: { count: 1, id: "mou_tweaks:note_seal_1" }
 				type: "item"
 			}]
-			x: -1.5d
+			x: -3.0d
 			y: -1.0d
 		}
 		{
@@ -967,8 +967,8 @@
 				id: "52B296B5A8A3C3E1"
 				type: "checkmark"
 			}]
-			x: 50.0d
-			y: 3.0d
+			x: 54.5d
+			y: 1.0d
 		}
 		{
 			dependencies: ["05A49A123E4BBBE5"]
@@ -978,19 +978,19 @@
 				id: "27DF327F4C80B8E6"
 				type: "checkmark"
 			}]
-			x: -2.5d
+			x: -4.0d
 			y: -1.5d
 		}
 		{
-			dependencies: ["61DBA42A6871FC33"]
+			dependencies: ["14B40C274CE4ED64"]
 			id: "4B67AB4602C078CD"
 			tasks: [{
 				id: "42349DB7D231ADB7"
 				item: { count: 1, id: "coolmadness:charm_of_melody" }
 				type: "item"
 			}]
-			x: 49.0d
-			y: -1.5d
+			x: 22.5d
+			y: 2.0d
 		}
 		{
 			dependencies: ["3CC615CC88E197B9"]
@@ -1419,8 +1419,8 @@
 					type: "item"
 				}
 			]
-			x: 23.0d
-			y: -1.5d
+			x: 22.5d
+			y: -2.0d
 		}
 		{
 			dependencies: ["0172BC6231865BEC"]

@@ -1,4 +1,8 @@
 {
+  "framedblocks": {
+    "framed_item_frame": true,
+    "framed_block_generic": true
+  },
   "minecraft": {
     "item_storage.show_name_amount": 5,
     "furnace": true,
@@ -57,8 +61,18 @@
     "show_tree_block_counts": true,
     "show_num_chops_remaining": true
   },
-  "entangled": {
-    "entangled_block_component": true
+  "champions": {
+    "enable_affix_compact": true
+  },
+  "jade_access": {
+    "held_item": true,
+    "sign": true,
+    "block": true,
+    "entity": true,
+    "entity_variant": true
+  },
+  "oritech": {
+    "machine_core_controller": true
   },
   "ftbquests": {
     "barrier": true
@@ -74,9 +88,12 @@
     "block_properties": false,
     "mod_name": true
   },
-  "extendedae": {
-    "jade_chamber": true,
-    "jade_wireless": true
+  "balm": {
+    "jade": true
+  },
+  "functionalstorage": {
+    "armory": true,
+    "drawer": true
   },
   "ae2": {
     "part_icon": true,
@@ -104,74 +121,6 @@
     "primitive_machines": true,
     "millstone": true
   },
-  "mekanism": {
-    "chemical": true,
-    "remove_builtin": true,
-    "fluid": true,
-    "energy": true,
-    "tooltip_renderer": true
-  },
-  "pipez": {
-    "pipe": true
-  },
-  "productivemetalworks": {
-    "casting": true
-  },
-  "quark": {
-    "oretoise_eating_cooldown": true
-  },
-  "waystones": {
-    "waystone": true
-  },
-  "goety": {
-    "block_owner": true,
-    "soul_energy": true,
-    "raider_leader": true,
-    "hostile": true,
-    "servant_mode": true,
-    "capture_mode": true,
-    "zombie_villager": true,
-    "villager_profession": true,
-    "train_to": true,
-    "summon_lifespan": true,
-    "trainable": true
-  },
-  "cookingforblockheads": {
-    "fridge": true,
-    "oven": true,
-    "sink": true,
-    "preservation_chamber": true,
-    "milk_jar": true,
-    "toaster": true
-  },
-  "framedblocks": {
-    "framed_item_frame": true,
-    "framed_block_generic": true
-  },
-  "champions": {
-    "enable_affix_compact": true
-  },
-  "jade_access": {
-    "held_item": true,
-    "sign": true,
-    "block": true,
-    "entity": true,
-    "entity_variant": true
-  },
-  "oritech": {
-    "machine_core_controller": true
-  },
-  "occultism": {
-    "foliot": true,
-    "sacrificial": true
-  },
-  "balm": {
-    "jade": true
-  },
-  "functionalstorage": {
-    "armory": true,
-    "drawer": true
-  },
   "jadeaddons": {
     "equipment_requirement": ""
   },
@@ -181,6 +130,15 @@
   },
   "jadeaddons.lootr": {
     "info": true
+  },
+  "pipez": {
+    "pipe": true
+  },
+  "productivemetalworks": {
+    "casting": true
+  },
+  "quark": {
+    "oretoise_eating_cooldown": true
   },
   "supplementaries": {
     "hat_stand": true
