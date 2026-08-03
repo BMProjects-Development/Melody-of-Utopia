@@ -1,0 +1,15 @@
+{
+  "type": "productivemetalworks:item_casting",
+  "cast": {
+    "item": "mou_tweaks:stone_hoe_head"
+  },
+  "consume_cast": true,
+  "fluid": {
+    "amount": 360,
+    "tag": "c:molten_iron"
+  },
+  "result": {
+    "count": 1,
+    "id": "mou_tweaks:hoe_head_cast"
+  }
+}

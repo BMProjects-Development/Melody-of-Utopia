@@ -1,54 +1,54 @@
 #Chance that a cluster cell becomes an island anchor. Lower values create larger sky gaps.
 # Default: 0.4
 # Range: 0.01 ~ 1.0
-islandDensity = 0.4
+islandDensity = 0.08
 #Minimum horizontal island radius in blocks.
 # Default: 30
 # Range: 8 ~ 128
-minIslandRadius = 24
+minIslandRadius = 128
 #Maximum horizontal island radius in blocks.
 # Default: 75
 # Range: 8 ~ 500
-maxIslandRadius = 75
+maxIslandRadius = 500
 #How island radius sizes are selected. RANDOM preserves global min/max behavior, SPECIFIC uses small/medium/large bands.
 #Allowed Values: RANDOM, SPECIFIC
-islandSizeMode = "RANDOM"
+islandSizeMode = "SPECIFIC"
 #Specific mode: minimum radius for small islands.
 # Default: 30
 # Range: 8 ~ 500
-smallIslandMinRadius = 24
+smallIslandMinRadius = 70
 #Specific mode: maximum radius for small islands.
 # Default: 42
 # Range: 8 ~ 500
-smallIslandMaxRadius = 41
+smallIslandMaxRadius = 150
 #Specific mode: spawn weight for small islands.
 # Default: 0.28
 # Range: 0.0 ~ 1.0
-smallIslandWeight = 0.34
+smallIslandWeight = 0.05
 #Specific mode: minimum radius for medium islands.
 # Default: 43
 # Range: 8 ~ 500
-mediumIslandMinRadius = 42
+mediumIslandMinRadius = 120
 #Specific mode: maximum radius for medium islands.
 # Default: 58
 # Range: 8 ~ 500
-mediumIslandMaxRadius = 58
+mediumIslandMaxRadius = 240
 #Specific mode: spawn weight for medium islands.
 # Default: 0.3
 # Range: 0.0 ~ 1.0
-mediumIslandWeight = 0.33
+mediumIslandWeight = 0.15
 #Specific mode: minimum radius for large islands.
 # Default: 50
 # Range: 8 ~ 500
-largeIslandMinRadius = 59
+largeIslandMinRadius = 250
 #Specific mode: maximum radius for large islands.
 # Default: 75
 # Range: 8 ~ 500
-largeIslandMaxRadius = 75
+largeIslandMaxRadius = 500
 #Specific mode: spawn weight for large islands.
 # Default: 0.42
 # Range: 0.0 ~ 1.0
-largeIslandWeight = 0.33
+largeIslandWeight = 0.8
 #Minimum Y for island centers. Values above 320 require world-height expansion mods/settings.
 # Default: 20
 # Range: -32 ~ 2000
@@ -262,11 +262,11 @@ minClusterSpacing = 96
 # Range: 32 ~ 2000
 maxClusterSpacing = 96
 #Whether Sky Archipelago custom structure placement/support rules are enabled.
-customStructureRulesEnabled = true
+customStructureRulesEnabled = false
 #Whether satellite/spire companion islands generate around anchor islands.
-clusterCompanionIslandsEnabled = true
+clusterCompanionIslandsEnabled = false
 #Whether anchor islands use extra fragmentation features that create small outcroppings/debris.
-anchorFragmentationEnabled = true
+anchorFragmentationEnabled = false
 #Island interior below or at this Y uses deepslate substrate. Values above 320 require world-height expansion mods/settings.
 # Default: 16
 # Range: -64 ~ 2000

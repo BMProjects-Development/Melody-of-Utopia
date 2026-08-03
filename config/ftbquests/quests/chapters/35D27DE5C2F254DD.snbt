@@ -1544,11 +1544,18 @@
 		{
 			dependencies: ["4F652787E222C6B3"]
 			id: "0B0062FFC98C8172"
-			tasks: [{
-				id: "387AAAE4143EB1A3"
-				item: { count: 1, id: "minecraft:paper" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "0B7EC885C90A5CEC"
+					item: { count: 1, id: "mou_tweaks:wet_paper" }
+					type: "item"
+				}
+				{
+					id: "387AAAE4143EB1A3"
+					item: { count: 1, id: "minecraft:paper" }
+					type: "item"
+				}
+			]
 			x: 6.5d
 			y: -2.5d
 		}
