@@ -92,14 +92,13 @@
 			y: 1.5d
 		}
 		{
-			dependencies: ["7CA614F154527BE8"]
 			id: "1B16B8B3C7C8E59C"
 			tasks: [{
 				id: "54DE0833C685FC17"
 				type: "checkmark"
 			}]
-			x: -1.5d
-			y: -1.5d
+			x: 7.0d
+			y: -2.5d
 		}
 		{
 			id: "7E79E613FD08A9B2"
@@ -117,7 +116,7 @@
 				type: "checkmark"
 			}]
 			x: 6.0d
-			y: -1.0d
+			y: 0.5d
 		}
 		{
 			id: "4EBB100F93D3F57B"
@@ -153,7 +152,7 @@
 				type: "checkmark"
 			}]
 			x: 6.0d
-			y: 0.5d
+			y: -1.0d
 		}
 		{
 			id: "5711EC4B52CA8BD6"
@@ -161,8 +160,8 @@
 				id: "0FF261EE0D312F0F"
 				type: "checkmark"
 			}]
-			x: 7.5d
-			y: 0.5d
+			x: 5.0d
+			y: -2.5d
 		}
 	]
 }

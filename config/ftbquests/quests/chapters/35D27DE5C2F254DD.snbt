@@ -1068,8 +1068,9 @@
 			dependencies: ["2F431ECF179E0760"]
 			id: "6F7558A351C3F7D5"
 			tasks: [{
-				id: "2182ADB1940637A4"
-				type: "checkmark"
+				id: "5E605A004BE5E1A3"
+				item: { count: 1, id: "mou_tweaks:bark" }
+				type: "item"
 			}]
 			x: 2.0d
 			y: 1.0d
@@ -1652,6 +1653,17 @@
 			}]
 			x: 12.0d
 			y: 3.5d
+		}
+		{
+			dependencies: ["6F7558A351C3F7D5"]
+			id: "20B3B3B579A99FD0"
+			tasks: [{
+				id: "3C9FA82064821742"
+				item: { count: 1, id: "ytech:fire_pit" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 2.5d
 		}
 	]
 }
