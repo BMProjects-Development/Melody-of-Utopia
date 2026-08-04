@@ -13,6 +13,7 @@
 		{
 			dependencies: ["67A39D30E69F5A1B"]
 			id: "7CA614F154527BE8"
+			size: 2.0d
 			tasks: [{
 				id: "73756499C47C1E84"
 				type: "checkmark"
@@ -28,7 +29,7 @@
 				type: "checkmark"
 			}]
 			x: 0.0d
-			y: 2.0d
+			y: 2.5d
 		}
 		{
 			dependencies: ["7CA614F154527BE8"]
@@ -38,7 +39,7 @@
 				type: "checkmark"
 			}]
 			x: 0.0d
-			y: -2.0d
+			y: -2.5d
 		}
 		{
 			dependencies: ["7CA614F154527BE8"]
@@ -57,8 +58,8 @@
 				id: "4247A413456475D7"
 				type: "checkmark"
 			}]
-			x: 1.0d
-			y: -1.0d
+			x: 1.5d
+			y: -1.5d
 		}
 		{
 			dependencies: ["7CA614F154527BE8"]
@@ -77,8 +78,8 @@
 				id: "59E84122B7648736"
 				type: "checkmark"
 			}]
-			x: -1.0d
-			y: 1.0d
+			x: -1.5d
+			y: 1.5d
 		}
 		{
 			dependencies: ["7CA614F154527BE8"]
@@ -87,8 +88,8 @@
 				id: "0F7D38F30D355348"
 				type: "checkmark"
 			}]
-			x: 1.0d
-			y: 1.0d
+			x: 1.5d
+			y: 1.5d
 		}
 		{
 			dependencies: ["7CA614F154527BE8"]
@@ -97,8 +98,8 @@
 				id: "54DE0833C685FC17"
 				type: "checkmark"
 			}]
-			x: -1.0d
-			y: -1.0d
+			x: -1.5d
+			y: -1.5d
 		}
 		{
 			id: "7E79E613FD08A9B2"
@@ -106,8 +107,8 @@
 				id: "70092E44E369CFC1"
 				type: "checkmark"
 			}]
-			x: 3.5d
-			y: 0.0d
+			x: 4.5d
+			y: -1.0d
 		}
 		{
 			id: "158BC2CCE405065E"
@@ -115,8 +116,8 @@
 				id: "55A2CDAD5C74B68D"
 				type: "checkmark"
 			}]
-			x: 5.0d
-			y: 0.0d
+			x: 6.0d
+			y: -1.0d
 		}
 		{
 			id: "4EBB100F93D3F57B"
@@ -124,8 +125,8 @@
 				id: "0634D2A72A673854"
 				type: "checkmark"
 			}]
-			x: 6.5d
-			y: 0.0d
+			x: 7.5d
+			y: -1.0d
 		}
 		{
 			id: "27F1381AF8454BED"
@@ -133,8 +134,8 @@
 				id: "417F40C91F270D08"
 				type: "checkmark"
 			}]
-			x: 8.0d
-			y: 0.0d
+			x: 9.0d
+			y: -1.0d
 		}
 		{
 			id: "6AE94F79A1D64397"
@@ -142,8 +143,8 @@
 				id: "1686BD6CF1ADBD47"
 				type: "checkmark"
 			}]
-			x: 3.5d
-			y: 1.5d
+			x: 4.5d
+			y: 0.5d
 		}
 		{
 			id: "45911C532F2F7F03"
@@ -151,8 +152,8 @@
 				id: "0B3473BAE4BD54B6"
 				type: "checkmark"
 			}]
-			x: 5.0d
-			y: 1.5d
+			x: 6.0d
+			y: 0.5d
 		}
 		{
 			id: "5711EC4B52CA8BD6"
@@ -160,8 +161,8 @@
 				id: "0FF261EE0D312F0F"
 				type: "checkmark"
 			}]
-			x: 6.5d
-			y: 1.5d
+			x: 7.5d
+			y: 0.5d
 		}
 	]
 }

@@ -17,7 +17,6 @@
 	chapter.7E99BD5DF271AE39.title: "&6Кристаллы"
 	chapter_group.2E4B0EE5C08A026B.title: "&2Возвращение домой"
 	chapter_group.653EBAFA7691976A.title: "&2Дополнительно"
-	chapter_group.68AC4238A70217F5.title: "&2Хранение ресурсов"
 	file.0000000000000001.title: "&6&lMelody of Utopia"
 	quest.00F4B0A1DC2D5198.quest_desc: ["Статичный пылесос с магнитом"]
 	quest.01E48032489CD6A1.quest_desc: ["Как с сумкой, но лучше"]
@@ -803,6 +802,15 @@
 	quest.7ABAFAB859C6373B.quest_desc: ["Поилка с фильтрами"]
 	quest.7ADEB2782CD7AE5E.quest_subtitle: "Коллекция!"
 	quest.7BD1FC3AC8F1AAE3.quest_desc: ["Ох, теперь моя сумка болтыхается при ходьбе, но зато могу хранить жидкости."]
+	quest.7CA614F154527BE8.quest_desc: [
+		"В данной главе мы расписали абсолютно все уникальные механики &6Melody of Utopia&r. "
+		""
+		"Вы можете ознакомиться с ними перед началом игры или в процессе, чтобы не спойлерить себе дальнейшее прохождение!"
+		""
+		"А также всю информацию про эти механики (и не только) мы расписали в большом гайде с помощью мода &aGuideMe&r."
+	]
+	quest.7CA614F154527BE8.quest_subtitle: "Все особенности MoU!"
+	quest.7CA614F154527BE8.title: "Особенности проекта"
 	quest.7D0352C17345BB16.quest_subtitle: "Подготовка к Звездосветью!"
 	quest.7D64DF9649C6546A.quest_desc: ["Я могу вмещать в полтора раза больше!"]
 	quest.7D911ED39C4CE0E2.quest_desc: [
@@ -930,7 +938,7 @@
 	task.6D30A8164E42A4FC.title: "Музыкальные инструменты"
 	task.6E053A441831AC43.title: "Железная пластина"
 	task.70092E44E369CFC1.title: "Нельзя ломать дерево без топора"
-	task.73756499C47C1E84.title: "Особенности проекта"
+	task.73756499C47C1E84.title: "Нажми на меня!"
 	task.75C0CD92415C7B7B.title: "Очко навыка 6-го уровня"
 	task.7648B948F06AFD88.title: "Увидеть сильфий"
 	task.76D34033DAC9BD1A.title: "Any #malum:spirits"

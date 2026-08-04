@@ -1,6 +1,10 @@
 {
 	"mou_skills.eternal_access.title": "Доступ к Eternal Starlight",
 	"mou_skills.eternal_access.description": "После получения навыка Вы сможете телепортироваться в мир Eternal Starlight!",
+	
+	"mou_skills.afterdark_access.title": "Доступ к The Afterdark",
+	"mou_skills.afterdark_access.description": "После получения навыка Вы сможете телепортироваться в мир The Afterdark!",
+	
 	"mou_skills:nickel_mining.title": "Добыча никелевой руды",
 	"mou_skills:nickel_mining.description": "После получения навыка Вы сможете добывать никелевую руду!"
 }

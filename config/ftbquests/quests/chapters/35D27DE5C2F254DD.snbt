@@ -411,11 +411,18 @@
 		{
 			dependencies: ["614CF46B4DF63777"]
 			id: "2CFDCE14A89CF8E6"
-			tasks: [{
-				id: "08D92EDFACCC9420"
-				item: { count: 1, id: "minecraft:stone_pickaxe" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "6EA034491E785E7E"
+					item: { count: 1, id: "mou_tweaks:stone_pickaxe_head" }
+					type: "item"
+				}
+				{
+					id: "08D92EDFACCC9420"
+					item: { count: 1, id: "minecraft:stone_pickaxe" }
+					type: "item"
+				}
+			]
 			x: 13.5d
 			y: 0.5d
 		}
@@ -485,11 +492,18 @@
 		{
 			dependencies: ["614CF46B4DF63777"]
 			id: "59B98AE2A04E4900"
-			tasks: [{
-				id: "4AADCF19830C1F8A"
-				item: { count: 1, id: "minecraft:stone_axe" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "4AD6E73BADA78CD0"
+					item: { count: 1, id: "mou_tweaks:stone_axe_head" }
+					type: "item"
+				}
+				{
+					id: "4AADCF19830C1F8A"
+					item: { count: 1, id: "minecraft:stone_axe" }
+					type: "item"
+				}
+			]
 			x: 12.0d
 			y: -1.5d
 		}
@@ -574,6 +588,14 @@
 				"0562D3BB7BD3944A"
 			]
 			id: "46D40484ADE7403A"
+			rewards: [{
+				id: "59452C8EA696490F"
+				item: {
+					count: 1
+					id: "coolskills:skill_orb"
+				}
+				type: "item"
+			}]
 			tasks: [{
 				id: "33CF19DEB98AAB09"
 				type: "checkmark"
@@ -897,11 +919,18 @@
 		{
 			dependencies: ["614CF46B4DF63777"]
 			id: "37B91D69FD3D7EA7"
-			tasks: [{
-				id: "1F53A72D9E12FABA"
-				item: { count: 1, id: "minecraft:stone_sword" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "4DD47E480920B84E"
+					item: { count: 1, id: "mou_tweaks:stone_sword_head" }
+					type: "item"
+				}
+				{
+					id: "1F53A72D9E12FABA"
+					item: { count: 1, id: "minecraft:stone_sword" }
+					type: "item"
+				}
+			]
 			x: 12.0d
 			y: 1.5d
 		}
@@ -911,15 +940,6 @@
 				"182CFFC1754A58F3"
 			]
 			id: "43A25C48567CD1E5"
-			rewards: [{
-				count: 2
-				id: "10D30B31F4EF6765"
-				item: {
-					count: 1
-					id: "coolskills:skill_orb"
-				}
-				type: "item"
-			}]
 			tasks: [{
 				id: "24B67A18CF44CD96"
 				item: { count: 1, id: "coolskills:skill_book" }
@@ -951,6 +971,15 @@
 		{
 			dependencies: ["43A25C48567CD1E5"]
 			id: "4B4EA0031414B02F"
+			rewards: [{
+				count: 4
+				id: "19A85BE296C42341"
+				item: {
+					count: 1
+					id: "coolskills:skill_orb"
+				}
+				type: "item"
+			}]
 			tasks: [{
 				id: "0D59675A97BD04FA"
 				type: "checkmark"
@@ -1487,7 +1516,7 @@
 				type: "item"
 			}]
 			x: 6.0d
-			y: 2.0d
+			y: 1.5d
 		}
 		{
 			dependencies: ["252AC08682C22B4F"]
