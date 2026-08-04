@@ -1588,5 +1588,70 @@
 			x: 6.5d
 			y: -2.5d
 		}
+		{
+			dependencies: ["37B91D69FD3D7EA7"]
+			id: "1915C4D85DCB3052"
+			optional: true
+			size: 1.0d
+			tasks: [{
+				id: "3A3CE5426935D916"
+				item: { count: 1, id: "ytech:chlorite_bracelet" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["37B91D69FD3D7EA7"]
+			id: "11B733247392DAA8"
+			optional: true
+			size: 1.0d
+			tasks: [{
+				id: "2AFB5068BA8CA6DB"
+				item: { count: 1, id: "ytech:lion_man" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["37B91D69FD3D7EA7"]
+			id: "04453CB11ECA63BE"
+			optional: true
+			size: 1.0d
+			tasks: [{
+				id: "47A1F44CCBF364B2"
+				item: { count: 1, id: "ytech:shell_beads" }
+				type: "item"
+			}]
+			x: 13.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["37B91D69FD3D7EA7"]
+			id: "6E974C78E0D1F809"
+			optional: true
+			size: 1.0d
+			tasks: [{
+				id: "11A951709BFEDDB8"
+				item: { count: 1, id: "ytech:venus_of_hohle_fels" }
+				type: "item"
+			}]
+			x: 13.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["37B91D69FD3D7EA7"]
+			id: "55D82F14F4CA7697"
+			optional: true
+			size: 1.0d
+			tasks: [{
+				id: "2099AE9C79B9271F"
+				item: { count: 1, id: "ytech:wild_horse" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 3.5d
+		}
 	]
 }

@@ -1,0 +1,12 @@
+{
+  "type": "toxony:mortar_pestle",
+  "ingredients": [
+    {
+      "item": "ytech:mammoth_tusk"
+    }
+  ],
+  "result": {
+    "count": 5,
+    "id": "minecraft:bone_meal"
+  }
+}

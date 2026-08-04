@@ -1,0 +1,21 @@
+{
+  "type": "ytech:alloying",
+  "ingredient1": {
+    "count": 9,
+    "ingredient": {
+      "tag": "c:ingots/copper"
+    }
+  },
+  "ingredient2": {
+    "count": 1,
+    "ingredient": {
+      "tag": "c:ingots/tin"
+    }
+  },
+  "minTemp": 1150,
+  "result": {
+    "count": 10,
+    "id": "ytech:bronze_ingot"
+  },
+  "smeltingTime": 200
+}

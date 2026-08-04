@@ -3,8 +3,10 @@ ServerEvents.recipes(event => {
 	
   const recipesToRemove = [
 	'productivemetalworks:alloying/molten_steel',
+	'productivemetalworks:blasting/fire_brick',
 	
 	'ytech:crafting_table',
+	'ytech:furnace',
 	'ytech:raw_hide',
 	'ytech:axe_head_sand_mold',
 	'ytech:unfired_axe_head_mold',
@@ -32,11 +34,18 @@ ServerEvents.recipes(event => {
 	'ytech:gold_pickaxe_head_part_from_mold',
 	'ytech:gold_sword_blade_part_from_mold',
 	
+	'roots:mortar/bonemeal_from_bones',
+	'roots:mortar/bonemeal_from_bones_2',
+	'roots:mortar/bonemeal_from_bones_3',
+	'roots:mortar/bonemeal_from_bones_4',
+	'roots:mortar/bonemeal_from_bones_5',
+	
 	'undergarden:stonecutter_from_shiverstone',
 	'undergarden:stonecutter_from_depthrock',
 	'undergarden:stonecutter_from_tremblecrust',
 	
-	'quark:tweaks/crafting/utility/bent/paper'
+	'quark:tweaks/crafting/utility/bent/paper',
+	'quark:tweaks/smelting/bone_meal_utility'
   ]
   
   recipesToRemove.forEach(id => {

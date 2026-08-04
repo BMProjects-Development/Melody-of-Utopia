@@ -1,0 +1,16 @@
+{
+  "type": "ytech:smelting",
+  "ingredient": {
+    "item": "productivemetalworks:fire_clay"
+  },
+  "inputCount": 1,
+  "minTemp": 950,
+  "mold": {
+    "tag": "ytech:molds/ingot"
+  },
+  "result": {
+    "count": 1,
+    "id": "productivemetalworks:fire_brick"
+  },
+  "smeltingTime": 100
+}
