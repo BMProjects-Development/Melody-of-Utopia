@@ -1,0 +1,35 @@
+{
+  "type": "ytech:workspace_crafting",
+  "key": {
+    "A": {
+      "tag": "c:cobblestones"
+    },
+    "B": {
+      "item": "minecraft:campfire"
+    }
+  },
+  "pattern": {
+    "bottom": [
+      "AAA",
+      "AAA",
+      "AAA"
+    ],
+    "middle": [
+      "AAA",
+      "ABA",
+      "AAA"
+    ],
+    "top": [
+      "AAA",
+      "AAA",
+      "AAA"
+    ]
+  },
+  "result": {
+    "count": 1,
+    "id": "minecraft:furnace"
+  },
+  "tool": {
+    "tag": "minecraft:pickaxes"
+  }
+}

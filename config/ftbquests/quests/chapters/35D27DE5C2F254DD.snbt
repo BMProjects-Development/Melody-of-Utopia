@@ -12,7 +12,7 @@
 		image: "mou_tweaks:item/dimension_bar"
 		rotation: 0.0d
 		width: 1.5d
-		x: 42.5d
+		x: 41.0d
 		y: 0.0d
 	}]
 	order_index: 0
@@ -169,11 +169,18 @@
 		{
 			dependencies: ["7FB227245ACAC0D2"]
 			id: "4A67E1707E7FECFE"
-			tasks: [{
-				id: "63A48EF72FA7B164"
-				item: { count: 1, id: "everythingcopper:copper_pickaxe" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "2BA15351D280B880"
+					item: { count: 1, id: "mou_tweaks:copper_pickaxe_head" }
+					type: "item"
+				}
+				{
+					id: "63A48EF72FA7B164"
+					item: { count: 1, id: "everythingcopper:copper_pickaxe" }
+					type: "item"
+				}
+			]
 			x: 35.0d
 			y: 0.0d
 		}
@@ -300,7 +307,7 @@
 					type: "item"
 				}
 			]
-			x: 46.0d
+			x: 44.5d
 			y: 0.0d
 		}
 		{
@@ -340,7 +347,7 @@
 					type: "item"
 				}
 			]
-			x: 50.5d
+			x: 49.0d
 			y: 0.0d
 		}
 		{
@@ -352,7 +359,7 @@
 				item: { count: 1, id: "oritech:steel_ingot" }
 				type: "item"
 			}]
-			x: 52.0d
+			x: 50.5d
 			y: 0.0d
 		}
 		{
@@ -363,7 +370,7 @@
 				id: "3821374CF16D872B"
 				type: "dimension"
 			}]
-			x: 43.0d
+			x: 41.5d
 			y: -2.0d
 		}
 		{
@@ -381,7 +388,7 @@
 					type: "item"
 				}
 			]
-			x: 42.5d
+			x: 41.0d
 			y: 0.0d
 		}
 		{
@@ -393,7 +400,7 @@
 				item: { count: 1, id: "eternal_starlight:thermal_springstone_ingot" }
 				type: "item"
 			}]
-			x: 45.0d
+			x: 43.5d
 			y: -2.5d
 		}
 		{
@@ -405,7 +412,7 @@
 				item: { count: 1, id: "eternal_starlight:saltpeter_powder" }
 				type: "item"
 			}]
-			x: 43.5d
+			x: 42.0d
 			y: -1.0d
 		}
 		{
@@ -429,6 +436,14 @@
 		{
 			dependencies: ["1EAB3424A123D282"]
 			id: "417463D48E12DACB"
+			rewards: [{
+				id: "6818C772F59D952A"
+				item: {
+					count: 1
+					id: "coolskills:skill_orb"
+				}
+				type: "item"
+			}]
 			tasks: [{
 				id: "29656877BF27639F"
 				item: { count: 1, id: "mou_tweaks:dirty_iron_ingot" }
@@ -486,7 +501,7 @@
 				id: "18E556DF65329423"
 				type: "checkmark"
 			}]
-			x: 44.5d
+			x: 43.0d
 			y: 0.0d
 		}
 		{
@@ -560,7 +575,7 @@
 				item: { count: 1, id: "roots:primal_grove_stone" }
 				type: "item"
 			}]
-			x: 46.5d
+			x: 45.0d
 			y: -1.0d
 		}
 		{
@@ -579,7 +594,7 @@
 					type: "item"
 				}
 			]
-			x: 46.5d
+			x: 45.0d
 			y: 1.0d
 		}
 		{
@@ -600,7 +615,7 @@
 				id: "33CF19DEB98AAB09"
 				type: "checkmark"
 			}]
-			x: 47.5d
+			x: 46.0d
 			y: 0.0d
 		}
 		{
@@ -620,7 +635,7 @@
 					type: "item"
 				}
 			]
-			x: 49.0d
+			x: 47.5d
 			y: 0.0d
 		}
 		{
@@ -632,7 +647,7 @@
 				item: { count: 1, id: "eternal_starlight:thermal_springstone" }
 				type: "item"
 			}]
-			x: 43.5d
+			x: 42.0d
 			y: -3.0d
 		}
 		{
@@ -771,7 +786,7 @@
 				item: { count: 1, id: "mou_tweaks:starlight_world_eye" }
 				type: "item"
 			}]
-			x: 41.5d
+			x: 40.0d
 			y: -1.5d
 		}
 		{
@@ -782,7 +797,7 @@
 				item: { count: 1, id: "mou_tweaks:afterdark_world_eye" }
 				type: "item"
 			}]
-			x: 41.5d
+			x: 40.0d
 			y: 1.5d
 		}
 		{
@@ -793,7 +808,7 @@
 				id: "091F20AE9C910995"
 				type: "dimension"
 			}]
-			x: 43.0d
+			x: 41.5d
 			y: 2.0d
 		}
 		{
@@ -811,7 +826,7 @@
 					type: "item"
 				}
 			]
-			x: 43.5d
+			x: 42.0d
 			y: 1.0d
 		}
 		{
@@ -822,7 +837,7 @@
 				item: { count: 1, id: "minecraft:echo_shard" }
 				type: "item"
 			}]
-			x: 43.5d
+			x: 42.0d
 			y: 3.0d
 		}
 		{
@@ -833,7 +848,7 @@
 				item: { count: 1, id: "mou_tweaks:sculk_dust" }
 				type: "item"
 			}]
-			x: 45.0d
+			x: 43.5d
 			y: 2.5d
 		}
 		{
@@ -868,7 +883,7 @@
 				id: "493C3A934A237DE0"
 				type: "checkmark"
 			}]
-			x: 55.5d
+			x: 54.0d
 			y: 0.0d
 		}
 		{
@@ -879,7 +894,7 @@
 				id: "31A17EBFD8DCCCBD"
 				type: "checkmark"
 			}]
-			x: 56.5d
+			x: 55.0d
 			y: 1.0d
 		}
 		{
@@ -890,7 +905,7 @@
 				id: "3B9ED7E57A55ECCE"
 				type: "checkmark"
 			}]
-			x: 56.5d
+			x: 55.0d
 			y: 2.5d
 		}
 		{
@@ -901,7 +916,7 @@
 				id: "0D80251162F178F2"
 				type: "checkmark"
 			}]
-			x: 55.5d
+			x: 54.0d
 			y: 3.5d
 		}
 		{
@@ -935,27 +950,13 @@
 			y: 1.5d
 		}
 		{
-			dependencies: [
-				"245EC0E01AAF5762"
-				"182CFFC1754A58F3"
-			]
-			id: "43A25C48567CD1E5"
-			tasks: [{
-				id: "24B67A18CF44CD96"
-				item: { count: 1, id: "coolskills:skill_book" }
-				type: "item"
-			}]
-			x: 39.5d
-			y: 0.0d
-		}
-		{
 			dependencies: ["3D90551CA2E1D8BF"]
 			id: "310C4716B0F03DE5"
 			tasks: [{
 				id: "65EB282461A95452"
 				type: "checkmark"
 			}]
-			x: 42.5d
+			x: 41.0d
 			y: 3.5d
 		}
 		{
@@ -965,11 +966,14 @@
 				id: "087A1D00135DE7F8"
 				type: "checkmark"
 			}]
-			x: 42.5d
+			x: 41.0d
 			y: -3.5d
 		}
 		{
-			dependencies: ["43A25C48567CD1E5"]
+			dependencies: [
+				"245EC0E01AAF5762"
+				"182CFFC1754A58F3"
+			]
 			id: "4B4EA0031414B02F"
 			rewards: [{
 				count: 4
@@ -984,7 +988,7 @@
 				id: "0D59675A97BD04FA"
 				type: "checkmark"
 			}]
-			x: 41.0d
+			x: 39.5d
 			y: 0.0d
 		}
 		{
@@ -996,7 +1000,7 @@
 				id: "52B296B5A8A3C3E1"
 				type: "checkmark"
 			}]
-			x: 54.5d
+			x: 53.0d
 			y: 1.0d
 		}
 		{
@@ -1094,8 +1098,9 @@
 			dependencies: ["70F267B8A3ECCDE2"]
 			id: "55A8CA7B0418DE7F"
 			tasks: [{
+				count: 4L
 				id: "7ECD3D8248AA76C1"
-				item: { count: 1, id: "minecraft:oak_planks" }
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(minecraft:planks)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
 			x: 6.0d
@@ -1116,8 +1121,9 @@
 			dependencies: ["71D8738F2FD75334"]
 			id: "51063B299B535611"
 			tasks: [{
+				count: 4L
 				id: "2CA5AB5EE015E16C"
-				item: { count: 1, id: "minecraft:oak_log" }
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(minecraft:logs)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
 			x: 4.0d
@@ -1127,8 +1133,9 @@
 			dependencies: ["074E94714B8207EA"]
 			id: "16D4C825B39426E0"
 			tasks: [{
+				count: 4L
 				id: "0F2812CF769D6A7F"
-				item: { count: 1, id: "minecraft:cobblestone" }
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:cobblestones)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
 			x: 4.0d
@@ -1586,8 +1593,8 @@
 					type: "item"
 				}
 			]
-			x: 6.5d
-			y: -2.5d
+			x: 6.0d
+			y: -3.0d
 		}
 		{
 			dependencies: ["37B91D69FD3D7EA7"]
@@ -1664,6 +1671,35 @@
 			}]
 			x: 1.5d
 			y: 2.5d
+		}
+		{
+			dependencies: ["0B0062FFC98C8172"]
+			id: "29723E2F30543F99"
+			tasks: [
+				{
+					id: "0347B26D875D3F5A"
+					item: { count: 1, id: "minecraft:book" }
+					type: "item"
+				}
+				{
+					id: "3DCD2A0CC643D664"
+					item: { count: 1, id: "minecraft:writable_book" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["29723E2F30543F99"]
+			id: "5CBD4C3EA75E6678"
+			tasks: [{
+				id: "46F916A572BE4296"
+				item: { count: 1, id: "coolskills:skill_book" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -6.0d
 		}
 	]
 }

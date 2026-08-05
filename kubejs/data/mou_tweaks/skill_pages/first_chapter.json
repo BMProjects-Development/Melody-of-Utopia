@@ -4,16 +4,41 @@
   
   
   "nodes": [
+  
+  
+      {
+      "id": "mou_skills:dungeon_access",
+      "icon": "mou_tweaks:note_seal_1",
+      "x": 100,
+      "y": 60,
+      "cost": 1,
+      "point_category": "main",
+      "title": "mou_skills:dungeon_access.title",
+      "description": "mou_skills:dungeon_access.description",
+      "parents": [],
+      "effects": [
+        {
+          "type": "coolskills:dimension_access",
+          "dimensions": [
+            "mou_tweaks:dungeon"
+          ]
+        }
+      ]
+    },
+  
+  
     {
       "id": "mou_skills:eternal_access",
       "icon": "eternal_starlight:starlight_flower",
       "x": 60,
-      "y": 60,
+      "y": 100,
       "cost": 2,
       "point_category": "main",
       "title": "mou_skills.eternal_access.title",
       "description": "mou_skills.eternal_access.description",
-      "parents": [],
+      "parents": [
+		"mou_skills:dungeon_access"
+	  ],
       "effects": [
         {
           "type": "coolskills:dimension_access",
@@ -29,12 +54,14 @@
       "id": "mou_skills:afterdark_access",
       "icon": "mou_tweaks:afterdark_world_eye",
       "x": 140,
-      "y": 60,
+      "y": 100,
       "cost": 2,
       "point_category": "main",
       "title": "mou_skills.afterdark_access.title",
       "description": "mou_skills.afterdark_access.description",
-      "parents": [],
+      "parents": [
+		"mou_skills:dungeon_access"
+	  ],
       "effects": [
         {
           "type": "coolskills:dimension_access",
@@ -50,7 +77,7 @@
       "id": "mou_skills:nickel_mining",
       "icon": "oritech:nickel_ingot",
       "x": 100,
-      "y": 100,
+      "y": 140,
       "cost": 1,
       "point_category": "main",
       "title": "mou_skills:nickel_mining.title",
@@ -68,5 +95,7 @@
         }
       ]
     }
+	
+	
   ]
 }
