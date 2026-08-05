@@ -1,6 +1,15 @@
 ServerEvents.recipes(event => {
 	
 	
+    event.shaped('minecraft:wooden_pickaxe', [
+        'BA',
+        ' B'
+    ], {
+        A: '#c:rods/wooden',
+        B: 'mou_tweaks:bark'
+    })
+	
+	
 	event.remove({output: 'minecraft:stone_pickaxe'})
 	event.shapeless('minecraft:stone_pickaxe', [
 		'#c:rods/wooden',
