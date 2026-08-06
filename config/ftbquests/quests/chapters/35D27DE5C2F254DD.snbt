@@ -9,6 +9,7 @@
 	id: "35D27DE5C2F254DD"
 	images: [{
 		height: 1.5d
+		id: "1DAC67BC4DF8ADEF"
 		image: "mou_tweaks:item/dimension_bar"
 		rotation: 0.0d
 		width: 1.5d

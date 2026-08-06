@@ -7,6 +7,7 @@
 		id: "immersive_melodies:lute"
 	}
 	id: "5E6A061010B331DB"
+	images: [ ]
 	order_index: 0
 	quest_links: [ ]
 	quests: [
