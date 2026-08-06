@@ -9,7 +9,7 @@ minIslandRadius = 128
 #Maximum horizontal island radius in blocks.
 # Default: 75
 # Range: 8 ~ 500
-maxIslandRadius = 500
+maxIslandRadius = 192
 #How island radius sizes are selected. RANDOM preserves global min/max behavior, SPECIFIC uses small/medium/large bands.
 #Allowed Values: RANDOM, SPECIFIC
 islandSizeMode = "SPECIFIC"
@@ -32,7 +32,7 @@ mediumIslandMinRadius = 120
 #Specific mode: maximum radius for medium islands.
 # Default: 58
 # Range: 8 ~ 500
-mediumIslandMaxRadius = 240
+mediumIslandMaxRadius = 192
 #Specific mode: spawn weight for medium islands.
 # Default: 0.3
 # Range: 0.0 ~ 1.0
@@ -40,11 +40,11 @@ mediumIslandWeight = 0.15
 #Specific mode: minimum radius for large islands.
 # Default: 50
 # Range: 8 ~ 500
-largeIslandMinRadius = 250
+largeIslandMinRadius = 192
 #Specific mode: maximum radius for large islands.
 # Default: 75
 # Range: 8 ~ 500
-largeIslandMaxRadius = 500
+largeIslandMaxRadius = 192
 #Specific mode: spawn weight for large islands.
 # Default: 0.42
 # Range: 0.0 ~ 1.0
@@ -250,6 +250,10 @@ skyStructureDenylist = []
 #Preferred categories: DEFAULT, SKY, SMALL_GROUND, MEDIUM_GROUND, LARGE_GROUND, GROUND_VILLAGE, STRONGHOLD, UNDERGROUND, WATER.
 #Legacy aliases still supported: SMALL_SKY, SURFACE_SKY, HAMLET_SKY.
 skyStructureCategoryOverrides = ["minecraft:pillager_outpost=SURFACE_SKY", "minecraft:ruined_portal_desert=SMALL_SKY", "valhelsia_structures:desert_house=SMALL_SKY", "repurposed_structures:outpost_oak=SURFACE_SKY", "valhelsia_structures:player_house=SMALL_SKY", "valhelsia_structures:forge=SMALL_SKY", "valhelsia_structures:tower_ruin=SMALL_SKY", "valhelsia_structures:big_tree=SMALL_SKY", "mostructures:villager_tower=SURFACE_SKY", "mostructures:villager_market=SURFACE_SKY", "sky_archipelago:sky_hamlet_plains=HAMLET_SKY", "sky_archipelago:sky_hamlet_desert=HAMLET_SKY", "sky_archipelago:sky_hamlet_savanna=HAMLET_SKY", "sky_archipelago:sky_hamlet_snowy=HAMLET_SKY", "sky_archipelago:sky_hamlet_taiga=HAMLET_SKY"]
+#Maximum vertical island thickness in blocks. Prevents giant islands from becoming too tall/deep.
+# Default: 140
+# Range: 24 ~ 1024
+maxIslandThicknessBlocks = 140
 #Cluster spacing mode. CONSISTENT uses fixed spacing. DYNAMIC picks deterministic per-world spacing from min/max.
 #Allowed Values: CONSISTENT, DYNAMIC
 clusterSpacingMode = "CONSISTENT"
@@ -261,51 +265,6 @@ minClusterSpacing = 96
 # Default: 96
 # Range: 32 ~ 2000
 maxClusterSpacing = 96
-#Whether Sky Archipelago custom structure placement/support rules are enabled.
-customStructureRulesEnabled = false
-#Whether satellite/spire companion islands generate around anchor islands.
-clusterCompanionIslandsEnabled = false
-#Whether anchor islands use extra fragmentation features that create small outcroppings/debris.
-anchorFragmentationEnabled = false
-#Island interior below or at this Y uses deepslate substrate. Values above 320 require world-height expansion mods/settings.
-# Default: 16
-# Range: -64 ~ 2000
-deepslateStartY = 16
-#Maximum vertical island thickness in blocks. Prevents giant islands from becoming too tall/deep.
-# Default: 140
-# Range: 24 ~ 1024
-maxIslandThicknessBlocks = 140
-#Whether island clusters should be skipped when sampled biome is ocean.
-disableIslandsOverOceanBiomes = false
-#Whether river/beach terrain profiles blend into neighboring non-river/beach profiles.
-biomeProfileBlendingEnabled = true
-#Neighborhood sample radius in blocks used by biome profile blending.
-# Default: 4
-# Range: 1 ~ 16
-biomeProfileBlendingRadiusBlocks = 4
-#Blend quantization steps. Higher values are smoother but slightly more variant.
-# Default: 8
-# Range: 2 ~ 64
-biomeProfileBlendingQuantizationSteps = 8
-#If true, extra blending samples run only near river/beach boundaries.
-biomeProfileBlendingBoundaryOnly = true
-#Case-insensitive path tokens used to infer SKY category for floating structures when no explicit override is present.
-skyStructureCategoryTokens = ["sky", "airship", "floating", "cloud", "aerial"]
-#How overlapping island terrain columns are resolved.
-#Allowed Values: VOID, OVERLAP, CRATER, RANDOM
-terrainOverlapMode = "VOID"
-#Category inference order when no explicit override is present: SKY, GROUND_VILLAGE, STRONGHOLD, UNDERGROUND, WATER, then MEDIUM_GROUND.
-#Keep broad MEDIUM_GROUND tokens empty unless you need them; normal uncategorized structures still use fallback/default placement.
-#Case-insensitive path tokens used to infer WATER category when no explicit override is present.
-waterStructureCategoryTokens = ["ocean", "water"]
-#Case-insensitive path tokens used to infer MEDIUM_GROUND category when no explicit override is present.
-groundStructureCategoryTokens = []
-#Case-insensitive path tokens used to infer UNDERGROUND category when no explicit override is present.
-undergroundStructureCategoryTokens = ["mineshaft", "trial_chambers", "ancient_city", "underground", "cave"]
-#Case-insensitive path tokens used to infer GROUND_VILLAGE category when no explicit override is present.
-villageStructureCategoryTokens = ["village"]
-#Case-insensitive path tokens used to infer STRONGHOLD category when no explicit override is present.
-strongholdStructureCategoryTokens = ["stronghold"]
 #Block step size used when sweeping local placement sites for DEFAULT surface structures.
 # Default: 8
 # Range: 1 ~ 32
@@ -342,11 +301,52 @@ defaultSurfaceThrottleReducedMaxSiteOffsets = 16
 # Default: 32
 # Range: 1 ~ 256
 defaultSurfaceThrottleRegionSizeChunks = 32
+#Whether Sky Archipelago custom structure placement/support rules are enabled.
+customStructureRulesEnabled = true
+#Whether satellite/spire companion islands generate around anchor islands.
+clusterCompanionIslandsEnabled = true
+#Whether anchor islands use extra fragmentation features that create small outcroppings/debris.
+anchorFragmentationEnabled = true
+#Whether island clusters should be skipped when sampled biome is ocean.
+disableIslandsOverOceanBiomes = false
 #Whether vanilla shipwrecks may bypass their native biome restrictions and spawn anywhere.
 shipwrecksAllowedInAnyBiome = false
+#Island interior below or at this Y uses deepslate substrate. Values above 320 require world-height expansion mods/settings.
+# Default: 16
+# Range: -64 ~ 2000
+deepslateStartY = 16
+#Whether river/beach terrain profiles blend into neighboring non-river/beach profiles.
+biomeProfileBlendingEnabled = true
+#Neighborhood sample radius in blocks used by biome profile blending.
+# Default: 4
+# Range: 1 ~ 16
+biomeProfileBlendingRadiusBlocks = 4
+#Blend quantization steps. Higher values are smoother but slightly more variant.
+# Default: 8
+# Range: 2 ~ 64
+biomeProfileBlendingQuantizationSteps = 8
+#If true, extra blending samples run only near river/beach boundaries.
+biomeProfileBlendingBoundaryOnly = true
 #Whether smaller sky structures may use their compatibility fallback placement path.
 smallSkyPlacementFallbackEnabled = false
 #Whether larger sky-surface structures may use their compatibility fallback placement path.
 surfaceSkyPlacementFallbackEnabled = false
 #Whether legacy hamlet-category structures may use their compatibility fallback placement path.
 hamletSkyPlacementFallbackEnabled = false
+#How overlapping island terrain columns are resolved.
+#Allowed Values: VOID, OVERLAP, CRATER, RANDOM
+terrainOverlapMode = "VOID"
+#Category inference order when no explicit override is present: SKY, GROUND_VILLAGE, STRONGHOLD, UNDERGROUND, WATER, then MEDIUM_GROUND.
+#Keep broad MEDIUM_GROUND tokens empty unless you need them; normal uncategorized structures still use fallback/default placement.
+#Case-insensitive path tokens used to infer WATER category when no explicit override is present.
+waterStructureCategoryTokens = ["ocean", "water"]
+#Case-insensitive path tokens used to infer SKY category for floating structures when no explicit override is present.
+skyStructureCategoryTokens = ["sky", "airship", "floating", "cloud", "aerial"]
+#Case-insensitive path tokens used to infer MEDIUM_GROUND category when no explicit override is present.
+groundStructureCategoryTokens = []
+#Case-insensitive path tokens used to infer UNDERGROUND category when no explicit override is present.
+undergroundStructureCategoryTokens = ["mineshaft", "trial_chambers", "ancient_city", "underground", "cave"]
+#Case-insensitive path tokens used to infer GROUND_VILLAGE category when no explicit override is present.
+villageStructureCategoryTokens = ["village"]
+#Case-insensitive path tokens used to infer STRONGHOLD category when no explicit override is present.
+strongholdStructureCategoryTokens = ["stronghold"]

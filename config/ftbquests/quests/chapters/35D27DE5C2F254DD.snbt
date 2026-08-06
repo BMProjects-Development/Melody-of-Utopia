@@ -172,7 +172,7 @@
 			id: "4A67E1707E7FECFE"
 			tasks: [
 				{
-					id: "2BA15351D280B880"
+					id: "19EDCF640BB6258C"
 					item: { count: 1, id: "mou_tweaks:copper_pickaxe_head" }
 					type: "item"
 				}
@@ -297,7 +297,7 @@
 			tasks: [
 				{
 					count: 3L
-					id: "589280493FB361B0"
+					id: "747ACCB05A69A7EA"
 					item: { count: 1, id: "mou_tweaks:raw_modularium" }
 					type: "item"
 				}
@@ -385,12 +385,12 @@
 			id: "299D7F9988EEAB1A"
 			tasks: [
 				{
-					id: "73179E6ED77F3E91"
+					id: "02576BE0C147F766"
 					item: { count: 1, id: "mou_tweaks:vessel" }
 					type: "item"
 				}
 				{
-					id: "50D156932AD3D63B"
+					id: "6B222435FE5AAE9D"
 					item: { count: 1, id: "mou_tweaks:dimension_bar" }
 					type: "item"
 				}
@@ -427,7 +427,7 @@
 			id: "2CFDCE14A89CF8E6"
 			tasks: [
 				{
-					id: "6EA034491E785E7E"
+					id: "2386FDF17F094BF1"
 					item: { count: 1, id: "mou_tweaks:stone_pickaxe_head" }
 					type: "item"
 				}
@@ -458,7 +458,7 @@
 					type: "item"
 				}
 				{
-					id: "29656877BF27639F"
+					id: "6E078D05055D2F59"
 					item: { count: 1, id: "mou_tweaks:dirty_iron_ingot" }
 					type: "item"
 				}
@@ -530,7 +530,7 @@
 			id: "59B98AE2A04E4900"
 			tasks: [
 				{
-					id: "4AD6E73BADA78CD0"
+					id: "23B94AE8CC02EED5"
 					item: { count: 1, id: "mou_tweaks:stone_axe_head" }
 					type: "item"
 				}
@@ -675,7 +675,7 @@
 			dependencies: ["507FA6202E8786C1"]
 			id: "4F362418A327B953"
 			tasks: [{
-				id: "0D18DAD4DF49AE4C"
+				id: "3BFE5D28F6ED4F32"
 				item: { count: 1, id: "mou_tweaks:fire_essence" }
 				type: "item"
 			}]
@@ -786,7 +786,7 @@
 			id: "507FA6202E8786C1"
 			size: 1.0d
 			tasks: [{
-				id: "3BA45B080DA91E41"
+				id: "2A462F50DF466465"
 				item: { count: 1, id: "mou_tweaks:note_seal_1" }
 				type: "item"
 			}]
@@ -809,7 +809,7 @@
 			dependencies: ["4B4EA0031414B02F"]
 			id: "7D0352C17345BB16"
 			tasks: [{
-				id: "2BEA10A546AFBFE3"
+				id: "67DEAF8B7F9B2BDB"
 				item: { count: 1, id: "mou_tweaks:starlight_world_eye" }
 				type: "item"
 			}]
@@ -820,7 +820,7 @@
 			dependencies: ["4B4EA0031414B02F"]
 			id: "1942BADB95CCC1A1"
 			tasks: [{
-				id: "23DCB86F9D7A30DC"
+				id: "07DDD988A71829CD"
 				item: { count: 1, id: "mou_tweaks:afterdark_world_eye" }
 				type: "item"
 			}]
@@ -848,7 +848,7 @@
 					type: "item"
 				}
 				{
-					id: "6B547658C81459EB"
+					id: "1480D7F4A9F6468A"
 					item: { count: 1, id: "mou_tweaks:amethyst_dust" }
 					type: "item"
 				}
@@ -871,7 +871,7 @@
 			dependencies: ["151E221208768B1C"]
 			id: "7DBF46AF8B2CDBA3"
 			tasks: [{
-				id: "3B5A1E48325CD6BB"
+				id: "3131D91E3BC5537E"
 				item: { count: 1, id: "mou_tweaks:sculk_dust" }
 				type: "item"
 			}]
@@ -951,7 +951,7 @@
 			id: "6A04B9E5A6B3CB2D"
 			shape: "story"
 			tasks: [{
-				id: "006F4FE5875EF32A"
+				id: "399BA65185F59312"
 				item: { count: 1, id: "mou_tweaks:note_seal_1" }
 				type: "item"
 			}]
@@ -963,7 +963,7 @@
 			id: "37B91D69FD3D7EA7"
 			tasks: [
 				{
-					id: "4DD47E480920B84E"
+					id: "7DD32C642E203D1D"
 					item: { count: 1, id: "mou_tweaks:stone_sword_head" }
 					type: "item"
 				}
@@ -1100,7 +1100,7 @@
 			dependencies: ["2F431ECF179E0760"]
 			id: "6F7558A351C3F7D5"
 			tasks: [{
-				id: "5E605A004BE5E1A3"
+				id: "66C9996AA73E3E4D"
 				item: { count: 1, id: "mou_tweaks:bark" }
 				type: "item"
 			}]
@@ -1627,7 +1627,7 @@
 			id: "0B0062FFC98C8172"
 			tasks: [
 				{
-					id: "0B7EC885C90A5CEC"
+					id: "6A473FA01E78080D"
 					item: { count: 1, id: "mou_tweaks:wet_paper" }
 					type: "item"
 				}

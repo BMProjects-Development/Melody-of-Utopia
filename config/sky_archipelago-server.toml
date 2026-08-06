@@ -4,12 +4,18 @@ structureDebugBroadcastEnabled = false
 structureVerboseLogsEnabled = false
 #Master toggle for Sky Archipelago structure debug output (verbose placement logs + debug broadcasts).
 structureDebugEnabled = false
+#Place category-colored wool pillars and log coordinates for structure generation attempts.
+structureAttemptPillarsEnabled = false
+#Experimental: retain only a verified native start-to-portal path when fitting strongholds on islands.
+strongholdCompactMode = false
 #Suppress per-structure verbose logs for SMALL LAND placements; aggregate summary still records them.
 suppressSmallLandVerboseLogs = false
 #When enabled, only emit verbose logs related to UNDERGROUND structure placement.
 undergroundVerboseOnly = false
 #Emit periodic worldgen cache metrics (hit/miss/eviction age) for tuning cache unload behavior.
 cacheMetricsLogsEnabled = false
+#Emit periodic worldgen performance metrics. Intended for profiling; includes terrain and structure timings.
+worldgenPerformanceMetricsEnabled = false
 #Enable adaptive TTL tuning for the worldgen column cache.
 adaptiveColumnCacheEnabled = true
 #Minimum adaptive TTL for column cache entries, in seconds.
@@ -38,17 +44,11 @@ adaptiveColumnCacheHighPressureMissRateThreshold = 4000.0
 adaptiveColumnCacheTargetHitRate = 0.85
 #Guard per-structure feature placement failures so one bad structure cannot crash chunk generation.
 structurePlacementCrashShieldEnabled = true
+#Serialize final structure placement mutations for compatibility with parallel worldgen mods such as C2ME. Disable only for benchmarking or debugging.
+serializeStructurePlacementForParallelWorldgen = true
 #Strict mode for structure placement crash shield. When true, guarded placement failures are rethrown.
 structurePlacementCrashShieldStrict = false
 #Rate limit window in seconds for repeating crash-shield warning logs per structure id.
 # Default: 30
 # Range: 1 ~ 3600
 structurePlacementCrashShieldRateLimitSeconds = 30
-#Place category-colored wool pillars and log coordinates for structure generation attempts.
-structureAttemptPillarsEnabled = false
-#Serialize final structure placement mutations for compatibility with parallel worldgen mods such as C2ME. Disable only for benchmarking or debugging.
-serializeStructurePlacementForParallelWorldgen = true
-#Experimental: retain only a verified native start-to-portal path when fitting strongholds on islands.
-strongholdCompactMode = false
-#Emit periodic worldgen performance metrics. Intended for profiling; includes terrain and structure timings.
-worldgenPerformanceMetricsEnabled = false
