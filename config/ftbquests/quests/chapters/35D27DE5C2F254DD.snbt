@@ -450,11 +450,18 @@
 				}
 				type: "item"
 			}]
-			tasks: [{
-				id: "29656877BF27639F"
-				item: { count: 1, id: "mou_tweaks:dirty_iron_ingot" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "05554D33B3840D74"
+					item: { count: 1, id: "ytech:iron_bloom" }
+					type: "item"
+				}
+				{
+					id: "29656877BF27639F"
+					item: { count: 1, id: "mou_tweaks:dirty_iron_ingot" }
+					type: "item"
+				}
+			]
 			x: 26.0d
 			y: 0.0d
 		}
@@ -1338,6 +1345,7 @@
 			dependencies: ["2888D8201D01E60C"]
 			id: "7CE6C09FF378B953"
 			tasks: [{
+				count: 4L
 				id: "4C8F5BEB59192986"
 				item: { count: 1, id: "ytech:copper_plate" }
 				type: "item"
@@ -1350,11 +1358,13 @@
 			id: "0D79D1A8DD1FF956"
 			tasks: [
 				{
+					count: 2L
 					id: "06E38F4F4EB121D8"
 					item: { count: 1, id: "ytech:copper_rod" }
 					type: "item"
 				}
 				{
+					count: 4L
 					id: "4D1184BC9FA25071"
 					item: { count: 1, id: "ytech:copper_bolt" }
 					type: "item"
@@ -1439,6 +1449,7 @@
 			]
 			id: "14B40C274CE4ED64"
 			tasks: [{
+				count: 10L
 				id: "6F59D071D3972A73"
 				item: { count: 1, id: "ytech:bronze_ingot" }
 				type: "item"
@@ -1537,15 +1548,15 @@
 			y: 3.5d
 		}
 		{
-			dependencies: ["0D79D1A8DD1FF956"]
+			dependencies: ["665C8230258D9C9C"]
 			id: "5E588300FA8B6C01"
 			tasks: [{
 				id: "266BF4CF7846839D"
 				item: { count: 1, id: "ytech:tool_rack" }
 				type: "item"
 			}]
-			x: 20.0d
-			y: -3.0d
+			x: 7.5d
+			y: 3.0d
 		}
 		{
 			dependencies: ["55A8CA7B0418DE7F"]
@@ -1741,7 +1752,7 @@
 				item: { count: 1, id: "minecraft:wooden_shovel" }
 				type: "item"
 			}]
-			x: 8.0d
+			x: 8.5d
 			y: 3.0d
 		}
 	]
