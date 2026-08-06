@@ -313,6 +313,12 @@
 		{
 			dependencies: ["61DBA42A6871FC33"]
 			id: "36C013908D7732D6"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0BC5F87CE12D422C"
+				table_id: 8547693299205721332L
+				type: "random"
+			}]
 			tasks: [
 				{
 					id: "01E961668BA55EF2"
@@ -466,6 +472,7 @@
 					type: "item"
 				}
 				{
+					count: 4L
 					id: "1B9C70B262198D2B"
 					item: { count: 1, id: "ytech:crushed_copper" }
 					type: "item"
@@ -497,6 +504,12 @@
 				id: "mou_tweaks:modularium_ore"
 			}
 			id: "5C604A864EC4E4E5"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1861C0705A0CC62E"
+				table_id: 8547693299205721332L
+				type: "random"
+			}]
 			tasks: [{
 				id: "18E556DF65329423"
 				type: "checkmark"
@@ -738,6 +751,12 @@
 		{
 			dependencies: ["55A8CA7B0418DE7F"]
 			id: "7711F8332BECF092"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7811EF4C8FB7E547"
+				table_id: 8547693299205721332L
+				type: "random"
+			}]
 			size: 1.0d
 			tasks: [
 				{
@@ -775,8 +794,8 @@
 				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:foods/cooked_meats)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			x: 7.5d
-			y: -2.5d
+			x: 8.0d
+			y: -3.0d
 		}
 		{
 			dependencies: ["4B4EA0031414B02F"]
@@ -1055,6 +1074,7 @@
 			id: "0C1C387763643F0F"
 			tasks: [
 				{
+					count: 4L
 					id: "26C6CC2597543A5B"
 					item: { count: 1, id: "ytech:grass_fibers" }
 					type: "item"
@@ -1175,11 +1195,13 @@
 			id: "665C8230258D9C9C"
 			tasks: [
 				{
+					count: 5L
 					id: "3F378B5A356720FA"
 					item: { count: 1, id: "ytech:wooden_plate" }
 					type: "item"
 				}
 				{
+					count: 4L
 					id: "094E6E2CD7815C75"
 					item: { count: 1, id: "ytech:wooden_bolt" }
 					type: "item"
@@ -1198,11 +1220,13 @@
 			id: "34198BB6A4EF8F52"
 			tasks: [
 				{
+					count: 8L
 					id: "4A74CD5DC6126274"
 					item: { count: 1, id: "minecraft:clay_ball" }
 					type: "item"
 				}
 				{
+					count: 8L
 					id: "52342180C3EA1FA7"
 					item: { count: 1, id: "ytech:unfired_brick" }
 					type: "item"
@@ -1219,6 +1243,7 @@
 			id: "7867F32B8E47480E"
 			tasks: [
 				{
+					count: 4L
 					id: "3F768B061E0699A8"
 					item: { count: 1, id: "minecraft:brick" }
 					type: "item"
@@ -1261,8 +1286,9 @@
 			]
 			id: "614CF46B4DF63777"
 			tasks: [{
+				count: 4L
 				id: "568FA6F3C36EB8F1"
-				item: { count: 1, id: "minecraft:stone" }
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:stones)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
 			x: 12.0d
@@ -1423,6 +1449,12 @@
 		{
 			dependencies: ["14B40C274CE4ED64"]
 			id: "1EAB3424A123D282"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "729C71365B768360"
+				table_id: 8547693299205721332L
+				type: "random"
+			}]
 			tasks: [{
 				id: "73615CF855BC90C5"
 				item: { count: 1, id: "ytech:bronze_anvil" }
@@ -1700,6 +1732,17 @@
 			}]
 			x: 6.0d
 			y: -6.0d
+		}
+		{
+			dependencies: ["665C8230258D9C9C"]
+			id: "4D4A907C74C9D708"
+			tasks: [{
+				id: "2CF77AA0E9804382"
+				item: { count: 1, id: "minecraft:wooden_shovel" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 3.0d
 		}
 	]
 }
