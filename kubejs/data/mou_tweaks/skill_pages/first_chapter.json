@@ -13,8 +13,8 @@
       "y": 60,
       "cost": 1,
       "point_category": "main",
-      "title": "mou_skills:dungeon_access.title",
-      "description": "mou_skills:dungeon_access.description",
+      "title": "mou_skills.dungeon_access.title",
+      "description": "mou_skills.dungeon_access.description",
       "parents": [],
       "effects": [
         {

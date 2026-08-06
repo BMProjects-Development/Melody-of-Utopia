@@ -1616,7 +1616,7 @@
 			id: "4F652787E222C6B3"
 			tasks: [{
 				id: "2783CCF0322FC4B7"
-				item: { count: 1, id: "ytech:oak_drying_rack" }
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(ytech:drying_racks)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
 			x: 6.0d
@@ -1737,6 +1737,12 @@
 		{
 			dependencies: ["29723E2F30543F99"]
 			id: "5CBD4C3EA75E6678"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "40327AA7F184FD0E"
+				table_id: 8547693299205721332L
+				type: "random"
+			}]
 			tasks: [{
 				id: "46F916A572BE4296"
 				item: { count: 1, id: "coolskills:skill_book" }
