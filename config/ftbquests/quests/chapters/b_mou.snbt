@@ -24,145 +24,247 @@
 		}
 		{
 			dependencies: ["7CA614F154527BE8"]
+			icon: {
+				id: "coolskills:skill_book"
+			}
 			id: "22EF58961C137DD4"
+			size: 1.5d
 			tasks: [{
 				id: "22F6E04978A07741"
 				type: "checkmark"
 			}]
 			x: 0.0d
-			y: 2.5d
+			y: 4.5d
 		}
 		{
 			dependencies: ["7CA614F154527BE8"]
+			icon: {
+				id: "mou_tweaks:dimension_bar"
+			}
 			id: "575A4B0989D87840"
+			size: 1.0d
 			tasks: [{
 				id: "38DB7D88BBCFDC47"
 				type: "checkmark"
 			}]
-			x: 0.0d
-			y: -2.5d
+			x: -1.0d
+			y: -3.0d
 		}
 		{
 			dependencies: ["7CA614F154527BE8"]
 			id: "2F2698933F571825"
+			size: 1.5d
 			tasks: [{
 				id: "79E8C71C158F3F0B"
 				type: "checkmark"
 			}]
-			x: 2.0d
+			x: -4.5d
 			y: 0.0d
 		}
 		{
 			dependencies: ["7CA614F154527BE8"]
+			icon: {
+				id: "minecraft:zombie_head"
+			}
 			id: "16220D601E41C61E"
 			tasks: [{
 				id: "4247A413456475D7"
 				type: "checkmark"
 			}]
-			x: 1.5d
-			y: -1.5d
+			x: -3.0d
+			y: -1.0d
 		}
 		{
 			dependencies: ["7CA614F154527BE8"]
+			icon: {
+				components: {
+					"modular_machinery_reborn:machine": "mmr:smelter"
+				}
+				id: "modular_machinery_reborn:controller"
+			}
 			id: "44B37B0A029243A3"
 			tasks: [{
 				id: "460C44FE8BF89E26"
 				type: "checkmark"
 			}]
-			x: -2.0d
-			y: 0.0d
+			x: -3.0d
+			y: 1.0d
 		}
 		{
 			dependencies: ["7CA614F154527BE8"]
+			icon: {
+				id: "immersive_melodies:lute"
+			}
 			id: "43082BD9C3A5A123"
 			tasks: [{
 				id: "59E84122B7648736"
 				type: "checkmark"
 			}]
-			x: -1.5d
-			y: 1.5d
+			x: 2.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["7CA614F154527BE8"]
+			icon: {
+				id: "coolmadness:charm_of_melody"
+			}
 			id: "5D3E7AD629C63D00"
+			size: 1.5d
 			tasks: [{
 				id: "0F7D38F30D355348"
 				type: "checkmark"
 			}]
-			x: 1.5d
-			y: 1.5d
+			x: 4.5d
+			y: 0.0d
 		}
 		{
+			dependencies: ["45911C532F2F7F03"]
 			id: "1B16B8B3C7C8E59C"
 			tasks: [{
 				id: "54DE0833C685FC17"
 				type: "checkmark"
 			}]
-			x: 7.0d
-			y: -2.5d
+			x: -2.0d
+			y: -4.0d
 		}
 		{
+			dependencies: ["7CA614F154527BE8"]
+			icon: {
+				id: "minecraft:oak_log"
+			}
 			id: "7E79E613FD08A9B2"
 			tasks: [{
 				id: "70092E44E369CFC1"
 				type: "checkmark"
 			}]
-			x: 4.5d
-			y: -1.0d
+			x: 2.0d
+			y: -2.0d
 		}
 		{
+			dependencies: ["7CA614F154527BE8"]
+			icon: {
+				id: "mou_tweaks:note_seal_1"
+			}
 			id: "158BC2CCE405065E"
+			size: 1.5d
 			tasks: [{
 				id: "55A2CDAD5C74B68D"
 				type: "checkmark"
 			}]
-			x: 6.0d
-			y: 0.5d
+			x: 0.0d
+			y: -4.5d
 		}
 		{
+			dependencies: ["7CA614F154527BE8"]
+			icon: {
+				id: "mou_tweaks:modularium_ore"
+			}
 			id: "4EBB100F93D3F57B"
+			size: 1.0d
 			tasks: [{
 				id: "0634D2A72A673854"
 				type: "checkmark"
 			}]
-			x: 7.5d
+			x: 3.0d
 			y: -1.0d
 		}
 		{
+			dependencies: ["7CA614F154527BE8"]
+			icon: {
+				id: "ae2:guide"
+			}
 			id: "27F1381AF8454BED"
 			tasks: [{
 				id: "417F40C91F270D08"
 				type: "checkmark"
 			}]
-			x: 9.0d
-			y: -1.0d
+			x: 3.0d
+			y: 1.0d
 		}
 		{
+			dependencies: ["7E79E613FD08A9B2"]
 			id: "6AE94F79A1D64397"
 			tasks: [{
 				id: "1686BD6CF1ADBD47"
 				type: "checkmark"
 			}]
-			x: 4.5d
-			y: 0.5d
+			x: 4.0d
+			y: -2.0d
 		}
 		{
+			dependencies: ["7CA614F154527BE8"]
+			icon: {
+				id: "roots:enchanted_turf"
+			}
 			id: "45911C532F2F7F03"
 			tasks: [{
 				id: "0B3473BAE4BD54B6"
 				type: "checkmark"
 			}]
-			x: 6.0d
-			y: -1.0d
+			x: -2.0d
+			y: -2.0d
 		}
 		{
+			dependencies: ["45911C532F2F7F03"]
 			id: "5711EC4B52CA8BD6"
 			tasks: [{
 				id: "0FF261EE0D312F0F"
 				type: "checkmark"
 			}]
-			x: 5.0d
-			y: -2.5d
+			x: -4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["7CA614F154527BE8"]
+			icon: {
+				id: "mou_tweaks:undergarden_world_eye"
+			}
+			id: "29EC7427C6EBC6ED"
+			size: 1.0d
+			tasks: [{
+				id: "31633779EFF611A4"
+				type: "checkmark"
+			}]
+			x: 1.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["7CA614F154527BE8"]
+			icon: {
+				id: "chipped:alchemy_book"
+			}
+			id: "5A672BC9014C3F6E"
+			size: 1.0d
+			tasks: [{
+				id: "5BA34C81FFFB7684"
+				type: "checkmark"
+			}]
+			x: -1.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["7CA614F154527BE8"]
+			id: "292D303E9E8EFC2F"
+			size: 1.0d
+			tasks: [{
+				id: "22DC213776EDE6AF"
+				type: "checkmark"
+			}]
+			x: 1.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["7CA614F154527BE8"]
+			icon: {
+				id: "coolworktables:stump"
+			}
+			id: "1122810E5AAC64AE"
+			tasks: [{
+				id: "06DB273360508817"
+				type: "checkmark"
+			}]
+			x: -2.0d
+			y: 2.0d
 		}
 	]
 }
