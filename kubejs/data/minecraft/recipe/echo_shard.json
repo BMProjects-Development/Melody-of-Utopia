@@ -1,0 +1,9 @@
+{
+    "type": "lychee:block_interacting",
+    "item_in": "ytech:sharp_flint",
+    "block_in": "minecraft:sculk_shrieker",
+    "post": [
+        "drop minecraft:echo_shard /.5",
+        "damage_item"
+    ]
+}

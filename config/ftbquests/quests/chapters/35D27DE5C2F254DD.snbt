@@ -848,6 +848,7 @@
 					type: "item"
 				}
 				{
+					count: 2L
 					id: "1480D7F4A9F6468A"
 					item: { count: 1, id: "mou_tweaks:amethyst_dust" }
 					type: "item"
@@ -871,6 +872,7 @@
 			dependencies: ["151E221208768B1C"]
 			id: "7DBF46AF8B2CDBA3"
 			tasks: [{
+				count: 2L
 				id: "3131D91E3BC5537E"
 				item: { count: 1, id: "mou_tweaks:sculk_dust" }
 				type: "item"
@@ -1506,11 +1508,18 @@
 		{
 			dependencies: ["0172BC6231865BEC"]
 			id: "7FB227245ACAC0D2"
-			tasks: [{
-				id: "18E00029DA20BF49"
-				item: { count: 1, id: "productivemetalworks:ingot_cast" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "18E00029DA20BF49"
+					item: { count: 1, id: "productivemetalworks:ingot_cast" }
+					type: "item"
+				}
+				{
+					id: "52230B00C060599F"
+					item: { count: 1, id: "mou_tweaks:pickaxe_head_cast" }
+					type: "item"
+				}
+			]
 			x: 33.5d
 			y: 0.0d
 		}
@@ -1518,6 +1527,7 @@
 			dependencies: ["7FB227245ACAC0D2"]
 			id: "517C0380107947E9"
 			tasks: [{
+				count: 2L
 				id: "1BC526B59FCAD41A"
 				item: { count: 1, id: "minecraft:iron_ingot" }
 				type: "item"
@@ -1535,6 +1545,7 @@
 					type: "item"
 				}
 				{
+					count: 2L
 					id: "445AFB8187226400"
 					item: { count: 1, id: "ytech:iron_bolt" }
 					type: "item"
