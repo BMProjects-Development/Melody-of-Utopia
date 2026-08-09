@@ -11,6 +11,7 @@
   "mobInstrumentFactors": {},
   "mobInstrumentDropFactor": 0.085,
   "showOtherPlayersMelodies": true,
+  "autoSynchronize": true,
   "forceMobsToPickUp": true,
   "clickedHelp": false,
   "loadInbuiltMidis": true,
