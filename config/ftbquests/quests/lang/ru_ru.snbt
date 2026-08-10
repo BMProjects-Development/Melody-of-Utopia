@@ -396,6 +396,7 @@
 		"Может я &aсмогу починить&r его позже, когда получу &6Сталь&r? &bНадо будет &bпопробовать&r..."
 	]
 	quest.297FCC1E7A2A6D41.quest_subtitle: "Сломан..."
+	quest.297FCC1E7A2A6D41.title: "Амулет Дирижёра"
 	quest.299D7F9988EEAB1A.quest_desc: [
 		"Мир на этой планете очень удивителен и очень непохож на то, к чему я привык. "
 		""
@@ -951,6 +952,7 @@
 		"[ { \"text\": \"Ещё и этот голос... (кликабельно)\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"31461F95748CA944\" } } ]"
 	]
 	quest.6A04B9E5A6B3CB2D.quest_subtitle: "Первая из семи!"
+	quest.6A04B9E5A6B3CB2D.title: "Нотная печать"
 	quest.6A79E3143CF262A4.quest_desc: ["Оно еще и само жарит, окак."]
 	quest.6B1690CA644BEAA9.quest_desc: ["Же же же железный сундук!"]
 	quest.6C99DF985FE8E350.quest_desc: [
@@ -1216,7 +1218,7 @@
 	task.2439159BDE17FEF4.title: "Плюшевые игрушки"
 	task.2455AD0912B80CAF.title: "Начало"
 	task.2783CCF0322FC4B7.title: "Сушильная стойка"
-	task.27DF327F4C80B8E6.title: "Амулет Дирижёра"
+	task.27DF327F4C80B8E6.title: "Нажми на меня!"
 	task.27F97406FEB0A369.title: "Прокачка навыка Атака до 20 уровня"
 	task.28DB42BE3EB4C3FC.title: "Сбор всей коллекции"
 	task.29C50B639007B8C4.title: "Очко навыка 3-го уровня"
@@ -1274,6 +1276,7 @@
 	task.5BA34C81FFFB7684.title: "Сюжет"
 	task.5C81E299C5D05D12.title: "Супы"
 	task.5CE9EE91F6C1EE50.title: "Кукольное дело"
+	task.5DEBE076D4F2E6C7.title: "Нажми на меня!"
 	task.5F923075538DBA70.title: "Ящик 1х1"
 	task.606FC25F8491841C.title: "Начало готовки"
 	task.612B7777D446F7F8.title: "Найти пемзу"

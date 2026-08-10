@@ -1,6 +1,6 @@
 {
   "config_version": "2.0.30",
-  "config_datetime": "2026-08-01_12-06-56",
+  "config_datetime": "2026-08-10_18-14-21",
   "general": {
     "disable_all_structures": false,
     "prevent_structure_overlap": false,
@@ -598,50 +598,6 @@
       ]
     },
     {
-      "name": "bosses_of_mass_destruction:gauntlet_arena",
-      "is_disabled": true,
-      "override_global_biome_check": true,
-      "enable_biome_check": false,
-      "biome_check_mode": "BLACKLIST",
-      "biome_check_blacklisted_biomes": [
-        "#is_river",
-        "#is_ocean",
-        "#is_beach"
-      ]
-    },
-    {
-      "name": "bosses_of_mass_destruction:lich_tower",
-      "whitelisted_biomes": [
-        "#the_afterdark:afterdark_biomes"
-      ],
-      "override_global_biome_check": false,
-      "enable_biome_check": false,
-      "biome_check_mode": "BLACKLIST",
-      "biome_check_blacklisted_biomes": []
-    },
-    {
-      "name": "bosses_of_mass_destruction:obsidilith_arena",
-      "is_disabled": true,
-      "override_global_biome_check": false,
-      "enable_biome_check": false,
-      "biome_check_mode": "BLACKLIST",
-      "biome_check_blacklisted_biomes": [
-        "#is_river",
-        "#is_ocean",
-        "#is_beach"
-      ]
-    },
-    {
-      "name": "bosses_of_mass_destruction:void_blossom",
-      "whitelisted_biomes": [
-        "#the_afterdark:afterdark_biomes"
-      ],
-      "override_global_biome_check": false,
-      "enable_biome_check": false,
-      "biome_check_mode": "BLACKLIST",
-      "biome_check_blacklisted_biomes": []
-    },
-    {
       "name": "cataclysm:abandoned_spire",
       "is_disabled": true
     },
@@ -891,51 +847,7 @@
     },
     {
       "name": "toxony:hunter_watchtower",
-      "is_disabled": true,
-      "blacklisted_biomes": [
-        "minecraft:plains",
-        "minecraft:sunflower_plains",
-        "biomeswevegone:allium_shrubland",
-        "biomeswevegone:amaranth_grassland",
-        "biomeswevegone:coconino_meadow",
-        "biomeswevegone:crimson_tundra",
-        "biomeswevegone:firecracker_chaparral",
-        "biomeswevegone:prairie",
-        "biomeswevegone:pumpkin_valley",
-        "biomeswevegone:rose_fields",
-        "biomeswevegone:temperate_grove",
-        "minecraft:forest",
-        "minecraft:flower_forest",
-        "minecraft:birch_forest",
-        "minecraft:old_growth_birch_forest",
-        "minecraft:dark_forest",
-        "minecraft:grove",
-        "biomeswevegone:aspen_boreal",
-        "biomeswevegone:black_forest",
-        "biomeswevegone:canadian_shield",
-        "biomeswevegone:cika_woods",
-        "biomeswevegone:coniferous_forest",
-        "biomeswevegone:dacite_ridges",
-        "biomeswevegone:ebony_woods",
-        "biomeswevegone:enchanted_tangle",
-        "biomeswevegone:eroded_borealis",
-        "biomeswevegone:forgotten_forest",
-        "biomeswevegone:frosted_coniferous_forest",
-        "biomeswevegone:howling_peaks",
-        "biomeswevegone:orchard",
-        "biomeswevegone:overgrowth_woodlands",
-        "biomeswevegone:redwood_thicket",
-        "biomeswevegone:sakura_grove",
-        "biomeswevegone:skyris_vale",
-        "biomeswevegone:weeping_witch_forest",
-        "biomeswevegone:zelkova_forest",
-        "minecraft:taiga",
-        "minecraft:snowy_taiga",
-        "minecraft:old_growth_pine_taiga",
-        "minecraft:old_growth_spruce_taiga",
-        "biomeswevegone:frosted_taiga",
-        "biomeswevegone:maple_taiga"
-      ]
+      "is_disabled": true
     },
     {
       "name": "toxony:large_silver_mine",

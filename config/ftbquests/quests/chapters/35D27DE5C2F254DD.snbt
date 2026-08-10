@@ -950,12 +950,22 @@
 		}
 		{
 			dependencies: ["05A49A123E4BBBE5"]
+			icon: {
+				id: "mou_tweaks:note_seal_1"
+			}
 			id: "6A04B9E5A6B3CB2D"
+			rewards: [{
+				id: "6FC0A251A201F5BD"
+				item: {
+					count: 1
+					id: "mou_tweaks:note_seal_1"
+				}
+				type: "item"
+			}]
 			shape: "story"
 			tasks: [{
-				id: "399BA65185F59312"
-				item: { count: 1, id: "mou_tweaks:note_seal_1" }
-				type: "item"
+				id: "5DEBE076D4F2E6C7"
+				type: "checkmark"
 			}]
 			x: -3.0d
 			y: -1.0d
@@ -1034,7 +1044,18 @@
 		}
 		{
 			dependencies: ["05A49A123E4BBBE5"]
+			icon: {
+				id: "mou_tweaks:charm_of_melody_broken"
+			}
 			id: "297FCC1E7A2A6D41"
+			rewards: [{
+				id: "3ED73E7221A35204"
+				item: {
+					count: 1
+					id: "mou_tweaks:charm_of_melody_broken"
+				}
+				type: "item"
+			}]
 			shape: "story"
 			tasks: [{
 				id: "27DF327F4C80B8E6"
