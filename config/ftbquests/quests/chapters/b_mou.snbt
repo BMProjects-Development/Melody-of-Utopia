@@ -89,7 +89,7 @@
 				id: "460C44FE8BF89E26"
 				type: "checkmark"
 			}]
-			x: -3.0d
+			x: -4.5d
 			y: 1.0d
 		}
 		{
@@ -103,7 +103,7 @@
 				id: "59E84122B7648736"
 				type: "checkmark"
 			}]
-			x: 2.0d
+			x: 4.0d
 			y: 2.0d
 		}
 		{
@@ -143,7 +143,7 @@
 				type: "checkmark"
 			}]
 			x: 2.0d
-			y: -3.5d
+			y: -4.0d
 		}
 		{
 			dependencies: ["7CA614F154527BE8"]
@@ -184,7 +184,7 @@
 				id: "417F40C91F270D08"
 				type: "checkmark"
 			}]
-			x: 3.0d
+			x: 4.5d
 			y: 1.0d
 		}
 		{
@@ -195,7 +195,7 @@
 				id: "1686BD6CF1ADBD47"
 				type: "checkmark"
 			}]
-			x: 3.5d
+			x: 4.0d
 			y: -2.0d
 		}
 		{
@@ -248,7 +248,7 @@
 				id: "5BA34C81FFFB7684"
 				type: "checkmark"
 			}]
-			x: -1.0d
+			x: -1.5d
 			y: 4.5d
 		}
 		{
@@ -259,7 +259,7 @@
 				id: "22DC213776EDE6AF"
 				type: "checkmark"
 			}]
-			x: 1.0d
+			x: 1.5d
 			y: 4.5d
 		}
 		{
@@ -273,7 +273,7 @@
 				id: "06DB273360508817"
 				type: "checkmark"
 			}]
-			x: -2.0d
+			x: -4.0d
 			y: 2.0d
 		}
 		{

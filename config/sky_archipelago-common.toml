@@ -9,7 +9,7 @@ minIslandRadius = 128
 #Maximum horizontal island radius in blocks.
 # Default: 75
 # Range: 8 ~ 500
-maxIslandRadius = 192
+maxIslandRadius = 500
 #How island radius sizes are selected. RANDOM preserves global min/max behavior, SPECIFIC uses small/medium/large bands.
 #Allowed Values: RANDOM, SPECIFIC
 islandSizeMode = "SPECIFIC"
@@ -80,7 +80,7 @@ veryHighBandCenterOffset = 12
 #Average spacing between island clusters in blocks.
 # Default: 96
 # Range: 32 ~ 2000
-clusterSpacing = 96
+clusterSpacing = 250
 #Multiplier for island top-surface height variation. Higher values create rougher, less flat tops.
 # Default: 1.0
 # Range: 0.0 ~ 40.0
@@ -253,7 +253,7 @@ skyStructureCategoryOverrides = ["minecraft:pillager_outpost=SURFACE_SKY", "mine
 #Maximum vertical island thickness in blocks. Prevents giant islands from becoming too tall/deep.
 # Default: 140
 # Range: 24 ~ 1024
-maxIslandThicknessBlocks = 140
+maxIslandThicknessBlocks = 200
 #Cluster spacing mode. CONSISTENT uses fixed spacing. DYNAMIC picks deterministic per-world spacing from min/max.
 #Allowed Values: CONSISTENT, DYNAMIC
 clusterSpacingMode = "CONSISTENT"
@@ -304,9 +304,9 @@ defaultSurfaceThrottleRegionSizeChunks = 32
 #Whether Sky Archipelago custom structure placement/support rules are enabled.
 customStructureRulesEnabled = true
 #Whether satellite/spire companion islands generate around anchor islands.
-clusterCompanionIslandsEnabled = true
+clusterCompanionIslandsEnabled = false
 #Whether anchor islands use extra fragmentation features that create small outcroppings/debris.
-anchorFragmentationEnabled = true
+anchorFragmentationEnabled = false
 #Whether island clusters should be skipped when sampled biome is ocean.
 disableIslandsOverOceanBiomes = false
 #Whether vanilla shipwrecks may bypass their native biome restrictions and spawn anywhere.
