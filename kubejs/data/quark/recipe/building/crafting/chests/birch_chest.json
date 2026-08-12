@@ -1,0 +1,27 @@
+{
+  "type": "refurbished_furniture:workbench_constructing",
+  "materials": [
+    {
+      "count": 22,
+      "ingredient": {
+        "item": "minecraft:birch_planks"
+      }
+    },
+    {
+      "count": 3,
+      "ingredient": {
+        "item": "ytech:iron_rod"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "tag": "minecraft:wooden_buttons"
+      }
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "quark:birch_chest"
+  }
+}

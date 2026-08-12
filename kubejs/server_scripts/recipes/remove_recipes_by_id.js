@@ -43,6 +43,7 @@ ServerEvents.recipes(event => {
 	'ytech:cherry_planks',
 	'ytech:crimson_planks',
 	'ytech:warped_planks',
+	'ytech:bamboo_planks',
 	
 	'roots:mortar/bonemeal_from_bones',
 	'roots:mortar/bonemeal_from_bones_2',
@@ -61,8 +62,35 @@ ServerEvents.recipes(event => {
 	
 	'quark:tweaks/crafting/utility/bent/paper',
 	'quark:tweaks/smelting/bone_meal_utility',
+	'quark:building/chests/acacia_chest_wood',
+	'quark:building/chests/oak_chest_wood',
+	'quark:building/chests/dark_oak_chest_wood',
+	'quark:building/chests/warped_chest_wood',
+	'quark:building/chests/crimson_chest_wood',
+	'quark:building/chests/bamboo_chest_wood',
+	'quark:building/chests/spruce_chest_wood',
+	'quark:building/chests/cherry_chest_wood',
+	'quark:building/chests/mangrove_chest_wood',
+	'quark:building/chests/birch_chest_wood',
+	'quark:building/chests/jungle_chest_wood',
+	'quark:world/crafting/woodsets/azalea/azalea_chest_wood',
+	'quark:world/crafting/woodsets/blossom/blossom_chest_wood',
+	'quark:world/crafting/woodsets/ancient/ancient_chest_wood',
 	
-	'biomeswevegone:birch_planks_from_palo_verde_logs'
+	'biomeswevegone:birch_planks_from_palo_verde_logs',
+	
+	'sophisticatedstorage:acacia_chest',
+	'sophisticatedstorage:birch_chest',
+	'sophisticatedstorage:crimson_chest',
+	'sophisticatedstorage:dark_oak_chest',
+	'sophisticatedstorage:jungle_chest',
+	'sophisticatedstorage:oak_chest',
+	// 'sophisticatedstorage:generic_chest',
+	'sophisticatedstorage:spruce_chest',
+	'sophisticatedstorage:warped_chest',
+	'sophisticatedstorage:mangrove_chest',
+	'sophisticatedstorage:cherry_chest',
+	'sophisticatedstorage:bamboo_chest'
   ]
   
   recipesToRemove.forEach(id => {
