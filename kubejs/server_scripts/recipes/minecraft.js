@@ -101,4 +101,10 @@ ServerEvents.recipes(event => {
 	])
 	
 	
+	event.shapeless('minecraft:flint', [
+		'#c:gravels',
+		'#c:gravels',
+		'#c:gravels'
+	])
+	
 })

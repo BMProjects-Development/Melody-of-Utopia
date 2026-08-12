@@ -49,6 +49,11 @@ ServerEvents.recipes(event => {
 	'roots:mortar/bonemeal_from_bones_3',
 	'roots:mortar/bonemeal_from_bones_4',
 	'roots:mortar/bonemeal_from_bones_5',
+	'roots:mortar/flint_from_gravel',
+	'roots:mortar/flint_from_gravel_2',
+	'roots:mortar/flint_from_gravel_3',
+	'roots:mortar/flint_from_gravel_4',
+	'roots:mortar/flint_from_gravel_5',
 	
 	'undergarden:stonecutter_from_shiverstone',
 	'undergarden:stonecutter_from_depthrock',
