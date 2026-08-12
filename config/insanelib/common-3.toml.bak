@@ -39,3 +39,7 @@
 	"Time control integration" = true
 	#If true, also prevents seasons from advancing if no players are online with Serene Seasons installed. This needs to be disabled in order to allow to set the gamerule again.
 	"Serene seasons integration" = true
+
+#Set and use some tags to get and set some mobs properties. E.g. cause fire explosion for mobs, or get current light level.
+[Tags]
+	"Apply no ammo consumption to pillagers" = false
