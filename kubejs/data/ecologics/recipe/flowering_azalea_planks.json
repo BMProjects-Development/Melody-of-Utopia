@@ -1,0 +1,15 @@
+{
+  "type": "ytech:remaining_shapeless_crafting",
+  "ingredients": [
+    {
+      "tag": "ecologics:flowering_azalea_logs"
+    },
+    {
+      "tag": "c:saws"
+    }
+  ],
+  "result": {
+    "count": 3,
+    "id": "ecologics:flowering_azalea_planks"
+  }
+}

@@ -33,6 +33,16 @@ ServerEvents.recipes(event => {
 	'ytech:gold_axe_head_part_from_mold',
 	'ytech:gold_pickaxe_head_part_from_mold',
 	'ytech:gold_sword_blade_part_from_mold',
+	'ytech:oak_planks',
+	'ytech:spruce_planks',
+	'ytech:birch_planks',
+	'ytech:jungle_planks',
+	'ytech:acacia_planks',
+	'ytech:dark_oak_planks',
+	'ytech:mangrove_planks',
+	'ytech:cherry_planks',
+	'ytech:crimson_planks',
+	'ytech:warped_planks',
 	
 	'roots:mortar/bonemeal_from_bones',
 	'roots:mortar/bonemeal_from_bones_2',
@@ -45,7 +55,9 @@ ServerEvents.recipes(event => {
 	'undergarden:stonecutter_from_tremblecrust',
 	
 	'quark:tweaks/crafting/utility/bent/paper',
-	'quark:tweaks/smelting/bone_meal_utility'
+	'quark:tweaks/smelting/bone_meal_utility',
+	
+	'biomeswevegone:birch_planks_from_palo_verde_logs'
   ]
   
   recipesToRemove.forEach(id => {

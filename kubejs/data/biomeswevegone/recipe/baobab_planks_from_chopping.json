@@ -1,0 +1,14 @@
+{
+  "type": "ytech:chopping",
+  "hitCount": 3,
+  "ingredient": {
+    "tag": "biomeswevegone:baobab_logs"
+  },
+  "result": {
+    "count": 2,
+    "id": "biomeswevegone:baobab_planks"
+  },
+  "tool": {
+    "tag": "minecraft:axes"
+  }
+}
