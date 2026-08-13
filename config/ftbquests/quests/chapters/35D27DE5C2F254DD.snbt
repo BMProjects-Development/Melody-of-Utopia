@@ -783,6 +783,7 @@
 		}
 		{
 			dependencies: ["05A49A123E4BBBE5"]
+			hide_until_deps_complete: true
 			icon: {
 				id: "mou_tweaks:broken_transmitter"
 			}
@@ -929,6 +930,7 @@
 		}
 		{
 			dependencies: ["171754CFAAEB8DE6"]
+			hide_until_deps_complete: true
 			id: "31461F95748CA944"
 			shape: "story"
 			tasks: [{
@@ -940,6 +942,7 @@
 		}
 		{
 			dependencies: ["6F7FE5EA2D35971B"]
+			hide_until_deps_complete: true
 			id: "171754CFAAEB8DE6"
 			shape: "story"
 			tasks: [{
@@ -966,6 +969,7 @@
 		}
 		{
 			dependencies: ["4D8F2EB6FF90D551"]
+			hide_until_deps_complete: true
 			id: "1658E1EB397D9E67"
 			shape: "story"
 			tasks: [{
@@ -977,6 +981,7 @@
 		}
 		{
 			dependencies: ["1658E1EB397D9E67"]
+			hide_until_deps_complete: true
 			id: "750E00E766E69612"
 			shape: "story"
 			tasks: [{
@@ -988,6 +993,7 @@
 		}
 		{
 			dependencies: ["750E00E766E69612"]
+			hide_until_deps_complete: true
 			id: "0BF0C4495D404421"
 			shape: "story"
 			tasks: [{
@@ -999,6 +1005,7 @@
 		}
 		{
 			dependencies: ["05A49A123E4BBBE5"]
+			hide_until_deps_complete: true
 			icon: {
 				id: "mou_tweaks:note_seal_1"
 			}
@@ -1081,6 +1088,7 @@
 		}
 		{
 			dependencies: ["4D8F2EB6FF90D551"]
+			hide_until_deps_complete: true
 			id: "6E4C72C68461837E"
 			shape: "story"
 			size: 1.0d
@@ -1093,6 +1101,7 @@
 		}
 		{
 			dependencies: ["05A49A123E4BBBE5"]
+			hide_until_deps_complete: true
 			icon: {
 				id: "mou_tweaks:charm_of_melody_broken"
 			}
