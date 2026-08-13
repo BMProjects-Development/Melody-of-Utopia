@@ -3,13 +3,13 @@ type = fancymenu_layout
 layout-meta {
   identifier = select_world_screen
   render_custom_elements_behind_vanilla = false
-  last_edited_time = 1785573557559
+  last_edited_time = 1786652117268
   is_enabled = true
   randommode = false
   randomgroup = 1
   randomonlyfirsttime = false
   layout_index = 0
-  [loading_requirement_container_meta:2931c19c-71c1-437d-b052-73e8295ea594-1785573508259] = [groups:][instances:]
+  [loading_requirement_container_meta:d1866bc6-b184-4f16-8efb-a1a56a27d175-1786652027511] = [groups:][instances:]
 }
 
 menu_background {
@@ -60,8 +60,8 @@ menu_background {
 }
 
 menu_background {
-  instance_identifier = a74dc78e-9e66-4c82-b99f-b66847def606-1785573508259
-  background_type = video_mcef
+  instance_identifier = ccc1dcee-fb79-4102-80b1-43146690d25e-1786652027512
+  background_type = video_rinku
   show_background = false
   loop = false
   volume = 1.0

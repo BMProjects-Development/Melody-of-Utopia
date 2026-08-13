@@ -22,6 +22,7 @@
 	quests: [
 		{
 			dependencies: ["67A39D30E69F5A1B"]
+			hide_until_deps_complete: true
 			id: "7CA614F154527BE8"
 			size: 1.5d
 			tasks: [{

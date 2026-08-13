@@ -12,6 +12,9 @@
 	fallback_locale: "en_us"
 	grid_scale: 0.5d
 	hide_excluded_quests: false
+	icon: {
+		id: "coolmadness:charm_of_melody"
+	}
 	lock_message: ""
 	loot_crate_no_drop: {
 		boss: 0

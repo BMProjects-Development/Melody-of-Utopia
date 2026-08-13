@@ -22,6 +22,7 @@
 	quests: [
 		{
 			dependencies: ["67A39D30E69F5A1B"]
+			hide_until_deps_complete: true
 			id: "115828F4854C6D8B"
 			size: 2.0d
 			tasks: [{
@@ -29,26 +30,108 @@
 				type: "checkmark"
 			}]
 			x: 0.0d
-			y: 0.0d
+			y: -0.5d
 		}
 		{
+			dependencies: ["115828F4854C6D8B"]
+			hide_dependency_lines: true
 			id: "6255D594BE77DCBE"
 			tasks: [{
 				id: "64935689E2F4829D"
 				type: "checkmark"
 			}]
-			x: 2.5d
-			y: 0.0d
+			x: 1.5d
+			y: -2.5d
 		}
 		{
+			dependencies: ["115828F4854C6D8B"]
+			hide_dependency_lines: true
 			id: "6AE94F79A1D64397"
 			size: 1.0d
 			tasks: [{
 				id: "1686BD6CF1ADBD47"
 				type: "checkmark"
 			}]
-			x: -2.5d
-			y: 0.0d
+			x: 5.5d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"115828F4854C6D8B"
+				"6A04B9E5A6B3CB2D"
+			]
+			hide_dependency_lines: true
+			hide_until_deps_complete: true
+			icon: {
+				id: "mou_tweaks:note_seal_1"
+			}
+			id: "56D670E82C75BF40"
+			rewards: [{
+				id: "7E047F55CAF8AB5D"
+				item: {
+					count: 1
+					id: "mou_tweaks:note_seal_1"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "199716B08A142936"
+				type: "checkmark"
+			}]
+			x: -3.5d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"115828F4854C6D8B"
+				"297FCC1E7A2A6D41"
+			]
+			hide_dependency_lines: true
+			hide_until_deps_complete: true
+			icon: {
+				id: "mou_tweaks:charm_of_melody_broken"
+			}
+			id: "53CC878999AE5B19"
+			rewards: [{
+				id: "082E7D2E11773408"
+				item: {
+					count: 1
+					id: "mou_tweaks:charm_of_melody_broken"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "397B34F6EA0C7BC5"
+				type: "checkmark"
+			}]
+			x: -5.5d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"115828F4854C6D8B"
+				"6F7FE5EA2D35971B"
+			]
+			hide_dependency_lines: true
+			hide_until_deps_complete: true
+			icon: {
+				id: "mou_tweaks:transmitter"
+			}
+			id: "16634D39B02EA314"
+			rewards: [{
+				id: "701055A3F2D93371"
+				item: {
+					count: 1
+					id: "mou_tweaks:broken_transmitter"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "092D2AA102BB7526"
+				type: "checkmark"
+			}]
+			x: -1.5d
+			y: -2.5d
 		}
 	]
 }

@@ -53,6 +53,7 @@
 	quests: [
 		{
 			dependencies: ["67A39D30E69F5A1B"]
+			hide_until_deps_complete: true
 			id: "3CC615CC88E197B9"
 			size: 1.3d
 			tasks: [
@@ -201,6 +202,7 @@
 		}
 		{
 			dependencies: ["7FB227245ACAC0D2"]
+			hide_until_deps_complete: true
 			id: "4A67E1707E7FECFE"
 			tasks: [
 				{
@@ -540,6 +542,7 @@
 				"742AE7EBA3B37517"
 				"7DBF46AF8B2CDBA3"
 			]
+			hide_until_deps_complete: true
 			icon: {
 				id: "mou_tweaks:modularium_ore"
 			}
@@ -767,6 +770,7 @@
 		}
 		{
 			dependencies: ["67A39D30E69F5A1B"]
+			hide_until_deps_complete: true
 			id: "05A49A123E4BBBE5"
 			shape: "story"
 			size: 1.3d
@@ -779,7 +783,18 @@
 		}
 		{
 			dependencies: ["05A49A123E4BBBE5"]
+			icon: {
+				id: "mou_tweaks:broken_transmitter"
+			}
 			id: "6F7FE5EA2D35971B"
+			rewards: [{
+				id: "2BA99853B6890330"
+				item: {
+					count: 1
+					id: "mou_tweaks:broken_transmitter"
+				}
+				type: "item"
+			}]
 			shape: "story"
 			tasks: [{
 				id: "3A9920E1286C78E8"
@@ -937,12 +952,14 @@
 		{
 			dependencies: ["295366864C3A8BF1"]
 			hide_dependency_lines: true
+			hide_until_deps_complete: true
 			id: "4D8F2EB6FF90D551"
 			shape: "story"
 			size: 1.3d
 			tasks: [{
-				id: "493C3A934A237DE0"
-				type: "checkmark"
+				id: "24C26D1BB1B9009A"
+				item: { count: 1, id: "mou_tweaks:transmitter" }
+				type: "item"
 			}]
 			x: 54.0d
 			y: 0.0d
@@ -1179,6 +1196,7 @@
 		}
 		{
 			dependencies: ["70F267B8A3ECCDE2"]
+			hide_until_deps_complete: true
 			id: "55A8CA7B0418DE7F"
 			tasks: [{
 				count: 4L
@@ -1379,6 +1397,7 @@
 		}
 		{
 			dependencies: ["1A49380B89A3F5F7"]
+			hide_until_deps_complete: true
 			id: "1836F492CDC1D6F9"
 			tasks: [{
 				id: "3D2417B1CCAE6976"
@@ -1524,6 +1543,7 @@
 		}
 		{
 			dependencies: ["14B40C274CE4ED64"]
+			hide_until_deps_complete: true
 			id: "1EAB3424A123D282"
 			rewards: [{
 				exclude_from_claim_all: true

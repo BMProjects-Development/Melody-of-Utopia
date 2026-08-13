@@ -48,6 +48,16 @@
 			x: 1.5d
 			y: -3.0d
 		}
+		{
+			click_action: "none:"
+			height: 3.0d
+			id: "5EC11959E4C1C575"
+			image: "mou:textures/header.png"
+			rotation: 0.0d
+			width: 10.0d
+			x: 0.0d
+			y: -5.0d
+		}
 	]
 	order_index: 0
 	quest_links: [ ]
@@ -77,6 +87,16 @@
 			}]
 			x: 0.0d
 			y: -2.0d
+		}
+		{
+			dependencies: ["67A39D30E69F5A1B"]
+			id: "54262ED8FF93712C"
+			tasks: [{
+				id: "46074D6804DC1542"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 2.0d
 		}
 	]
 }

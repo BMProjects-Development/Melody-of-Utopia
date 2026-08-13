@@ -66,6 +66,22 @@ ServerEvents.recipes(event => {
 		A: '#c:stones',
 		B: '#c:hammers'
 	  }).damageIngredient('#c:hammers');
+	  
+	  
+	event.recipes.kubejs.shaped(
+	  Item.of('mou_tweaks:transmitter'), 
+	  [
+	    'CBD',
+		'BAB',
+		'EBC'
+	  ], 
+	  {
+		A: 'mou_tweaks:broken_transmitter',
+		B: '#c:ingots/steel',
+		C: '#c:bolts',
+		D: '#c:hammers',
+		E: '#c:files'
+	  }).damageIngredient('#c:hammers').damageIngredient('#c:files');
 	
 	
 })
