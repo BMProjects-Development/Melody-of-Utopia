@@ -1,0 +1,38 @@
+{
+  "type": "ytech:workspace_crafting",
+  "key": {
+    "A": {
+      "tag": "minecraft:planks"
+    },
+    "B": {
+      "tag": "minecraft:wooden_slabs"
+    },
+    "C": {
+      "tag": "c:bolts"
+    }
+  },
+  "pattern": {
+    "bottom": [
+      "AAA",
+      "AAA",
+      "AAA"
+    ],
+    "middle": [
+      "AAA",
+      "A A",
+      "AAA"
+    ],
+    "top": [
+      "CBC",
+      "BBB",
+      "CBC"
+    ]
+  },
+  "result": {
+    "count": 1,
+    "id": "minecraft:barrel"
+  },
+  "tool": {
+    "tag": "minecraft:axes"
+  }
+}

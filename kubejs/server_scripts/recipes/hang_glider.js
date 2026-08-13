@@ -6,31 +6,31 @@ ServerEvents.recipes(event => {
 	  Item.of('hangglider:glider_framework'), 
 	  [
 	    'BCB',
-		'C C',
+		'CDC',
 		'AAA'
 	  ], 
 	  {
 		A: '#c:plates/iron',
 		B: '#c:bolts/iron',
-		C: '#c:rods/iron'
-	  }
-	)
+		C: '#c:rods/iron',
+		D: '#c:files'
+	  }).damageIngredient('#c:files');
 	
 	
 	event.remove({output: 'hangglider:glider_wing'})
 	event.shaped(
 	  Item.of('hangglider:glider_wing'), 
 	  [
-	    '  A',
+	    'D A',
 		' AB',
 		'ABC'
 	  ], 
 	  {
 		A: '#c:rods/wooden',
 		B: '#c:leathers',
-		C: '#ytech:leather_strips'
-	  }
-	)
+		C: '#ytech:leather_strips',
+		D: 'ytech:bone_needle'
+	  }).damageIngredient('ytech:bone_needle');
 	
 	
 })

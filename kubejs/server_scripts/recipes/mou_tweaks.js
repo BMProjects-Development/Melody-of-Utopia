@@ -13,8 +13,7 @@ ServerEvents.recipes(event => {
 	  {
 		A: '#c:stones',
 		B: '#c:hammers'
-	  }
-	).damageIngredient('#c:hammers');
+	  }).damageIngredient('#c:hammers');
 	
 	
 	event.recipes.kubejs.shaped(
@@ -27,8 +26,7 @@ ServerEvents.recipes(event => {
 	  {
 		A: '#c:stones',
 		B: '#c:hammers'
-	  }
-	).damageIngredient('#c:hammers');
+	  }).damageIngredient('#c:hammers');
 	
 	
 	event.recipes.kubejs.shaped(
@@ -41,8 +39,7 @@ ServerEvents.recipes(event => {
 	  {
 		A: '#c:stones',
 		B: '#c:hammers'
-	  }
-	).damageIngredient('#c:hammers');
+	  }).damageIngredient('#c:hammers');
 	
 	
 	event.recipes.kubejs.shaped(
@@ -55,8 +52,7 @@ ServerEvents.recipes(event => {
 	  {
 		A: '#c:stones',
 		B: '#c:hammers'
-	  }
-	).damageIngredient('#c:hammers');
+	  }).damageIngredient('#c:hammers');
 	
 	
 	event.recipes.kubejs.shaped(
@@ -69,8 +65,7 @@ ServerEvents.recipes(event => {
 	  {
 		A: '#c:stones',
 		B: '#c:hammers'
-	  }
-	).damageIngredient('#c:hammers');
+	  }).damageIngredient('#c:hammers');
 	
 	
 })

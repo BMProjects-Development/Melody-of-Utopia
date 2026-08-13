@@ -172,7 +172,7 @@
 
 	#Gives mobs a chance to negate damage when equipped with a shield. Only entity types in `enhancedai:mobs/can_equip_shield` tag will be equipped a shield.
 	[Mobs.Shielding]
-		"Chance to equip" = 0.08
+		"Chance to equip" = 0.05
 
 	#Endermen will make the player's item fall from his hands. Add/remove mobs via the enhancedai:mobs/can_disrupt_item entity type tag
 	[Mobs."Item disruption"]
@@ -342,7 +342,7 @@
 				"Easy/Peaceful" = 0.25
 				# Default: 0.1
 				# Range: 0.0 ~ 1.0
-				Normal = 0.1
+				Normal = 0.18
 				# Default: 0.05
 				# Range: 0.0 ~ 1.0
 				Hard = 0.04
@@ -351,11 +351,11 @@
 			#Mobs in the entity type tag `enhancedai:mobs/targeting/alert_nearby` will alert nearby mobs in this range and target the player.
 			# Default: 32
 			# Range: > 0
-			Range = 32
+			Range = 20
 			#If a mob can be alerted.
 			# Default: 0.5
 			# Range: 0.0 ~ 1.0
-			"Chance for mob to be able to" = 0.5
+			"Chance for mob to be able to" = 0.3
 
 	#Let mobs use ender pearls as long as they have them in the off hand and when far enough from the target. Only mobs in the enhancedai:mobs/can_equip_pearl entity type tag will try to be equipped ender pearls.
 	[Mobs."Pearler mobs"]
@@ -390,7 +390,7 @@
 		#Chance for a mob to become a leader. Leader mobs have a high chance to spawn reinforcements.
 		# Default: 0.02
 		# Range: 0.0 ~ 1.0
-		"Leader chance" = 0.03
+		"Leader chance" = 0.015
 		#At this damage, the chance to spawn reinforcements is 100% of the attribute, otherwise is scaled. E.g. with this set to 6 and enhancedai:spawn_reinforcements_chance attribute set to 0.5 the chance to spawn reinforcements is 50% at 6 damage, 25% at 3 damage or 100% at 12 damage. Set to 0 to disable scaling with damage. This is damage before resistances (armor, etc).
 		# Default: 6.0
 		# Range: 0.0 ~ 1.7976931348623157E308
@@ -398,7 +398,7 @@
 		#How much is enhancedai:spawn_reinforcements_chance reduced by each time a reinforcement is spawned.
 		# Default: 0.05
 		# Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
-		"Charge per spawn" = 0.05
+		"Charge per spawn" = 0.15
 		# Default: 1.0
 		# Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
 		"Leader spawn reinforcements chance" = 1.0
@@ -537,7 +537,7 @@
 		#Damage when the projectiles hits a mob. The damage is set for normal difficulty. Hard difficulty gets +50% damage and Easy gets (-50% + 1) damage.
 		# Default: 3.0
 		# Range: 0.0 ~ 128.0
-		Damage = 3.0
+		Damage = 2.0
 		#If true, throwers will gain a speed boost when they hit the target but 5 seconds will be added to to cooldown.
 		"Apply speed" = true
 
@@ -565,7 +565,7 @@
 			#How many ticks of slowness are applied to the target hit by the web?
 			# Default: 120
 			# Range: 0 ~ 6000
-			Duration = 120
+			Duration = 80
 			#How many levels of slowness are applied to the target hit by the web?
 			# Default: 0
 			# Range: 0 ~ 128
@@ -1149,7 +1149,7 @@
 			"Easy/Peaceful" = 6.0
 			# Default: 5.0
 			# Range: 0.0 ~ 30.0
-			Normal = 5.0
+			Normal = 6.5
 			# Default: 3.0
 			# Range: 0.0 ~ 30.0
 			Hard = 3.0

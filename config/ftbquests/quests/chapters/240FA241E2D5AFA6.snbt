@@ -7,7 +7,48 @@
 		id: "roots:enchanted_turf"
 	}
 	id: "240FA241E2D5AFA6"
-	images: [ ]
+	images: [
+		{
+			click_action: "open_uri:https://t.me/BMProjects"
+			height: 1.0d
+			id: "6E7980CFBD460332"
+			image: "mou:textures/telegram.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -2.0d
+			y: -2.0d
+		}
+		{
+			click_action: "open_uri:https://discord.gg/9GWKBVw3Ty"
+			height: 1.0d
+			id: "4E77FC1681E74DB7"
+			image: "mou:textures/discord.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -1.5d
+			y: -3.0d
+		}
+		{
+			click_action: "open_uri:https://boosty.to/barmaxx"
+			height: 1.0d
+			id: "45C74561148438DF"
+			image: "mou:textures/boosty.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			click_action: "open_uri:https://github.com/BMProjects-Development"
+			height: 1.0d
+			id: "2D0C817949E5F7C0"
+			image: "mou:textures/github.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: 1.5d
+			y: -3.0d
+		}
+	]
 	order_index: 0
 	quest_links: [ ]
 	quests: [
@@ -24,6 +65,12 @@
 		{
 			dependencies: ["67A39D30E69F5A1B"]
 			id: "7D911ED39C4CE0E2"
+			rewards: [{
+				auto: "invisible"
+				command: "/tellraw @a [\"\",{\"text\":\"A modpack created by the \"},{\"text\":\"BMProjects\",\"color\":\"green\",\"underlined\":true,\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://t.me/BMProjects\"},\"hoverEvent\":{\"action\":\"show_text\",\"value\":\"Open BMProjects Telegram\"}},{\"text\":\" team, with contributions from \"},{\"text\":\"Saudade Studio\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://t.me/saudade_studio\"},\"hoverEvent\":{\"action\":\"show_text\",\"value\":\"Open Saudade Studio Telegram\"}},{\"text\":\".\"}]"
+				id: "7990E90FD781B5D5"
+				type: "command"
+			}]
 			tasks: [{
 				id: "56D57D114A91CACA"
 				type: "checkmark"

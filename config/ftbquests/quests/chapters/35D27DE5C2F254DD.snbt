@@ -7,15 +7,47 @@
 		id: "minecraft:crafting_table"
 	}
 	id: "35D27DE5C2F254DD"
-	images: [{
-		height: 1.5d
-		id: "1DAC67BC4DF8ADEF"
-		image: "mou_tweaks:item/dimension_bar"
-		rotation: 0.0d
-		width: 1.5d
-		x: 41.0d
-		y: 0.0d
-	}]
+	images: [
+		{
+			height: 1.5d
+			id: "1DAC67BC4DF8ADEF"
+			image: "mou_tweaks:item/dimension_bar"
+			rotation: 0.0d
+			width: 1.5d
+			x: 41.0d
+			y: 0.0d
+		}
+		{
+			click_action: "none:"
+			height: 1.5d
+			id: "354C290D4A89A0C9"
+			image: "coolskills:item/book"
+			rotation: 0.0d
+			width: 1.5d
+			x: 6.0d
+			y: -6.0d
+		}
+		{
+			click_action: "none:"
+			height: 2.0d
+			id: "1E083A08290A8C1F"
+			image: "coolmadness:item/charm_of_melody"
+			rotation: 0.0d
+			width: 2.0d
+			x: 23.0d
+			y: 2.0d
+		}
+		{
+			click_action: "none:"
+			height: 2.0d
+			id: "18DA6405BD450813"
+			image: "mou_tweaks:item/note_seal_1"
+			rotation: 0.0d
+			width: 2.0d
+			x: 27.5d
+			y: 0.0d
+		}
+	]
 	order_index: 0
 	quest_links: [ ]
 	quests: [
@@ -1072,7 +1104,7 @@
 				item: { count: 1, id: "coolmadness:charm_of_melody" }
 				type: "item"
 			}]
-			x: 22.5d
+			x: 23.0d
 			y: 2.0d
 		}
 		{
@@ -1202,6 +1234,7 @@
 					type: "item"
 				}
 				{
+					count: 2L
 					id: "603DC5CA27A787FA"
 					item: { count: 1, id: "ytech:thatch_slab" }
 					type: "item"
@@ -1213,6 +1246,14 @@
 		{
 			dependencies: ["41A6AAE22137B870"]
 			id: "2139C65FE024FAEA"
+			rewards: [{
+				id: "0B6D4B3CBA3725DC"
+				item: {
+					count: 1
+					id: "ytech:flint_knife"
+				}
+				type: "item"
+			}]
 			tasks: [{
 				id: "205089DFC0A1EF6A"
 				item: { count: 1, id: "ytech:grass_bed" }
@@ -1499,34 +1540,6 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["14B40C274CE4ED64"]
-			id: "7C9F27237601D70B"
-			tasks: [
-				{
-					id: "0182728B712371AA"
-					item: { count: 1, id: "ytech:bronze_helmet" }
-					type: "item"
-				}
-				{
-					id: "51A00C965EF70E8B"
-					item: { count: 1, id: "ytech:bronze_chestplate" }
-					type: "item"
-				}
-				{
-					id: "05E23A0B25EBE310"
-					item: { count: 1, id: "ytech:bronze_leggings" }
-					type: "item"
-				}
-				{
-					id: "531917153DBA1E21"
-					item: { count: 1, id: "ytech:bronze_boots" }
-					type: "item"
-				}
-			]
-			x: 22.5d
-			y: -2.0d
-		}
-		{
 			dependencies: ["0172BC6231865BEC"]
 			id: "7FB227245ACAC0D2"
 			tasks: [
@@ -1740,6 +1753,14 @@
 		{
 			dependencies: ["6F7558A351C3F7D5"]
 			id: "20B3B3B579A99FD0"
+			rewards: [{
+				id: "09029722A356A325"
+				item: {
+					count: 1
+					id: "ytech:flint_spear"
+				}
+				type: "item"
+			}]
 			tasks: [{
 				id: "3C9FA82064821742"
 				item: { count: 1, id: "ytech:fire_pit" }
@@ -1792,6 +1813,17 @@
 				type: "item"
 			}]
 			x: 8.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["472CE8C4DBE8417B"]
+			id: "3210F64B505A808B"
+			tasks: [{
+				id: "620E8060AB811F8B"
+				item: { count: 1, id: "ytech:strainer" }
+				type: "item"
+			}]
+			x: 6.0d
 			y: 3.0d
 		}
 	]

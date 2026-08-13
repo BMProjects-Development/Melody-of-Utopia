@@ -1,0 +1,15 @@
+{
+  "type": "productivemetalworks:item_casting",
+  "cast": {
+    "item": "mou_tweaks:pickaxe_head_cast"
+  },
+  "consume_cast": false,
+  "fluid": {
+    "amount": 270,
+    "tag": "c:molten_lead"
+  },
+  "result": {
+    "count": 1,
+    "id": "ytech:lead_pickaxe_head_part"
+  }
+}

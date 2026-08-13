@@ -7,7 +7,16 @@
 		id: "mou_tweaks:undergarden_world_eye"
 	}
 	id: "25E12BD00AC9ECE8"
-	images: [ ]
+	images: [{
+		click_action: "none:"
+		height: 12.0d
+		id: "5B780603E4376F2B"
+		image: "coolskills:textures/gui/book.png"
+		rotation: 0.0d
+		width: 19.0d
+		x: 0.0d
+		y: 0.0d
+	}]
 	order_index: 2
 	quest_links: [ ]
 	quests: [
@@ -29,6 +38,16 @@
 				type: "checkmark"
 			}]
 			x: 2.5d
+			y: 0.0d
+		}
+		{
+			id: "6AE94F79A1D64397"
+			size: 1.0d
+			tasks: [{
+				id: "1686BD6CF1ADBD47"
+				type: "checkmark"
+			}]
+			x: -2.5d
 			y: 0.0d
 		}
 	]

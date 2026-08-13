@@ -44,6 +44,15 @@ ServerEvents.recipes(event => {
 	'ytech:crimson_planks',
 	'ytech:warped_planks',
 	'ytech:bamboo_planks',
+	'ytech:copper_helmet',
+	'ytech:copper_chestplate',
+	'ytech:copper_leggings',
+	'ytech:copper_boots',
+	'ytech:copper_sword',
+	'ytech:copper_pickaxe',
+	'ytech:copper_axe',
+	'ytech:copper_shovel',
+	'ytech:copper_hoe',
 	
 	'roots:mortar/bonemeal_from_bones',
 	'roots:mortar/bonemeal_from_bones_2',
@@ -85,12 +94,24 @@ ServerEvents.recipes(event => {
 	'sophisticatedstorage:dark_oak_chest',
 	'sophisticatedstorage:jungle_chest',
 	'sophisticatedstorage:oak_chest',
-	// 'sophisticatedstorage:generic_chest',
+	'sophisticatedstorage:generic_chest',
 	'sophisticatedstorage:spruce_chest',
 	'sophisticatedstorage:warped_chest',
 	'sophisticatedstorage:mangrove_chest',
 	'sophisticatedstorage:cherry_chest',
-	'sophisticatedstorage:bamboo_chest'
+	'sophisticatedstorage:bamboo_chest',
+	'sophisticatedstorage:generic_barrel',
+	'sophisticatedstorage:acacia_barrel',
+	'sophisticatedstorage:birch_barrel',
+	'sophisticatedstorage:crimson_barrel',
+	'sophisticatedstorage:dark_oak_barrel',
+	'sophisticatedstorage:jungle_barrel',
+	'sophisticatedstorage:oak_barrel',
+	'sophisticatedstorage:spruce_barrel',
+	'sophisticatedstorage:warped_barrel',
+	'sophisticatedstorage:mangrove_barrel',
+	'sophisticatedstorage:cherry_barrel',
+	'sophisticatedstorage:bamboo_barrel'
   ]
   
   recipesToRemove.forEach(id => {

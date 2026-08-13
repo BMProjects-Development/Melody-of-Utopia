@@ -13,7 +13,43 @@ ServerEvents.recipes(event => {
     ], {
         A: 'ytech:grass_twine',
         B: 'mou_tweaks:bark'
-    })	
+    })
+	
+	
+	event.remove({output: 'ytech:fire_pit'})
+    event.shaped('ytech:fire_pit', [
+        'AA',
+        'BB'
+    ], {
+        A: 'mou_tweaks:bark',
+        B: '#ytech:pebbles'
+    })
+	
+	
+	event.remove({output: 'ytech:thatch'})
+	event.shapeless('ytech:thatch', [
+		'ytech:grass_fibers',
+		'ytech:grass_fibers',
+		'ytech:grass_fibers',
+		'ytech:grass_fibers'
+	])
+	
+	
+	event.remove({output: 'ytech:thatch_slab'})
+	event.shapeless('2x ytech:thatch_slab', [
+		'ytech:thatch',
+		'ytech:thatch'
+	])
+	
+	
+	event.remove({output: 'ytech:grass_bed'})
+    event.shaped('ytech:grass_bed', [
+        'AA',
+        'BB'
+    ], {
+        A: 'ytech:grass_fibers',
+        B: 'ytech:thatch_slab'
+    })
 	
 	
 })
