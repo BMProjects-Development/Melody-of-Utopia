@@ -65,6 +65,12 @@
 		{
 			dependencies: ["7CA614F154527BE8"]
 			hide_dependency_lines: true
+			icon: {
+				components: {
+					"gateways:gateway": "gateways:hellish_fortress"
+				}
+				id: "gateways:gate_pearl"
+			}
 			id: "2F2698933F571825"
 			size: 1.25d
 			tasks: [{
@@ -303,6 +309,9 @@
 		{
 			dependencies: ["7CA614F154527BE8"]
 			hide_dependency_lines: true
+			icon: {
+				id: "geore:emerald_cluster"
+			}
 			id: "2D6F8BC1E1C180CC"
 			size: 1.0d
 			tasks: [{
@@ -335,6 +344,20 @@
 				type: "checkmark"
 			}]
 			x: -4.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["7CA614F154527BE8"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ftbquests:book"
+			}
+			id: "144C259FB6F29747"
+			tasks: [{
+				id: "4B4DA905B0512508"
+				type: "checkmark"
+			}]
+			x: 4.5d
 			y: -0.5d
 		}
 	]

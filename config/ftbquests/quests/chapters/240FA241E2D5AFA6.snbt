@@ -7,16 +7,58 @@
 		id: "roots:enchanted_turf"
 	}
 	id: "240FA241E2D5AFA6"
-	images: [{
-		click_action: "none:"
-		height: 3.0d
-		id: "5EC11959E4C1C575"
-		image: "mou:textures/header.png"
-		rotation: 0.0d
-		width: 10.0d
-		x: 0.0d
-		y: -5.0d
-	}]
+	images: [
+		{
+			click_action: "none:"
+			height: 3.0d
+			id: "5EC11959E4C1C575"
+			image: "mou:textures/header.png"
+			rotation: 0.0d
+			width: 10.0d
+			x: 0.0d
+			y: -5.0d
+		}
+		{
+			click_action: "open_uri:https://boosty.to/barmaxx"
+			height: 1.5d
+			id: "7469E725DBC23E2A"
+			image: "mou:textures/boosty_mou.png"
+			rotation: 0.0d
+			width: 1.5d
+			x: -1.5d
+			y: -3.0d
+		}
+		{
+			click_action: "open_uri:https://discord.gg/9GWKBVw3Ty"
+			height: 1.5d
+			id: "6F511080FEDBF510"
+			image: "mou:textures/discord_mou.png"
+			rotation: 0.0d
+			width: 1.5d
+			x: -2.0d
+			y: -1.5d
+		}
+		{
+			click_action: "open_uri:https://t.me/BMProjects"
+			height: 1.5d
+			id: "1E04775F9EC5D847"
+			image: "mou:textures/telegram_mou.png"
+			rotation: 0.0d
+			width: 1.5d
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			click_action: "open_uri:https://github.com/BMProjects-Development"
+			height: 1.5d
+			id: "62894302BBAAD8FB"
+			image: "mou:textures/github_mou.png"
+			rotation: 0.0d
+			width: 1.5d
+			x: 1.5d
+			y: -3.0d
+		}
+	]
 	order_index: 0
 	quest_links: [ ]
 	quests: [
