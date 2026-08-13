@@ -18,10 +18,6 @@
 	chapter_group.2E4B0EE5C08A026B.title: "&2Возвращение домой"
 	chapter_group.653EBAFA7691976A.title: "&2Дополнительно"
 	file.0000000000000001.title: "&6&lMelody of Utopia"
-	image.2D0C817949E5F7C0.title: "GitHub"
-	image.45C74561148438DF.title: "Boosty"
-	image.4E77FC1681E74DB7.title: "Discord"
-	image.6E7980CFBD460332.title: "Telegram"
 	quest.00F4B0A1DC2D5198.quest_desc: ["Статичный пылесос с магнитом"]
 	quest.0172BC6231865BEC.title: "Постройка плавильни"
 	quest.01E48032489CD6A1.quest_desc: ["Как с сумкой, но лучше"]
@@ -195,6 +191,8 @@
 		"Возвращайтесь сюда, если вдруг не понимаете ту или иную механику проекта."
 		""
 		"&aПримечание&r: &oБольшинство подсказок и советов написаны не только здесь. Вы сможете встретить их в игровых подсказках, гайдах из GuideMe и прочих геймплейных элементах.&r"
+		""
+		"{image:mou:textures/instructions.png width:200 height:50 align:center click_action:none:}"
 	]
 	quest.115828F4854C6D8B.quest_subtitle: "Поможем при прохождении!"
 	quest.115828F4854C6D8B.title: "Полезная информация"
@@ -884,7 +882,6 @@
 		""
 		"&aПримечание&r: &oЕсли у вас слабый ПК: в любом случае необходимо обязательно включить ресурспаки '&r&6Melody of Utopia Textures&r&o' и '&r&6BMP Translations&r&o'. Всё остальное (в том числе и шейдеры квестов) можно отключить без сильной потери в атмосфере.&r"
 		""
-		""
 		"{image:mou:textures/loading_screen_1.png width:192 height:108 align:center}"
 	]
 	quest.54262ED8FF93712C.quest_subtitle: "Прочитай для лучшего погружения!"
@@ -1050,7 +1047,6 @@
 		"На Вашем пути встретятся удивительные и сложные механизмы, большое количество неблагоприятной магии, множество мистических существ и даже астральные путешествия в другие миры!"
 		""
 		"Добро пожаловать в &6&oMelody of Utopia&r&r! "
-		""
 		""
 		"{image:mou:textures/cover.png width:192 height:108 align:center click_action:none:}"
 	]
@@ -1255,6 +1251,8 @@
 		"Вы можете ознакомиться с ними перед началом игры или в процессе, чтобы не спойлерить себе дальнейшее прохождение!"
 		""
 		"А также всю информацию про эти механики (и не только) мы расписали в большом гайде с помощью мода &aGuideMe&r."
+		""
+		"{image:mou:textures/features.png width:200 height:50 align:center click_action:none:}"
 	]
 	quest.7CA614F154527BE8.quest_subtitle: "Все особенности MoU!"
 	quest.7CA614F154527BE8.title: "Особенности проекта"
@@ -1280,8 +1278,7 @@
 		""
 		"&bSaudade Studio&r - организация по созданию Minecraft-сборок. В каждый новый проект они вкладывают частичку души, чтобы Ваш игровой опыт был незабываемым! "
 		""
-		""
-		"{image:mou:textures/background_new.png width:192 height:108 align:center click_action:none:}"
+		"{image:mou:textures/authors.png width:200 height:50 align:center click_action:none:}"
 	]
 	quest.7D911ED39C4CE0E2.quest_subtitle: "Кто же разработал это чудо?"
 	quest.7D911ED39C4CE0E2.title: "Авторы проекта"
@@ -1298,6 +1295,7 @@
 	]
 	quest.7E79E613FD08A9B2.quest_subtitle: "Руки уже не такие сильные :)"
 	quest.7F7FC8CE393CC462.quest_desc: ["&6Необожжённое глиняное ведро&r необходимо сначала &aобжарить в печи&r, чтобы &bначать им пользоваться&r."]
+	quest.7F7FC8CE393CC462.quest_subtitle: "Полноценное ведро! Почти..."
 	quest.7F953A172CB39F5C.quest_desc: ["Я СОЖМУ ВСЁ ЧТО ВИЖУ"]
 	quest.7FB227245ACAC0D2.quest_desc: [
 		"Построив &2плавильню&r, я наконец-то могу начать выплавлять более &aсложные предметы&r, чем в &bпримитивной печи&r и &bплавильне&r."
