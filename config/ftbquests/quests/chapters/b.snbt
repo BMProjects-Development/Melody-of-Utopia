@@ -149,14 +149,6 @@
 				id: "eccentrictome:tome"
 			}
 			id: "5DC125DD102BADFC"
-			rewards: [{
-				id: "08B01A7437B6A3EF"
-				item: {
-					count: 1
-					id: "eccentrictome:tome"
-				}
-				type: "item"
-			}]
 			tasks: [{
 				id: "3ED9A1260E8C3CD0"
 				type: "checkmark"

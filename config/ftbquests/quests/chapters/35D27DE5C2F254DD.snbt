@@ -1125,6 +1125,12 @@
 		{
 			dependencies: ["14B40C274CE4ED64"]
 			id: "4B67AB4602C078CD"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "331AE88B35183E22"
+				table_id: 8547693299205721332L
+				type: "loot"
+			}]
 			tasks: [{
 				id: "42349DB7D231ADB7"
 				item: { count: 1, id: "coolmadness:charm_of_melody" }
@@ -1854,6 +1860,36 @@
 			}]
 			x: 6.0d
 			y: 3.0d
+		}
+		{
+			dependencies: ["29723E2F30543F99"]
+			id: "7F7498C0CCD08093"
+			optional: true
+			tasks: [{
+				id: "352937404F95198E"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:bookshelves)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["7F7498C0CCD08093"]
+			id: "6C7548E5D0B87A8D"
+			optional: true
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2E0EE6BEB30DEC24"
+				table_id: 8547693299205721332L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2FA2B22F85D10BF7"
+				item: { count: 1, id: "eccentrictome:tome" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: -4.5d
 		}
 	]
 }
