@@ -51,5 +51,14 @@ ServerEvents.recipes(event => {
         B: 'ytech:thatch_slab'
     })
 	
+	event.remove({output: 'ytech:copper_plate'})
+    event.shaped('ytech:copper_plate', [
+        'AA',
+        ' B'
+    ], {
+        A: 'minecraft:copper_ingot',
+        B: '#c:hammers'
+    })
+	
 	
 })
