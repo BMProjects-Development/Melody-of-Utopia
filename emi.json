@@ -1,6 +1,29 @@
 {
   "favorites": [],
   "lookup_history": [
+    "item:usefulslime:slime_boots",
+    "item:clavis:lock_pick",
+    "item:friendsandfoes:wildfire_crown",
+    {
+      "type": "item",
+      "id": "friendsandfoes:wildfire_crown_fragment",
+      "amount": 4
+    },
+    "item:minecraft:sugar_cane",
+    "item:minecraft:slime_ball",
+    "item:usefulslime:slime_sling",
+    {
+      "type": "fluid",
+      "id": "productivemetalworks:molten_slime",
+      "amount": 900
+    },
+    "item:minecraft:slime_block",
+    "item:friendsandfoes:iceologer_spawn_egg",
+    "item:friendsandfoes:illusioner_spawn_egg",
+    "item:friendsandfoes:totem_of_illusion",
+    "item:hooked:iron_hook",
+    "item:hooked:wood_hook",
+    "item:hooked:diamond_hook",
     "item:wildernature:bounty_board",
     "item:wildernature:fish_oil",
     "item:wildernature:fox_trapper_banner",
