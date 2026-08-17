@@ -1,7 +1,68 @@
 {
   "favorites": [],
   "lookup_history": [
+    "item:hooked:diamond_hook",
+    "item:hooked:iron_hook",
+    "item:hooked:wood_hook",
+    "item:minecraft:chain",
+    "item:ytech:chlorite_bracelet",
+    "item:minecraft:wooden_pickaxe",
+    "item:ytech:grass_twine",
+    "item:roots:spiritleaf",
+    "item:minecraft:slime_block",
     "item:usefulslime:slime_boots",
+    "item:sophisticatedbackpacks:upgrade_base",
+    "item:sophisticatedbackpacks:crafting_upgrade",
+    "item:sophisticatedstorage:crafting_upgrade",
+    "#item:c:hammers",
+    "item:biomeswevegone:redwood_crafting_table",
+    "item:biomeswevegone:witch_hazel_crafting_table",
+    "item:ae2:cell_workbench",
+    "item:biomeswevegone:ebony_crafting_table",
+    "item:caupona:tessellation_workbench",
+    "item:refurbished_furniture:workbench",
+    "item:minecraft:crafting_table",
+    "item:coolworktables:stump",
+    {
+      "type": "item",
+      "id": "biomeswevegone:maple_crafting_table",
+      "amount": 64
+    },
+    {
+      "type": "item",
+      "id": "biomeswevegone:palm_crafting_table",
+      "amount": 64
+    },
+    {
+      "type": "item",
+      "id": "biomeswevegone:pine_crafting_table",
+      "amount": 64
+    },
+    {
+      "type": "item",
+      "id": "biomeswevegone:rainbow_eucalyptus_crafting_table",
+      "amount": 64
+    },
+    {
+      "type": "item",
+      "id": "biomeswevegone:ironwood_crafting_table",
+      "amount": 64
+    },
+    {
+      "type": "item",
+      "id": "biomeswevegone:holly_crafting_table",
+      "amount": 64
+    },
+    {
+      "type": "item",
+      "id": "biomeswevegone:baobab_crafting_table",
+      "amount": 64
+    },
+    {
+      "type": "item",
+      "id": "biomeswevegone:aspen_crafting_table",
+      "amount": 64
+    },
     "item:clavis:lock_pick",
     "item:friendsandfoes:wildfire_crown",
     {
@@ -17,13 +78,9 @@
       "id": "productivemetalworks:molten_slime",
       "amount": 900
     },
-    "item:minecraft:slime_block",
     "item:friendsandfoes:iceologer_spawn_egg",
     "item:friendsandfoes:illusioner_spawn_egg",
     "item:friendsandfoes:totem_of_illusion",
-    "item:hooked:iron_hook",
-    "item:hooked:wood_hook",
-    "item:hooked:diamond_hook",
     "item:wildernature:bounty_board",
     "item:wildernature:fish_oil",
     "item:wildernature:fox_trapper_banner",

@@ -48,25 +48,6 @@ ServerEvents.recipes(event => {
         A: 'ytech:grass_fibers',
         B: 'ytech:thatch_slab'
     })
-	
-	event.remove({output: 'ytech:copper_plate'})
-    event.shaped('ytech:copper_plate', [
-        'AA',
-        ' B'
-    ], {
-        A: 'minecraft:copper_ingot',
-        B: '#c:hammers'
-    }).damageIngredient('#c:hammers', 1)
-	
-	event.remove({output: 'ytech:copper_saw'})
-    event.shaped('ytech:copper_saw', [
-        'AA',
-        'CB'
-    ], {
-		C: '#c:rods/wooden',
-        A: 'minecraft:copper_ingot',
-        B: '#c:hammers'
-    }).damageIngredient('#c:hammers', 1)
-	
+
 	
 })
