@@ -1,6 +1,6 @@
 {
-  "config_version": "2.0.32",
-  "config_datetime": "2026-08-11_16-54-34",
+  "config_version": "2.0.33",
+  "config_datetime": "2026-08-17_15-09-02",
   "general": {
     "disable_all_structures": false,
     "prevent_structure_overlap": false,
@@ -417,15 +417,7 @@
         "biomeswevegone:weeping_witch_forest",
         "biomeswevegone:white_mangrove_marshes",
         "biomeswevegone:windswept_desert",
-        "biomeswevegone:zelkova_forest",
-        "the_afterdark:calcite_fields",
-        "the_afterdark:creepy_snowfields",
-        "the_afterdark:deep_afterdark",
-        "the_afterdark:dripstone_deltas",
-        "the_afterdark:dying_drylands",
-        "the_afterdark:lush_gardens",
-        "the_afterdark:prismarine_peaks",
-        "the_afterdark:prismarine_ponds"
+        "biomeswevegone:zelkova_forest"
       ],
       "override_global_biome_check": true,
       "enable_biome_check": false,
@@ -893,6 +885,38 @@
       ]
     },
     {
+      "name": "friendsandfoes:iceologer_cabin",
+      "is_disabled": true
+    },
+    {
+      "name": "friendsandfoes:illusioner_shack",
+      "is_disabled": true
+    },
+    {
+      "name": "friendsandfoes:illusioner_training_grounds",
+      "is_disabled": true
+    },
+    {
+      "name": "meadow:chalet",
+      "is_disabled": true
+    },
+    {
+      "name": "meadow:chapel",
+      "is_disabled": true
+    },
+    {
+      "name": "meadow:logging_camp",
+      "is_disabled": true
+    },
+    {
+      "name": "meadow:monument",
+      "is_disabled": true
+    },
+    {
+      "name": "meadow:observation_post",
+      "is_disabled": true
+    },
+    {
       "name": "roots:barrow",
       "is_disabled": true,
       "override_global_biome_check": false,
@@ -1033,6 +1057,14 @@
         "minecraft:dripstone_caves",
         "minecraft:lush_caves",
         "minecraft:deep_dark",
+        "the_afterdark:calcite_fields",
+        "the_afterdark:creepy_snowfields",
+        "the_afterdark:deep_afterdark",
+        "the_afterdark:dripstone_deltas",
+        "the_afterdark:dying_drylands",
+        "the_afterdark:lush_gardens",
+        "the_afterdark:prismarine_peaks",
+        "the_afterdark:prismarine_ponds",
         "biomeswevegone:allium_shrubland",
         "biomeswevegone:amaranth_grassland",
         "biomeswevegone:araucaria_savanna",
@@ -1088,15 +1120,7 @@
         "biomeswevegone:white_mangrove_marshes",
         "biomeswevegone:windswept_desert",
         "biomeswevegone:zelkova_forest",
-        "quark:glimmering_weald",
-        "the_afterdark:calcite_fields",
-        "the_afterdark:creepy_snowfields",
-        "the_afterdark:deep_afterdark",
-        "the_afterdark:dripstone_deltas",
-        "the_afterdark:dying_drylands",
-        "the_afterdark:lush_gardens",
-        "the_afterdark:prismarine_peaks",
-        "the_afterdark:prismarine_ponds"
+        "quark:glimmering_weald"
       ]
     },
     {
@@ -1156,6 +1180,14 @@
         "minecraft:dripstone_caves",
         "minecraft:lush_caves",
         "minecraft:deep_dark",
+        "the_afterdark:calcite_fields",
+        "the_afterdark:creepy_snowfields",
+        "the_afterdark:deep_afterdark",
+        "the_afterdark:dripstone_deltas",
+        "the_afterdark:dying_drylands",
+        "the_afterdark:lush_gardens",
+        "the_afterdark:prismarine_peaks",
+        "the_afterdark:prismarine_ponds",
         "biomeswevegone:allium_shrubland",
         "biomeswevegone:amaranth_grassland",
         "biomeswevegone:araucaria_savanna",
@@ -1211,15 +1243,7 @@
         "biomeswevegone:white_mangrove_marshes",
         "biomeswevegone:windswept_desert",
         "biomeswevegone:zelkova_forest",
-        "quark:glimmering_weald",
-        "the_afterdark:calcite_fields",
-        "the_afterdark:creepy_snowfields",
-        "the_afterdark:deep_afterdark",
-        "the_afterdark:dripstone_deltas",
-        "the_afterdark:dying_drylands",
-        "the_afterdark:lush_gardens",
-        "the_afterdark:prismarine_peaks",
-        "the_afterdark:prismarine_ponds"
+        "quark:glimmering_weald"
       ]
     },
     {
