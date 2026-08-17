@@ -1,0 +1,30 @@
+{
+  "favorites": [],
+  "lookup_history": [
+    "item:wildernature:bounty_board",
+    "item:wildernature:fish_oil",
+    "item:wildernature:fox_trapper_banner",
+    "item:vinery:fermentation_barrel",
+    "item:vinery:apple_press",
+    "item:vinery:chorus_wine",
+    "item:vinery:red_grapejuice",
+    "item:wildernature:cod_catcher_banner",
+    "item:wildernature:bunny_stalker_banner",
+    "item:herbalbrews:herbalbrews_banner",
+    "item:farm_and_charm:baked_lamb_ham",
+    "item:beachparty:mini_fridge",
+    "item:beachparty:seashell",
+    "item:mou_tweaks:starlight_world_eye",
+    "item:minecraft:oak_log",
+    "item:ytech:tree_stump",
+    "item:eccentrictome:tome"
+  ],
+  "craft_history": [],
+  "recipe_defaults": {
+    "added": [],
+    "tags": {},
+    "resolutions": {},
+    "disabled": []
+  },
+  "hidden_stacks": []
+}
