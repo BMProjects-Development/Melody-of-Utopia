@@ -1,7 +1,7 @@
 {
 	default_hide_dependency_lines: false
 	default_quest_shape: "other"
-	filename: "5E6A061010B331DB"
+	filename: "5e6a061010b331db"
 	group: "653EBAFA7691976A"
 	icon: {
 		id: "immersive_melodies:lute"

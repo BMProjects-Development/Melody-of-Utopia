@@ -1,7 +1,7 @@
 {
 	default_hide_dependency_lines: false
 	default_quest_shape: "other"
-	filename: "240FA241E2D5AFA6"
+	filename: "240fa241e2d5afa6"
 	group: ""
 	icon: {
 		id: "roots:enchanted_turf"

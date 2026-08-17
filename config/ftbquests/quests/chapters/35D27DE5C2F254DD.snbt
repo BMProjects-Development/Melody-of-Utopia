@@ -1,7 +1,7 @@
 {
 	default_hide_dependency_lines: false
 	default_quest_shape: "main"
-	filename: "35D27DE5C2F254DD"
+	filename: "35d27de5c2f254dd"
 	group: "2E4B0EE5C08A026B"
 	icon: {
 		id: "minecraft:crafting_table"

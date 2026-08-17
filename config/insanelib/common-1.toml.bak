@@ -6,6 +6,8 @@
 "Enable Player attributes" = true
 #If true, game time and day time, will not advance if no players are online. This can break anything that relies on game time so it's disabled by default.
 "Enable Time stop no player online" = false
+#Adds a new `insanelib:mob_detection_range` attribute to players (0~1), that reduces in percentage the range at which mobs can detect/see them. Hooks into LivingVisibilityEvent with LOWEST priority so it modifies the final visibility value.
+"Enable Mob detection range" = true
 
 #Various fixes and improvements
 [Fixes]
