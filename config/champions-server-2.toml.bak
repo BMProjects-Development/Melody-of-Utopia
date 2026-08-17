@@ -1,190 +1,171 @@
-[mobSplitSetting]
-	#Set to true to allow slime like mob when splitting, inherit this parentMob's affix and ranks.
-	mobInherit = false
-	#Set the children mob reduce rank when split, 0 means disable
-	# Default: 1
-	# Range: > 0
-	rankReduce = 1
-	#Set the children mob can have Infested Affix, avoid the server splited too much entity
-	canHaveInfestedAffix = false
-
 [loot]
-	#Set to true to allow fake players to generate champion loot
-	fakeLoot = false
-	#Set the source of champion mob drops
-	#Allowed Values: CONFIG, LOOT_TABLE, CONFIG_AND_LOOT_TABLE
-	lootSource = "LOOT_TABLE"
-	#List of loot drops from champions if sourced from config
-	#Format: [tier];[modid:name];[amount];[enchant(true/false)];[weight]
+	#Loot drop entries: tier;modid:item;amount;enchanted;weight
 	lootDrops = []
-	#Set to true to scale amount of loot drops from champions to tier if sourced from config
+	#Scale number of loot draws to tier level
 	lootScaling = false
 
 [growth]
-	#The increase in experience multiplied by the growth factor
+	#Bonus XP multiplier per tier level above 1
 	# Default: 1
 	# Range: > 0
 	experienceGrowth = 1
-	#The increase in explosive range multiplied by the growth factor
+	#Explosion radius growth multiplier
 	# Default: 2
 	# Range: 0 ~ 100
 	explosionGrowth = 2
 
-[affixes]
-	#Set the maximum distance that mobs can use their targeted abilities from, 0 to disable
-	# Default: 0.0
-	# Range: 0.0 ~ 100.0
-	affixTargetRange = 0.0
-
 	[affixes.adaptable]
-		#The increase in damage reduction for each consecutive attack of the same damage type
 		# Default: 0.15
 		# Range: 0.0 ~ 1.0
-		adaptableDamageReductionIncrement = 0.15
-		#The maximum damage reduction
+		reductionIncrement = 0.15
 		# Default: 0.9
 		# Range: 0.0 ~ 1.0
-		adaptableMaxDamageReduction = 0.9
+		maxReduction = 0.9
 
 	[affixes.arctic]
-		#How often the champion will shoot projectiles (in seconds)
-		# Default: 1
+		# Default: 3
 		# Range: 1 ~ 100
-		arcticAttackInterval = 1
-
-	[affixes.dampened]
-		#The amount of damage reduction to apply to indirect attacks
-		# Default: 0.8
-		# Range: 0.0 ~ 1.0
-		dampenedDamageReduction = 0.8
+		attackInterval = 3
 
 	[affixes.desecrating]
-		#How long (in seconds) between cloud placements
 		# Default: 3
 		# Range: > 1
-		desecratingCloudInterval = 3
-		#How long (in seconds) it takes for the effect cloud to activate after being placed
+		interval = 3
 		# Default: 1
 		# Range: > 0
-		desecratingCloudActivationTime = 1
-		#The radius of the cloud effect
+		activationTime = 1
 		# Default: 4.0
-		# Range: 1.0 ~ 1.7976931348623157E308
-		desecratingCloudRadius = 4.0
-		#The duration (in seconds) of the cloud effect
+		# Range: 1.0 ~ 32.0
+		radius = 4.0
 		# Default: 10
 		# Range: > 1
-		desecratingCloudDuration = 10
+		duration = 10
 
 	[affixes.enkindling]
-		#How often the champion will shoot projectiles (in seconds)
-		# Default: 1
+		# Default: 3
 		# Range: 1 ~ 100
-		enkindlingAttackInterval = 1
+		attackInterval = 3
 
 	[affixes.hasty]
-		#The base movement speed bonus
 		# Default: 0.25
-		# Range: 0.0 ~ 1.7976931348623157E308
-		hastyMovementBonus = 0.25
+		# Range: 0.0 ~ 10.0
+		speedBonus = 0.25
 
 	[affixes.infested]
-		#The amount of parasites to spawn per interval
 		# Default: 2
 		# Range: 1 ~ 100
-		infestedAmount = 2
-		#The time (in seconds) between parasite spawns
-		# Default: 3
-		# Range: 1 ~ 100
-		infestedInterval = 3
-		#The amount of parasites to infest per health point of the champion
-		# Default: 0.5
-		# Range: 0.0 ~ 1.7976931348623157E308
-		infestedPerHealth = 0.5
-		#The total amount of parasites a champion can house at once
-		# Default: 20
-		# Range: > 1
-		infestedTotal = 20
-		#The mob to use as a parasite for infestation
-		infestedParasite = "minecraft:silverfish"
-		#The mob to use as a parasite for infestation of ender mob
-		infestedEnderParasite = "minecraft:endermite"
+		amount = 2
+		# Default: 10
+		# Range: 1 ~ 600
+		interval = 10
+		parasite = "minecraft:silverfish"
 
 	[affixes.paralyzing]
-		#The percent chance that an attack will paralyze targets
 		# Default: 0.2
 		# Range: 0.0 ~ 1.0
-		paralyzingChance = 0.2
+		chance = 0.2
+		# Default: 60
+		# Range: 1 ~ 1200
+		duration = 60
 
 	[affixes.knocking]
-		#The multiplier to apply to the knockback strength
 		# Default: 5.0
-		# Range: 0.0 ~ 1.7976931348623157E308
-		knockingMultiplier = 5.0
+		# Range: 0.0 ~ 100.0
+		knockback = 5.0
 
 	[affixes.lively]
-		#The amount of health per second regeneration
 		# Default: 1.0
-		# Range: 0.0 ~ 1.7976931348623157E308
-		livelyHealAmount = 1.0
-		#Multiplier to health regeneration when not aggressive
+		# Range: 0.0 ~ 100.0
+		healAmount = 1.0
 		# Default: 5.0
-		# Range: 1.0 ~ 1.7976931348623157E308
-		livelyPassiveMultiplier = 5.0
-		#Set cooldown (in seconds) for regeneration after getting attacked
+		# Range: 1.0 ~ 100.0
+		passiveMultiplier = 5.0
 		# Default: 3
-		# Range: > 1
-		livelyCooldown = 3
+		# Range: 1 ~ 600
+		cooldown = 3
 
 	[affixes.molten]
-		#Set to true to have Molten champions not be damaged by water
-		moltenWaterResistance = false
+		# Default: 80
+		# Range: 1 ~ 2000
+		fireTicks = 80
+		# Default: 2.0
+		# Range: 0.0 ~ 100.0
+		auraDamage = 2.0
+		# Default: 3.0
+		# Range: 0.5 ~ 32.0
+		auraRange = 3.0
 
 	[affixes.plagued]
-		#The effect that will be spread
-		#Format:[effect];[power];[duration(secs)]
-		plaguedEffect = "minecraft:poison;15;1"
-		#The range of the plagued effect
-		# Default: 5
-		# Range: 1 ~ 100
-		plaguedRange = 5
+		# Default: 5.0
+		# Range: 1.0 ~ 32.0
+		range = 5.0
 
 	[affixes.reflective]
-		#The minimum percent of damage to reflect back
 		# Default: 0.1
 		# Range: 0.0 ~ 1.0
-		reflectiveMinPercent = 0.1
-		#The maximum percent of damage to reflect back
+		minPercent = 0.1
 		# Default: 0.35
 		# Range: 0.0 ~ 1.0
-		reflectiveMaxPercent = 0.35
-		#The maximum amount of damage to reflect back
-		# Default: 100
-		# Range: > 0
-		reflectiveMax = 100
-		#Set to true to enable deadly reflected strikes
-		reflectiveLethal = true
+		maxPercent = 0.35
+		# Default: 8.0
+		# Range: 0.0 ~ 10000.0
+		max = 8.0
+		lethal = false
 
 	[affixes.magnetic]
-		#Strength of the magnetic pulling effect
-		# Default: 0.05
-		# Range: 0.0 ~ 100.0
-		magneticStrength = 0.05
+		# Default: 0.8
+		# Range: 0.0 ~ 10.0
+		strength = 0.8
+		# Default: 16.0
+		# Range: 1.0 ~ 64.0
+		pullRange = 16.0
 
 	[affixes.wounding]
-		#The percent chance that an attack will wound targets
 		# Default: 0.4
 		# Range: 0.0 ~ 1.0
-		woundingChance = 0.4
+		chance = 0.4
+		# Default: 200
+		# Range: 1 ~ 6000
+		duration = 200
 
 	[affixes.shielding]
-		#The percent chance that an attack will wound targets
 		# Default: 0.5
 		# Range: 0.0 ~ 1.0
-		shieldingChance = 0.5
+		chance = 0.5
 
-[integrations]
-	#Scaling Health
-	#List of tiers with numbers to multiply spawn rates by difficulty
-	#Format: [tier];[percent increase]
-	scalingHealthSpawnModifiers = []
+	[affixes.dampening]
+		# Default: 0.3
+		# Range: 0.0 ~ 1.0
+		reduction = 0.3
+
+[spawning]
+	#Probability (0–1) that an eligible mob becomes a champion on spawn
+	# Default: 0.1
+	# Range: 0.0 ~ 1.0
+	spawnChance = 0.1
+	#Radius around an active beacon where no champions spawn. 0 = disabled
+	# Default: 64
+	# Range: 0 ~ 1000
+	beaconProtectionRange = 64
+	#Allow mobs from vanilla spawner blocks to become champions
+	championSpawners = false
+	#Allow mobs from trial spawner blocks to become champions
+	championTrialSpawners = false
+
+[hud]
+	#Show champion HUD when looking at a champion
+	showHud = true
+	#Show coloured rank particles around champions
+	showParticles = true
+	#Entity IDs whose HUD overlay is suppressed
+	bossBarBlacklist = ["minecraft:ender_dragon", "minecraft:wither"]
+
+[mobSplit]
+	#Allow slime-like mobs to inherit champion status when splitting
+	mobInherit = false
+	#Rank reduction applied to child mobs when splitting
+	# Default: 1
+	# Range: > 0
+	rankReduce = 1
+	#Allow child mobs from splits to have the Infested affix
+	canHaveInfestedAffix = false
