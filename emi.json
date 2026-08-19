@@ -1,6 +1,24 @@
 {
   "favorites": [],
   "lookup_history": [
+    "item:minecraft:glass",
+    "item:minecraft:glass_bottle",
+    "item:quark:dirty_glass",
+    "item:quark:dirty_shard",
+    "item:hooked:wood_hook",
+    "item:minecraft:mud",
+    "item:minecraft:sugar_cane",
+    "item:minecraft:clay_ball",
+    "item:minecraft:clay",
+    "item:quark:sugar_cane_block",
+    "item:biomeswevegone:red_glowcane_shoot",
+    "item:minecraft:oak_planks",
+    {
+      "type": "item",
+      "id": "minecraft:acacia_planks",
+      "amount": 64
+    },
+    "item:meadow:woodcutter",
     {
       "type": "item",
       "id": "minecraft:cooked_beef",
@@ -8,7 +26,6 @@
     },
     "item:beachparty:mini_fridge",
     "item:eternal_starlight:accumulator",
-    "item:meadow:woodcutter",
     "item:minecraft:crimson_slab",
     "item:minecraft:warped_slab",
     "item:minecraft:bamboo_slab",
@@ -25,16 +42,10 @@
     "item:shieldexp:wooden_shield",
     {
       "type": "item",
-      "id": "minecraft:oak_planks",
-      "amount": 64
-    },
-    {
-      "type": "item",
       "id": "minecraft:spruce_planks",
       "amount": 64
     },
     "item:quark:vertical_spruce_planks",
-    "item:minecraft:sugar_cane",
     "item:mou_tweaks:wet_paper",
     {
       "type": "item",
@@ -58,7 +69,6 @@
     },
     "item:hooked:diamond_hook",
     "item:hooked:iron_hook",
-    "item:hooked:wood_hook",
     "item:minecraft:chain",
     "item:ytech:chlorite_bracelet",
     "item:minecraft:wooden_pickaxe",

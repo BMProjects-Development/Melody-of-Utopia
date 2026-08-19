@@ -1887,14 +1887,24 @@
 		{
 			dependencies: ["665C8230258D9C9C"]
 			id: "13EA2C72C7EDE2C9"
-			rewards: [{
-				id: "10B7E820DA9CE920"
-				item: {
-					count: 1
-					id: "usefulslime:slime_boots"
+			rewards: [
+				{
+					id: "10B7E820DA9CE920"
+					item: {
+						count: 1
+						id: "usefulslime:slime_boots"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "668942F6C37B62B6"
+					item: {
+						count: 1
+						id: "usefulslime:slime_sling"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				id: "52F897436D09851D"
 				item: { count: 1, id: "hooked:wood_hook" }
