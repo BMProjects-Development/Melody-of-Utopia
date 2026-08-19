@@ -1,6 +1,61 @@
 {
   "favorites": [],
   "lookup_history": [
+    {
+      "type": "item",
+      "id": "minecraft:cooked_beef",
+      "amount": 4
+    },
+    "item:beachparty:mini_fridge",
+    "item:eternal_starlight:accumulator",
+    "item:meadow:woodcutter",
+    "item:minecraft:crimson_slab",
+    "item:minecraft:warped_slab",
+    "item:minecraft:bamboo_slab",
+    "item:minecraft:cherry_slab",
+    "item:minecraft:mangrove_slab",
+    "item:minecraft:dark_oak_slab",
+    "item:minecraft:acacia_slab",
+    "item:minecraft:jungle_slab",
+    "item:minecraft:birch_slab",
+    "item:minecraft:spruce_slab",
+    "item:minecraft:oak_slab",
+    "item:shieldexp:diamond_shield",
+    "item:shieldexp:netherite_shield",
+    "item:shieldexp:wooden_shield",
+    {
+      "type": "item",
+      "id": "minecraft:oak_planks",
+      "amount": 64
+    },
+    {
+      "type": "item",
+      "id": "minecraft:spruce_planks",
+      "amount": 64
+    },
+    "item:quark:vertical_spruce_planks",
+    "item:minecraft:sugar_cane",
+    "item:mou_tweaks:wet_paper",
+    {
+      "type": "item",
+      "id": "ecologics:walnut_planks",
+      "amount": 64
+    },
+    {
+      "type": "item",
+      "id": "biomeswevegone:skyris_planks",
+      "amount": 64
+    },
+    {
+      "type": "item",
+      "id": "biomeswevegone:cika_crafting_table",
+      "amount": 64
+    },
+    {
+      "type": "item",
+      "id": "biomeswevegone:aspen_crafting_table",
+      "amount": 64
+    },
     "item:hooked:diamond_hook",
     "item:hooked:iron_hook",
     "item:hooked:wood_hook",
@@ -58,11 +113,6 @@
       "id": "biomeswevegone:baobab_crafting_table",
       "amount": 64
     },
-    {
-      "type": "item",
-      "id": "biomeswevegone:aspen_crafting_table",
-      "amount": 64
-    },
     "item:clavis:lock_pick",
     "item:friendsandfoes:wildfire_crown",
     {
@@ -70,7 +120,6 @@
       "id": "friendsandfoes:wildfire_crown_fragment",
       "amount": 4
     },
-    "item:minecraft:sugar_cane",
     "item:minecraft:slime_ball",
     "item:usefulslime:slime_sling",
     {
@@ -92,7 +141,6 @@
     "item:wildernature:bunny_stalker_banner",
     "item:herbalbrews:herbalbrews_banner",
     "item:farm_and_charm:baked_lamb_ham",
-    "item:beachparty:mini_fridge",
     "item:beachparty:seashell",
     "item:mou_tweaks:starlight_world_eye",
     "item:minecraft:oak_log",
