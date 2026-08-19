@@ -107,4 +107,7 @@ ServerEvents.recipes(event => {
 		'#c:gravels'
 	])
 	
+	
+	event.campfireCooking('minecraft:clay', 'minecraft:mud', 0.1, 600)
+	
 })
