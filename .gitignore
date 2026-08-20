@@ -46,3 +46,5 @@ libraries/
 .curseclient
 options.txt
 minecraftinstance.json
+emi.json
+defaultoptions.journal.json
