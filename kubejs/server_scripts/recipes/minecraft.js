@@ -108,6 +108,4 @@ ServerEvents.recipes(event => {
 	])
 	
 	
-	event.campfireCooking('minecraft:clay', 'minecraft:mud', 0.1, 600)
-	
 })

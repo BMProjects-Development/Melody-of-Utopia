@@ -1672,7 +1672,7 @@
 				}
 			]
 			x: 6.0d
-			y: -3.0d
+			y: -3.5d
 		}
 		{
 			dependencies: ["37B91D69FD3D7EA7"]
@@ -1774,7 +1774,7 @@
 				}
 			]
 			x: 6.0d
-			y: -4.5d
+			y: -5.0d
 		}
 		{
 			dependencies: ["29723E2F30543F99"]
@@ -1791,7 +1791,7 @@
 				type: "item"
 			}]
 			x: 6.0d
-			y: -6.0d
+			y: -6.5d
 		}
 		{
 			dependencies: ["665C8230258D9C9C"]
@@ -1825,7 +1825,7 @@
 				type: "item"
 			}]
 			x: 8.0d
-			y: -5.0d
+			y: -5.5d
 		}
 		{
 			dependencies: ["7F7498C0CCD08093"]
@@ -1843,7 +1843,7 @@
 				type: "item"
 			}]
 			x: 10.0d
-			y: -4.5d
+			y: -5.0d
 		}
 		{
 			dependencies: ["665C8230258D9C9C"]
@@ -2019,6 +2019,17 @@
 			]
 			x: 2.0d
 			y: 4.0d
+		}
+		{
+			dependencies: ["471E4B41F5884E47"]
+			id: "0C99F9CEC43E9058"
+			tasks: [{
+				id: "5F39015B8919766E"
+				item: { count: 1, id: "minecraft:clay" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 6.5d
 		}
 	]
 }
