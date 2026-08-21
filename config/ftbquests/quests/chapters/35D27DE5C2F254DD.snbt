@@ -7,47 +7,7 @@
 		id: "minecraft:crafting_table"
 	}
 	id: "35D27DE5C2F254DD"
-	images: [
-		{
-			height: 1.5d
-			id: "1DAC67BC4DF8ADEF"
-			image: "mou_tweaks:item/dimension_bar"
-			rotation: 0.0d
-			width: 1.5d
-			x: 41.0d
-			y: 0.0d
-		}
-		{
-			click_action: "none:"
-			height: 1.5d
-			id: "354C290D4A89A0C9"
-			image: "coolskills:item/book"
-			rotation: 0.0d
-			width: 1.5d
-			x: 6.0d
-			y: -6.0d
-		}
-		{
-			click_action: "none:"
-			height: 2.0d
-			id: "1E083A08290A8C1F"
-			image: "coolmadness:item/charm_of_melody"
-			rotation: 0.0d
-			width: 2.0d
-			x: 23.0d
-			y: 2.0d
-		}
-		{
-			click_action: "none:"
-			height: 2.0d
-			id: "18DA6405BD450813"
-			image: "mou_tweaks:item/note_seal_1"
-			rotation: 0.0d
-			width: 2.0d
-			x: 27.5d
-			y: 0.0d
-		}
-	]
+	images: [ ]
 	order_index: 0
 	quest_links: [ ]
 	quests: [
@@ -765,8 +725,8 @@
 					type: "item"
 				}
 			]
-			x: 19.0d
-			y: 2.5d
+			x: 18.0d
+			y: 3.0d
 		}
 		{
 			dependencies: ["67A39D30E69F5A1B"]
@@ -1123,7 +1083,7 @@
 			y: -1.5d
 		}
 		{
-			dependencies: ["14B40C274CE4ED64"]
+			dependencies: ["1EA9221653732F88"]
 			id: "4B67AB4602C078CD"
 			rewards: [{
 				exclude_from_claim_all: true
@@ -1137,7 +1097,7 @@
 				type: "item"
 			}]
 			x: 23.0d
-			y: 2.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["3CC615CC88E197B9"]
@@ -1545,6 +1505,7 @@
 			dependencies: [
 				"409FB499AEFF44EC"
 				"5C42D0297A5C6B80"
+				"572267FAEB7BE7B5"
 			]
 			id: "14B40C274CE4ED64"
 			tasks: [{
@@ -1912,6 +1873,152 @@
 			}]
 			x: 8.0d
 			y: 3.5d
+		}
+		{
+			dependencies: ["3210F64B505A808B"]
+			id: "471E4B41F5884E47"
+			tasks: [{
+				id: "578559263C600B6A"
+				item: { count: 1, id: "ytech:twine_mesh" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["0D79D1A8DD1FF956"]
+			id: "46474D5836E4BDE0"
+			tasks: [{
+				id: "2C1F54DF7D720F34"
+				item: { count: 1, id: "ytech:copper_mesh" }
+				type: "item"
+			}]
+			x: 20.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["46474D5836E4BDE0"]
+			id: "7982BC67F9B535D5"
+			tasks: [
+				{
+					id: "4510BC70C1925330"
+					item: { count: 1, id: "ytech:raw_cassiterite" }
+					type: "item"
+				}
+				{
+					id: "2E6B18A8D903FF62"
+					item: { count: 1, id: "ytech:raw_galena" }
+					type: "item"
+				}
+			]
+			x: 21.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["7982BC67F9B535D5"]
+			id: "572267FAEB7BE7B5"
+			tasks: [
+				{
+					id: "1ED08BEFBB555F99"
+					item: { count: 1, id: "ytech:tin_ingot" }
+					type: "item"
+				}
+				{
+					id: "26DF9EDA9A539614"
+					item: { count: 1, id: "ytech:lead_ingot" }
+					type: "item"
+				}
+			]
+			x: 23.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["14B40C274CE4ED64"]
+			id: "1EA9221653732F88"
+			tasks: [
+				{
+					id: "41F1ED87179D80F1"
+					item: { count: 1, id: "ytech:bronze_plate" }
+					type: "item"
+				}
+				{
+					id: "3650213D93C14416"
+					item: { count: 1, id: "ytech:bronze_rod" }
+					type: "item"
+				}
+				{
+					id: "16C5AF353871BF74"
+					item: { count: 1, id: "ytech:bronze_bolt" }
+					type: "item"
+				}
+			]
+			x: 23.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["7CE6C09FF378B953"]
+			id: "55CE9502D5EF1CA9"
+			tasks: [{
+				id: "03E29379D96E9C18"
+				item: { count: 1, id: "ytech:aqueduct_hydrator" }
+				type: "item"
+			}]
+			x: 20.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"55CE9502D5EF1CA9"
+				"1EA9221653732F88"
+			]
+			id: "26D41633EEA7D630"
+			tasks: [{
+				id: "6A945A33578F6CC2"
+				item: { count: 1, id: "ytech:aqueduct_fertilizer" }
+				type: "item"
+			}]
+			x: 21.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["47830EBC87623303"]
+			id: "08AAD24E2182C2ED"
+			tasks: [{
+				id: "2EF716583FEFA7EB"
+				item: { count: 1, id: "minecraft:glass" }
+				type: "item"
+			}]
+			x: 21.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["7982BC67F9B535D5"]
+			id: "47830EBC87623303"
+			tasks: [{
+				id: "2548DD1284C763FC"
+				item: { count: 1, id: "ytech:crushed_galena" }
+				type: "item"
+			}]
+			x: 21.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["20B3B3B579A99FD0"]
+			id: "407A23D2933AB9C3"
+			tasks: [
+				{
+					id: "5B7B547BECEA044A"
+					item: { count: 1, id: "ytech:unlit_torch" }
+					type: "item"
+				}
+				{
+					id: "12CBE7755E95D658"
+					item: { count: 1, id: "minecraft:torch" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 4.0d
 		}
 	]
 }
