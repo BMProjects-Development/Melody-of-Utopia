@@ -129,6 +129,10 @@
 	debug_reputation = false
 	#if true, will report in the message log whenever a Grove Action has been fired
 	debug_grove_actions = false
+	#if true, will print debug information about keybinds to the message log
+	debug_keybinds = false
+	#if true, will print debug information about server->client recipe syncs to the message log
+	debug_jei = false
 
 [ritual_conflict]
 	#how rituals (heavy storms, protection) will be resolved on the server: [protection_priority=the protection ritual will always suppress the weather effects of heavy storms, storm_priority=the heavy storms ritual will always change the weather even with protection running, age_priority=the ritual started earliest will have priority]
@@ -142,3 +146,21 @@
 	drop_wildroot = true
 	#whether or not grove spores should drop from grass
 	drop_grove_spores = true
+
+[fungal_transmuter]
+	#the amount of power the Fungal Transmuter will consume per tick
+	# Default: 1
+	# Range: > 1
+	fungal_transmuter_power_per_tick = 50
+	#the maximum amount of power the Fungal Transmuter can store
+	# Default: 5000
+	# Range: > 1
+	fungal_transmuter_max_stored_power = 5000
+
+[elemental_soil]
+	#whether or not elemental crops should have a chance to drop extra items when harvested
+	elemental_crop_extra_drops = true
+	#the chance for elemental crops to drop extra items when harvested, if enabled and a specific drop chance isn't already specified in the data map
+	# Default: 0.1
+	# Range: 0.0 ~ 1.0
+	elemental_crop_extra_drops_chance = 0.1
