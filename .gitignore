@@ -48,3 +48,10 @@ options.txt
 minecraftinstance.json
 emi.json
 defaultoptions.journal.json
+
+hollowengine/.cache/deobf/*
+hollowengine/.cache/runtime/*
+hollowengine/.cache/addons/*
+hollowengine/.cache/compiler/*
+hollowengine/cache/ide/*
+hollowengine/addons/HollowEngineCompiler-2.3.5.jar

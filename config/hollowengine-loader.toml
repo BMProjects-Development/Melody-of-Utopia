@@ -1,0 +1,4 @@
+# Enable RenderDoc Extension
+enable_renderdoc = false
+# OpenGL version for Kool (3.3 or 4.5)
+opengl_version = "3.3"

@@ -1,0 +1,23 @@
+debugMode = true
+# Enables editor button in top left corner
+edit_mode = "CHAT_ONLY"
+# Show a confirmation dialog before hiding the HollowEngine toolbar
+show_toolbar_hide_confirmation = true
+# Font size used by the Hollow IDE code editor
+ide_editor_font_size = 12.0
+# Font size used by the Hollow IDE console
+ide_console_font_size = 10.0
+# Gui Scale used by the Hollow IDE code editor; 0 follows the game, fractions like 1.5 are allowed
+ide_gui_scale = 3.0
+# Turns the world into an editor: clicking something fills the inspector with it
+editor_mode = false
+# Draws the transform handles on scene nodes. Independent of editor mode; a development tool
+transform_gizmo_enabled = false
+# Gizmo editing modes shown together, separated by commas: TRANSLATE, ROTATE, SCALE
+transform_gizmo_modes = "TRANSLATE"
+# Characters kept ready before a TrueType font is first drawn. Anything outside this still renders, it just appears a frame or two after it is first met, so widen it only for alphabets used constantly. Presets joined by '+': ascii, latin, latin-ext, cyrillic, greek, hiragana, katakana, punctuation, none; or explicit ranges like U+4E00-U+4EFF. A font-family may override this with its own '?charset=' argument.
+font_preload_charset = "latin+latin-ext+cyrillic+punctuation"
+# Mods that be available inside scripting & compilation
+scripting_mods = [
+    "hollowengine"
+]

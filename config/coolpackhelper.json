@@ -1,0 +1,198 @@
+{
+  "$schema": "coolpackhelper.schema.json",
+  "schemaVersion": 5,
+  "pack": {
+    "id": "my-pack",
+    "name": "My Modpack",
+    "version": "1.0.0"
+  },
+  "showPolicy": "UNTIL_RESOLVED",
+  "downloads": {
+    "maxBackupBatches": 10
+  },
+  "menu": {
+    "language": {
+      "mode": "GAME",
+      "fixedLanguage": "ru_ru",
+      "fallbackLanguage": "en_us"
+    },
+    "translations": {
+      "en_us": {
+        "title": "Modpack requirements",
+        "description": "Some mods are missing or have an unsupported version.",
+        "summary": "Required: {required} · Recommended: {recommended}",
+        "requiredLabel": "Required",
+        "recommendedLabel": "Recommended",
+        "missingStatus": "Not installed",
+        "wrongVersionStatus": "Installed: {installed} · Required: {required}",
+        "downloadButton": "Download",
+        "chooseSourceButton": "Download · {count} sources",
+        "sourcesTitle": "Download {mod}",
+        "continueButton": "Continue",
+        "recheckButton": "Check again",
+        "openModsFolderButton": "Open mods folder",
+        "openConfigFolderButton": "Open config folder",
+        "previousButton": "Previous",
+        "nextButton": "Next",
+        "pageIndicator": "Page {current} of {total}",
+        "configErrorTitle": "CoolPackHelper config error",
+        "configErrorDescription": "Fix the following settings and click Check again.",
+        "allResolvedMessage": "All configured mods are installed.",
+        "allTab": "All",
+        "requiredTab": "Required",
+        "recommendedTab": "Recommended",
+        "detailsButton": "Details",
+        "detailsTitle": "About {mod}",
+        "modIdLabel": "Mod ID: {value}",
+        "installedVersionLabel": "Installed version: {value}",
+        "requiredVersionLabel": "Required version: {value}",
+        "authorsLabel": "Authors: {value}",
+        "licenseLabel": "License: {value}",
+        "projectPageLabel": "Project: {value}",
+        "backButton": "Back",
+        "emptyTabMessage": "There are no mods in this section.",
+        "validationMessages": {
+          "schema_newer": "Schema {value} is newer than supported schema {supported}.",
+          "unknown_field": "Unknown field '{field}'. Check its spelling.",
+          "both_mod_lists": "Use either 'mods' or legacy 'requiredMods', not both.",
+          "unknown_policy": "Unknown display policy '{value}'.",
+          "unknown_language_mode": "Unknown language mode '{value}'.",
+          "fixed_language_required": "Select fixedLanguage when language mode is FIXED.",
+          "pack_id_required": "A pack id is required by ONCE_PER_PACK_VERSION.",
+          "pack_version_required": "A pack version is required by ONCE_PER_PACK_VERSION.",
+          "missing_translation": "No translation exists for '{value}'; fallback text will be used.",
+          "empty_entry": "This entry has no name or detector.",
+          "missing_detector": "Set modId or filePattern.",
+          "unknown_category": "Unknown category '{value}'.",
+          "duplicate_mod_id": "Duplicate mod id '{value}'.",
+          "version_requires_mod_id": "Version checks require modId; this range will be ignored.",
+          "invalid_version_range": "Invalid version range '{value}': {details}",
+          "missing_links": "Add at least one download link.",
+          "invalid_url": "Only a valid HTTP or HTTPS URL is allowed.",
+          "invalid_icon_url": "The icon must use a valid HTTPS URL.",
+          "unsupported_icon_host": "Icons are loaded only from official Modrinth or CurseForge CDNs.",
+          "unknown_source_type": "Unknown download source type '{value}'.",
+          "invalid_file_size": "Expected file size must be greater than zero.",
+          "invalid_hash": "The configured {algorithm} hash has an invalid length or contains non-hexadecimal characters.",
+          "missing_integrity_hash": "Add SHA-256 or SHA-512 before enabling automatic downloads from this direct source.",
+          "missing_link_label": "The website domain will be used as the link label.",
+          "empty_config": "The config file is empty.",
+          "config_too_large": "The config exceeds the 8 MiB safety limit.",
+          "invalid_backup_limit": "Keep between 1 and 100 installation backup batches.",
+          "parse_error": "Could not parse the config: {details}",
+          "save_error": "Could not save the config: {details}"
+        }
+      },
+      "ru_ru": {
+        "title": "Требования сборки",
+        "description": "Некоторые моды отсутствуют или имеют неподдерживаемую версию.",
+        "summary": "Обязательных: {required} · Рекомендуемых: {recommended}",
+        "requiredLabel": "Обязательный",
+        "recommendedLabel": "Рекомендуемый",
+        "missingStatus": "Не установлен",
+        "wrongVersionStatus": "Установлена: {installed} · Требуется: {required}",
+        "downloadButton": "Скачать",
+        "chooseSourceButton": "Скачать · источников: {count}",
+        "sourcesTitle": "Скачать {mod}",
+        "continueButton": "Продолжить",
+        "recheckButton": "Проверить снова",
+        "openModsFolderButton": "Открыть папку mods",
+        "openConfigFolderButton": "Открыть папку config",
+        "previousButton": "Назад",
+        "nextButton": "Далее",
+        "pageIndicator": "Страница {current} из {total}",
+        "configErrorTitle": "Ошибка конфига CoolPackHelper",
+        "configErrorDescription": "Исправьте настройки ниже и нажмите «Проверить снова».",
+        "allResolvedMessage": "Все настроенные моды установлены.",
+        "allTab": "Все",
+        "requiredTab": "Обязательные",
+        "recommendedTab": "Рекомендуемые",
+        "detailsButton": "Подробнее",
+        "detailsTitle": "О моде {mod}",
+        "modIdLabel": "ID мода: {value}",
+        "installedVersionLabel": "Установленная версия: {value}",
+        "requiredVersionLabel": "Требуемая версия: {value}",
+        "authorsLabel": "Авторы: {value}",
+        "licenseLabel": "Лицензия: {value}",
+        "projectPageLabel": "Страница проекта: {value}",
+        "backButton": "Назад",
+        "emptyTabMessage": "В этом разделе нет модов.",
+        "validationMessages": {
+          "schema_newer": "Версия схемы {value} новее поддерживаемой версии {supported}.",
+          "unknown_field": "Неизвестное поле '{field}'. Проверьте написание.",
+          "both_mod_lists": "Используйте либо 'mods', либо устаревшее 'requiredMods', но не оба поля.",
+          "unknown_policy": "Неизвестная политика показа '{value}'.",
+          "unknown_language_mode": "Неизвестный режим языка '{value}'.",
+          "fixed_language_required": "Укажите fixedLanguage для режима FIXED.",
+          "pack_id_required": "Для ONCE_PER_PACK_VERSION требуется ID сборки.",
+          "pack_version_required": "Для ONCE_PER_PACK_VERSION требуется версия сборки.",
+          "missing_translation": "Перевод для '{value}' отсутствует; будет использован резервный текст.",
+          "empty_entry": "У записи отсутствуют название и способ обнаружения.",
+          "missing_detector": "Укажите modId или filePattern.",
+          "unknown_category": "Неизвестная категория '{value}'.",
+          "duplicate_mod_id": "ID мода '{value}' указан несколько раз.",
+          "version_requires_mod_id": "Для проверки версии требуется modId; диапазон будет проигнорирован.",
+          "invalid_version_range": "Некорректный диапазон версий '{value}': {details}",
+          "missing_links": "Добавьте хотя бы одну ссылку для скачивания.",
+          "invalid_url": "Разрешены только корректные HTTP- или HTTPS-ссылки.",
+          "invalid_icon_url": "Для иконки требуется корректная HTTPS-ссылка.",
+          "unsupported_icon_host": "Иконки загружаются только с официальных CDN Modrinth или CurseForge.",
+          "unknown_source_type": "Неизвестный тип источника загрузки: '{value}'.",
+          "invalid_file_size": "Ожидаемый размер файла должен быть больше нуля.",
+          "invalid_hash": "Хеш {algorithm} имеет неверную длину или содержит недопустимые символы.",
+          "missing_integrity_hash": "Для автоматической загрузки с прямого источника укажите SHA-256 или SHA-512.",
+          "missing_link_label": "В качестве подписи будет использован домен сайта.",
+          "empty_config": "Файл конфигурации пуст.",
+          "config_too_large": "Размер конфига превышает безопасный лимит 8 МиБ.",
+          "invalid_backup_limit": "Количество хранимых пакетов резервных копий должно быть от 1 до 100.",
+          "parse_error": "Не удалось прочитать конфиг: {details}",
+          "save_error": "Не удалось сохранить конфиг: {details}"
+        }
+      }
+    }
+  },
+  "mods": [
+    {
+      "enabled": false,
+      "category": "REQUIRED",
+      "name": "FTB Quests",
+      "modId": "ftbquests",
+      "filePattern": "ftb-quests-*.jar",
+      "descriptions": {
+        "en_us": "Adds the quest book used by this modpack.",
+        "ru_ru": "Добавляет книгу заданий, используемую этой сборкой."
+      },
+      "links": [
+        {
+          "label": "Modrinth",
+          "url": "https://modrinth.com/mod/ftb-quests",
+          "type": "MODRINTH",
+          "projectId": "ftb-quests"
+        },
+        {
+          "label": "CurseForge",
+          "url": "https://www.curseforge.com/minecraft/mc-mods/ftb-quests-forge",
+          "type": "CURSEFORGE"
+        }
+      ]
+    },
+    {
+      "enabled": false,
+      "category": "RECOMMENDED",
+      "name": "FTB Teams",
+      "modId": "ftbteams",
+      "filePattern": "ftb-teams-*.jar",
+      "descriptions": {
+        "en_us": "Adds team support for shared quest progress.",
+        "ru_ru": "Добавляет команды и общий прогресс выполнения заданий."
+      },
+      "links": [
+        {
+          "label": "CurseForge",
+          "url": "https://www.curseforge.com/minecraft/mc-mods/ftb-teams-forge",
+          "type": "CURSEFORGE"
+        }
+      ]
+    }
+  ]
+}

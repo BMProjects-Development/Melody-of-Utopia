@@ -1,0 +1,64 @@
+{
+    "root": {
+        "items": [],
+        "selected": null,
+        "orientation": "HORIZONTAL",
+        "fraction": 0.2,
+        "first": {
+            "items": [
+                "ide-project-tree"
+            ],
+            "selected": "ide-project-tree",
+            "orientation": null,
+            "fraction": 0.5,
+            "first": null,
+            "second": null
+        },
+        "second": {
+            "items": [],
+            "selected": null,
+            "orientation": "HORIZONTAL",
+            "fraction": 0.78,
+            "first": {
+                "items": [],
+                "selected": null,
+                "orientation": "VERTICAL",
+                "fraction": 0.62,
+                "first": {
+                    "items": [
+                        "ide-game-viewport"
+                    ],
+                    "selected": "ide-game-viewport",
+                    "orientation": null,
+                    "fraction": 0.5,
+                    "first": null,
+                    "second": null
+                },
+                "second": {
+                    "items": [
+                        "ide-console"
+                    ],
+                    "selected": "ide-console",
+                    "orientation": null,
+                    "fraction": 0.5,
+                    "first": null,
+                    "second": null
+                }
+            },
+            "second": {
+                "items": [
+                    "ide-inspector"
+                ],
+                "selected": "ide-inspector",
+                "orientation": null,
+                "fraction": 0.5,
+                "first": null,
+                "second": null
+            }
+        }
+    },
+    "floating": [],
+    "focused": "ide-project-tree",
+    "pinned": [],
+    "stripesVisible": true
+}
