@@ -81,7 +81,7 @@
 	"Enable Targeting" = true
 	#Only entity types in `enhancedai:mobs/can_open_doors` tag are affected by this feature.
 	"Enable Open doors" = true
-	#Let mobs use ender pearls as long as they have them in the off hand and when far enough from the target. Only mobs in the enhancedai:mobs/can_equip_pearl entity type tag will try to be equipped ender pearls.
+	#Let mobs use ender pearls as long as they have them in the either hands and when far enough from the target. Only mobs in the enhancedai:mobs/can_equip_pearl entity type tag will try to be equipped ender pearls.
 	"Enable Pearler mobs" = true
 	#Allows mobs to break vehicles to escape.
 	"Enable Anti-Cheese" = true
@@ -100,7 +100,7 @@
 	#Only entity types in `enhancedai:mobs/random_stroll` tag are affected by this feature.
 	"Enable Random stroll" = true
 	"Enable Fire immune ticks" = true
-	#Mobs can mine blocks to reach the target. Uses offhand item to mine. Only mobs in the entity type tag enhancedai:mobs/can_mine can spawn with the ability to mine and blocks in the tag enhancedai:miner_blacklist cannot be mined. This feature also adds the block reach attribute to all entities.
+	#Mobs can mine blocks to reach the target. Uses off-hand item to mine by default, can be changed with Data Keys. Only mobs in the entity type tag enhancedai:mobs/can_mine can spawn with the ability to mine and blocks in the tag enhancedai:miner_blacklist cannot be mined. This feature also adds the block reach attribute to all entities.
 	"Enable Miner mobs" = true
 	#Only entity types in the enhancedai:mobs/air_stealer tag are affected by this feature.
 	"Enable Air steal" = true
@@ -357,7 +357,7 @@
 			# Range: 0.0 ~ 1.0
 			"Chance for mob to be able to" = 0.3
 
-	#Let mobs use ender pearls as long as they have them in the off hand and when far enough from the target. Only mobs in the enhancedai:mobs/can_equip_pearl entity type tag will try to be equipped ender pearls.
+	#Let mobs use ender pearls as long as they have them in the either hands and when far enough from the target. Only mobs in the enhancedai:mobs/can_equip_pearl entity type tag will try to be equipped ender pearls.
 	[Mobs."Pearler mobs"]
 		#Chance for a mob to spawn with Ender Pearls in the offhand.
 		#I recommend Mobs Properties Randomness to have more control over mobs equipment.
@@ -449,6 +449,8 @@
 		#If true, mobs will try to pathfind to the standing position of the player, not the current position. Fixes mobs unable to pathfind to players that have no blocks below them (e.g. when crouching over an edge)
 		"Pathfind to standing position" = true
 		"Fix walking over open trapdoors" = true
+		#If true, mobs can freely pathfind over rails even when not already walking on one (by default only mobs already standing on a rail can walk over other rails)
+		"Mobs can walk on rails" = true
 
 	#Makes mobs be able to move in more ways, like climbing or swim. Only entity types in `enhancedai:mobs/can_sprint` tag are affected by this feature.
 	[Mobs.Sprint]
@@ -483,7 +485,7 @@
 		# Range: 0 ~ 128
 		"Fire immune ticks" = 20
 
-	#Mobs can mine blocks to reach the target. Uses offhand item to mine. Only mobs in the entity type tag enhancedai:mobs/can_mine can spawn with the ability to mine and blocks in the tag enhancedai:miner_blacklist cannot be mined. This feature also adds the block reach attribute to all entities.
+	#Mobs can mine blocks to reach the target. Uses off-hand item to mine by default, can be changed with Data Keys. Only mobs in the entity type tag enhancedai:mobs/can_mine can spawn with the ability to mine and blocks in the tag enhancedai:miner_blacklist cannot be mined. This feature also adds the block reach attribute to all entities.
 	[Mobs."Miner mobs"]
 		#Chance for a mob in the entity type tag enhancedai:mobs/can_mine to spawn with the miner ability
 		# Default: 0.07
@@ -510,7 +512,7 @@
 		"Block blacklist as whitelist" = false
 		#Mobs with Miner AI will not be able to break tile entities
 		"Blacklist tile entities" = true
-		#Mobs with Miner AI will spawn with a Stone Pickaxe that never drops.
+		#Mobs with Miner AI will spawn with a Stone Pickaxe in the off-hand that never drops.
 		"Equip stone pick" = true
 
 	#Only entity types in the enhancedai:mobs/air_stealer tag are affected by this feature.

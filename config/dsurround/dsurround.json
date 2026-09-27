@@ -21,6 +21,8 @@
     "reverbRayTraceDistance": 256
   },
   "soundOptions": {
+    "discardNonClientSoundPlays": true,
+    "logStacktraceWhenDiscarding": false,
     "ambientVolumeScaling": 100,
     "replaceThunderSounds": true,
     "allowScarySounds": true,
@@ -68,6 +70,10 @@
     "enableMorningFog": true,
     "enableBiomeFog": true,
     "enableWeatherFog": true
+  },
+  "musicManagerOptions": {
+    "replaceMusicManager": true,
+    "reduceWaitTime": 0
   },
   "otherOptions": {
     "playRandomSoundOnStartup": true

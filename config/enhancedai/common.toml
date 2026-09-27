@@ -92,7 +92,7 @@
 	#Make mobs flee from the target. Use the enhancedai:mobs/can_flee entity type tag to add/remove entities that are affected by this feature. Mobs like animals have they're own feature for fleeing the target due to having different conditions.
 	"Enable Flee target" = true
 	"Enable Pathfinding" = true
-	#Makes mobs be able to move in more ways, like climbing or swim. Only entity types in `enhancedai:mobs/can_sprint` tag are affected by this feature.
+	#Makes mobs be able to sprint when near their target. Only entity types in `enhancedai:mobs/can_sprint` tag are affected by this feature.
 	"Enable Sprint" = true
 	#Makes mobs be able to jump in place when their target is a few blocks above them. Only entity types in the `enhancedai:mobs/can_jump_in_place` tag can jump
 	"Enable Jump" = true
@@ -452,7 +452,7 @@
 		#If true, mobs can freely pathfind over rails even when not already walking on one (by default only mobs already standing on a rail can walk over other rails)
 		"Mobs can walk on rails" = true
 
-	#Makes mobs be able to move in more ways, like climbing or swim. Only entity types in `enhancedai:mobs/can_sprint` tag are affected by this feature.
+	#Makes mobs be able to sprint when near their target. Only entity types in `enhancedai:mobs/can_sprint` tag are affected by this feature.
 	[Mobs.Sprint]
 		# Default: 0.25
 		# Range: 0.0 ~ 1.0
@@ -1297,8 +1297,8 @@
 		# Range: 0.0 ~ 1.0
 		"Ignore walls chance" = 0.65
 		#Makes creepers blow up on death like when they were added back in 0.30
-		#Allowed Values: NONE, CHARGED, ALL
-		"Blow up on death" = "CHARGED"
+		#Allowed Values: NO, CHARGED_ONLY, YES
+		"Blow up on death" = "NO"
 		#If Insane's Survival Overhaul is installed and Explosion Overhaul feature is enabled, Angry creeper will deal more knockback and break more blocks, breaching creepers will break more blocks
 		"Insane survival overhaul integration" = true
 
