@@ -121,6 +121,14 @@
     "primitive_machines": true,
     "millstone": true
   },
+  "eclipticseasons": {
+    "greenhouse_core": true,
+    "animal": true,
+    "cauldron": true,
+    "crop": true,
+    "snowy_status": true,
+    "crop.shift_hint": true
+  },
   "jadeaddons": {
     "equipment_requirement": ""
   },

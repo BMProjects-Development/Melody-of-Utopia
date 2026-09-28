@@ -1,0 +1,23 @@
+[day_limits]
+	#Whether day-based madness limits are enabled in worlds without a command override.
+	enabled_by_default = true
+	#Maximum madness on game days 1 through 10.
+	# Default: 15
+	# Range: 0 ~ 100
+	days_1_to_10 = 15
+	#Maximum madness on game days 11 through 20.
+	# Default: 30
+	# Range: 0 ~ 100
+	days_11_to_20 = 30
+	#Maximum madness on game days 21 through 30.
+	# Default: 50
+	# Range: 0 ~ 100
+	days_21_to_30 = 50
+	#Maximum madness on game days 31 through 40.
+	# Default: 70
+	# Range: 0 ~ 100
+	days_31_to_40 = 70
+	#Maximum madness on game days 41 through 50. From day 51 onward, the normal maximum of 100 applies.
+	# Default: 100
+	# Range: 0 ~ 100
+	days_41_to_50 = 100
