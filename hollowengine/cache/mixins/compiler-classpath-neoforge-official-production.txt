@@ -1,4 +1,4 @@
-engine=2.3.5
+engine=2.4.0
 runtime=neoforge/official/production
 D:\CurseForge\Install\libraries\net\neoforged\fancymodloader\earlydisplay\4.0.43\earlydisplay-4.0.43.jar
 D:\CurseForge\Install\libraries\net\neoforged\fancymodloader\loader\4.0.43\loader-4.0.43.jar
@@ -108,4 +108,4 @@ D:\CurseForge\Install\libraries\org\lwjgl\lwjgl\3.3.3\lwjgl-3.3.3-natives-window
 D:\CurseForge\Install\libraries\org\lz4\lz4-java\1.8.0\lz4-java-1.8.0.jar
 D:\CurseForge\Install\libraries\net\minecraft\client\1.21.1-20240808.144430\client-1.21.1-20240808.144430-srg.jar
 <runtime>
-D:\CurseForge\Instances\Melody-of-Utopia\mods\HollowEngine-1.21.1-2.3.5.jar
+D:\CurseForge\Instances\Melody-of-Utopia\mods\HollowEngine-1.21.1-2.4.0.jar

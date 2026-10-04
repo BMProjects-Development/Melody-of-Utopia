@@ -60,5 +60,8 @@
     "floating": [],
     "focused": "ide-project-tree",
     "pinned": [],
-    "stripesVisible": true
+    "stripesVisible": true,
+    "bottomHeight": 220.0,
+    "bottomFraction": 0.5,
+    "sideSplit": {}
 }
