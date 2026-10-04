@@ -2,7 +2,7 @@ type = user_variables
 
 variable {
   name = mou_cloud_loading_progress
-  value = 100
+  value = 857
   reset_on_launch = false
 }
 
