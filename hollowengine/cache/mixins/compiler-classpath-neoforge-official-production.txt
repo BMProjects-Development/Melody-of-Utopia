@@ -1,7 +1,7 @@
 engine=2.4.0
 runtime=neoforge/official/production
-D:\CurseForge\Install\libraries\net\neoforged\fancymodloader\earlydisplay\4.0.43\earlydisplay-4.0.43.jar
-D:\CurseForge\Install\libraries\net\neoforged\fancymodloader\loader\4.0.43\loader-4.0.43.jar
+D:\CurseForge\Install\libraries\net\neoforged\fancymodloader\earlydisplay\4.0.44\earlydisplay-4.0.44.jar
+D:\CurseForge\Install\libraries\net\neoforged\fancymodloader\loader\4.0.44\loader-4.0.44.jar
 D:\CurseForge\Install\libraries\net\neoforged\accesstransformers\at-modlauncher\10.0.1\at-modlauncher-10.0.1.jar
 D:\CurseForge\Install\libraries\net\neoforged\accesstransformers\10.0.1\accesstransformers-10.0.1.jar
 D:\CurseForge\Install\libraries\net\neoforged\bus\8.0.5\bus-8.0.5.jar
@@ -20,11 +20,11 @@ D:\CurseForge\Install\libraries\org\openjdk\nashorn\nashorn-core\15.4\nashorn-co
 D:\CurseForge\Install\libraries\org\apache\commons\commons-lang3\3.14.0\commons-lang3-3.14.0.jar
 D:\CurseForge\Install\libraries\cpw\mods\bootstraplauncher\2.0.2\bootstraplauncher-2.0.2.jar
 D:\CurseForge\Install\libraries\cpw\mods\securejarhandler\3.0.8\securejarhandler-3.0.8.jar
-D:\CurseForge\Install\libraries\org\ow2\asm\asm-commons\9.8\asm-commons-9.8.jar
-D:\CurseForge\Install\libraries\org\ow2\asm\asm-util\9.8\asm-util-9.8.jar
-D:\CurseForge\Install\libraries\org\ow2\asm\asm-analysis\9.8\asm-analysis-9.8.jar
-D:\CurseForge\Install\libraries\org\ow2\asm\asm-tree\9.8\asm-tree-9.8.jar
-D:\CurseForge\Install\libraries\org\ow2\asm\asm\9.8\asm-9.8.jar
+D:\CurseForge\Install\libraries\org\ow2\asm\asm-commons\9.10.1\asm-commons-9.10.1.jar
+D:\CurseForge\Install\libraries\org\ow2\asm\asm-util\9.10.1\asm-util-9.10.1.jar
+D:\CurseForge\Install\libraries\org\ow2\asm\asm-analysis\9.10.1\asm-analysis-9.10.1.jar
+D:\CurseForge\Install\libraries\org\ow2\asm\asm-tree\9.10.1\asm-tree-9.10.1.jar
+D:\CurseForge\Install\libraries\org\ow2\asm\asm\9.10.1\asm-9.10.1.jar
 D:\CurseForge\Install\libraries\net\neoforged\JarJarFileSystems\0.4.1\JarJarFileSystems-0.4.1.jar
 D:\CurseForge\Install\libraries\net\sf\jopt-simple\jopt-simple\5.0.4\jopt-simple-5.0.4.jar
 D:\CurseForge\Install\libraries\org\slf4j\slf4j-api\2.0.9\slf4j-api-2.0.9.jar
