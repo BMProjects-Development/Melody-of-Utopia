@@ -1,20 +1,12 @@
 {
-  "config_version": "2.0.33",
-  "config_datetime": "2026-08-17_15-09-02",
-  "general": {
-    "disable_all_structures": false,
-    "prevent_structure_overlap": false,
-    "enable_global_spacing_and_separation_modifier": false,
-    "global_spacing_and_separation_modifier": 1.0
-  },
+  "config_version": "2.0.42",
+  "config_datetime": "2026-10-08_16-52-42",
+  "general": {},
   "structure_namespaces": [],
   "structures": [
     {
       "name": "minecraft:ancient_city",
       "is_disabled": true,
-      "override_global_biome_check": true,
-      "enable_biome_check": false,
-      "biome_check_mode": "BLACKLIST",
       "biome_check_blacklisted_biomes": [
         "#is_river",
         "#is_ocean",
@@ -24,9 +16,6 @@
     {
       "name": "minecraft:buried_treasure",
       "is_disabled": true,
-      "override_global_biome_check": true,
-      "enable_biome_check": false,
-      "biome_check_mode": "BLACKLIST",
       "biome_check_blacklisted_biomes": [
         "#is_river",
         "#is_ocean",
@@ -36,9 +25,6 @@
     {
       "name": "minecraft:desert_pyramid",
       "is_disabled": true,
-      "override_global_biome_check": false,
-      "enable_biome_check": false,
-      "biome_check_mode": "BLACKLIST",
       "biome_check_blacklisted_biomes": [
         "#is_river",
         "#is_ocean",
@@ -48,9 +34,6 @@
     {
       "name": "minecraft:igloo",
       "is_disabled": true,
-      "override_global_biome_check": false,
-      "enable_biome_check": false,
-      "biome_check_mode": "BLACKLIST",
       "biome_check_blacklisted_biomes": [
         "#is_river",
         "#is_ocean",
@@ -60,9 +43,6 @@
     {
       "name": "minecraft:jungle_pyramid",
       "is_disabled": true,
-      "override_global_biome_check": false,
-      "enable_biome_check": false,
-      "biome_check_mode": "BLACKLIST",
       "biome_check_blacklisted_biomes": [
         "#is_river",
         "#is_ocean",
@@ -72,9 +52,6 @@
     {
       "name": "minecraft:mansion",
       "is_disabled": true,
-      "override_global_biome_check": false,
-      "enable_biome_check": false,
-      "biome_check_mode": "BLACKLIST",
       "biome_check_blacklisted_biomes": [
         "#is_river",
         "#is_ocean",
@@ -94,9 +71,6 @@
         "the_afterdark:prismarine_peaks",
         "the_afterdark:prismarine_ponds"
       ],
-      "override_global_biome_check": true,
-      "enable_biome_check": false,
-      "biome_check_mode": "BLACKLIST",
       "biome_check_blacklisted_biomes": [
         "#is_river",
         "#is_ocean",
@@ -106,9 +80,6 @@
     {
       "name": "minecraft:mineshaft_mesa",
       "is_disabled": true,
-      "override_global_biome_check": true,
-      "enable_biome_check": false,
-      "biome_check_mode": "BLACKLIST",
       "biome_check_blacklisted_biomes": [
         "#is_river",
         "#is_ocean",
@@ -118,9 +89,6 @@
     {
       "name": "minecraft:monument",
       "is_disabled": true,
-      "override_global_biome_check": true,
-      "enable_biome_check": false,
-      "biome_check_mode": "BLACKLIST",
       "biome_check_blacklisted_biomes": [
         "#is_river",
         "#is_ocean",
@@ -130,9 +98,6 @@
     {
       "name": "minecraft:ocean_ruin_cold",
       "is_disabled": true,
-      "override_global_biome_check": true,
-      "enable_biome_check": false,
-      "biome_check_mode": "BLACKLIST",
       "biome_check_blacklisted_biomes": [
         "#is_river",
         "#is_ocean",
@@ -142,9 +107,6 @@
     {
       "name": "minecraft:ocean_ruin_warm",
       "is_disabled": true,
-      "override_global_biome_check": true,
-      "enable_biome_check": false,
-      "biome_check_mode": "BLACKLIST",
       "biome_check_blacklisted_biomes": [
         "#is_river",
         "#is_ocean",
@@ -154,9 +116,6 @@
     {
       "name": "minecraft:pillager_outpost",
       "is_disabled": true,
-      "override_global_biome_check": false,
-      "enable_biome_check": false,
-      "biome_check_mode": "BLACKLIST",
       "biome_check_blacklisted_biomes": [
         "#is_river",
         "#is_ocean",
@@ -166,9 +125,6 @@
     {
       "name": "minecraft:ruined_portal",
       "is_disabled": true,
-      "override_global_biome_check": false,
-      "enable_biome_check": false,
-      "biome_check_mode": "BLACKLIST",
       "biome_check_blacklisted_biomes": [
         "#is_river",
         "#is_ocean",
@@ -178,9 +134,6 @@
     {
       "name": "minecraft:ruined_portal_desert",
       "is_disabled": true,
-      "override_global_biome_check": false,
-      "enable_biome_check": false,
-      "biome_check_mode": "BLACKLIST",
       "biome_check_blacklisted_biomes": [
         "#is_river",
         "#is_ocean",
@@ -190,9 +143,6 @@
     {
       "name": "minecraft:ruined_portal_jungle",
       "is_disabled": true,
-      "override_global_biome_check": false,
-      "enable_biome_check": false,
-      "biome_check_mode": "BLACKLIST",
       "biome_check_blacklisted_biomes": [
         "#is_river",
         "#is_ocean",
@@ -202,9 +152,6 @@
     {
       "name": "minecraft:ruined_portal_mountain",
       "is_disabled": true,
-      "override_global_biome_check": false,
-      "enable_biome_check": false,
-      "biome_check_mode": "BLACKLIST",
       "biome_check_blacklisted_biomes": [
         "#is_river",
         "#is_ocean",
@@ -214,9 +161,6 @@
     {
       "name": "minecraft:ruined_portal_nether",
       "is_disabled": true,
-      "override_global_biome_check": false,
-      "enable_biome_check": false,
-      "biome_check_mode": "BLACKLIST",
       "biome_check_blacklisted_biomes": [
         "#is_river",
         "#is_ocean",
@@ -226,9 +170,6 @@
     {
       "name": "minecraft:ruined_portal_ocean",
       "is_disabled": true,
-      "override_global_biome_check": true,
-      "enable_biome_check": false,
-      "biome_check_mode": "BLACKLIST",
       "biome_check_blacklisted_biomes": [
         "#is_river",
         "#is_ocean",
@@ -238,9 +179,6 @@
     {
       "name": "minecraft:ruined_portal_swamp",
       "is_disabled": true,
-      "override_global_biome_check": false,
-      "enable_biome_check": false,
-      "biome_check_mode": "BLACKLIST",
       "biome_check_blacklisted_biomes": [
         "#is_river",
         "#is_ocean",
@@ -250,9 +188,6 @@
     {
       "name": "minecraft:shipwreck",
       "is_disabled": true,
-      "override_global_biome_check": true,
-      "enable_biome_check": false,
-      "biome_check_mode": "BLACKLIST",
       "biome_check_blacklisted_biomes": [
         "#is_river",
         "#is_ocean",
@@ -262,9 +197,6 @@
     {
       "name": "minecraft:shipwreck_beached",
       "is_disabled": true,
-      "override_global_biome_check": false,
-      "enable_biome_check": false,
-      "biome_check_mode": "BLACKLIST",
       "biome_check_blacklisted_biomes": [
         "#is_river",
         "#is_ocean",
@@ -274,9 +206,6 @@
     {
       "name": "minecraft:stronghold",
       "is_disabled": true,
-      "override_global_biome_check": false,
-      "enable_biome_check": false,
-      "biome_check_mode": "BLACKLIST",
       "biome_check_blacklisted_biomes": [
         "#is_river",
         "#is_ocean",
@@ -286,9 +215,6 @@
     {
       "name": "minecraft:swamp_hut",
       "is_disabled": true,
-      "override_global_biome_check": false,
-      "enable_biome_check": false,
-      "biome_check_mode": "BLACKLIST",
       "biome_check_blacklisted_biomes": [
         "#is_river",
         "#is_ocean",
@@ -298,9 +224,6 @@
     {
       "name": "minecraft:trail_ruins",
       "is_disabled": true,
-      "override_global_biome_check": true,
-      "enable_biome_check": false,
-      "biome_check_mode": "BLACKLIST",
       "biome_check_blacklisted_biomes": [
         "#is_river",
         "#is_ocean",
@@ -419,9 +342,6 @@
         "biomeswevegone:windswept_desert",
         "biomeswevegone:zelkova_forest"
       ],
-      "override_global_biome_check": true,
-      "enable_biome_check": false,
-      "biome_check_mode": "BLACKLIST",
       "biome_check_blacklisted_biomes": [
         "#is_river",
         "#is_ocean",
@@ -431,9 +351,6 @@
     {
       "name": "minecraft:village_desert",
       "is_disabled": true,
-      "override_global_biome_check": false,
-      "enable_biome_check": false,
-      "biome_check_mode": "BLACKLIST",
       "biome_check_blacklisted_biomes": [
         "#is_river",
         "#is_ocean",
@@ -443,9 +360,6 @@
     {
       "name": "minecraft:village_plains",
       "is_disabled": true,
-      "override_global_biome_check": false,
-      "enable_biome_check": false,
-      "biome_check_mode": "BLACKLIST",
       "biome_check_blacklisted_biomes": [
         "#is_river",
         "#is_ocean",
@@ -455,9 +369,6 @@
     {
       "name": "minecraft:village_savanna",
       "is_disabled": true,
-      "override_global_biome_check": false,
-      "enable_biome_check": false,
-      "biome_check_mode": "BLACKLIST",
       "biome_check_blacklisted_biomes": [
         "#is_river",
         "#is_ocean",
@@ -467,9 +378,6 @@
     {
       "name": "minecraft:village_snowy",
       "is_disabled": true,
-      "override_global_biome_check": false,
-      "enable_biome_check": false,
-      "biome_check_mode": "BLACKLIST",
       "biome_check_blacklisted_biomes": [
         "#is_river",
         "#is_ocean",
@@ -479,9 +387,6 @@
     {
       "name": "minecraft:village_taiga",
       "is_disabled": true,
-      "override_global_biome_check": false,
-      "enable_biome_check": false,
-      "biome_check_mode": "BLACKLIST",
       "biome_check_blacklisted_biomes": [
         "#is_river",
         "#is_ocean",
@@ -491,9 +396,6 @@
     {
       "name": "ae2:meteorite",
       "is_disabled": true,
-      "override_global_biome_check": true,
-      "enable_biome_check": false,
-      "biome_check_mode": "BLACKLIST",
       "biome_check_blacklisted_biomes": [
         "#is_river",
         "#is_ocean",
@@ -501,11 +403,12 @@
       ]
     },
     {
+      "name": "bakery:bakery",
+      "is_disabled": true
+    },
+    {
       "name": "biomeswevegone:abandoned_prairie_house",
       "is_disabled": true,
-      "override_global_biome_check": false,
-      "enable_biome_check": false,
-      "biome_check_mode": "BLACKLIST",
       "biome_check_blacklisted_biomes": [
         "#is_river",
         "#is_ocean",
@@ -515,9 +418,6 @@
     {
       "name": "biomeswevegone:aspen_manor_1",
       "is_disabled": true,
-      "override_global_biome_check": false,
-      "enable_biome_check": false,
-      "biome_check_mode": "BLACKLIST",
       "biome_check_blacklisted_biomes": [
         "#is_river",
         "#is_ocean",
@@ -527,9 +427,6 @@
     {
       "name": "biomeswevegone:aspen_manor_2",
       "is_disabled": true,
-      "override_global_biome_check": false,
-      "enable_biome_check": false,
-      "biome_check_mode": "BLACKLIST",
       "biome_check_blacklisted_biomes": [
         "#is_river",
         "#is_ocean",
@@ -539,9 +436,6 @@
     {
       "name": "biomeswevegone:bog_trial",
       "is_disabled": true,
-      "override_global_biome_check": false,
-      "enable_biome_check": false,
-      "biome_check_mode": "BLACKLIST",
       "biome_check_blacklisted_biomes": [
         "#is_river",
         "#is_ocean",
@@ -551,9 +445,6 @@
     {
       "name": "biomeswevegone:dripstone_arch",
       "is_disabled": true,
-      "override_global_biome_check": true,
-      "enable_biome_check": false,
-      "biome_check_mode": "BLACKLIST",
       "biome_check_blacklisted_biomes": [
         "#is_river",
         "#is_ocean",
@@ -563,9 +454,6 @@
     {
       "name": "biomeswevegone:ironwood_gour_plateau",
       "is_disabled": true,
-      "override_global_biome_check": true,
-      "enable_biome_check": false,
-      "biome_check_mode": "BLACKLIST",
       "biome_check_blacklisted_biomes": [
         "#is_river",
         "#is_ocean",
@@ -575,9 +463,6 @@
     {
       "name": "biomeswevegone:large_cold_lake",
       "is_disabled": true,
-      "override_global_biome_check": true,
-      "enable_biome_check": false,
-      "biome_check_mode": "BLACKLIST",
       "biome_check_blacklisted_biomes": [
         "#is_river",
         "#is_ocean",
@@ -587,9 +472,6 @@
     {
       "name": "biomeswevegone:lush_arch",
       "is_disabled": true,
-      "override_global_biome_check": true,
-      "enable_biome_check": false,
-      "biome_check_mode": "BLACKLIST",
       "biome_check_blacklisted_biomes": [
         "#is_river",
         "#is_ocean",
@@ -599,9 +481,6 @@
     {
       "name": "biomeswevegone:prairie_house",
       "is_disabled": true,
-      "override_global_biome_check": false,
-      "enable_biome_check": false,
-      "biome_check_mode": "BLACKLIST",
       "biome_check_blacklisted_biomes": [
         "#is_river",
         "#is_ocean",
@@ -611,9 +490,6 @@
     {
       "name": "biomeswevegone:red_rock_arch",
       "is_disabled": true,
-      "override_global_biome_check": true,
-      "enable_biome_check": false,
-      "biome_check_mode": "BLACKLIST",
       "biome_check_blacklisted_biomes": [
         "#is_river",
         "#is_ocean",
@@ -623,9 +499,6 @@
     {
       "name": "biomeswevegone:rugged_fossil",
       "is_disabled": true,
-      "override_global_biome_check": false,
-      "enable_biome_check": false,
-      "biome_check_mode": "BLACKLIST",
       "biome_check_blacklisted_biomes": [
         "#is_river",
         "#is_ocean",
@@ -635,9 +508,6 @@
     {
       "name": "biomeswevegone:sharpened_rock",
       "is_disabled": true,
-      "override_global_biome_check": true,
-      "enable_biome_check": false,
-      "biome_check_mode": "BLACKLIST",
       "biome_check_blacklisted_biomes": [
         "#is_river",
         "#is_ocean",
@@ -647,9 +517,6 @@
     {
       "name": "biomeswevegone:village/forgotten",
       "is_disabled": true,
-      "override_global_biome_check": false,
-      "enable_biome_check": false,
-      "biome_check_mode": "BLACKLIST",
       "biome_check_blacklisted_biomes": [
         "#is_river",
         "#is_ocean",
@@ -659,9 +526,6 @@
     {
       "name": "biomeswevegone:village/pumpkin_patch",
       "is_disabled": true,
-      "override_global_biome_check": false,
-      "enable_biome_check": false,
-      "biome_check_mode": "BLACKLIST",
       "biome_check_blacklisted_biomes": [
         "#is_river",
         "#is_ocean",
@@ -671,9 +535,6 @@
     {
       "name": "biomeswevegone:village/red_rock",
       "is_disabled": true,
-      "override_global_biome_check": false,
-      "enable_biome_check": false,
-      "biome_check_mode": "BLACKLIST",
       "biome_check_blacklisted_biomes": [
         "#is_river",
         "#is_ocean",
@@ -683,9 +544,6 @@
     {
       "name": "biomeswevegone:village/salem",
       "is_disabled": true,
-      "override_global_biome_check": false,
-      "enable_biome_check": false,
-      "biome_check_mode": "BLACKLIST",
       "biome_check_blacklisted_biomes": [
         "#is_river",
         "#is_ocean",
@@ -695,9 +553,6 @@
     {
       "name": "biomeswevegone:village/skyris",
       "is_disabled": true,
-      "override_global_biome_check": false,
-      "enable_biome_check": false,
-      "biome_check_mode": "BLACKLIST",
       "biome_check_blacklisted_biomes": [
         "#is_river",
         "#is_ocean",
@@ -707,14 +562,47 @@
     {
       "name": "biomeswevegone:village/swamp",
       "is_disabled": true,
-      "override_global_biome_check": false,
-      "enable_biome_check": false,
-      "biome_check_mode": "BLACKLIST",
       "biome_check_blacklisted_biomes": [
         "#is_river",
         "#is_ocean",
         "#is_beach"
       ]
+    },
+    {
+      "name": "bloomingnature:cave",
+      "is_disabled": true
+    },
+    {
+      "name": "bloomingnature:cottage",
+      "is_disabled": true
+    },
+    {
+      "name": "bloomingnature:little_house",
+      "is_disabled": true
+    },
+    {
+      "name": "bloomingnature:swamp_hut",
+      "is_disabled": true
+    },
+    {
+      "name": "bloomingnature:swamp_ruin_1",
+      "is_disabled": true
+    },
+    {
+      "name": "bloomingnature:swamp_ruin_2",
+      "is_disabled": true
+    },
+    {
+      "name": "bloomingnature:swamp_ruin_3",
+      "is_disabled": true
+    },
+    {
+      "name": "bloomingnature:tree_stump",
+      "is_disabled": true
+    },
+    {
+      "name": "brewery:brewfest_tent",
+      "is_disabled": true
     },
     {
       "name": "cataclysm:abandoned_spire",
@@ -731,9 +619,6 @@
     {
       "name": "cataclysm:acropolis",
       "is_disabled": true,
-      "override_global_biome_check": true,
-      "enable_biome_check": false,
-      "biome_check_mode": "BLACKLIST",
       "biome_check_blacklisted_biomes": [
         "#is_river",
         "#is_ocean",
@@ -747,9 +632,6 @@
     {
       "name": "cataclysm:ancient_factory",
       "is_disabled": true,
-      "override_global_biome_check": true,
-      "enable_biome_check": false,
-      "biome_check_mode": "BLACKLIST",
       "biome_check_blacklisted_biomes": [
         "#is_river",
         "#is_ocean",
@@ -759,9 +641,6 @@
     {
       "name": "cataclysm:cursed_pyramid",
       "is_disabled": true,
-      "override_global_biome_check": false,
-      "enable_biome_check": false,
-      "biome_check_mode": "BLACKLIST",
       "biome_check_blacklisted_biomes": [
         "#is_river",
         "#is_ocean",
@@ -783,9 +662,6 @@
     {
       "name": "cataclysm:frosted_prison",
       "is_disabled": true,
-      "override_global_biome_check": false,
-      "enable_biome_check": false,
-      "biome_check_mode": "BLACKLIST",
       "biome_check_blacklisted_biomes": [
         "#is_river",
         "#is_ocean",
@@ -795,9 +671,6 @@
     {
       "name": "cataclysm:sunken_city",
       "is_disabled": true,
-      "override_global_biome_check": true,
-      "enable_biome_check": false,
-      "biome_check_mode": "BLACKLIST",
       "biome_check_blacklisted_biomes": [
         "#is_river",
         "#is_ocean",
@@ -815,9 +688,6 @@
     {
       "name": "eternal_starlight:portal_ruins_cold",
       "is_disabled": true,
-      "override_global_biome_check": false,
-      "enable_biome_check": false,
-      "biome_check_mode": "BLACKLIST",
       "biome_check_blacklisted_biomes": [
         "#is_river",
         "#is_ocean",
@@ -827,9 +697,6 @@
     {
       "name": "eternal_starlight:portal_ruins_common",
       "is_disabled": true,
-      "override_global_biome_check": false,
-      "enable_biome_check": false,
-      "biome_check_mode": "BLACKLIST",
       "biome_check_blacklisted_biomes": [
         "#is_river",
         "#is_ocean",
@@ -839,9 +706,6 @@
     {
       "name": "eternal_starlight:portal_ruins_desert",
       "is_disabled": true,
-      "override_global_biome_check": false,
-      "enable_biome_check": false,
-      "biome_check_mode": "BLACKLIST",
       "biome_check_blacklisted_biomes": [
         "#is_river",
         "#is_ocean",
@@ -851,9 +715,6 @@
     {
       "name": "eternal_starlight:portal_ruins_forest",
       "is_disabled": true,
-      "override_global_biome_check": false,
-      "enable_biome_check": false,
-      "biome_check_mode": "BLACKLIST",
       "biome_check_blacklisted_biomes": [
         "#is_river",
         "#is_ocean",
@@ -863,9 +724,6 @@
     {
       "name": "eternal_starlight:portal_ruins_jungle",
       "is_disabled": true,
-      "override_global_biome_check": false,
-      "enable_biome_check": false,
-      "biome_check_mode": "BLACKLIST",
       "biome_check_blacklisted_biomes": [
         "#is_river",
         "#is_ocean",
@@ -875,9 +733,6 @@
     {
       "name": "eternal_starlight:stranghoul_den",
       "is_disabled": true,
-      "override_global_biome_check": false,
-      "enable_biome_check": false,
-      "biome_check_mode": "BLACKLIST",
       "biome_check_blacklisted_biomes": [
         "#is_river",
         "#is_ocean",
@@ -919,9 +774,6 @@
     {
       "name": "roots:barrow",
       "is_disabled": true,
-      "override_global_biome_check": false,
-      "enable_biome_check": false,
-      "biome_check_mode": "BLACKLIST",
       "biome_check_blacklisted_biomes": [
         "#is_river",
         "#is_ocean",
@@ -931,9 +783,6 @@
     {
       "name": "roots:hut",
       "is_disabled": true,
-      "override_global_biome_check": false,
-      "enable_biome_check": false,
-      "biome_check_mode": "BLACKLIST",
       "biome_check_blacklisted_biomes": [
         "#is_river",
         "#is_ocean",
@@ -943,9 +792,6 @@
     {
       "name": "roots:large_barrow",
       "is_disabled": true,
-      "override_global_biome_check": false,
-      "enable_biome_check": false,
-      "biome_check_mode": "BLACKLIST",
       "biome_check_blacklisted_biomes": [
         "#is_river",
         "#is_ocean",
@@ -955,9 +801,6 @@
     {
       "name": "roots:ruined_hut",
       "is_disabled": true,
-      "override_global_biome_check": false,
-      "enable_biome_check": false,
-      "biome_check_mode": "BLACKLIST",
       "biome_check_blacklisted_biomes": [
         "#is_river",
         "#is_ocean",
@@ -967,9 +810,6 @@
     {
       "name": "roots:standing_stones",
       "is_disabled": true,
-      "override_global_biome_check": false,
-      "enable_biome_check": false,
-      "biome_check_mode": "BLACKLIST",
       "biome_check_blacklisted_biomes": [
         "#is_river",
         "#is_ocean",
@@ -987,9 +827,6 @@
     {
       "name": "the_afterdark:teleport_altar",
       "is_disabled": true,
-      "override_global_biome_check": true,
-      "enable_biome_check": false,
-      "biome_check_mode": "BLACKLIST",
       "biome_check_blacklisted_biomes": [
         "#is_river",
         "#is_ocean",
