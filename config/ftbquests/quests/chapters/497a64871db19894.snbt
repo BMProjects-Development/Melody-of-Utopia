@@ -1,0 +1,22 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "other"
+	filename: "497a64871db19894"
+	group: "653EBAFA7691976A"
+	icon: {
+		id: "brewery:beer_wheat"
+	}
+	id: "497A64871DB19894"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [{
+		id: "305AC21BEA05ECB8"
+		tasks: [{
+			id: "17AF2444B4AF5695"
+			type: "checkmark"
+		}]
+		x: 0.0d
+		y: 0.0d
+	}]
+}

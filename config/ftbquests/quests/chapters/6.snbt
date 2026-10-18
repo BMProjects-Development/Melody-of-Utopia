@@ -1,0 +1,24 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "main"
+	filename: "6"
+	group: "2E4B0EE5C08A026B"
+	icon: {
+		id: "mou_tweaks:undergarden_world_eye"
+	}
+	id: "026529D7ECF486CE"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [{
+		dependencies: ["295366864C3A8BF1"]
+		hide_until_deps_complete: true
+		id: "1B97D3E5B4631CE2"
+		tasks: [{
+			id: "06019775C95AEC84"
+			type: "checkmark"
+		}]
+		x: 0.0d
+		y: 0.0d
+	}]
+}

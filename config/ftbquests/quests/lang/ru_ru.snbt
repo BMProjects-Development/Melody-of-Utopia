@@ -1,5 +1,7 @@
 {
 	chapter.0096C31EE23E55F7.title: "&6Примитивное хранилище"
+	chapter.026529D7ECF486CE.chapter_subtitle: ["Каждый звук оставляет след."]
+	chapter.026529D7ECF486CE.title: "&6Резонанс Реальности"
 	chapter.0A70170188559B71.title: "&6Функциональное хранилище"
 	chapter.240FA241E2D5AFA6.title: "&bВступление"
 	chapter.25E12BD00AC9ECE8.title: "&bСоветы и Подсказки"
@@ -9,6 +11,7 @@
 	chapter.35D27DE5C2F254DD.chapter_subtitle: ["Первый шаг определяет весь путь."]
 	chapter.35D27DE5C2F254DD.title: "&6Дорога к Истине"
 	chapter.4086D191A26A2F73.title: "&6Прикладное хранилище"
+	chapter.497A64871DB19894.title: "&aФермерство/Кулинария"
 	chapter.5D8461A3B8B25D48.title: "&bНавигация по MoU"
 	chapter.5E6A061010B331DB.title: "&aМузыкальные инструменты"
 	chapter.5F07DD8D5ACB6E5D.chapter_subtitle: ["Каждая нота нашла своё место."]
@@ -16,7 +19,7 @@
 	chapter.7A043F0617D9DA14.title: "&6Мелодичность"
 	chapter.7E99BD5DF271AE39.title: "&6Кристаллы"
 	chapter_group.2E4B0EE5C08A026B.title: "&2Возвращение домой"
-	chapter_group.653EBAFA7691976A.title: "&2Коллекции"
+	chapter_group.653EBAFA7691976A.title: "&2Дополнительно"
 	file.0000000000000001.title: "&6&lMelody of Utopia"
 	image.1E04775F9EC5D847.title: "Telegram Link"
 	image.62894302BBAAD8FB.title: "GitHub Link"
@@ -396,6 +399,8 @@
 	]
 	quest.1B16B8B3C7C8E59C.quest_subtitle: "Разум пропал 0_0"
 	quest.1B16B8B3C7C8E59C.title: "Нет жителей и странствующего торговца"
+	quest.1B97D3E5B4631CE2.quest_subtitle: "Скоро..."
+	quest.1B97D3E5B4631CE2.title: "Продолжение истории"
 	quest.1BC838CFDF352F21.quest_desc: [
 		"Я думал, что алмазы сами по себе — вершина совершенства, но эти структуры ставят под сомнение и это. Внутри плотной породы скрыты цельные алмазные сегменты, как будто кто‑то заранее нарезал их на удобные части."
 		""
@@ -700,6 +705,8 @@
 	]
 	quest.2F4602062454F25B.quest_subtitle: "Продуманное хранилище!"
 	quest.2F4602062454F25B.title: "Ящики"
+	quest.305AC21BEA05ECB8.quest_subtitle: "Спокойное занятие!"
+	quest.305AC21BEA05ECB8.title: "Большая история"
 	quest.3085223ADDD69457.quest_desc: [
 		"Добыв немного модулярия, я могу приступить к созданию &6Первобытного камня рощи&r. "
 		""
@@ -1603,6 +1610,7 @@
 	task.0502F62F9E18666D.title: "Продвинутый сборщик предметов (Мультиблок)"
 	task.05976222FCF1DBDB.title: "Неудачное приземление"
 	task.05AA92C9EB1DB010.title: "Увидеть сильфий"
+	task.06019775C95AEC84.title: "Продолжение истории"
 	task.0634D2A72A673854.title: "Нажми на меня!"
 	task.06DB273360508817.title: "Нажми на меня!"
 	task.075806DCD05CA959.title: "Печки"
@@ -1628,6 +1636,7 @@
 	task.15E0B9D3B66090ED.title: "Ограничения посещения данжей"
 	task.167C5136976B650F.title: "Хитин"
 	task.1686BD6CF1ADBD47.title: "Нажми на меня!"
+	task.17AF2444B4AF5695.title: "Большая история"
 	task.18E556DF65329423.title: "Нажми на меня!"
 	task.199716B08A142936.title: "Нажми на меня!"
 	task.1ACE4A148B73FFD9.title: "тест"
