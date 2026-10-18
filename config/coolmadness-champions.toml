@@ -56,29 +56,29 @@
 			#Champions: affixes.adaptable.reductionIncrement. Damage reduction gained per consecutive hit of the same damage type (scales with affix strength)
 			# Default: 0.15
 			# Range: 0.0 ~ 1.0
-			reductionIncrement = 0.15
+			reductionIncrement = 0.04
 			#Champions: affixes.adaptable.maxReduction. Cap for the adaptable damage reduction
 			# Default: 0.9
 			# Range: 0.0 ~ 1.0
-			maxReduction = 0.9
+			maxReduction = 0.35
 
 		[level_1.affixes.arctic]
 			#Champions: affixes.arctic.attackInterval. Interval, in seconds, between Arctic ice-shot attacks
 			# Default: 3
 			# Range: 1 ~ 100
-			attackInterval = 3
+			attackInterval = 6
 
 		[level_1.affixes.dampening]
 			#Champions: affixes.dampening.reduction. Base fraction of direct melee/projectile damage reduced (scales with strength, hard cap 90%)
 			# Default: 0.3
 			# Range: 0.0 ~ 1.0
-			reduction = 0.3
+			reduction = 0.08
 
 		[level_1.affixes.desecrating]
 			#Champions: affixes.desecrating.interval. Interval, in seconds, between harm-cloud drops at the target's position
 			# Default: 3
 			# Range: > 1
-			interval = 3
+			interval = 8
 			#Champions: affixes.desecrating.activationTime. Currently unused (reserved). Intended: delay, in seconds, before the first cloud
 			# Default: 1
 			# Range: > 0
@@ -86,7 +86,7 @@
 			#Champions: affixes.desecrating.radius. Initial radius, in blocks, of the harm cloud
 			# Default: 4.0
 			# Range: 1.0 ~ 32.0
-			radius = 4.0
+			radius = 1.5
 			#Champions: affixes.desecrating.duration. Currently unused — cloud lifetime is 200 + 40 x strength ticks
 			# Default: 10
 			# Range: > 1
@@ -96,19 +96,19 @@
 			#Champions: affixes.enkindling.attackInterval. Interval, in seconds, between Enkindling fire-shot attacks
 			# Default: 3
 			# Range: 1 ~ 100
-			attackInterval = 3
+			attackInterval = 6
 
 		[level_1.affixes.hasty]
 			#Champions: affixes.hasty.speedBonus. Movement speed bonus applied while the affix is active (scales with strength)
 			# Default: 0.25
 			# Range: 0.0 ~ 10.0
-			speedBonus = 0.25
+			speedBonus = 0.05
 
 		[level_1.affixes.infested]
 			#Champions: affixes.infested.amount. Base number of parasites per spawn wave (scales with strength)
 			# Default: 2
 			# Range: 1 ~ 100
-			amount = 2
+			amount = 1
 			#Champions: affixes.infested.interval. Currently unused (reserved). Intended: interval, in seconds, between parasite waves
 			# Default: 10
 			# Range: 1 ~ 600
@@ -122,75 +122,75 @@
 			#Champions: affixes.knocking.knockback. Knockback force applied to attackers (scales with strength)
 			# Default: 5.0
 			# Range: 0.0 ~ 100.0
-			knockback = 5.0
+			knockback = 0.5
 
 		[level_1.affixes.lively]
 			#Champions: affixes.lively.healAmount. HP healed per second once the cooldown has elapsed (scales with strength)
 			# Default: 1.0
 			# Range: 0.0 ~ 100.0
-			healAmount = 1.0
+			healAmount = 0.2
 			#Champions: affixes.lively.passiveMultiplier. Bonus multiplier while the champion has been idle/unprovoked for a while
 			# Default: 5.0
 			# Range: 1.0 ~ 100.0
-			passiveMultiplier = 5.0
+			passiveMultiplier = 2.0
 			#Champions: affixes.lively.cooldown. Seconds without taking damage before regeneration starts (scales inversely with strength)
 			# Default: 3
 			# Range: 1 ~ 600
-			cooldown = 3
+			cooldown = 8
 
 		[level_1.affixes.magnetic]
 			#Champions: affixes.magnetic.strength. Pull force applied to targets (scales with strength)
 			# Default: 0.8
 			# Range: 0.0 ~ 10.0
-			strength = 0.8
+			strength = 0.15
 			#Champions: affixes.magnetic.pullRange. Radius, in blocks, in which targets are pulled toward the champion
 			# Default: 16.0
 			# Range: 1.0 ~ 64.0
-			pullRange = 16.0
+			pullRange = 6.0
 
 		[level_1.affixes.molten]
 			#Champions: affixes.molten.fireTicks. Fire duration, in ticks, applied on hits in either direction (scales with strength)
 			# Default: 80
 			# Range: 1 ~ 2000
-			fireTicks = 80
+			fireTicks = 20
 			#Champions: affixes.molten.auraDamage. Fire damage dealt by the aura per second and by hit bursts (scales with strength)
 			# Default: 2.0
 			# Range: 0.0 ~ 100.0
-			auraDamage = 2.0
+			auraDamage = 0.25
 			#Champions: affixes.molten.auraRange. Radius, in blocks, of the fire aura (scales with strength)
 			# Default: 3.0
 			# Range: 0.5 ~ 32.0
-			auraRange = 3.0
+			auraRange = 1.0
 
 		[level_1.affixes.paralyzing]
 			#Champions: affixes.paralyzing.chance. Chance per champion attack to paralyse the victim (scales with strength, capped at 95%)
 			# Default: 0.2
 			# Range: 0.0 ~ 1.0
-			chance = 0.2
+			chance = 0.02
 			#Champions: affixes.paralyzing.duration. Paralysis duration, in ticks
 			# Default: 60
 			# Range: 1 ~ 1200
-			duration = 60
+			duration = 10
 
 		[level_1.affixes.plagued]
 			#Champions: affixes.plagued.range. Base radius, in blocks, of the debuff aura (scales with strength)
 			# Default: 5.0
 			# Range: 1.0 ~ 32.0
-			range = 5.0
+			range = 2.0
 
 		[level_1.affixes.reflective]
 			#Champions: affixes.reflective.minPercent. Minimum fraction of damage reflected back at the attacker
 			# Default: 0.1
 			# Range: 0.0 ~ 1.0
-			minPercent = 0.1
+			minPercent = 0.02
 			#Champions: affixes.reflective.maxPercent. Maximum fraction of damage reflected (scales with strength)
 			# Default: 0.35
 			# Range: 0.0 ~ 1.0
-			maxPercent = 0.35
+			maxPercent = 0.06
 			#Champions: affixes.reflective.max. Absolute cap on reflected damage
 			# Default: 8.0
 			# Range: 0.0 ~ 10000.0
-			max = 8.0
+			max = 0.5
 			#Champions: affixes.reflective.lethal. Whether reflected damage can kill the attacker
 			lethal = false
 
@@ -198,17 +198,17 @@
 			#Champions: affixes.shielding.chance. Base chance to fully block an attack (scales with strength)
 			# Default: 0.5
 			# Range: 0.0 ~ 1.0
-			chance = 0.5
+			chance = 0.08
 
 		[level_1.affixes.wounding]
 			#Champions: affixes.wounding.chance. Chance per champion attack to wound the victim (scales with strength)
 			# Default: 0.4
 			# Range: 0.0 ~ 1.0
-			chance = 0.4
+			chance = 0.08
 			#Champions: affixes.wounding.duration. Wound duration, in ticks (scales with strength)
 			# Default: 200
 			# Range: 1 ~ 6000
-			duration = 200
+			duration = 40
 
 	[level_2.spawning]
 		#Champions: spawning.spawnChance. Probability (0–1) that an eligible mob becomes a champion on spawn
@@ -268,29 +268,29 @@
 			#Champions: affixes.adaptable.reductionIncrement. Damage reduction gained per consecutive hit of the same damage type (scales with affix strength)
 			# Default: 0.15
 			# Range: 0.0 ~ 1.0
-			reductionIncrement = 0.15
+			reductionIncrement = 0.04
 			#Champions: affixes.adaptable.maxReduction. Cap for the adaptable damage reduction
 			# Default: 0.9
 			# Range: 0.0 ~ 1.0
-			maxReduction = 0.9
+			maxReduction = 0.35
 
 		[level_2.affixes.arctic]
 			#Champions: affixes.arctic.attackInterval. Interval, in seconds, between Arctic ice-shot attacks
 			# Default: 3
 			# Range: 1 ~ 100
-			attackInterval = 3
+			attackInterval = 6
 
 		[level_2.affixes.dampening]
 			#Champions: affixes.dampening.reduction. Base fraction of direct melee/projectile damage reduced (scales with strength, hard cap 90%)
 			# Default: 0.3
 			# Range: 0.0 ~ 1.0
-			reduction = 0.3
+			reduction = 0.08
 
 		[level_2.affixes.desecrating]
 			#Champions: affixes.desecrating.interval. Interval, in seconds, between harm-cloud drops at the target's position
 			# Default: 3
 			# Range: > 1
-			interval = 3
+			interval = 8
 			#Champions: affixes.desecrating.activationTime. Currently unused (reserved). Intended: delay, in seconds, before the first cloud
 			# Default: 1
 			# Range: > 0
@@ -298,7 +298,7 @@
 			#Champions: affixes.desecrating.radius. Initial radius, in blocks, of the harm cloud
 			# Default: 4.0
 			# Range: 1.0 ~ 32.0
-			radius = 4.0
+			radius = 1.5
 			#Champions: affixes.desecrating.duration. Currently unused — cloud lifetime is 200 + 40 x strength ticks
 			# Default: 10
 			# Range: > 1
@@ -308,19 +308,19 @@
 			#Champions: affixes.enkindling.attackInterval. Interval, in seconds, between Enkindling fire-shot attacks
 			# Default: 3
 			# Range: 1 ~ 100
-			attackInterval = 3
+			attackInterval = 6
 
 		[level_2.affixes.hasty]
 			#Champions: affixes.hasty.speedBonus. Movement speed bonus applied while the affix is active (scales with strength)
 			# Default: 0.25
 			# Range: 0.0 ~ 10.0
-			speedBonus = 0.25
+			speedBonus = 0.05
 
 		[level_2.affixes.infested]
 			#Champions: affixes.infested.amount. Base number of parasites per spawn wave (scales with strength)
 			# Default: 2
 			# Range: 1 ~ 100
-			amount = 2
+			amount = 1
 			#Champions: affixes.infested.interval. Currently unused (reserved). Intended: interval, in seconds, between parasite waves
 			# Default: 10
 			# Range: 1 ~ 600
@@ -334,75 +334,75 @@
 			#Champions: affixes.knocking.knockback. Knockback force applied to attackers (scales with strength)
 			# Default: 5.0
 			# Range: 0.0 ~ 100.0
-			knockback = 5.0
+			knockback = 0.5
 
 		[level_2.affixes.lively]
 			#Champions: affixes.lively.healAmount. HP healed per second once the cooldown has elapsed (scales with strength)
 			# Default: 1.0
 			# Range: 0.0 ~ 100.0
-			healAmount = 1.0
+			healAmount = 0.2
 			#Champions: affixes.lively.passiveMultiplier. Bonus multiplier while the champion has been idle/unprovoked for a while
 			# Default: 5.0
 			# Range: 1.0 ~ 100.0
-			passiveMultiplier = 5.0
+			passiveMultiplier = 2.0
 			#Champions: affixes.lively.cooldown. Seconds without taking damage before regeneration starts (scales inversely with strength)
 			# Default: 3
 			# Range: 1 ~ 600
-			cooldown = 3
+			cooldown = 8
 
 		[level_2.affixes.magnetic]
 			#Champions: affixes.magnetic.strength. Pull force applied to targets (scales with strength)
 			# Default: 0.8
 			# Range: 0.0 ~ 10.0
-			strength = 0.8
+			strength = 0.15
 			#Champions: affixes.magnetic.pullRange. Radius, in blocks, in which targets are pulled toward the champion
 			# Default: 16.0
 			# Range: 1.0 ~ 64.0
-			pullRange = 16.0
+			pullRange = 6.0
 
 		[level_2.affixes.molten]
 			#Champions: affixes.molten.fireTicks. Fire duration, in ticks, applied on hits in either direction (scales with strength)
 			# Default: 80
 			# Range: 1 ~ 2000
-			fireTicks = 80
+			fireTicks = 20
 			#Champions: affixes.molten.auraDamage. Fire damage dealt by the aura per second and by hit bursts (scales with strength)
 			# Default: 2.0
 			# Range: 0.0 ~ 100.0
-			auraDamage = 2.0
+			auraDamage = 0.25
 			#Champions: affixes.molten.auraRange. Radius, in blocks, of the fire aura (scales with strength)
 			# Default: 3.0
 			# Range: 0.5 ~ 32.0
-			auraRange = 3.0
+			auraRange = 1.0
 
 		[level_2.affixes.paralyzing]
 			#Champions: affixes.paralyzing.chance. Chance per champion attack to paralyse the victim (scales with strength, capped at 95%)
 			# Default: 0.2
 			# Range: 0.0 ~ 1.0
-			chance = 0.2
+			chance = 0.02
 			#Champions: affixes.paralyzing.duration. Paralysis duration, in ticks
 			# Default: 60
 			# Range: 1 ~ 1200
-			duration = 60
+			duration = 10
 
 		[level_2.affixes.plagued]
 			#Champions: affixes.plagued.range. Base radius, in blocks, of the debuff aura (scales with strength)
 			# Default: 5.0
 			# Range: 1.0 ~ 32.0
-			range = 5.0
+			range = 2.0
 
 		[level_2.affixes.reflective]
 			#Champions: affixes.reflective.minPercent. Minimum fraction of damage reflected back at the attacker
 			# Default: 0.1
 			# Range: 0.0 ~ 1.0
-			minPercent = 0.1
+			minPercent = 0.02
 			#Champions: affixes.reflective.maxPercent. Maximum fraction of damage reflected (scales with strength)
 			# Default: 0.35
 			# Range: 0.0 ~ 1.0
-			maxPercent = 0.35
+			maxPercent = 0.06
 			#Champions: affixes.reflective.max. Absolute cap on reflected damage
 			# Default: 8.0
 			# Range: 0.0 ~ 10000.0
-			max = 8.0
+			max = 0.5
 			#Champions: affixes.reflective.lethal. Whether reflected damage can kill the attacker
 			lethal = false
 
@@ -410,23 +410,23 @@
 			#Champions: affixes.shielding.chance. Base chance to fully block an attack (scales with strength)
 			# Default: 0.5
 			# Range: 0.0 ~ 1.0
-			chance = 0.5
+			chance = 0.08
 
 		[level_2.affixes.wounding]
 			#Champions: affixes.wounding.chance. Chance per champion attack to wound the victim (scales with strength)
 			# Default: 0.4
 			# Range: 0.0 ~ 1.0
-			chance = 0.4
+			chance = 0.08
 			#Champions: affixes.wounding.duration. Wound duration, in ticks (scales with strength)
 			# Default: 200
 			# Range: 1 ~ 6000
-			duration = 200
+			duration = 40
 
 	[level_3.spawning]
 		#Champions: spawning.spawnChance. Probability (0–1) that an eligible mob becomes a champion on spawn
 		# Default: 0.1
 		# Range: 0.0 ~ 1.0
-		spawnChance = 0.05
+		spawnChance = 0.04
 		#Champions: spawning.beaconProtectionRange. Radius around an active beacon where no champions spawn. 0 = disabled
 		# Default: 64
 		# Range: 0 ~ 1000
@@ -480,29 +480,29 @@
 			#Champions: affixes.adaptable.reductionIncrement. Damage reduction gained per consecutive hit of the same damage type (scales with affix strength)
 			# Default: 0.15
 			# Range: 0.0 ~ 1.0
-			reductionIncrement = 0.15
+			reductionIncrement = 0.05
 			#Champions: affixes.adaptable.maxReduction. Cap for the adaptable damage reduction
 			# Default: 0.9
 			# Range: 0.0 ~ 1.0
-			maxReduction = 0.9
+			maxReduction = 0.4
 
 		[level_3.affixes.arctic]
 			#Champions: affixes.arctic.attackInterval. Interval, in seconds, between Arctic ice-shot attacks
 			# Default: 3
 			# Range: 1 ~ 100
-			attackInterval = 3
+			attackInterval = 5
 
 		[level_3.affixes.dampening]
 			#Champions: affixes.dampening.reduction. Base fraction of direct melee/projectile damage reduced (scales with strength, hard cap 90%)
 			# Default: 0.3
 			# Range: 0.0 ~ 1.0
-			reduction = 0.3
+			reduction = 0.1
 
 		[level_3.affixes.desecrating]
 			#Champions: affixes.desecrating.interval. Interval, in seconds, between harm-cloud drops at the target's position
 			# Default: 3
 			# Range: > 1
-			interval = 3
+			interval = 7
 			#Champions: affixes.desecrating.activationTime. Currently unused (reserved). Intended: delay, in seconds, before the first cloud
 			# Default: 1
 			# Range: > 0
@@ -510,7 +510,7 @@
 			#Champions: affixes.desecrating.radius. Initial radius, in blocks, of the harm cloud
 			# Default: 4.0
 			# Range: 1.0 ~ 32.0
-			radius = 4.0
+			radius = 1.75
 			#Champions: affixes.desecrating.duration. Currently unused — cloud lifetime is 200 + 40 x strength ticks
 			# Default: 10
 			# Range: > 1
@@ -520,19 +520,19 @@
 			#Champions: affixes.enkindling.attackInterval. Interval, in seconds, between Enkindling fire-shot attacks
 			# Default: 3
 			# Range: 1 ~ 100
-			attackInterval = 3
+			attackInterval = 5
 
 		[level_3.affixes.hasty]
 			#Champions: affixes.hasty.speedBonus. Movement speed bonus applied while the affix is active (scales with strength)
 			# Default: 0.25
 			# Range: 0.0 ~ 10.0
-			speedBonus = 0.25
+			speedBonus = 0.06
 
 		[level_3.affixes.infested]
 			#Champions: affixes.infested.amount. Base number of parasites per spawn wave (scales with strength)
 			# Default: 2
 			# Range: 1 ~ 100
-			amount = 2
+			amount = 1
 			#Champions: affixes.infested.interval. Currently unused (reserved). Intended: interval, in seconds, between parasite waves
 			# Default: 10
 			# Range: 1 ~ 600
@@ -546,75 +546,75 @@
 			#Champions: affixes.knocking.knockback. Knockback force applied to attackers (scales with strength)
 			# Default: 5.0
 			# Range: 0.0 ~ 100.0
-			knockback = 5.0
+			knockback = 0.6
 
 		[level_3.affixes.lively]
 			#Champions: affixes.lively.healAmount. HP healed per second once the cooldown has elapsed (scales with strength)
 			# Default: 1.0
 			# Range: 0.0 ~ 100.0
-			healAmount = 1.0
+			healAmount = 0.25
 			#Champions: affixes.lively.passiveMultiplier. Bonus multiplier while the champion has been idle/unprovoked for a while
 			# Default: 5.0
 			# Range: 1.0 ~ 100.0
-			passiveMultiplier = 5.0
+			passiveMultiplier = 2.0
 			#Champions: affixes.lively.cooldown. Seconds without taking damage before regeneration starts (scales inversely with strength)
 			# Default: 3
 			# Range: 1 ~ 600
-			cooldown = 3
+			cooldown = 8
 
 		[level_3.affixes.magnetic]
 			#Champions: affixes.magnetic.strength. Pull force applied to targets (scales with strength)
 			# Default: 0.8
 			# Range: 0.0 ~ 10.0
-			strength = 0.8
+			strength = 0.2
 			#Champions: affixes.magnetic.pullRange. Radius, in blocks, in which targets are pulled toward the champion
 			# Default: 16.0
 			# Range: 1.0 ~ 64.0
-			pullRange = 16.0
+			pullRange = 7.0
 
 		[level_3.affixes.molten]
 			#Champions: affixes.molten.fireTicks. Fire duration, in ticks, applied on hits in either direction (scales with strength)
 			# Default: 80
 			# Range: 1 ~ 2000
-			fireTicks = 80
+			fireTicks = 25
 			#Champions: affixes.molten.auraDamage. Fire damage dealt by the aura per second and by hit bursts (scales with strength)
 			# Default: 2.0
 			# Range: 0.0 ~ 100.0
-			auraDamage = 2.0
+			auraDamage = 0.3
 			#Champions: affixes.molten.auraRange. Radius, in blocks, of the fire aura (scales with strength)
 			# Default: 3.0
 			# Range: 0.5 ~ 32.0
-			auraRange = 3.0
+			auraRange = 1.25
 
 		[level_3.affixes.paralyzing]
 			#Champions: affixes.paralyzing.chance. Chance per champion attack to paralyse the victim (scales with strength, capped at 95%)
 			# Default: 0.2
 			# Range: 0.0 ~ 1.0
-			chance = 0.2
+			chance = 0.03
 			#Champions: affixes.paralyzing.duration. Paralysis duration, in ticks
 			# Default: 60
 			# Range: 1 ~ 1200
-			duration = 60
+			duration = 12
 
 		[level_3.affixes.plagued]
 			#Champions: affixes.plagued.range. Base radius, in blocks, of the debuff aura (scales with strength)
 			# Default: 5.0
 			# Range: 1.0 ~ 32.0
-			range = 5.0
+			range = 2.5
 
 		[level_3.affixes.reflective]
 			#Champions: affixes.reflective.minPercent. Minimum fraction of damage reflected back at the attacker
 			# Default: 0.1
 			# Range: 0.0 ~ 1.0
-			minPercent = 0.1
+			minPercent = 0.025
 			#Champions: affixes.reflective.maxPercent. Maximum fraction of damage reflected (scales with strength)
 			# Default: 0.35
 			# Range: 0.0 ~ 1.0
-			maxPercent = 0.35
+			maxPercent = 0.08
 			#Champions: affixes.reflective.max. Absolute cap on reflected damage
 			# Default: 8.0
 			# Range: 0.0 ~ 10000.0
-			max = 8.0
+			max = 0.75
 			#Champions: affixes.reflective.lethal. Whether reflected damage can kill the attacker
 			lethal = false
 
@@ -622,23 +622,23 @@
 			#Champions: affixes.shielding.chance. Base chance to fully block an attack (scales with strength)
 			# Default: 0.5
 			# Range: 0.0 ~ 1.0
-			chance = 0.5
+			chance = 0.1
 
 		[level_3.affixes.wounding]
 			#Champions: affixes.wounding.chance. Chance per champion attack to wound the victim (scales with strength)
 			# Default: 0.4
 			# Range: 0.0 ~ 1.0
-			chance = 0.4
+			chance = 0.1
 			#Champions: affixes.wounding.duration. Wound duration, in ticks (scales with strength)
 			# Default: 200
 			# Range: 1 ~ 6000
-			duration = 200
+			duration = 50
 
 	[level_4.spawning]
 		#Champions: spawning.spawnChance. Probability (0–1) that an eligible mob becomes a champion on spawn
 		# Default: 0.1
 		# Range: 0.0 ~ 1.0
-		spawnChance = 0.1
+		spawnChance = 0.07
 		#Champions: spawning.beaconProtectionRange. Radius around an active beacon where no champions spawn. 0 = disabled
 		# Default: 64
 		# Range: 0 ~ 1000
@@ -692,29 +692,29 @@
 			#Champions: affixes.adaptable.reductionIncrement. Damage reduction gained per consecutive hit of the same damage type (scales with affix strength)
 			# Default: 0.15
 			# Range: 0.0 ~ 1.0
-			reductionIncrement = 0.15
+			reductionIncrement = 0.06
 			#Champions: affixes.adaptable.maxReduction. Cap for the adaptable damage reduction
 			# Default: 0.9
 			# Range: 0.0 ~ 1.0
-			maxReduction = 0.9
+			maxReduction = 0.45
 
 		[level_4.affixes.arctic]
 			#Champions: affixes.arctic.attackInterval. Interval, in seconds, between Arctic ice-shot attacks
 			# Default: 3
 			# Range: 1 ~ 100
-			attackInterval = 3
+			attackInterval = 5
 
 		[level_4.affixes.dampening]
 			#Champions: affixes.dampening.reduction. Base fraction of direct melee/projectile damage reduced (scales with strength, hard cap 90%)
 			# Default: 0.3
 			# Range: 0.0 ~ 1.0
-			reduction = 0.3
+			reduction = 0.12
 
 		[level_4.affixes.desecrating]
 			#Champions: affixes.desecrating.interval. Interval, in seconds, between harm-cloud drops at the target's position
 			# Default: 3
 			# Range: > 1
-			interval = 3
+			interval = 6
 			#Champions: affixes.desecrating.activationTime. Currently unused (reserved). Intended: delay, in seconds, before the first cloud
 			# Default: 1
 			# Range: > 0
@@ -722,7 +722,7 @@
 			#Champions: affixes.desecrating.radius. Initial radius, in blocks, of the harm cloud
 			# Default: 4.0
 			# Range: 1.0 ~ 32.0
-			radius = 4.0
+			radius = 2.0
 			#Champions: affixes.desecrating.duration. Currently unused — cloud lifetime is 200 + 40 x strength ticks
 			# Default: 10
 			# Range: > 1
@@ -732,19 +732,19 @@
 			#Champions: affixes.enkindling.attackInterval. Interval, in seconds, between Enkindling fire-shot attacks
 			# Default: 3
 			# Range: 1 ~ 100
-			attackInterval = 3
+			attackInterval = 5
 
 		[level_4.affixes.hasty]
 			#Champions: affixes.hasty.speedBonus. Movement speed bonus applied while the affix is active (scales with strength)
 			# Default: 0.25
 			# Range: 0.0 ~ 10.0
-			speedBonus = 0.25
+			speedBonus = 0.08
 
 		[level_4.affixes.infested]
 			#Champions: affixes.infested.amount. Base number of parasites per spawn wave (scales with strength)
 			# Default: 2
 			# Range: 1 ~ 100
-			amount = 2
+			amount = 1
 			#Champions: affixes.infested.interval. Currently unused (reserved). Intended: interval, in seconds, between parasite waves
 			# Default: 10
 			# Range: 1 ~ 600
@@ -758,75 +758,75 @@
 			#Champions: affixes.knocking.knockback. Knockback force applied to attackers (scales with strength)
 			# Default: 5.0
 			# Range: 0.0 ~ 100.0
-			knockback = 5.0
+			knockback = 0.7
 
 		[level_4.affixes.lively]
 			#Champions: affixes.lively.healAmount. HP healed per second once the cooldown has elapsed (scales with strength)
 			# Default: 1.0
 			# Range: 0.0 ~ 100.0
-			healAmount = 1.0
+			healAmount = 0.3
 			#Champions: affixes.lively.passiveMultiplier. Bonus multiplier while the champion has been idle/unprovoked for a while
 			# Default: 5.0
 			# Range: 1.0 ~ 100.0
-			passiveMultiplier = 5.0
+			passiveMultiplier = 2.0
 			#Champions: affixes.lively.cooldown. Seconds without taking damage before regeneration starts (scales inversely with strength)
 			# Default: 3
 			# Range: 1 ~ 600
-			cooldown = 3
+			cooldown = 7
 
 		[level_4.affixes.magnetic]
 			#Champions: affixes.magnetic.strength. Pull force applied to targets (scales with strength)
 			# Default: 0.8
 			# Range: 0.0 ~ 10.0
-			strength = 0.8
+			strength = 0.25
 			#Champions: affixes.magnetic.pullRange. Radius, in blocks, in which targets are pulled toward the champion
 			# Default: 16.0
 			# Range: 1.0 ~ 64.0
-			pullRange = 16.0
+			pullRange = 8.0
 
 		[level_4.affixes.molten]
 			#Champions: affixes.molten.fireTicks. Fire duration, in ticks, applied on hits in either direction (scales with strength)
 			# Default: 80
 			# Range: 1 ~ 2000
-			fireTicks = 80
+			fireTicks = 30
 			#Champions: affixes.molten.auraDamage. Fire damage dealt by the aura per second and by hit bursts (scales with strength)
 			# Default: 2.0
 			# Range: 0.0 ~ 100.0
-			auraDamage = 2.0
+			auraDamage = 0.4
 			#Champions: affixes.molten.auraRange. Radius, in blocks, of the fire aura (scales with strength)
 			# Default: 3.0
 			# Range: 0.5 ~ 32.0
-			auraRange = 3.0
+			auraRange = 1.5
 
 		[level_4.affixes.paralyzing]
 			#Champions: affixes.paralyzing.chance. Chance per champion attack to paralyse the victim (scales with strength, capped at 95%)
 			# Default: 0.2
 			# Range: 0.0 ~ 1.0
-			chance = 0.2
+			chance = 0.04
 			#Champions: affixes.paralyzing.duration. Paralysis duration, in ticks
 			# Default: 60
 			# Range: 1 ~ 1200
-			duration = 60
+			duration = 14
 
 		[level_4.affixes.plagued]
 			#Champions: affixes.plagued.range. Base radius, in blocks, of the debuff aura (scales with strength)
 			# Default: 5.0
 			# Range: 1.0 ~ 32.0
-			range = 5.0
+			range = 3.0
 
 		[level_4.affixes.reflective]
 			#Champions: affixes.reflective.minPercent. Minimum fraction of damage reflected back at the attacker
 			# Default: 0.1
 			# Range: 0.0 ~ 1.0
-			minPercent = 0.1
+			minPercent = 0.03
 			#Champions: affixes.reflective.maxPercent. Maximum fraction of damage reflected (scales with strength)
 			# Default: 0.35
 			# Range: 0.0 ~ 1.0
-			maxPercent = 0.35
+			maxPercent = 0.1
 			#Champions: affixes.reflective.max. Absolute cap on reflected damage
 			# Default: 8.0
 			# Range: 0.0 ~ 10000.0
-			max = 8.0
+			max = 1.0
 			#Champions: affixes.reflective.lethal. Whether reflected damage can kill the attacker
 			lethal = false
 
@@ -834,23 +834,23 @@
 			#Champions: affixes.shielding.chance. Base chance to fully block an attack (scales with strength)
 			# Default: 0.5
 			# Range: 0.0 ~ 1.0
-			chance = 0.5
+			chance = 0.12
 
 		[level_4.affixes.wounding]
 			#Champions: affixes.wounding.chance. Chance per champion attack to wound the victim (scales with strength)
 			# Default: 0.4
 			# Range: 0.0 ~ 1.0
-			chance = 0.4
+			chance = 0.12
 			#Champions: affixes.wounding.duration. Wound duration, in ticks (scales with strength)
 			# Default: 200
 			# Range: 1 ~ 6000
-			duration = 200
+			duration = 60
 
 	[level_5.spawning]
 		#Champions: spawning.spawnChance. Probability (0–1) that an eligible mob becomes a champion on spawn
 		# Default: 0.1
 		# Range: 0.0 ~ 1.0
-		spawnChance = 0.2
+		spawnChance = 0.12
 		#Champions: spawning.beaconProtectionRange. Radius around an active beacon where no champions spawn. 0 = disabled
 		# Default: 64
 		# Range: 0 ~ 1000
@@ -904,29 +904,29 @@
 			#Champions: affixes.adaptable.reductionIncrement. Damage reduction gained per consecutive hit of the same damage type (scales with affix strength)
 			# Default: 0.15
 			# Range: 0.0 ~ 1.0
-			reductionIncrement = 0.15
+			reductionIncrement = 0.07
 			#Champions: affixes.adaptable.maxReduction. Cap for the adaptable damage reduction
 			# Default: 0.9
 			# Range: 0.0 ~ 1.0
-			maxReduction = 0.9
+			maxReduction = 0.5
 
 		[level_5.affixes.arctic]
 			#Champions: affixes.arctic.attackInterval. Interval, in seconds, between Arctic ice-shot attacks
 			# Default: 3
 			# Range: 1 ~ 100
-			attackInterval = 3
+			attackInterval = 4
 
 		[level_5.affixes.dampening]
 			#Champions: affixes.dampening.reduction. Base fraction of direct melee/projectile damage reduced (scales with strength, hard cap 90%)
 			# Default: 0.3
 			# Range: 0.0 ~ 1.0
-			reduction = 0.3
+			reduction = 0.14
 
 		[level_5.affixes.desecrating]
 			#Champions: affixes.desecrating.interval. Interval, in seconds, between harm-cloud drops at the target's position
 			# Default: 3
 			# Range: > 1
-			interval = 3
+			interval = 5
 			#Champions: affixes.desecrating.activationTime. Currently unused (reserved). Intended: delay, in seconds, before the first cloud
 			# Default: 1
 			# Range: > 0
@@ -934,7 +934,7 @@
 			#Champions: affixes.desecrating.radius. Initial radius, in blocks, of the harm cloud
 			# Default: 4.0
 			# Range: 1.0 ~ 32.0
-			radius = 4.0
+			radius = 2.25
 			#Champions: affixes.desecrating.duration. Currently unused — cloud lifetime is 200 + 40 x strength ticks
 			# Default: 10
 			# Range: > 1
@@ -944,19 +944,19 @@
 			#Champions: affixes.enkindling.attackInterval. Interval, in seconds, between Enkindling fire-shot attacks
 			# Default: 3
 			# Range: 1 ~ 100
-			attackInterval = 3
+			attackInterval = 4
 
 		[level_5.affixes.hasty]
 			#Champions: affixes.hasty.speedBonus. Movement speed bonus applied while the affix is active (scales with strength)
 			# Default: 0.25
 			# Range: 0.0 ~ 10.0
-			speedBonus = 0.25
+			speedBonus = 0.1
 
 		[level_5.affixes.infested]
 			#Champions: affixes.infested.amount. Base number of parasites per spawn wave (scales with strength)
 			# Default: 2
 			# Range: 1 ~ 100
-			amount = 2
+			amount = 1
 			#Champions: affixes.infested.interval. Currently unused (reserved). Intended: interval, in seconds, between parasite waves
 			# Default: 10
 			# Range: 1 ~ 600
@@ -970,75 +970,75 @@
 			#Champions: affixes.knocking.knockback. Knockback force applied to attackers (scales with strength)
 			# Default: 5.0
 			# Range: 0.0 ~ 100.0
-			knockback = 5.0
+			knockback = 0.8
 
 		[level_5.affixes.lively]
 			#Champions: affixes.lively.healAmount. HP healed per second once the cooldown has elapsed (scales with strength)
 			# Default: 1.0
 			# Range: 0.0 ~ 100.0
-			healAmount = 1.0
+			healAmount = 0.35
 			#Champions: affixes.lively.passiveMultiplier. Bonus multiplier while the champion has been idle/unprovoked for a while
 			# Default: 5.0
 			# Range: 1.0 ~ 100.0
-			passiveMultiplier = 5.0
+			passiveMultiplier = 2.0
 			#Champions: affixes.lively.cooldown. Seconds without taking damage before regeneration starts (scales inversely with strength)
 			# Default: 3
 			# Range: 1 ~ 600
-			cooldown = 3
+			cooldown = 7
 
 		[level_5.affixes.magnetic]
 			#Champions: affixes.magnetic.strength. Pull force applied to targets (scales with strength)
 			# Default: 0.8
 			# Range: 0.0 ~ 10.0
-			strength = 0.8
+			strength = 0.3
 			#Champions: affixes.magnetic.pullRange. Radius, in blocks, in which targets are pulled toward the champion
 			# Default: 16.0
 			# Range: 1.0 ~ 64.0
-			pullRange = 16.0
+			pullRange = 9.0
 
 		[level_5.affixes.molten]
 			#Champions: affixes.molten.fireTicks. Fire duration, in ticks, applied on hits in either direction (scales with strength)
 			# Default: 80
 			# Range: 1 ~ 2000
-			fireTicks = 80
+			fireTicks = 35
 			#Champions: affixes.molten.auraDamage. Fire damage dealt by the aura per second and by hit bursts (scales with strength)
 			# Default: 2.0
 			# Range: 0.0 ~ 100.0
-			auraDamage = 2.0
+			auraDamage = 0.5
 			#Champions: affixes.molten.auraRange. Radius, in blocks, of the fire aura (scales with strength)
 			# Default: 3.0
 			# Range: 0.5 ~ 32.0
-			auraRange = 3.0
+			auraRange = 1.75
 
 		[level_5.affixes.paralyzing]
 			#Champions: affixes.paralyzing.chance. Chance per champion attack to paralyse the victim (scales with strength, capped at 95%)
 			# Default: 0.2
 			# Range: 0.0 ~ 1.0
-			chance = 0.2
+			chance = 0.05
 			#Champions: affixes.paralyzing.duration. Paralysis duration, in ticks
 			# Default: 60
 			# Range: 1 ~ 1200
-			duration = 60
+			duration = 16
 
 		[level_5.affixes.plagued]
 			#Champions: affixes.plagued.range. Base radius, in blocks, of the debuff aura (scales with strength)
 			# Default: 5.0
 			# Range: 1.0 ~ 32.0
-			range = 5.0
+			range = 3.5
 
 		[level_5.affixes.reflective]
 			#Champions: affixes.reflective.minPercent. Minimum fraction of damage reflected back at the attacker
 			# Default: 0.1
 			# Range: 0.0 ~ 1.0
-			minPercent = 0.1
+			minPercent = 0.035
 			#Champions: affixes.reflective.maxPercent. Maximum fraction of damage reflected (scales with strength)
 			# Default: 0.35
 			# Range: 0.0 ~ 1.0
-			maxPercent = 0.35
+			maxPercent = 0.12
 			#Champions: affixes.reflective.max. Absolute cap on reflected damage
 			# Default: 8.0
 			# Range: 0.0 ~ 10000.0
-			max = 8.0
+			max = 1.25
 			#Champions: affixes.reflective.lethal. Whether reflected damage can kill the attacker
 			lethal = false
 
@@ -1046,23 +1046,23 @@
 			#Champions: affixes.shielding.chance. Base chance to fully block an attack (scales with strength)
 			# Default: 0.5
 			# Range: 0.0 ~ 1.0
-			chance = 0.5
+			chance = 0.14
 
 		[level_5.affixes.wounding]
 			#Champions: affixes.wounding.chance. Chance per champion attack to wound the victim (scales with strength)
 			# Default: 0.4
 			# Range: 0.0 ~ 1.0
-			chance = 0.4
+			chance = 0.15
 			#Champions: affixes.wounding.duration. Wound duration, in ticks (scales with strength)
 			# Default: 200
 			# Range: 1 ~ 6000
-			duration = 200
+			duration = 70
 
 	[level_6.spawning]
 		#Champions: spawning.spawnChance. Probability (0–1) that an eligible mob becomes a champion on spawn
 		# Default: 0.1
 		# Range: 0.0 ~ 1.0
-		spawnChance = 0.35
+		spawnChance = 0.18
 		#Champions: spawning.beaconProtectionRange. Radius around an active beacon where no champions spawn. 0 = disabled
 		# Default: 64
 		# Range: 0 ~ 1000
@@ -1116,29 +1116,29 @@
 			#Champions: affixes.adaptable.reductionIncrement. Damage reduction gained per consecutive hit of the same damage type (scales with affix strength)
 			# Default: 0.15
 			# Range: 0.0 ~ 1.0
-			reductionIncrement = 0.15
+			reductionIncrement = 0.08
 			#Champions: affixes.adaptable.maxReduction. Cap for the adaptable damage reduction
 			# Default: 0.9
 			# Range: 0.0 ~ 1.0
-			maxReduction = 0.9
+			maxReduction = 0.55
 
 		[level_6.affixes.arctic]
 			#Champions: affixes.arctic.attackInterval. Interval, in seconds, between Arctic ice-shot attacks
 			# Default: 3
 			# Range: 1 ~ 100
-			attackInterval = 3
+			attackInterval = 4
 
 		[level_6.affixes.dampening]
 			#Champions: affixes.dampening.reduction. Base fraction of direct melee/projectile damage reduced (scales with strength, hard cap 90%)
 			# Default: 0.3
 			# Range: 0.0 ~ 1.0
-			reduction = 0.3
+			reduction = 0.16
 
 		[level_6.affixes.desecrating]
 			#Champions: affixes.desecrating.interval. Interval, in seconds, between harm-cloud drops at the target's position
 			# Default: 3
 			# Range: > 1
-			interval = 3
+			interval = 4
 			#Champions: affixes.desecrating.activationTime. Currently unused (reserved). Intended: delay, in seconds, before the first cloud
 			# Default: 1
 			# Range: > 0
@@ -1146,7 +1146,7 @@
 			#Champions: affixes.desecrating.radius. Initial radius, in blocks, of the harm cloud
 			# Default: 4.0
 			# Range: 1.0 ~ 32.0
-			radius = 4.0
+			radius = 2.5
 			#Champions: affixes.desecrating.duration. Currently unused — cloud lifetime is 200 + 40 x strength ticks
 			# Default: 10
 			# Range: > 1
@@ -1156,19 +1156,19 @@
 			#Champions: affixes.enkindling.attackInterval. Interval, in seconds, between Enkindling fire-shot attacks
 			# Default: 3
 			# Range: 1 ~ 100
-			attackInterval = 3
+			attackInterval = 4
 
 		[level_6.affixes.hasty]
 			#Champions: affixes.hasty.speedBonus. Movement speed bonus applied while the affix is active (scales with strength)
 			# Default: 0.25
 			# Range: 0.0 ~ 10.0
-			speedBonus = 0.25
+			speedBonus = 0.12
 
 		[level_6.affixes.infested]
 			#Champions: affixes.infested.amount. Base number of parasites per spawn wave (scales with strength)
 			# Default: 2
 			# Range: 1 ~ 100
-			amount = 2
+			amount = 1
 			#Champions: affixes.infested.interval. Currently unused (reserved). Intended: interval, in seconds, between parasite waves
 			# Default: 10
 			# Range: 1 ~ 600
@@ -1182,75 +1182,75 @@
 			#Champions: affixes.knocking.knockback. Knockback force applied to attackers (scales with strength)
 			# Default: 5.0
 			# Range: 0.0 ~ 100.0
-			knockback = 5.0
+			knockback = 1.0
 
 		[level_6.affixes.lively]
 			#Champions: affixes.lively.healAmount. HP healed per second once the cooldown has elapsed (scales with strength)
 			# Default: 1.0
 			# Range: 0.0 ~ 100.0
-			healAmount = 1.0
+			healAmount = 0.4
 			#Champions: affixes.lively.passiveMultiplier. Bonus multiplier while the champion has been idle/unprovoked for a while
 			# Default: 5.0
 			# Range: 1.0 ~ 100.0
-			passiveMultiplier = 5.0
+			passiveMultiplier = 2.0
 			#Champions: affixes.lively.cooldown. Seconds without taking damage before regeneration starts (scales inversely with strength)
 			# Default: 3
 			# Range: 1 ~ 600
-			cooldown = 3
+			cooldown = 6
 
 		[level_6.affixes.magnetic]
 			#Champions: affixes.magnetic.strength. Pull force applied to targets (scales with strength)
 			# Default: 0.8
 			# Range: 0.0 ~ 10.0
-			strength = 0.8
+			strength = 0.35
 			#Champions: affixes.magnetic.pullRange. Radius, in blocks, in which targets are pulled toward the champion
 			# Default: 16.0
 			# Range: 1.0 ~ 64.0
-			pullRange = 16.0
+			pullRange = 10.0
 
 		[level_6.affixes.molten]
 			#Champions: affixes.molten.fireTicks. Fire duration, in ticks, applied on hits in either direction (scales with strength)
 			# Default: 80
 			# Range: 1 ~ 2000
-			fireTicks = 80
+			fireTicks = 40
 			#Champions: affixes.molten.auraDamage. Fire damage dealt by the aura per second and by hit bursts (scales with strength)
 			# Default: 2.0
 			# Range: 0.0 ~ 100.0
-			auraDamage = 2.0
+			auraDamage = 0.65
 			#Champions: affixes.molten.auraRange. Radius, in blocks, of the fire aura (scales with strength)
 			# Default: 3.0
 			# Range: 0.5 ~ 32.0
-			auraRange = 3.0
+			auraRange = 2.0
 
 		[level_6.affixes.paralyzing]
 			#Champions: affixes.paralyzing.chance. Chance per champion attack to paralyse the victim (scales with strength, capped at 95%)
 			# Default: 0.2
 			# Range: 0.0 ~ 1.0
-			chance = 0.2
+			chance = 0.06
 			#Champions: affixes.paralyzing.duration. Paralysis duration, in ticks
 			# Default: 60
 			# Range: 1 ~ 1200
-			duration = 60
+			duration = 18
 
 		[level_6.affixes.plagued]
 			#Champions: affixes.plagued.range. Base radius, in blocks, of the debuff aura (scales with strength)
 			# Default: 5.0
 			# Range: 1.0 ~ 32.0
-			range = 5.0
+			range = 4.0
 
 		[level_6.affixes.reflective]
 			#Champions: affixes.reflective.minPercent. Minimum fraction of damage reflected back at the attacker
 			# Default: 0.1
 			# Range: 0.0 ~ 1.0
-			minPercent = 0.1
+			minPercent = 0.04
 			#Champions: affixes.reflective.maxPercent. Maximum fraction of damage reflected (scales with strength)
 			# Default: 0.35
 			# Range: 0.0 ~ 1.0
-			maxPercent = 0.35
+			maxPercent = 0.14
 			#Champions: affixes.reflective.max. Absolute cap on reflected damage
 			# Default: 8.0
 			# Range: 0.0 ~ 10000.0
-			max = 8.0
+			max = 1.5
 			#Champions: affixes.reflective.lethal. Whether reflected damage can kill the attacker
 			lethal = false
 
@@ -1258,23 +1258,23 @@
 			#Champions: affixes.shielding.chance. Base chance to fully block an attack (scales with strength)
 			# Default: 0.5
 			# Range: 0.0 ~ 1.0
-			chance = 0.5
+			chance = 0.16
 
 		[level_6.affixes.wounding]
 			#Champions: affixes.wounding.chance. Chance per champion attack to wound the victim (scales with strength)
 			# Default: 0.4
 			# Range: 0.0 ~ 1.0
-			chance = 0.4
+			chance = 0.18
 			#Champions: affixes.wounding.duration. Wound duration, in ticks (scales with strength)
 			# Default: 200
 			# Range: 1 ~ 6000
-			duration = 200
+			duration = 80
 
 	[level_7.spawning]
 		#Champions: spawning.spawnChance. Probability (0–1) that an eligible mob becomes a champion on spawn
 		# Default: 0.1
 		# Range: 0.0 ~ 1.0
-		spawnChance = 0.5
+		spawnChance = 0.25
 		#Champions: spawning.beaconProtectionRange. Radius around an active beacon where no champions spawn. 0 = disabled
 		# Default: 64
 		# Range: 0 ~ 1000
@@ -1328,11 +1328,11 @@
 			#Champions: affixes.adaptable.reductionIncrement. Damage reduction gained per consecutive hit of the same damage type (scales with affix strength)
 			# Default: 0.15
 			# Range: 0.0 ~ 1.0
-			reductionIncrement = 0.15
+			reductionIncrement = 0.1
 			#Champions: affixes.adaptable.maxReduction. Cap for the adaptable damage reduction
 			# Default: 0.9
 			# Range: 0.0 ~ 1.0
-			maxReduction = 0.9
+			maxReduction = 0.6
 
 		[level_7.affixes.arctic]
 			#Champions: affixes.arctic.attackInterval. Interval, in seconds, between Arctic ice-shot attacks
@@ -1344,13 +1344,13 @@
 			#Champions: affixes.dampening.reduction. Base fraction of direct melee/projectile damage reduced (scales with strength, hard cap 90%)
 			# Default: 0.3
 			# Range: 0.0 ~ 1.0
-			reduction = 0.3
+			reduction = 0.18
 
 		[level_7.affixes.desecrating]
 			#Champions: affixes.desecrating.interval. Interval, in seconds, between harm-cloud drops at the target's position
 			# Default: 3
 			# Range: > 1
-			interval = 3
+			interval = 4
 			#Champions: affixes.desecrating.activationTime. Currently unused (reserved). Intended: delay, in seconds, before the first cloud
 			# Default: 1
 			# Range: > 0
@@ -1358,7 +1358,7 @@
 			#Champions: affixes.desecrating.radius. Initial radius, in blocks, of the harm cloud
 			# Default: 4.0
 			# Range: 1.0 ~ 32.0
-			radius = 4.0
+			radius = 3.0
 			#Champions: affixes.desecrating.duration. Currently unused — cloud lifetime is 200 + 40 x strength ticks
 			# Default: 10
 			# Range: > 1
@@ -1374,13 +1374,13 @@
 			#Champions: affixes.hasty.speedBonus. Movement speed bonus applied while the affix is active (scales with strength)
 			# Default: 0.25
 			# Range: 0.0 ~ 10.0
-			speedBonus = 0.25
+			speedBonus = 0.15
 
 		[level_7.affixes.infested]
 			#Champions: affixes.infested.amount. Base number of parasites per spawn wave (scales with strength)
 			# Default: 2
 			# Range: 1 ~ 100
-			amount = 2
+			amount = 1
 			#Champions: affixes.infested.interval. Currently unused (reserved). Intended: interval, in seconds, between parasite waves
 			# Default: 10
 			# Range: 1 ~ 600
@@ -1394,75 +1394,75 @@
 			#Champions: affixes.knocking.knockback. Knockback force applied to attackers (scales with strength)
 			# Default: 5.0
 			# Range: 0.0 ~ 100.0
-			knockback = 5.0
+			knockback = 1.2
 
 		[level_7.affixes.lively]
 			#Champions: affixes.lively.healAmount. HP healed per second once the cooldown has elapsed (scales with strength)
 			# Default: 1.0
 			# Range: 0.0 ~ 100.0
-			healAmount = 1.0
+			healAmount = 0.5
 			#Champions: affixes.lively.passiveMultiplier. Bonus multiplier while the champion has been idle/unprovoked for a while
 			# Default: 5.0
 			# Range: 1.0 ~ 100.0
-			passiveMultiplier = 5.0
+			passiveMultiplier = 2.0
 			#Champions: affixes.lively.cooldown. Seconds without taking damage before regeneration starts (scales inversely with strength)
 			# Default: 3
 			# Range: 1 ~ 600
-			cooldown = 3
+			cooldown = 6
 
 		[level_7.affixes.magnetic]
 			#Champions: affixes.magnetic.strength. Pull force applied to targets (scales with strength)
 			# Default: 0.8
 			# Range: 0.0 ~ 10.0
-			strength = 0.8
+			strength = 0.4
 			#Champions: affixes.magnetic.pullRange. Radius, in blocks, in which targets are pulled toward the champion
 			# Default: 16.0
 			# Range: 1.0 ~ 64.0
-			pullRange = 16.0
+			pullRange = 12.0
 
 		[level_7.affixes.molten]
 			#Champions: affixes.molten.fireTicks. Fire duration, in ticks, applied on hits in either direction (scales with strength)
 			# Default: 80
 			# Range: 1 ~ 2000
-			fireTicks = 80
+			fireTicks = 40
 			#Champions: affixes.molten.auraDamage. Fire damage dealt by the aura per second and by hit bursts (scales with strength)
 			# Default: 2.0
 			# Range: 0.0 ~ 100.0
-			auraDamage = 2.0
+			auraDamage = 0.75
 			#Champions: affixes.molten.auraRange. Radius, in blocks, of the fire aura (scales with strength)
 			# Default: 3.0
 			# Range: 0.5 ~ 32.0
-			auraRange = 3.0
+			auraRange = 2.0
 
 		[level_7.affixes.paralyzing]
 			#Champions: affixes.paralyzing.chance. Chance per champion attack to paralyse the victim (scales with strength, capped at 95%)
 			# Default: 0.2
 			# Range: 0.0 ~ 1.0
-			chance = 0.2
+			chance = 0.08
 			#Champions: affixes.paralyzing.duration. Paralysis duration, in ticks
 			# Default: 60
 			# Range: 1 ~ 1200
-			duration = 60
+			duration = 20
 
 		[level_7.affixes.plagued]
 			#Champions: affixes.plagued.range. Base radius, in blocks, of the debuff aura (scales with strength)
 			# Default: 5.0
 			# Range: 1.0 ~ 32.0
-			range = 5.0
+			range = 4.0
 
 		[level_7.affixes.reflective]
 			#Champions: affixes.reflective.minPercent. Minimum fraction of damage reflected back at the attacker
 			# Default: 0.1
 			# Range: 0.0 ~ 1.0
-			minPercent = 0.1
+			minPercent = 0.05
 			#Champions: affixes.reflective.maxPercent. Maximum fraction of damage reflected (scales with strength)
 			# Default: 0.35
 			# Range: 0.0 ~ 1.0
-			maxPercent = 0.35
+			maxPercent = 0.16
 			#Champions: affixes.reflective.max. Absolute cap on reflected damage
 			# Default: 8.0
 			# Range: 0.0 ~ 10000.0
-			max = 8.0
+			max = 2.0
 			#Champions: affixes.reflective.lethal. Whether reflected damage can kill the attacker
 			lethal = false
 
@@ -1470,14 +1470,14 @@
 			#Champions: affixes.shielding.chance. Base chance to fully block an attack (scales with strength)
 			# Default: 0.5
 			# Range: 0.0 ~ 1.0
-			chance = 0.5
+			chance = 0.18
 
 		[level_7.affixes.wounding]
 			#Champions: affixes.wounding.chance. Chance per champion attack to wound the victim (scales with strength)
 			# Default: 0.4
 			# Range: 0.0 ~ 1.0
-			chance = 0.4
+			chance = 0.2
 			#Champions: affixes.wounding.duration. Wound duration, in ticks (scales with strength)
 			# Default: 200
 			# Range: 1 ~ 6000
-			duration = 200
+			duration = 100
