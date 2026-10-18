@@ -1,14 +1,23 @@
 {
 	autofocus_id: "21C34B171E4AC939"
 	default_hide_dependency_lines: false
-	default_quest_shape: "circle"
+	default_quest_shape: "other"
 	filename: "geore"
 	group: "653EBAFA7691976A"
 	icon: {
 		id: "geore:uranium_cluster"
 	}
 	id: "7E99BD5DF271AE39"
-	images: [ ]
+	images: [{
+		click_action: "none:"
+		height: 15.0d
+		id: "1E440D49BBA07340"
+		image: "geore:block/tungsten_cluster"
+		rotation: 0.0d
+		width: 15.0d
+		x: 0.0d
+		y: 0.0d
+	}]
 	order_index: 3
 	quest_links: [ ]
 	quests: [
@@ -37,7 +46,6 @@
 					type: "item"
 				}
 			]
-			shape: "main"
 			size: 1.0d
 			tasks: [
 				{
@@ -52,8 +60,8 @@
 					type: "item"
 				}
 			]
-			x: 5.0d
-			y: 12.5d
+			x: -1.5d
+			y: 5.5d
 		}
 		{
 			dependencies: ["21C34B171E4AC939"]
@@ -70,7 +78,6 @@
 				}
 				type: "item"
 			}]
-			shape: "main"
 			size: 1.0d
 			tasks: [
 				{
@@ -85,8 +92,8 @@
 					type: "item"
 				}
 			]
-			x: 6.5d
-			y: 12.5d
+			x: 0.0d
+			y: 5.5d
 		}
 		{
 			dependencies: ["21C34B171E4AC939"]
@@ -113,7 +120,6 @@
 					type: "item"
 				}
 			]
-			shape: "main"
 			size: 1.0d
 			tasks: [
 				{
@@ -128,8 +134,8 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
-			y: 12.5d
+			x: 1.5d
+			y: 5.5d
 		}
 		{
 			dependencies: ["21C34B171E4AC939"]
@@ -146,7 +152,6 @@
 				}
 				type: "item"
 			}]
-			shape: "main"
 			size: 1.0d
 			tasks: [
 				{
@@ -161,8 +166,8 @@
 					type: "item"
 				}
 			]
-			x: 9.0d
-			y: 10.5d
+			x: 2.5d
+			y: 3.5d
 		}
 		{
 			dependencies: ["21C34B171E4AC939"]
@@ -190,7 +195,6 @@
 					type: "item"
 				}
 			]
-			shape: "main"
 			size: 1.0d
 			tasks: [
 				{
@@ -205,8 +209,8 @@
 					type: "item"
 				}
 			]
-			x: 9.5d
-			y: 11.5d
+			x: 3.0d
+			y: 4.5d
 		}
 		{
 			dependencies: ["21C34B171E4AC939"]
@@ -223,7 +227,6 @@
 				}
 				type: "item"
 			}]
-			shape: "main"
 			size: 1.0d
 			tasks: [
 				{
@@ -238,8 +241,8 @@
 					type: "item"
 				}
 			]
-			x: 10.5d
-			y: 10.0d
+			x: 4.0d
+			y: 3.0d
 		}
 		{
 			dependencies: ["21C34B171E4AC939"]
@@ -267,7 +270,6 @@
 					type: "item"
 				}
 			]
-			shape: "main"
 			size: 1.0d
 			tasks: [
 				{
@@ -282,8 +284,8 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: 10.5d
+			x: -2.5d
+			y: 3.5d
 		}
 		{
 			dependencies: ["21C34B171E4AC939"]
@@ -300,7 +302,6 @@
 				}
 				type: "item"
 			}]
-			shape: "main"
 			size: 1.0d
 			tasks: [
 				{
@@ -315,8 +316,8 @@
 					type: "item"
 				}
 			]
-			x: 2.5d
-			y: 10.0d
+			x: -4.0d
+			y: 3.0d
 		}
 		{
 			dependencies: ["21C34B171E4AC939"]
@@ -343,7 +344,6 @@
 					type: "item"
 				}
 			]
-			shape: "main"
 			size: 1.0d
 			tasks: [
 				{
@@ -358,8 +358,8 @@
 					type: "item"
 				}
 			]
-			x: 3.5d
-			y: 11.5d
+			x: -3.0d
+			y: 4.5d
 		}
 		{
 			dependencies: ["21C34B171E4AC939"]
@@ -377,23 +377,14 @@
 				}
 				type: "item"
 			}]
-			shape: "main"
 			size: 1.0d
-			tasks: [
-				{
-					id: "343C66459E5582C7"
-					item: { count: 1, id: "geore:uranium_shard" }
-					type: "item"
-				}
-				{
-					count: 16L
-					id: "33FF9E43D455D13C"
-					item: { components: { "ftbquests:missing_item": "mekanism:ingot_uranium" }, count: 1, id: "ftbquests:missing_item" }
-					type: "item"
-				}
-			]
-			x: 3.5d
-			y: 8.0d
+			tasks: [{
+				id: "343C66459E5582C7"
+				item: { count: 1, id: "geore:uranium_shard" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 1.0d
 		}
 		{
 			dependencies: ["21C34B171E4AC939"]
@@ -410,23 +401,14 @@
 				}
 				type: "item"
 			}]
-			shape: "main"
 			size: 1.0d
-			tasks: [
-				{
-					id: "0F6E3F8BCCA0642E"
-					item: { count: 1, id: "geore:uraninite_shard" }
-					type: "item"
-				}
-				{
-					count: 32L
-					id: "37F329091A8B701B"
-					item: { components: { "ftbquests:missing_item": "mekanism:ingot_uranium" }, count: 1, id: "ftbquests:missing_item" }
-					type: "item"
-				}
-			]
-			x: 4.5d
-			y: 9.0d
+			tasks: [{
+				id: "0F6E3F8BCCA0642E"
+				item: { count: 1, id: "geore:uraninite_shard" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["21C34B171E4AC939"]
@@ -443,23 +425,14 @@
 				}
 				type: "item"
 			}]
-			shape: "main"
 			size: 1.0d
-			tasks: [
-				{
-					id: "52FCB08F871578B9"
-					item: { count: 1, id: "geore:lead_shard" }
-					type: "item"
-				}
-				{
-					count: 16L
-					id: "1983DE048A000D22"
-					item: { components: { "ftbquests:missing_item": "mekanism:ingot_lead" }, count: 1, id: "ftbquests:missing_item" }
-					type: "item"
-				}
-			]
-			x: 5.0d
-			y: 3.5d
+			tasks: [{
+				id: "52FCB08F871578B9"
+				item: { count: 1, id: "geore:lead_shard" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: -3.5d
 		}
 		{
 			dependencies: ["21C34B171E4AC939"]
@@ -476,7 +449,6 @@
 				}
 				type: "item"
 			}]
-			shape: "main"
 			size: 1.0d
 			tasks: [
 				{
@@ -491,8 +463,8 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
-			y: 3.5d
+			x: 1.5d
+			y: -3.5d
 		}
 		{
 			dependencies: ["21C34B171E4AC939"]
@@ -510,23 +482,14 @@
 				}
 				type: "item"
 			}]
-			shape: "main"
 			size: 1.0d
-			tasks: [
-				{
-					id: "7246D5AEA0F92370"
-					item: { count: 1, id: "geore:osmium_shard" }
-					type: "item"
-				}
-				{
-					count: 16L
-					id: "31461226448D3D79"
-					item: { components: { "ftbquests:missing_item": "mekanism:ingot_osmium" }, count: 1, id: "ftbquests:missing_item" }
-					type: "item"
-				}
-			]
-			x: 4.0d
-			y: 5.0d
+			tasks: [{
+				id: "7246D5AEA0F92370"
+				item: { count: 1, id: "geore:osmium_shard" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -2.0d
 		}
 		{
 			dependencies: ["21C34B171E4AC939"]
@@ -543,23 +506,14 @@
 				}
 				type: "item"
 			}]
-			shape: "main"
 			size: 1.0d
-			tasks: [
-				{
-					id: "071868C5652A52D7"
-					item: { count: 1, id: "geore:tin_shard" }
-					type: "item"
-				}
-				{
-					count: 16L
-					id: "24EF7051891A05A6"
-					item: { components: { "ftbquests:missing_item": "mekanism:ingot_tin" }, count: 1, id: "ftbquests:missing_item" }
-					type: "item"
-				}
-			]
-			x: 6.5d
-			y: 2.5d
+			tasks: [{
+				id: "071868C5652A52D7"
+				item: { count: 1, id: "geore:tin_shard" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -4.5d
 		}
 		{
 			dependencies: ["21C34B171E4AC939"]
@@ -576,7 +530,6 @@
 				}
 				type: "item"
 			}]
-			shape: "main"
 			size: 1.0d
 			tasks: [
 				{
@@ -591,8 +544,8 @@
 					type: "item"
 				}
 			]
-			x: 9.5d
-			y: 8.0d
+			x: 3.0d
+			y: 1.0d
 		}
 		{
 			dependencies: ["21C34B171E4AC939"]
@@ -609,23 +562,14 @@
 				}
 				type: "item"
 			}]
-			shape: "main"
 			size: 1.0d
-			tasks: [
-				{
-					id: "2F6889146A1638F0"
-					item: { count: 1, id: "geore:silver_shard" }
-					type: "item"
-				}
-				{
-					count: 16L
-					id: "54F142411E5E19CC"
-					item: { components: { "ftbquests:missing_item": "eidolon_repraised:silver_ingot" }, count: 1, id: "ftbquests:missing_item" }
-					type: "item"
-				}
-			]
-			x: 9.0d
-			y: 5.0d
+			tasks: [{
+				id: "2F6889146A1638F0"
+				item: { count: 1, id: "geore:silver_shard" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -2.0d
 		}
 		{
 			dependencies: ["21C34B171E4AC939"]
@@ -642,7 +586,6 @@
 				}
 				type: "item"
 			}]
-			shape: "main"
 			size: 1.0d
 			tasks: [
 				{
@@ -658,27 +601,21 @@
 					type: "item"
 				}
 			]
-			x: 8.5d
-			y: 9.0d
+			x: 2.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["21C34B171E4AC939"]
 			hide_until_deps_complete: true
 			id: "735B2E289DB9502D"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "00F79DE22F23CA0A"
-				type: "random"
-			}]
-			shape: "main"
 			size: 1.0d
 			tasks: [{
 				id: "6AF09A200331B6BA"
 				item: { components: { "ftbfiltersystem:filter": "only_one(item(geore:coal_spyglass)item(geore:copper_spyglass)item(geore:diamond_spyglass)item(geore:emerald_spyglass)item(geore:gold_spyglass)item(geore:iron_spyglass)item(geore:lapis_spyglass)item(geore:quartz_spyglass)item(geore:redstone_spyglass)item(geore:ancient_debris_spyglass)item(geore:uraninite_spyglass)item(geore:lead_spyglass)item(geore:nickel_spyglass)item(geore:osmium_spyglass)item(geore:platinum_spyglass)item(geore:silver_spyglass)item(geore:tin_spyglass)item(geore:uranium_spyglass))", "minecraft:custom_name": "\"Подзорная труба\"" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			x: 10.0d
-			y: 6.5d
+			x: 3.5d
+			y: -0.5d
 		}
 		{
 			dependencies: [
@@ -719,8 +656,8 @@
 				id: "448941EE0ACCB17A"
 				type: "checkmark"
 			}]
-			x: 6.5d
-			y: 6.5d
+			x: 0.0d
+			y: 0.0d
 		}
 		{
 			hide_dependency_lines: true
@@ -737,26 +674,20 @@
 				id: "2212CCD78553EF35"
 				type: "checkmark"
 			}]
-			x: 6.5d
-			y: 9.0d
+			x: 0.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["21C34B171E4AC939"]
 			hide_until_deps_complete: true
 			id: "724BE515DC41BE32"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "10F88901949A7C3E"
-				type: "random"
-			}]
-			shape: "main"
 			tasks: [{
 				id: "33637218DF9C3D1C"
 				item: { components: { "ftbfiltersystem:filter": "only_one(item(geore:redstone_tinted_glass)item(geore:aluminum_tinted_glass)item(geore:coal_tinted_glass)item(geore:lead_tinted_glass)item(geore:copper_tinted_glass)item(geore:nickel_tinted_glass)item(geore:diamond_tinted_glass)item(geore:osmium_tinted_glass)item(geore:emerald_tinted_glass)item(geore:platinum_tinted_glass)item(geore:gold_tinted_glass)item(geore:silver_tinted_glass)item(geore:iron_tinted_glass)item(geore:uraninite_tinted_glass)item(geore:tin_tinted_glass)item(geore:lapis_tinted_glass)item(geore:quartz_tinted_glass)item(geore:uranium_tinted_glass))", "minecraft:custom_name": "\"Тонированное стекло\"" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			x: 3.0d
-			y: 6.5d
+			x: -3.5d
+			y: -0.5d
 		}
 		{
 			dependencies: [
@@ -774,8 +705,8 @@
 				id: "038C4FAF22413B99"
 				type: "checkmark"
 			}]
-			x: 6.5d
-			y: 4.5d
+			x: 0.0d
+			y: -2.0d
 		}
 	]
 }
