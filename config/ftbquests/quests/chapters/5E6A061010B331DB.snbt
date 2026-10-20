@@ -2,13 +2,13 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: "other"
 	filename: "5e6a061010b331db"
-	group: "653EBAFA7691976A"
+	group: "38B30C3515E3624B"
 	icon: {
 		id: "immersive_melodies:lute"
 	}
 	id: "5E6A061010B331DB"
 	images: [ ]
-	order_index: 2
+	order_index: 0
 	quest_links: [ ]
 	quests: [
 		{
