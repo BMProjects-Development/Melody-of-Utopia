@@ -4,7 +4,7 @@
 	filename: "a"
 	group: "20163085F19B5358"
 	icon: {
-		id: "lilis_lucky_lures:bamboo_fishing_rod"
+		id: "starcatcher:starcatcher_rod"
 	}
 	id: "469ABD5E07514FB3"
 	images: [ ]
