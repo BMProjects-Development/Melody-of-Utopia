@@ -56,3 +56,4 @@ hollowengine/.cache/compiler/*
 hollowengine/cache/mixins/*
 hollowengine/cache/ide/*
 hollowengine/addons/HollowEngineCompiler-2.4.0.jar
+/config/spark
