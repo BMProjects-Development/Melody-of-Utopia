@@ -54,10 +54,8 @@
 
 #Allows modifying item data components via data packs
 ["Item components"]
-	#Vanilla limits max stack sizes to 99 for some reasons. This replaces that limit
-	# Default: 9999
-	# Range: > -2147483648
-	"Stack limit" = 9999
 	#Always render the item stack count at a smaller scale, even when it's 99 or below
 	"Always shrink stack count" = false
 	"Disable shrink stack count" = false
+	#Vanilla limits max stack sizes to 99 for some reasons. This increases that limit to 1073741823 (half the max integer value, so that two stacks can be summed without overflowing). For items with stack > 99 the number showing the count is shrunk. Items with count > 999 will show 1k, 1m, 1b. Requires MC restart.
+	"Increase stack limit" = true
