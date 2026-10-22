@@ -3,36 +3,48 @@
   "soundSystem": {
     // The number of sound channels to reserve for streaming sounds (music, biome sounds, records, etc.)
     // Range: 8 - 16, default: 12
+    // Changes take effect after restarting Minecraft
     "streamingChannels": 12,
     // Ticks between culled sound events (0 to disable culling)
     // Range: 0 - 200, default: 20
     "cullInterval": 20,
     // Enables/disables cancellation of sound that a player will not hear
     // Default: true
-    "enableSoundPruning": true
+    "enableSoundPruning": true,
+    // When the audio device is lost and can't be opened again, try again every few seconds and log the failure once, rather than every tick
+    // Default: true
+    "throttleDeviceRetries": true
   },
   // Configuration options for enhanced sound processing
   "enhancedSounds": {
     // Enable/disable enhanced sound processing (reverb, occlusion, etc)
     // Default: true
+    // Changes take effect after restarting Minecraft
     "enableEnhancedSounds": true,
     // Number of background threads to use for enhanced sound processing (0 means use internal default)
     // Range: 0 - 8, default: 0
+    // Changes take effect after restarting Minecraft
     "backgroundThreadWorkers": 0,
     // Enable/disable sound occlusion processing (sound muffling behind blocks)
     // Default: false
     "enableOcclusionProcessing": false,
+    // Apply enhanced sound processing to players' voices from Simple Voice Chat
+    // Default: true
+    "enableVoiceChatProcessing": true,
     // Check whether reflections reach the player only from each reverb ray's last reflection, instead of from every reflection. Cheaper; may sound different
     // Default: false
     "simplifiedSharedAirspace": false,
     // The number of rays to project around a sound location to calculate reverb effect
     // Range: 16 - 64, default: 32
+    // Changes take effect after restarting Minecraft
     "reverbRays": 32,
     // The number of reflections the ray calculation will perform before ending a ray calculation
     // Range: 2 - 8, default: 4
+    // Changes take effect after restarting Minecraft
     "reverbBounces": 4,
     // Total distance a reverb ray will traverse before ending calculation
     // Range: 64 - 256, default: 128
+    // Changes take effect after restarting Minecraft
     "reverbRayTraceDistance": 256
   },
   // Configuration options for sounds in general
@@ -70,9 +82,6 @@
     // Enable/disable steam column effect when liquids are adjacent to hot sources, like lava and magma
     // Default: true
     "steamColumnEnabled": true,
-    // Enable/disable flame jets produced over lava, etc.
-    // Default: true
-    "flameJetEnabled": true,
     // Enable/disable bubble columns generated underwater
     // Default: true
     "bubbleColumnEnabled": true,
@@ -97,6 +106,15 @@
     // Enable/disable water froth: foam where flowing water drops one block (with a gentle sound) and around where waterfalls land
     // Default: true
     "enableFroth": true
+  },
+  // Configuration options for flame jets
+  "flameJetOptions": {
+    // Enable/disable flame jets over lava and nether wart
+    // Default: true
+    "enableFlameJets": true,
+    // Enable/disable the flicker of flame jets' light on their surroundings
+    // Default: true
+    "enableLight": true
   },
   // Configuration options for fireflies
   "fireflyOptions": {
@@ -153,22 +171,103 @@
   "particleTweaks": {
     // Enable/disable showing of projectile particle trails
     // Default: false
-    "suppressProjectileParticleTrails": false
+    "suppressProjectileParticleTrails": false,
+    // Smoke, ash, leaves and spores, from the game and other mods, drift with the wind out in the open
+    // Default: true
+    "windBlowsParticles": true
   },
   // Configuration options for the compass and clock overlay
   "compassAndClockOptions": {
-    // Enable/disable display of the clock display when holding a clock item
-    // Default: true
-    "enableClock": true,
-    // Enable/disable display of the compass display when holding a compass item
-    // Default: true
-    "enableCompass": true,
-    // Style of compass rendering
-    // Values: OPAQUE, TRANSPARENT, OPAQUE_WITH_INDICATOR, TRANSPARENT_WITH_INDICATOR, default: "TRANSPARENT_WITH_INDICATOR"
+    // Style of compass rendering, or NONE for no compass display
+    // Values: NONE, OPAQUE, TRANSPARENT, OPAQUE_WITH_INDICATOR, TRANSPARENT_WITH_INDICATOR, ROSE_1, ROSE_2, ROSE_3, default: "TRANSPARENT_WITH_INDICATOR"
     "compassStyle": "TRANSPARENT_WITH_INDICATOR",
+    // Style of clock rendering, or NONE for no clock display
+    // Values: NONE, TEXT, POCKET_WATCH, POCKET_WATCH_WITH_TEXT, default: "POCKET_WATCH"
+    "clockStyle": "POCKET_WATCH",
+    // Look of the pocket watch: CLASSIC (a worn round watch) or SQUARE (a pixel art square watch)
+    // Values: CLASSIC, SQUARE, default: "CLASSIC"
+    "watchStyle": "CLASSIC",
+    // Shows the compass and pocket watch in a side or corner of the screen while one is in the hot bar or off hand, rather than above the crosshair while held
+    // Default: false
+    "showInMargin": false,
+    // The side or corner of the screen for the compass and pocket watch when shown there
+    // Values: TOP_LEFT, TOP, TOP_RIGHT, LEFT, RIGHT, BOTTOM_LEFT, BOTTOM, BOTTOM_RIGHT, default: "LEFT"
+    "marginPosition": "LEFT",
     // Scales the display by the specified amount
     // Range: 0.5 - 4, step: 0.1, default: 1.0
     "scale": 1.0
+  },
+  // Configuration options for the light level overlay
+  "lightLevelOptions": {
+    // The light shown on each block: BLOCK (torches and other lights), SKY (as it is now), or BLOCK_SKY (the brighter of the two)
+    // Values: BLOCK, SKY, BLOCK_SKY, default: "BLOCK"
+    "mode": "BLOCK",
+    // The colors for the numbers: BRIGHT or DARK
+    // Values: BRIGHT, DARK, default: "BRIGHT"
+    "colors": "BRIGHT",
+    // How many blocks out from the player light levels are shown
+    // Range: 8 - 32, default: 16
+    "range": 16,
+    // Shows numbers only where monsters can spawn
+    // Default: false
+    "hideSafe": false,
+    // Shows what the colors mean in the bottom right corner of the screen while light levels are shown
+    // Default: true
+    "showLegend": true
+  },
+  // Configuration options for weather
+  "weatherOptions": {
+    // Enable/disable simulated storms, each storm has its own strength, from a drizzle to a downpour
+    // Default: true
+    "enableStormSimulation": true,
+    // The weakest a storm can be, as a percent of full strength
+    // Range: 1 - 100, default: 10
+    "minStormIntensity": 10,
+    // The strongest a storm can be, as a percent of full strength
+    // Range: 1 - 100, default: 100
+    "maxStormIntensity": 100,
+    // How far a storm eases off between its surges, as a percent of its peak
+    // Range: 0 - 100, default: 40
+    "stormVariation": 40,
+    // Draw rain and snow as individual drops instead of vanilla's sheets
+    // Default: true
+    "enableParticlePrecipitation": true,
+    // How many drops of particle rain and snow there are, as a percent of the most
+    // Range: 25 - 100, default: 100
+    "precipitationDensity": 100,
+    // How far from the player, in blocks, particle rain, snow and dust are drawn
+    // Range: 8 - 32, default: 12
+    "precipitationRange": 12,
+    // How big particle rain drops are drawn, as a percent of their usual size
+    // Range: 50 - 250, default: 100
+    "rainDropScale": 100,
+    // How blue particle rain is: 0 is a nearly colourless pale grey, 100 a deep blue
+    // Range: 0 - 100, default: 15
+    "rainTint": 15,
+    // How big particle snowflakes are drawn, as a percent of their usual size
+    // Range: 50 - 200, default: 100
+    "snowflakeScale": 100,
+    // With particle rain and snow on, storms in deserts and badlands blow dust and thicken the fog
+    // Default: true
+    "enableDustStorms": true,
+    // Rain sounds that follow the storm's strength, from a patter to a roar, and the sound of blowing dust
+    // Default: true
+    "enableStormSounds": true,
+    // Water drips from leaves and overhanging edges for a while after the rain stops
+    // Default: true
+    "enableAfterRainDrips": true,
+    // With particle snow on, snowflakes blown by the wind against a wall or tree trunk stick to it for a moment
+    // Default: true
+    "enableSnowOnSides": true,
+    // With particle rain on, rain drops run down the outside of windows in stick-and-slide streaks
+    // Default: true
+    "enableWindowStreaks": true,
+    // Frost forms on the outside of clear glass windows when it is cold
+    // Default: true
+    "enableWindowFrost": true,
+    // Mist lying low over the ground in swamps and eerie biomes: off, or how finely it is drawn. Fast costs least; Fabulous costs several times Fancy
+    // Values: NONE, FAST, FANCY, FABULOUS, default: "FANCY"
+    "groundFogQuality": "FANCY"
   },
   // Configuration options for fog effects
   "fogOptions": {
@@ -201,6 +300,7 @@
   "musicManagerOptions": {
     // Replace Minecraft's music manager with modded version
     // Default: true
+    // Changes take effect after restarting Minecraft
     "replaceMusicManager": true,
     // Reduce the wait time between music plays by a percentage
     // Range: 0 - 100, default: 0
@@ -222,7 +322,11 @@
     "filteredTagView": true,
     // Enable/disable registration of client side commands
     // Default: true
-    "registerCommands": true
+    // Changes take effect after restarting Minecraft
+    "registerCommands": true,
+    // Play your own Simple Voice Chat voice back to you, with enhanced sound processing, for testing
+    // Default: false
+    "voiceChatHearSelf": false
   },
   // Configuration options for other things
   "otherOptions": {

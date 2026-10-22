@@ -59,8 +59,6 @@
 	"Enable Teleport to target" = true
 	#Prevent players from abusing water or 2 high gaps to bully endermen.
 	"Enable Teleport anti-cheese" = true
-	#Makes mobs panic when on fire.
-	"Enable Panic" = true
 	#Gives mobs a chance to negate damage when equipped with a shield. Only entity types in `enhancedai:mobs/can_equip_shield` tag will be equipped a shield.
 	"Enable Shielding" = true
 	#Enables a Mobs Properties Randomness data pack that adds even more buffs to mobs. Only gets enabled if MPR is installed
@@ -116,6 +114,12 @@
 	"Enable Falling shockwave" = true
 	#Mobs can bite if are attacked with non-weapons. Only mobs in the enhancedai:mobs/biting_mobs/can_bite entity type tag can bite. Entity types in `mobs/biting_mobs/unaffected_by_bite` tag are unaffected by bites. Damage types in `biting_mobs/doesnt_trigger_bite` tag don't trigger biting mobs.
 	"Enable Biting mobs" = true
+	#Increases the distance of the leap based off the current delta movement.
+	"Enable Better leap at target goal" = true
+	#Mobs with this feature enabled will move back to the position they spawned in if getting too far away from it.
+	"Enable Patrol" = true
+	#Makes mobs panic when on fire.
+	"Enable Panic on fire" = true
 
 	#Makes mobs be able to climb ladders and similar blocks. Only entity types in `enhancedai:mobs/can_climb` tag are affected by this feature.
 	[Mobs.Climbing]
@@ -165,13 +169,6 @@
 		# Default: 1.0
 		# Range: 0.0 ~ 1.0
 		Chance = 1.0
-
-	#Makes mobs panic when on fire.
-	[Mobs.Panic]
-		#Chance for a mob to get the panic on fire AI
-		# Default: 0.8
-		# Range: 0.0 ~ 1.0
-		Chance = 0.8
 
 	#Gives mobs a chance to negate damage when equipped with a shield. Only entity types in `enhancedai:mobs/can_equip_shield` tag will be equipped a shield.
 	[Mobs.Shielding]
@@ -686,6 +683,30 @@
 			# Default: 0.3
 			# Range: 0.0 ~ 1.0
 			Hard = 0.3
+
+	#Increases the distance of the leap based off the current delta movement.
+	[Mobs."Better leap at target goal"]
+		#Vanilla is 0.4
+		# Default: 0.4
+		# Range: 0.0 ~ 1.7976931348623157E308
+		"Distance speed multiplier" = 0.4
+		#Vanilla is 0.2
+		# Default: 0.6
+		# Range: 0.0 ~ 1.7976931348623157E308
+		"Delta movement speed multiplier" = 0.6
+
+	#Mobs with this feature enabled will move back to the position they spawned in if getting too far away from it.
+	[Mobs.Patrol]
+		# Default: 32.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		Range = 32.0
+
+	#Makes mobs panic when on fire.
+	[Mobs."Panic on fire"]
+		#Chance for a mob to get the panic on fire AI
+		# Default: 0.8
+		# Range: 0.0 ~ 1.0
+		Chance = 0.8
 
 [Shulkers]
 	#Shulker bullets' levitation duration and amplifier based off owner's data
