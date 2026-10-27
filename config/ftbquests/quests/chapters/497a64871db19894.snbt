@@ -7,16 +7,971 @@
 		id: "farm_and_charm:corn"
 	}
 	id: "497A64871DB19894"
-	images: [ ]
+	images: [
+		{
+			click_action: "none:"
+			height: 10.0d
+			id: "173FAC1287388AD9"
+			image: "minecraft:item/apple"
+			rotation: 0.0d
+			width: 10.0d
+			x: 0.0d
+			y: 7.0d
+		}
+		{
+			click_action: "none:"
+			height: 10.0d
+			id: "46A232D3E5F0436E"
+			image: "vinery:item/cherry"
+			rotation: 0.0d
+			width: 10.0d
+			x: -6.5d
+			y: 0.5d
+		}
+		{
+			click_action: "none:"
+			height: 10.0d
+			id: "0D6D5DE1FADC55FF"
+			image: "farm_and_charm:item/strawberry"
+			rotation: 0.0d
+			width: 10.0d
+			x: 5.5d
+			y: 0.0d
+		}
+		{
+			click_action: "none:"
+			height: 10.0d
+			id: "27864D4578608222"
+			image: "herbalbrews:item/lavender"
+			rotation: 0.0d
+			width: 10.0d
+			x: 0.0d
+			y: -6.5d
+		}
+	]
 	order_index: 0
 	quest_links: [ ]
-	quests: [{
-		id: "305AC21BEA05ECB8"
-		tasks: [{
-			id: "17AF2444B4AF5695"
-			type: "checkmark"
-		}]
-		x: 0.0d
-		y: 0.0d
-	}]
+	quests: [
+		{
+			hide_dependent_lines: true
+			id: "305AC21BEA05ECB8"
+			size: 2.0d
+			tasks: [{
+				id: "17AF2444B4AF5695"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["305AC21BEA05ECB8"]
+			id: "3B252282D0772E56"
+			tasks: [{
+				id: "110731FCA3C5CD42"
+				item: { count: 1, id: "farm_and_charm:lettuce_seeds" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3B252282D0772E56"]
+			id: "5856E7444190D784"
+			tasks: [{
+				id: "2784EAE05FBDBB14"
+				item: { count: 1, id: "farm_and_charm:lettuce" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["74374553E86B3907"]
+			id: "0FC86BBA3CF6B2D7"
+			tasks: [{
+				id: "380B58F5AFA8539B"
+				item: { count: 1, id: "farm_and_charm:onion" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["305AC21BEA05ECB8"]
+			id: "3F86E9977AB93A2F"
+			tasks: [{
+				id: "62FAC9B5497CE99B"
+				item: { count: 1, id: "farm_and_charm:tomato_seeds" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3F86E9977AB93A2F"]
+			id: "094C8B6A7918A177"
+			tasks: [{
+				id: "1CD8C148CED8BFCB"
+				item: { count: 1, id: "farm_and_charm:tomato" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["305AC21BEA05ECB8"]
+			id: "13C67581BA01DF68"
+			tasks: [{
+				id: "61593E3D3E22061E"
+				item: { count: 1, id: "farm_and_charm:strawberry_seeds" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["13C67581BA01DF68"]
+			id: "002CA7ED0AF1C575"
+			tasks: [{
+				id: "5BEF72ED4AA789E0"
+				item: { count: 1, id: "farm_and_charm:strawberry" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["305AC21BEA05ECB8"]
+			id: "127FC8DDDC0239D3"
+			tasks: [{
+				id: "4765D7642A7622B6"
+				item: { count: 1, id: "farm_and_charm:kernels" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["127FC8DDDC0239D3"]
+			id: "08D2C302847FF3EA"
+			tasks: [{
+				id: "21729AB18B141BDA"
+				item: { count: 1, id: "farm_and_charm:corn" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["305AC21BEA05ECB8"]
+			id: "5A40CFEDE7FA9732"
+			tasks: [{
+				id: "1D586D0EBAFB1F2A"
+				item: { count: 1, id: "farm_and_charm:oat_seeds" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A40CFEDE7FA9732"]
+			id: "35709BBAB1045765"
+			tasks: [{
+				id: "3B88B6B68A18BE52"
+				item: { count: 1, id: "farm_and_charm:oat" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["305AC21BEA05ECB8"]
+			id: "76CBEF5B3CDC5FDC"
+			tasks: [{
+				id: "13544B1A418163DD"
+				item: { count: 1, id: "farm_and_charm:barley_seeds" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["76CBEF5B3CDC5FDC"]
+			id: "0659F8A7EA8DAF77"
+			tasks: [{
+				id: "0052B2C0308521BC"
+				item: { count: 1, id: "farm_and_charm:barley" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["305AC21BEA05ECB8"]
+			id: "20E12CB14A535539"
+			tasks: [{
+				id: "448E406890F7DFA1"
+				item: { count: 1, id: "farm_and_charm:wild_nettle" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["305AC21BEA05ECB8"]
+			id: "41925E01077F81E5"
+			tasks: [{
+				id: "594D94C1798898B9"
+				item: { count: 1, id: "farm_and_charm:wild_ribwort" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["67CC1944400A2199"]
+			id: "41D3E6DFB1482047"
+			tasks: [{
+				id: "40734225973C4EA2"
+				item: { count: 1, id: "herbalbrews:coffee_beans" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["53BC5CF6DFEE5E1D"]
+			id: "33E07677A1B33D50"
+			tasks: [{
+				id: "5048C3C435B31CE2"
+				item: { count: 1, id: "herbalbrews:rooibos_leaf" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: -10.0d
+		}
+		{
+			dependencies: ["337F7603BB6FB50A"]
+			id: "6E10E1455C49CFE8"
+			tasks: [{
+				id: "62CF8CF7E84ED2E1"
+				item: { count: 1, id: "herbalbrews:yerba_mate_leaf" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["17B086528653F2C0"]
+			id: "3513301C1DD4828A"
+			tasks: [{
+				id: "1F3A6D1CC5CE1B09"
+				item: { count: 1, id: "herbalbrews:lavender_blossom" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["305AC21BEA05ECB8"]
+			id: "46EA4F7BBCEEE852"
+			tasks: [{
+				id: "4FB8F27F5AB6ECF9"
+				item: { count: 1, id: "herbalbrews:tea_blossom" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["46EA4F7BBCEEE852"]
+			id: "75974C50EAAAB969"
+			tasks: [{
+				id: "10CDD0D0AD02CA44"
+				item: { count: 1, id: "herbalbrews:green_tea_leaf" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["75974C50EAAAB969"]
+			id: "120F28C22B5BE053"
+			tasks: [{
+				id: "2339C45AB47452BC"
+				item: { count: 1, id: "herbalbrews:green_tea_leaf_block" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["120F28C22B5BE053"]
+			id: "221664A65A8FC2C7"
+			tasks: [{
+				id: "35751359600A675B"
+				item: { count: 1, id: "herbalbrews:dried_green_tea_leaf_block" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["221664A65A8FC2C7"]
+			id: "4502107E7FAC1187"
+			tasks: [{
+				id: "4121D19BCB8613AD"
+				item: { count: 1, id: "herbalbrews:black_tea_leaf_block" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["221664A65A8FC2C7"]
+			id: "10E0C02C8CF6DD8C"
+			tasks: [{
+				id: "0E2B1E1DF9A39F4C"
+				item: { count: 1, id: "herbalbrews:dried_green_tea" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["4502107E7FAC1187"]
+			id: "4D8F35AB0FEFCD15"
+			tasks: [{
+				id: "41EBC2EB27341019"
+				item: { count: 1, id: "herbalbrews:dried_black_tea" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: -9.0d
+		}
+		{
+			dependencies: [
+				"10E0C02C8CF6DD8C"
+				"4D8F35AB0FEFCD15"
+			]
+			id: "7C631E377698B03C"
+			tasks: [{
+				id: "7B99220C3A8F881C"
+				item: { count: 1, id: "herbalbrews:mixed_tea_leaf_block" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["7C631E377698B03C"]
+			id: "28EFC381D3D90279"
+			tasks: [{
+				id: "294219B95E158EF5"
+				item: { count: 1, id: "herbalbrews:oolong_tea_leaf_block" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["28EFC381D3D90279"]
+			id: "19E1BC5D00BC89E4"
+			tasks: [{
+				id: "426F6BA1FE094225"
+				item: { count: 1, id: "herbalbrews:dried_oolong_tea" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["305AC21BEA05ECB8"]
+			id: "1B62284D9C739D53"
+			tasks: [{
+				id: "159B064FEF34675C"
+				item: { count: 1, id: "vinery:taiga_grape_seeds_red" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["1B62284D9C739D53"]
+			id: "497E6F0C1B8C7799"
+			tasks: [{
+				id: "265D97230B6D26AE"
+				item: { count: 1, id: "vinery:taiga_grapes_red" }
+				type: "item"
+			}]
+			x: -9.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["305AC21BEA05ECB8"]
+			id: "678D0E4C6D975D50"
+			tasks: [{
+				id: "1912C6E3DD0CE2F3"
+				item: { count: 1, id: "vinery:savanna_grape_seeds_white" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["678D0E4C6D975D50"]
+			id: "1C7A3CF34689BC13"
+			tasks: [{
+				id: "1B3A9AEC73A6C645"
+				item: { count: 1, id: "vinery:savanna_grapes_white" }
+				type: "item"
+			}]
+			x: -9.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["305AC21BEA05ECB8"]
+			id: "5747294552B05C12"
+			tasks: [{
+				id: "75BAC19C427DD216"
+				item: { count: 1, id: "vinery:savanna_grape_seeds_red" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["5747294552B05C12"]
+			id: "52F9598EC6874D4B"
+			tasks: [{
+				id: "1E28A709F809E9C6"
+				item: { count: 1, id: "vinery:savanna_grapes_red" }
+				type: "item"
+			}]
+			x: -9.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["305AC21BEA05ECB8"]
+			id: "422D68F46F0C7139"
+			tasks: [{
+				id: "4CDABDCBBC5480F0"
+				item: { count: 1, id: "vinery:white_grape_seeds" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["422D68F46F0C7139"]
+			id: "1380DAC1D9011781"
+			tasks: [{
+				id: "44B9EE15725B6248"
+				item: { count: 1, id: "vinery:white_grape" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["305AC21BEA05ECB8"]
+			id: "0DA38B6B81B3A9E0"
+			tasks: [{
+				id: "6AF83CC1CE31A398"
+				item: { count: 1, id: "vinery:red_grape_seeds" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["0DA38B6B81B3A9E0"]
+			id: "05F05BC871A7913C"
+			tasks: [{
+				id: "50EA7266B6C78F59"
+				item: { count: 1, id: "vinery:red_grape" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["305AC21BEA05ECB8"]
+			id: "3B0B2D380865464C"
+			tasks: [{
+				id: "45EDC5903F223258"
+				item: { count: 1, id: "vinery:jungle_grape_seeds_white" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["3B0B2D380865464C"]
+			id: "093BFFE2967C91AC"
+			tasks: [{
+				id: "4647455E2AEDC687"
+				item: { count: 1, id: "vinery:jungle_grapes_white" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["305AC21BEA05ECB8"]
+			id: "28360DEE672A210B"
+			tasks: [{
+				id: "07A5DAC73B42A145"
+				item: { count: 1, id: "vinery:jungle_grape_seeds_red" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["28360DEE672A210B"]
+			id: "54A716E47BB2DEB3"
+			tasks: [{
+				id: "357096264CF73C9D"
+				item: { count: 1, id: "vinery:jungle_grapes_red" }
+				type: "item"
+			}]
+			x: -7.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["305AC21BEA05ECB8"]
+			id: "5DB9C15998DE8B7B"
+			tasks: [{
+				id: "5A386DF02C0E0DC1"
+				item: { count: 1, id: "vinery:taiga_grape_seeds_white" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["5DB9C15998DE8B7B"]
+			id: "1084957B50AD84D8"
+			tasks: [{
+				id: "1C260E6402F9FD54"
+				item: { count: 1, id: "vinery:taiga_grapes_white" }
+				type: "item"
+			}]
+			x: -9.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["732CEB21CBD1ADB0"]
+			id: "72174F34C6A5CAAF"
+			tasks: [{
+				id: "0ABDBB6E7281CE05"
+				item: { count: 1, id: "vinery:cherry" }
+				type: "item"
+			}]
+			x: -9.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["34BB403B5E93B0E9"]
+			id: "428F307BC9D6E48D"
+			tasks: [{
+				id: "3BBB44319BB60465"
+				item: { count: 1, id: "minecraft:potato" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["7DFE1D5740737F03"]
+			id: "4F2152FAC4D39A40"
+			tasks: [{
+				id: "7372D84BC810D3F8"
+				item: { count: 1, id: "minecraft:carrot" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["506CB30FE168228E"]
+			id: "19ABAFD4B44A9FDA"
+			tasks: [{
+				id: "239AD8578FBBD8B8"
+				item: { count: 1, id: "minecraft:beetroot" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["0423367CFCF42080"]
+			id: "310D4DC34A1DC3DA"
+			tasks: [{
+				id: "3E1F4AA2872D33C0"
+				item: { count: 1, id: "minecraft:pumpkin_seeds" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 11.0d
+		}
+		{
+			dependencies: ["305AC21BEA05ECB8"]
+			id: "0423367CFCF42080"
+			tasks: [{
+				id: "623767C4DFBD8D50"
+				item: { count: 1, id: "minecraft:pumpkin" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 10.5d
+		}
+		{
+			dependencies: ["193320F779CFFE3D"]
+			id: "136711C492389200"
+			tasks: [{
+				id: "60E33924C73CE464"
+				item: { count: 1, id: "minecraft:melon_seeds" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 11.0d
+		}
+		{
+			dependencies: ["305AC21BEA05ECB8"]
+			id: "193320F779CFFE3D"
+			tasks: [{
+				id: "6B15B38271E07CA6"
+				item: { count: 1, id: "minecraft:melon_slice" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 10.5d
+		}
+		{
+			dependencies: ["5752E7990219F059"]
+			id: "61A58C60515613B6"
+			tasks: [{
+				id: "5A2E30CE22555C97"
+				item: { count: 1, id: "minecraft:wheat" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["0D01E0BD98D106DA"]
+			id: "2B485962928D2C13"
+			tasks: [{
+				id: "52F137E4E39FA204"
+				item: { count: 1, id: "minecraft:cocoa_beans" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["53D1CA1D7B3A7118"]
+			id: "5C606CB207D9E88C"
+			tasks: [{
+				id: "58DBA8279A423B8F"
+				item: { count: 1, id: "minecraft:sweet_berries" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 9.5d
+		}
+		{
+			dependencies: ["3C9000220A78AC52"]
+			id: "43007ADA88BDFDDD"
+			tasks: [{
+				id: "4728E4B567C060BB"
+				item: { count: 1, id: "minecraft:glow_berries" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 9.5d
+		}
+		{
+			dependencies: ["02B4C6F460AFAF53"]
+			id: "1AE89C3D52F59AEE"
+			tasks: [{
+				id: "587C1F39EF5779F9"
+				item: { count: 1, id: "minecraft:sugar_cane" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["70B710BA389AB2BA"]
+			id: "676913237897AE3D"
+			tasks: [{
+				id: "05FCFE51F1CF885D"
+				item: { count: 1, id: "minecraft:apple" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["305AC21BEA05ECB8"]
+			icon: {
+				id: "herbalbrews:wild_coffee_plant"
+			}
+			id: "67CC1944400A2199"
+			tasks: [{
+				id: "17A5C3DFAF09C400"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "herbalbrews:wild_coffee_plant"
+				type: "observation"
+			}]
+			x: 2.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["305AC21BEA05ECB8"]
+			icon: {
+				id: "herbalbrews:lavender"
+			}
+			id: "17B086528653F2C0"
+			tasks: [{
+				id: "3AD2C724092CE1DB"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "herbalbrews:lavender"
+				type: "observation"
+			}]
+			x: 3.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["305AC21BEA05ECB8"]
+			icon: {
+				id: "herbalbrews:wild_yerba_mate_plant"
+			}
+			id: "337F7603BB6FB50A"
+			tasks: [{
+				id: "6575BE9C0087A975"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "herbalbrews:wild_yerba_mate_plant"
+				type: "observation"
+			}]
+			x: 1.5d
+			y: -9.0d
+		}
+		{
+			dependencies: ["305AC21BEA05ECB8"]
+			icon: {
+				id: "herbalbrews:wild_rooibos_plant"
+			}
+			id: "53BC5CF6DFEE5E1D"
+			tasks: [{
+				id: "23FD684835181F43"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "herbalbrews:wild_rooibos_plant"
+				type: "observation"
+			}]
+			x: -0.5d
+			y: -10.0d
+		}
+		{
+			dependencies: ["305AC21BEA05ECB8"]
+			icon: {
+				id: "farm_and_charm:wild_onions"
+			}
+			id: "74374553E86B3907"
+			tasks: [{
+				id: "10D81900A4A45D42"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "farm_and_charm:wild_onions"
+				type: "observation"
+			}]
+			x: 4.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["305AC21BEA05ECB8"]
+			id: "5752E7990219F059"
+			tasks: [{
+				id: "64B4DD0DFDEC4A58"
+				item: { count: 1, id: "minecraft:wheat_seeds" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["305AC21BEA05ECB8"]
+			icon: {
+				id: "minecraft:cookie"
+			}
+			id: "0D01E0BD98D106DA"
+			tasks: [{
+				id: "4284F81EF0EF2BCE"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "minecraft:cocoa"
+				type: "observation"
+			}]
+			x: 0.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["305AC21BEA05ECB8"]
+			icon: {
+				id: "farm_and_charm:wild_beetroots"
+			}
+			id: "506CB30FE168228E"
+			tasks: [{
+				id: "73B46450DE8FEBEF"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "farm_and_charm:wild_beetroots"
+				type: "observation"
+			}]
+			x: 2.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["305AC21BEA05ECB8"]
+			icon: {
+				id: "farm_and_charm:wild_carrots"
+			}
+			id: "7DFE1D5740737F03"
+			tasks: [{
+				id: "5EFA83DD1459189F"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "farm_and_charm:wild_carrots"
+				type: "observation"
+			}]
+			x: -2.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["305AC21BEA05ECB8"]
+			icon: {
+				id: "farm_and_charm:wild_potatoes"
+			}
+			id: "34BB403B5E93B0E9"
+			tasks: [{
+				id: "579C355475A04389"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "farm_and_charm:wild_potatoes"
+				type: "observation"
+			}]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["305AC21BEA05ECB8"]
+			icon: {
+				components: {
+					"ftbquests:icon": "minecraft:block/sweet_berry_bush_stage3"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "53D1CA1D7B3A7118"
+			tasks: [{
+				id: "5F2809D1A7F9DBC5"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "minecraft:sweet_berry_bush"
+				type: "observation"
+			}]
+			x: 2.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["305AC21BEA05ECB8"]
+			icon: {
+				components: {
+					"ftbquests:icon": "starcatcher:item/glowing_bobber"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "3C9000220A78AC52"
+			tasks: [{
+				id: "7382062DC31020E3"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "minecraft:cave_vines_plant"
+				type: "observation"
+			}]
+			x: -2.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["305AC21BEA05ECB8"]
+			icon: {
+				id: "vinery:apple_tree_sapling"
+			}
+			id: "70B710BA389AB2BA"
+			tasks: [{
+				id: "207759637389C4D8"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "vinery:apple_leaves"
+				type: "observation"
+			}]
+			x: -1.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["305AC21BEA05ECB8"]
+			icon: {
+				id: "vinery:dark_cherry_sapling"
+			}
+			id: "732CEB21CBD1ADB0"
+			tasks: [{
+				id: "3E464B88CB468A42"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "vinery:dark_cherry_leaves"
+				type: "observation"
+			}]
+			x: -7.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["305AC21BEA05ECB8"]
+			icon: {
+				components: {
+					"ftbquests:icon": "minecraft:block/sugar_cane"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "02B4C6F460AFAF53"
+			tasks: [{
+				id: "3B4E1777BF493102"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "minecraft:sugar_cane"
+				type: "observation"
+			}]
+			x: 1.0d
+			y: 5.5d
+		}
+	]
 }
