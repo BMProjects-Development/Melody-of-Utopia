@@ -10,6 +10,7 @@
 	images: [
 		{
 			click_action: "none:"
+			dependency: "7602B74C20CBFF0E"
 			height: 7.0d
 			id: "3C53E8E543AD5EE4"
 			image: "brewery:item/beer_wheat"
@@ -20,6 +21,7 @@
 		}
 		{
 			click_action: "none:"
+			dependency: "7602B74C20CBFF0E"
 			height: 10.0d
 			id: "308451FA500AC222"
 			image: "brewery:item/whiskey_ak"
@@ -30,6 +32,7 @@
 		}
 		{
 			click_action: "none:"
+			dependency: "7602B74C20CBFF0E"
 			height: 11.0d
 			id: "2254CDF5584D1634"
 			image: "vinery:item/magnetic_wine"
@@ -40,6 +43,7 @@
 		}
 		{
 			click_action: "none:"
+			dependency: "7602B74C20CBFF0E"
 			height: 10.0d
 			id: "400CC754E5EA3568"
 			image: "vinery:item/red_jungle_grapejuice"
@@ -53,7 +57,9 @@
 	quest_links: [ ]
 	quests: [
 		{
+			dependencies: ["67A39D30E69F5A1B"]
 			hide_dependent_lines: true
+			hide_until_deps_complete: true
 			id: "7602B74C20CBFF0E"
 			size: 2.0d
 			tasks: [{

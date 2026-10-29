@@ -10,6 +10,7 @@
 	images: [
 		{
 			click_action: "none:"
+			dependency: "305AC21BEA05ECB8"
 			height: 10.0d
 			id: "173FAC1287388AD9"
 			image: "minecraft:item/apple"
@@ -20,6 +21,7 @@
 		}
 		{
 			click_action: "none:"
+			dependency: "305AC21BEA05ECB8"
 			height: 10.0d
 			id: "46A232D3E5F0436E"
 			image: "vinery:item/cherry"
@@ -30,6 +32,7 @@
 		}
 		{
 			click_action: "none:"
+			dependency: "305AC21BEA05ECB8"
 			height: 10.0d
 			id: "0D6D5DE1FADC55FF"
 			image: "farm_and_charm:item/strawberry"
@@ -40,6 +43,7 @@
 		}
 		{
 			click_action: "none:"
+			dependency: "305AC21BEA05ECB8"
 			height: 10.0d
 			id: "27864D4578608222"
 			image: "herbalbrews:item/lavender"
@@ -53,7 +57,9 @@
 	quest_links: [ ]
 	quests: [
 		{
+			dependencies: ["67A39D30E69F5A1B"]
 			hide_dependent_lines: true
+			hide_until_deps_complete: true
 			id: "305AC21BEA05ECB8"
 			size: 2.0d
 			tasks: [{

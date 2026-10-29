@@ -10,6 +10,7 @@
 	images: [
 		{
 			click_action: "none:"
+			dependency: "55F36D23015435B6"
 			height: 7.0d
 			id: "44D17752F9499867"
 			image: "beachparty:item/melon_cocktail"
@@ -20,6 +21,7 @@
 		}
 		{
 			click_action: "none:"
+			dependency: "55F36D23015435B6"
 			height: 7.0d
 			id: "1D97C8CAEF762244"
 			image: "meadow:item/cheese_slice"
@@ -30,6 +32,7 @@
 		}
 		{
 			click_action: "none:"
+			dependency: "55F36D23015435B6"
 			height: 7.0d
 			id: "12F6F5A52AC6438F"
 			image: "farm_and_charm:item/oat_pancake"
@@ -40,6 +43,7 @@
 		}
 		{
 			click_action: "none:"
+			dependency: "55F36D23015435B6"
 			height: 7.0d
 			id: "4E26F1A4C1F25533"
 			image: "candlelight:item/pasta_with_mozzarella_2"
@@ -50,6 +54,7 @@
 		}
 		{
 			click_action: "none:"
+			dependency: "55F36D23015435B6"
 			height: 7.0d
 			id: "79FD983CC55B4D0F"
 			image: "herbalbrews:item/lavender_tea"
@@ -60,6 +65,7 @@
 		}
 		{
 			click_action: "none:"
+			dependency: "55F36D23015435B6"
 			height: 10.0d
 			id: "2F53129C8907A9BD"
 			image: "bakery:item/strawberry_cake"
@@ -2408,7 +2414,7 @@
 			id: "55BC1E74DE7C0F2C"
 			tasks: [{
 				id: "2FB7FA90E8CE2673"
-				item: { components: { "minecraft:custom_model_data": 1, "minecraft:potion_contents": { custom_effects: [ { duration: 3600, id: "minecraft:speed", show_icon: 1b }, { duration: 1, id: "minecraft:instant_health", show_icon: 1b }, { duration: 3600, id: "minecraft:strength", show_icon: 1b } ] } }, count: 1, id: "herbalbrews:flask" }
+				item: { components: { "minecraft:custom_model_data": 1, "minecraft:potion_contents": { custom_effects: [ { duration: 3600, id: "minecraft:speed", "neoforge:cures": [ "milk", "protected_by_totem" ], show_icon: 1b }, { duration: 1, id: "minecraft:instant_health", "neoforge:cures": [ "milk", "protected_by_totem" ], show_icon: 1b }, { duration: 3600, id: "minecraft:strength", "neoforge:cures": [ "milk", "protected_by_totem" ], show_icon: 1b } ] } }, count: 1, id: "herbalbrews:flask" }
 				type: "item"
 			}]
 			x: 12.5d

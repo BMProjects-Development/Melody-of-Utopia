@@ -10,6 +10,7 @@
 	images: [
 		{
 			click_action: "none:"
+			dependency: "3E74B1155E1226F1"
 			height: 7.0d
 			id: "2854AE6B11709FF4"
 			image: "caupona:item/aspics/nettle_soup_aspic"
@@ -20,6 +21,7 @@
 		}
 		{
 			click_action: "none:"
+			dependency: "3E74B1155E1226F1"
 			height: 12.0d
 			id: "6C52EDEB808A5FA6"
 			image: "caupona:item/soups/gruel"
@@ -30,6 +32,7 @@
 		}
 		{
 			click_action: "none:"
+			dependency: "3E74B1155E1226F1"
 			height: 10.0d
 			id: "62A5A58FD858EE19"
 			image: "caupona:item/bread_bowls/borscht"
