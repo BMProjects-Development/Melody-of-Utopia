@@ -265,7 +265,7 @@
 				"Speed modifier" = -0.75
 
 			[level_1.Creepers."Creeper swell".Breach]
-				#Enhanced AI: Creepers.Creeper swell.Breach.Chance. Breaching creepers will try to open a hole in the wall to let mobs in.
+				#Enhanced AI: Creepers.Creeper swell.Breach.Chance. Breaching creepers will try to open a hole in the wall to let mobs in. Without Mobs > Targeting, creepers must see the target first and breaching range is limited by their follow range (16 in vanilla).
 				# Default: 0.075
 				# Range: 0.0 ~ 1.0
 				Chance = 0.0
@@ -464,14 +464,12 @@
 		"Enable Air steal" = false
 		#Enhanced AI: Mobs.Enable Climbing. Makes mobs be able to climb ladders and similar blocks. Only entity types in `enhancedai:mobs/can_climb` tag are affected by this feature.
 		"Enable Climbing" = false
-		#Enhanced AI: Mobs.Enable Spawning. 
+		#Enhanced AI: Mobs.Enable Spawning. You can also list any entity from getting any feature by giving them the 'NeoForgeData.enhancedai.spawning.unaffected_by_features' boolean nbt tag
 		"Enable Spawning" = true
 		#Enhanced AI: Mobs.Enable Falling shockwave. Mobs will jump off the ground to emit a shockwave when falling damaging nearby entities. Only entity types in enhancedai:mobs/shockwave/can_use tag are affected by this feature and entity types in the enhancedai:mobs/shockwave/damage_invulnerable tag will not be damaged by the shockwave.
 		"Enable Falling shockwave" = false
 		#Enhanced AI: Mobs.Enable Drowning targets. Makes mobs pick up targets to drown them. Only entity types in the enhancedai:mobs/drowning_targets tag are affected by this feature.
 		"Enable Drowning targets" = false
-		#Enhanced AI: Mobs.Enable Anti-Cheese. Allows mobs to break vehicles to escape.
-		"Enable Anti-Cheese" = false
 		#Enhanced AI: Mobs.Enable Teleport anti-cheese. Prevent players from abusing water or 2 high gaps to bully endermen.
 		"Enable Teleport anti-cheese" = false
 		#Enhanced AI: Mobs.Enable Teleport to target. Makes mobs teleport other mobs close to the target. Mobs in the `enhancedai:mobs/teleport_to_target/can_be_teleported` tag will be able to be picked up, while mobs in the `enhancedai:mobs/teleport_to_target/can_teleport` tag will be able to pick up other mobs.
@@ -520,12 +518,16 @@
 		"Enable Open doors" = false
 		#Enhanced AI: Mobs.Enable Avoid explosions. Mobs will run away from exploding creepers / TNT. Only entity types in `enhancedai:mobs/can_run_from_explosions` tag will be affected by this feature
 		"Enable Avoid explosions" = false
-		#Enhanced AI: Mobs.Enable Shielding. Gives mobs a chance to negate damage when equipped with a shield. Only entity types in `enhancedai:mobs/can_equip_shield` tag will be equipped a shield.
+		#Enhanced AI: Mobs.Enable Shielding. Gives mobs a chance to negate damage coming from the front (like a shield) when equipped with a shield. Only entity types in `enhancedai:mobs/can_equip_shield` tag will be equipped a shield.
 		"Enable Shielding" = false
-		#Enhanced AI: Mobs.Enable Biting mobs. Mobs can bite if are attacked with non-weapons. Only mobs in the enhancedai:mobs/biting_mobs/can_bite entity type tag can bite. Entity types in `mobs/biting_mobs/unaffected_by_bite` tag are unaffected by bites. Damage types in `biting_mobs/doesnt_trigger_bite` tag don't trigger biting mobs.
+		#Enhanced AI: Mobs.Enable Biting mobs. Mobs can bite if are attacked with non-weapons. Only mobs in the enhancedai:mobs/biting_mobs/can_bite entity type tag can bite. Entity types in `mobs/biting_mobs/unaffected_by_bite` tag are unaffected by bites. Damage types in `enhancedai:doesnt_trigger_bite` tag don't trigger biting mobs.
 		"Enable Biting mobs" = false
 		#Enhanced AI: Mobs.Enable Actual blindness. Makes mobs follow range actually affected by blindness effect. Only entity types in `enhancedai:mobs/blindness_range_multiplier` tag will be affected by this.
 		"Enable Actual blindness" = true
+		#Enhanced AI: Mobs.Enable Healed by snowballs. Mobs are healed when hit by snowballs. Only entity types in enhancedai:mobs/healed_by_snowballs tag are affected by this feature.
+		"Enable Healed by snowballs" = true
+		#Enhanced AI: Mobs.Enable Vehicle anti cheese. Allows mobs to break vehicles to escape.
+		"Enable Vehicle anti cheese" = true
 
 		[level_1.Mobs."Fire immune ticks"]
 			#Enhanced AI: Mobs.Fire immune ticks.Fire immune ticks. How many ticks in fire before setting an entity on fire? Vanilla is 1 for all entities except players where it's 20
@@ -603,12 +605,6 @@
 			# Range: 0.0 ~ 1.7976931348623157E308
 			"Vertical range per block" = 0.1
 
-		[level_1.Mobs.Anti-Cheese]
-			#Enhanced AI: Mobs.Anti-Cheese.Prevent riding vehicles. If true, entity types in the enhancedai:mobs/vehicle_anti_cheese/prevent_riding tag will not be able to mount vehicles in `enhancedai:mobs/vehicle_anti_cheese/valid_vehicles`.
-			"Prevent riding vehicles" = false
-			#Enhanced AI: Mobs.Anti-Cheese.Break vehicles. If true, entity types in the enhancedai:mobs/vehicle_anti_cheese/break_vehicle tag will get an AI to break vehicles in `enhancedai:mobs/vehicle_anti_cheese/valid_vehicles` tag.
-			"Break vehicles" = false
-
 		[level_1.Mobs."Teleport anti-cheese"]
 			#Enhanced AI: Mobs.Teleport anti-cheese.Chance. Chance for entity types in the enhancedai:mobs/teleport_anti_cheese/can_use tag to get the Teleport Anti-Cheese AI, teleporting the target near them after not being able to reach them. Entity types in the tag enhancedai:mobs/teleport_anti_cheese/cant_be_teleported can't be teleported
 			# Default: 1.0
@@ -671,18 +667,12 @@
 			[level_1.Mobs.Targeting."Better hurt by target"]
 				#Enhanced AI: Mobs.Targeting.Better hurt by target.Enable. Mobs will actually switch target when attacked unless it's the same or if the current one it's closer. Only entity types in the entity type tag `enhancedai:mobs/targeting/better_hurt_by` tag will be affected by this. Use the entity type tag `enhancedai:mobs/targeting/allow_target_switch` to allow more entity types to switch targets (e.g. creepers in vanilla can't switch targets).
 				Enable = true
-				#Enhanced AI: Mobs.Targeting.Better hurt by target.Player only. Setting this to true allows overriding target AI only for players.
-				"Player only" = false
 				#Enhanced AI: Mobs.Targeting.Better hurt by target.Prefer players. Mobs will prefer to attack players instead of other mobs (Note that 'Prevent infighting' should be disabled).
 				"Prefer players" = false
-				#Enhanced AI: Mobs.Targeting.Better hurt by target.Prevent infighting. Change for a mob to not attack other mobs when hit.
+				#Enhanced AI: Mobs.Targeting.Better hurt by target.Prevent infighting. Chance for a mob to not attack other mobs when hit.
 				# Default: 0.9
 				# Range: 0.0 ~ 1.0
 				"Prevent infighting" = 0.0
-				#Enhanced AI: Mobs.Targeting.Better hurt by target.Target chance. 1 in x chance every other tick for a mob to target a nearby entity. Vanilla is 10. Setting to 0 will make the mob instantly target entities. The higher the more time will take mobs to target entities.
-				# Default: 7
-				# Range: > -2147483648
-				"Target chance" = 10
 
 			[level_1.Mobs.Targeting.Alert]
 				#Enhanced AI: Mobs.Targeting.Alert.Range. Mobs in the entity type tag `enhancedai:mobs/targeting/alert_nearby` will alert nearby mobs in this range and target the player.
@@ -697,6 +687,12 @@
 			[level_1.Mobs.Targeting."Better nearby targeting"]
 				#Enhanced AI: Mobs.Targeting.Better nearby targeting.Enable. Mobs NearestAttackableTargetGoal will be replaced with mod's one for better configuration and targeting.
 				Enable = true
+				#Enhanced AI: Mobs.Targeting.Better nearby targeting.Player only. Setting this to true allows overriding target AI only for players.
+				"Player only" = false
+				#Enhanced AI: Mobs.Targeting.Better nearby targeting.Target chance. 1 in x chance every other tick for a mob to target a nearby entity. Vanilla is 10. Setting to 0 will make the mob instantly target entities. The higher the more time will take mobs to target entities.
+				# Default: 7
+				# Range: > -2147483648
+				"Target chance" = 7
 
 				[level_1.Mobs.Targeting."Better nearby targeting"."Neutral chances"]
 					#Enhanced AI: Mobs.Targeting.Better nearby targeting.Neutral chances.Easy/Peaceful.  Default: 0.15
@@ -795,18 +791,18 @@
 				"Attribute based" = true
 				#Enhanced AI: Mobs.Melee attacking.Attack speed.Maximum. The maximum attack speed a mob can attack with (in attacks per second, 2 is an attack every 0.5 seconds, 1.25 is an attack every 0.8s, 1 is an attack every 1s).
 				# Default: 4.0
-				# Range: 0.0 ~ 4.0
+				# Range: 0.009999999776482582 ~ 4.0
 				Maximum = 1.0
 
 				[level_1.Mobs."Melee attacking"."Attack speed".Multiplier]
 					#Enhanced AI: Mobs.Melee attacking.Attack speed.Multiplier.Easy/Peaceful.  Default: 0.25
-					# Range: 0.0 ~ 4.0
+					# Range: 0.01 ~ 4.0
 					"Easy/Peaceful" = 0.25
 					#Enhanced AI: Mobs.Melee attacking.Attack speed.Multiplier.Normal.  Default: 0.25
-					# Range: 0.0 ~ 4.0
+					# Range: 0.01 ~ 4.0
 					Normal = 0.25
 					#Enhanced AI: Mobs.Melee attacking.Attack speed.Multiplier.Hard.  Default: 0.25
-					# Range: 0.0 ~ 4.0
+					# Range: 0.01 ~ 4.0
 					Hard = 0.25
 
 		[level_1.Mobs.Swimmers]
@@ -1082,6 +1078,17 @@
 			# Range: 0.0 ~ 1.0
 			"Blindness range multiplier" = 0.15
 
+		[level_1.Mobs."Healed by snowballs"]
+			#Enhanced AI: Mobs.Healed by snowballs.Amount.  Default: 1.0
+			# Range: 0.0 ~ 1.7976931348623157E308
+			Amount = 1.0
+
+		[level_1.Mobs."Vehicle anti cheese"]
+			#Enhanced AI: Mobs.Vehicle anti cheese.Prevent riding vehicles. If true, entity types in the enhancedai:mobs/vehicle_anti_cheese/prevent_riding tag will not be able to mount vehicles in `enhancedai:mobs/vehicle_anti_cheese/valid_vehicles`.
+			"Prevent riding vehicles" = false
+			#Enhanced AI: Mobs.Vehicle anti cheese.Break vehicles. If true, entity types in the enhancedai:mobs/vehicle_anti_cheese/break_vehicle tag will get an AI to break vehicles in `enhancedai:mobs/vehicle_anti_cheese/valid_vehicles` tag.
+			"Break vehicles" = true
+
 	[level_1.Villagers]
 		#Enhanced AI: Villagers.Enable Villager alert protectors. Villagers will alert Iron Golems and Village Guards when panicking
 		"Enable Villager alert protectors" = true
@@ -1120,7 +1127,7 @@
 		[level_1.Bugs."Silverfish wake up friends"]
 			#Enhanced AI: Bugs.Silverfish wake up friends.Ticks after hurt to wake up friends. Vanilla is 20.
 			# Default: 10
-			# Range: > 0
+			# Range: > 1
 			"Ticks after hurt to wake up friends" = 20
 			#Enhanced AI: Bugs.Silverfish wake up friends.Chance to stop waking up friends. In vanilla everytime a silverfish is woken up there is 1 in 2 chance to stop waking up more silverfish. This changes the 1 in x chance.
 			# Default: 5
@@ -1198,19 +1205,12 @@
 				Maximum = 4.0
 
 	[level_1."Snow Golems"]
-		#Enhanced AI: Snow Golems.Enable Snow golems healed by snowballs. Snow golems are healed when hit by snowballs. Only entity types in enhancedai:snow_golem/healed_by_snowballs tag are affected by this feature.
-		"Enable Snow golems healed by snowballs" = true
 		#Enhanced AI: Snow Golems.Enable Snowballs invulnerability frames. Makes snowballs not trigger invulnerability frames.
 		"Enable Snowballs invulnerability frames" = true
 		#Enhanced AI: Snow Golems.Enable Snow golems freezing snowballs. Snow golems snowballs freeze entities hit. Only entity types in enhancedai:snow_golem/freezing_snowballs tag are affected by this feature.
 		"Enable Snow golems freezing snowballs" = true
 		#Enhanced AI: Snow Golems.Enable Snow golems damaging snowballs. Snow golems snowballs deal damage. Only entity types in enhancedai:snow_golem/damaging_snowballs tag are affected by this feature.
 		"Enable Snow golems damaging snowballs" = true
-
-		[level_1."Snow Golems"."Snow golems healed by snowballs"]
-			#Enhanced AI: Snow Golems.Snow golems healed by snowballs.Amount.  Default: 1.0
-			# Range: 0.0 ~ 1.7976931348623157E308
-			Amount = 1.0
 
 		[level_1."Snow Golems"."Snow golems freezing snowballs"]
 			#Enhanced AI: Snow Golems.Snow golems freezing snowballs.Ticks. How many ticks the entity hit is frozen for.
@@ -1242,13 +1242,13 @@
 		[level_1.Warden."Warden sonic boom range"]
 			#Enhanced AI: Warden.Warden sonic boom range.Range. Vanilla is 15 horizontal and 20 vertical
 			# Default: 50
-			# Range: > -2147483648
+			# Range: > 1
 			Range = 15
 
 		[level_1.Warden."Warden darkness range"]
 			#Enhanced AI: Warden.Warden darkness range.Range. Vanilla is 20
 			# Default: 50
-			# Range: > -2147483648
+			# Range: > 1
 			Range = 20
 
 	[level_1.Shulkers]
@@ -1606,7 +1606,7 @@
 				"Speed modifier" = -0.75
 
 			[level_2.Creepers."Creeper swell".Breach]
-				#Enhanced AI: Creepers.Creeper swell.Breach.Chance. Breaching creepers will try to open a hole in the wall to let mobs in.
+				#Enhanced AI: Creepers.Creeper swell.Breach.Chance. Breaching creepers will try to open a hole in the wall to let mobs in. Without Mobs > Targeting, creepers must see the target first and breaching range is limited by their follow range (16 in vanilla).
 				# Default: 0.075
 				# Range: 0.0 ~ 1.0
 				Chance = 0.0
@@ -1805,14 +1805,12 @@
 		"Enable Air steal" = false
 		#Enhanced AI: Mobs.Enable Climbing. Makes mobs be able to climb ladders and similar blocks. Only entity types in `enhancedai:mobs/can_climb` tag are affected by this feature.
 		"Enable Climbing" = false
-		#Enhanced AI: Mobs.Enable Spawning. 
+		#Enhanced AI: Mobs.Enable Spawning. You can also list any entity from getting any feature by giving them the 'NeoForgeData.enhancedai.spawning.unaffected_by_features' boolean nbt tag
 		"Enable Spawning" = true
 		#Enhanced AI: Mobs.Enable Falling shockwave. Mobs will jump off the ground to emit a shockwave when falling damaging nearby entities. Only entity types in enhancedai:mobs/shockwave/can_use tag are affected by this feature and entity types in the enhancedai:mobs/shockwave/damage_invulnerable tag will not be damaged by the shockwave.
 		"Enable Falling shockwave" = false
 		#Enhanced AI: Mobs.Enable Drowning targets. Makes mobs pick up targets to drown them. Only entity types in the enhancedai:mobs/drowning_targets tag are affected by this feature.
 		"Enable Drowning targets" = false
-		#Enhanced AI: Mobs.Enable Anti-Cheese. Allows mobs to break vehicles to escape.
-		"Enable Anti-Cheese" = false
 		#Enhanced AI: Mobs.Enable Teleport anti-cheese. Prevent players from abusing water or 2 high gaps to bully endermen.
 		"Enable Teleport anti-cheese" = false
 		#Enhanced AI: Mobs.Enable Teleport to target. Makes mobs teleport other mobs close to the target. Mobs in the `enhancedai:mobs/teleport_to_target/can_be_teleported` tag will be able to be picked up, while mobs in the `enhancedai:mobs/teleport_to_target/can_teleport` tag will be able to pick up other mobs.
@@ -1861,12 +1859,16 @@
 		"Enable Open doors" = false
 		#Enhanced AI: Mobs.Enable Avoid explosions. Mobs will run away from exploding creepers / TNT. Only entity types in `enhancedai:mobs/can_run_from_explosions` tag will be affected by this feature
 		"Enable Avoid explosions" = true
-		#Enhanced AI: Mobs.Enable Shielding. Gives mobs a chance to negate damage when equipped with a shield. Only entity types in `enhancedai:mobs/can_equip_shield` tag will be equipped a shield.
+		#Enhanced AI: Mobs.Enable Shielding. Gives mobs a chance to negate damage coming from the front (like a shield) when equipped with a shield. Only entity types in `enhancedai:mobs/can_equip_shield` tag will be equipped a shield.
 		"Enable Shielding" = false
-		#Enhanced AI: Mobs.Enable Biting mobs. Mobs can bite if are attacked with non-weapons. Only mobs in the enhancedai:mobs/biting_mobs/can_bite entity type tag can bite. Entity types in `mobs/biting_mobs/unaffected_by_bite` tag are unaffected by bites. Damage types in `biting_mobs/doesnt_trigger_bite` tag don't trigger biting mobs.
+		#Enhanced AI: Mobs.Enable Biting mobs. Mobs can bite if are attacked with non-weapons. Only mobs in the enhancedai:mobs/biting_mobs/can_bite entity type tag can bite. Entity types in `mobs/biting_mobs/unaffected_by_bite` tag are unaffected by bites. Damage types in `enhancedai:doesnt_trigger_bite` tag don't trigger biting mobs.
 		"Enable Biting mobs" = false
 		#Enhanced AI: Mobs.Enable Actual blindness. Makes mobs follow range actually affected by blindness effect. Only entity types in `enhancedai:mobs/blindness_range_multiplier` tag will be affected by this.
 		"Enable Actual blindness" = true
+		#Enhanced AI: Mobs.Enable Healed by snowballs. Mobs are healed when hit by snowballs. Only entity types in enhancedai:mobs/healed_by_snowballs tag are affected by this feature.
+		"Enable Healed by snowballs" = true
+		#Enhanced AI: Mobs.Enable Vehicle anti cheese. Allows mobs to break vehicles to escape.
+		"Enable Vehicle anti cheese" = true
 
 		[level_2.Mobs."Fire immune ticks"]
 			#Enhanced AI: Mobs.Fire immune ticks.Fire immune ticks. How many ticks in fire before setting an entity on fire? Vanilla is 1 for all entities except players where it's 20
@@ -1944,12 +1946,6 @@
 			# Range: 0.0 ~ 1.7976931348623157E308
 			"Vertical range per block" = 0.1
 
-		[level_2.Mobs.Anti-Cheese]
-			#Enhanced AI: Mobs.Anti-Cheese.Prevent riding vehicles. If true, entity types in the enhancedai:mobs/vehicle_anti_cheese/prevent_riding tag will not be able to mount vehicles in `enhancedai:mobs/vehicle_anti_cheese/valid_vehicles`.
-			"Prevent riding vehicles" = false
-			#Enhanced AI: Mobs.Anti-Cheese.Break vehicles. If true, entity types in the enhancedai:mobs/vehicle_anti_cheese/break_vehicle tag will get an AI to break vehicles in `enhancedai:mobs/vehicle_anti_cheese/valid_vehicles` tag.
-			"Break vehicles" = false
-
 		[level_2.Mobs."Teleport anti-cheese"]
 			#Enhanced AI: Mobs.Teleport anti-cheese.Chance. Chance for entity types in the enhancedai:mobs/teleport_anti_cheese/can_use tag to get the Teleport Anti-Cheese AI, teleporting the target near them after not being able to reach them. Entity types in the tag enhancedai:mobs/teleport_anti_cheese/cant_be_teleported can't be teleported
 			# Default: 1.0
@@ -2012,18 +2008,12 @@
 			[level_2.Mobs.Targeting."Better hurt by target"]
 				#Enhanced AI: Mobs.Targeting.Better hurt by target.Enable. Mobs will actually switch target when attacked unless it's the same or if the current one it's closer. Only entity types in the entity type tag `enhancedai:mobs/targeting/better_hurt_by` tag will be affected by this. Use the entity type tag `enhancedai:mobs/targeting/allow_target_switch` to allow more entity types to switch targets (e.g. creepers in vanilla can't switch targets).
 				Enable = true
-				#Enhanced AI: Mobs.Targeting.Better hurt by target.Player only. Setting this to true allows overriding target AI only for players.
-				"Player only" = false
 				#Enhanced AI: Mobs.Targeting.Better hurt by target.Prefer players. Mobs will prefer to attack players instead of other mobs (Note that 'Prevent infighting' should be disabled).
 				"Prefer players" = false
-				#Enhanced AI: Mobs.Targeting.Better hurt by target.Prevent infighting. Change for a mob to not attack other mobs when hit.
+				#Enhanced AI: Mobs.Targeting.Better hurt by target.Prevent infighting. Chance for a mob to not attack other mobs when hit.
 				# Default: 0.9
 				# Range: 0.0 ~ 1.0
 				"Prevent infighting" = 0.15
-				#Enhanced AI: Mobs.Targeting.Better hurt by target.Target chance. 1 in x chance every other tick for a mob to target a nearby entity. Vanilla is 10. Setting to 0 will make the mob instantly target entities. The higher the more time will take mobs to target entities.
-				# Default: 7
-				# Range: > -2147483648
-				"Target chance" = 10
 
 			[level_2.Mobs.Targeting.Alert]
 				#Enhanced AI: Mobs.Targeting.Alert.Range. Mobs in the entity type tag `enhancedai:mobs/targeting/alert_nearby` will alert nearby mobs in this range and target the player.
@@ -2038,6 +2028,12 @@
 			[level_2.Mobs.Targeting."Better nearby targeting"]
 				#Enhanced AI: Mobs.Targeting.Better nearby targeting.Enable. Mobs NearestAttackableTargetGoal will be replaced with mod's one for better configuration and targeting.
 				Enable = true
+				#Enhanced AI: Mobs.Targeting.Better nearby targeting.Player only. Setting this to true allows overriding target AI only for players.
+				"Player only" = false
+				#Enhanced AI: Mobs.Targeting.Better nearby targeting.Target chance. 1 in x chance every other tick for a mob to target a nearby entity. Vanilla is 10. Setting to 0 will make the mob instantly target entities. The higher the more time will take mobs to target entities.
+				# Default: 7
+				# Range: > -2147483648
+				"Target chance" = 7
 
 				[level_2.Mobs.Targeting."Better nearby targeting"."Neutral chances"]
 					#Enhanced AI: Mobs.Targeting.Better nearby targeting.Neutral chances.Easy/Peaceful.  Default: 0.15
@@ -2136,18 +2132,18 @@
 				"Attribute based" = true
 				#Enhanced AI: Mobs.Melee attacking.Attack speed.Maximum. The maximum attack speed a mob can attack with (in attacks per second, 2 is an attack every 0.5 seconds, 1.25 is an attack every 0.8s, 1 is an attack every 1s).
 				# Default: 4.0
-				# Range: 0.0 ~ 4.0
+				# Range: 0.009999999776482582 ~ 4.0
 				Maximum = 1.0
 
 				[level_2.Mobs."Melee attacking"."Attack speed".Multiplier]
 					#Enhanced AI: Mobs.Melee attacking.Attack speed.Multiplier.Easy/Peaceful.  Default: 0.25
-					# Range: 0.0 ~ 4.0
+					# Range: 0.01 ~ 4.0
 					"Easy/Peaceful" = 0.25
 					#Enhanced AI: Mobs.Melee attacking.Attack speed.Multiplier.Normal.  Default: 0.25
-					# Range: 0.0 ~ 4.0
+					# Range: 0.01 ~ 4.0
 					Normal = 0.25
 					#Enhanced AI: Mobs.Melee attacking.Attack speed.Multiplier.Hard.  Default: 0.25
-					# Range: 0.0 ~ 4.0
+					# Range: 0.01 ~ 4.0
 					Hard = 0.25
 
 		[level_2.Mobs.Swimmers]
@@ -2423,6 +2419,17 @@
 			# Range: 0.0 ~ 1.0
 			"Blindness range multiplier" = 0.15
 
+		[level_2.Mobs."Healed by snowballs"]
+			#Enhanced AI: Mobs.Healed by snowballs.Amount.  Default: 1.0
+			# Range: 0.0 ~ 1.7976931348623157E308
+			Amount = 1.0
+
+		[level_2.Mobs."Vehicle anti cheese"]
+			#Enhanced AI: Mobs.Vehicle anti cheese.Prevent riding vehicles. If true, entity types in the enhancedai:mobs/vehicle_anti_cheese/prevent_riding tag will not be able to mount vehicles in `enhancedai:mobs/vehicle_anti_cheese/valid_vehicles`.
+			"Prevent riding vehicles" = false
+			#Enhanced AI: Mobs.Vehicle anti cheese.Break vehicles. If true, entity types in the enhancedai:mobs/vehicle_anti_cheese/break_vehicle tag will get an AI to break vehicles in `enhancedai:mobs/vehicle_anti_cheese/valid_vehicles` tag.
+			"Break vehicles" = true
+
 	[level_2.Villagers]
 		#Enhanced AI: Villagers.Enable Villager alert protectors. Villagers will alert Iron Golems and Village Guards when panicking
 		"Enable Villager alert protectors" = true
@@ -2461,7 +2468,7 @@
 		[level_2.Bugs."Silverfish wake up friends"]
 			#Enhanced AI: Bugs.Silverfish wake up friends.Ticks after hurt to wake up friends. Vanilla is 20.
 			# Default: 10
-			# Range: > 0
+			# Range: > 1
 			"Ticks after hurt to wake up friends" = 20
 			#Enhanced AI: Bugs.Silverfish wake up friends.Chance to stop waking up friends. In vanilla everytime a silverfish is woken up there is 1 in 2 chance to stop waking up more silverfish. This changes the 1 in x chance.
 			# Default: 5
@@ -2539,19 +2546,12 @@
 				Maximum = 4.0
 
 	[level_2."Snow Golems"]
-		#Enhanced AI: Snow Golems.Enable Snow golems healed by snowballs. Snow golems are healed when hit by snowballs. Only entity types in enhancedai:snow_golem/healed_by_snowballs tag are affected by this feature.
-		"Enable Snow golems healed by snowballs" = true
 		#Enhanced AI: Snow Golems.Enable Snowballs invulnerability frames. Makes snowballs not trigger invulnerability frames.
 		"Enable Snowballs invulnerability frames" = true
 		#Enhanced AI: Snow Golems.Enable Snow golems freezing snowballs. Snow golems snowballs freeze entities hit. Only entity types in enhancedai:snow_golem/freezing_snowballs tag are affected by this feature.
 		"Enable Snow golems freezing snowballs" = true
 		#Enhanced AI: Snow Golems.Enable Snow golems damaging snowballs. Snow golems snowballs deal damage. Only entity types in enhancedai:snow_golem/damaging_snowballs tag are affected by this feature.
 		"Enable Snow golems damaging snowballs" = true
-
-		[level_2."Snow Golems"."Snow golems healed by snowballs"]
-			#Enhanced AI: Snow Golems.Snow golems healed by snowballs.Amount.  Default: 1.0
-			# Range: 0.0 ~ 1.7976931348623157E308
-			Amount = 1.0
 
 		[level_2."Snow Golems"."Snow golems freezing snowballs"]
 			#Enhanced AI: Snow Golems.Snow golems freezing snowballs.Ticks. How many ticks the entity hit is frozen for.
@@ -2583,13 +2583,13 @@
 		[level_2.Warden."Warden sonic boom range"]
 			#Enhanced AI: Warden.Warden sonic boom range.Range. Vanilla is 15 horizontal and 20 vertical
 			# Default: 50
-			# Range: > -2147483648
+			# Range: > 1
 			Range = 15
 
 		[level_2.Warden."Warden darkness range"]
 			#Enhanced AI: Warden.Warden darkness range.Range. Vanilla is 20
 			# Default: 50
-			# Range: > -2147483648
+			# Range: > 1
 			Range = 20
 
 	[level_2.Shulkers]
@@ -2947,7 +2947,7 @@
 				"Speed modifier" = -0.7
 
 			[level_3.Creepers."Creeper swell".Breach]
-				#Enhanced AI: Creepers.Creeper swell.Breach.Chance. Breaching creepers will try to open a hole in the wall to let mobs in.
+				#Enhanced AI: Creepers.Creeper swell.Breach.Chance. Breaching creepers will try to open a hole in the wall to let mobs in. Without Mobs > Targeting, creepers must see the target first and breaching range is limited by their follow range (16 in vanilla).
 				# Default: 0.075
 				# Range: 0.0 ~ 1.0
 				Chance = 0.0
@@ -3146,14 +3146,12 @@
 		"Enable Air steal" = false
 		#Enhanced AI: Mobs.Enable Climbing. Makes mobs be able to climb ladders and similar blocks. Only entity types in `enhancedai:mobs/can_climb` tag are affected by this feature.
 		"Enable Climbing" = true
-		#Enhanced AI: Mobs.Enable Spawning. 
+		#Enhanced AI: Mobs.Enable Spawning. You can also list any entity from getting any feature by giving them the 'NeoForgeData.enhancedai.spawning.unaffected_by_features' boolean nbt tag
 		"Enable Spawning" = true
 		#Enhanced AI: Mobs.Enable Falling shockwave. Mobs will jump off the ground to emit a shockwave when falling damaging nearby entities. Only entity types in enhancedai:mobs/shockwave/can_use tag are affected by this feature and entity types in the enhancedai:mobs/shockwave/damage_invulnerable tag will not be damaged by the shockwave.
 		"Enable Falling shockwave" = false
 		#Enhanced AI: Mobs.Enable Drowning targets. Makes mobs pick up targets to drown them. Only entity types in the enhancedai:mobs/drowning_targets tag are affected by this feature.
 		"Enable Drowning targets" = false
-		#Enhanced AI: Mobs.Enable Anti-Cheese. Allows mobs to break vehicles to escape.
-		"Enable Anti-Cheese" = false
 		#Enhanced AI: Mobs.Enable Teleport anti-cheese. Prevent players from abusing water or 2 high gaps to bully endermen.
 		"Enable Teleport anti-cheese" = false
 		#Enhanced AI: Mobs.Enable Teleport to target. Makes mobs teleport other mobs close to the target. Mobs in the `enhancedai:mobs/teleport_to_target/can_be_teleported` tag will be able to be picked up, while mobs in the `enhancedai:mobs/teleport_to_target/can_teleport` tag will be able to pick up other mobs.
@@ -3202,12 +3200,16 @@
 		"Enable Open doors" = false
 		#Enhanced AI: Mobs.Enable Avoid explosions. Mobs will run away from exploding creepers / TNT. Only entity types in `enhancedai:mobs/can_run_from_explosions` tag will be affected by this feature
 		"Enable Avoid explosions" = true
-		#Enhanced AI: Mobs.Enable Shielding. Gives mobs a chance to negate damage when equipped with a shield. Only entity types in `enhancedai:mobs/can_equip_shield` tag will be equipped a shield.
+		#Enhanced AI: Mobs.Enable Shielding. Gives mobs a chance to negate damage coming from the front (like a shield) when equipped with a shield. Only entity types in `enhancedai:mobs/can_equip_shield` tag will be equipped a shield.
 		"Enable Shielding" = true
-		#Enhanced AI: Mobs.Enable Biting mobs. Mobs can bite if are attacked with non-weapons. Only mobs in the enhancedai:mobs/biting_mobs/can_bite entity type tag can bite. Entity types in `mobs/biting_mobs/unaffected_by_bite` tag are unaffected by bites. Damage types in `biting_mobs/doesnt_trigger_bite` tag don't trigger biting mobs.
+		#Enhanced AI: Mobs.Enable Biting mobs. Mobs can bite if are attacked with non-weapons. Only mobs in the enhancedai:mobs/biting_mobs/can_bite entity type tag can bite. Entity types in `mobs/biting_mobs/unaffected_by_bite` tag are unaffected by bites. Damage types in `enhancedai:doesnt_trigger_bite` tag don't trigger biting mobs.
 		"Enable Biting mobs" = false
 		#Enhanced AI: Mobs.Enable Actual blindness. Makes mobs follow range actually affected by blindness effect. Only entity types in `enhancedai:mobs/blindness_range_multiplier` tag will be affected by this.
 		"Enable Actual blindness" = true
+		#Enhanced AI: Mobs.Enable Healed by snowballs. Mobs are healed when hit by snowballs. Only entity types in enhancedai:mobs/healed_by_snowballs tag are affected by this feature.
+		"Enable Healed by snowballs" = true
+		#Enhanced AI: Mobs.Enable Vehicle anti cheese. Allows mobs to break vehicles to escape.
+		"Enable Vehicle anti cheese" = true
 
 		[level_3.Mobs."Fire immune ticks"]
 			#Enhanced AI: Mobs.Fire immune ticks.Fire immune ticks. How many ticks in fire before setting an entity on fire? Vanilla is 1 for all entities except players where it's 20
@@ -3285,12 +3287,6 @@
 			# Range: 0.0 ~ 1.7976931348623157E308
 			"Vertical range per block" = 0.1
 
-		[level_3.Mobs.Anti-Cheese]
-			#Enhanced AI: Mobs.Anti-Cheese.Prevent riding vehicles. If true, entity types in the enhancedai:mobs/vehicle_anti_cheese/prevent_riding tag will not be able to mount vehicles in `enhancedai:mobs/vehicle_anti_cheese/valid_vehicles`.
-			"Prevent riding vehicles" = false
-			#Enhanced AI: Mobs.Anti-Cheese.Break vehicles. If true, entity types in the enhancedai:mobs/vehicle_anti_cheese/break_vehicle tag will get an AI to break vehicles in `enhancedai:mobs/vehicle_anti_cheese/valid_vehicles` tag.
-			"Break vehicles" = false
-
 		[level_3.Mobs."Teleport anti-cheese"]
 			#Enhanced AI: Mobs.Teleport anti-cheese.Chance. Chance for entity types in the enhancedai:mobs/teleport_anti_cheese/can_use tag to get the Teleport Anti-Cheese AI, teleporting the target near them after not being able to reach them. Entity types in the tag enhancedai:mobs/teleport_anti_cheese/cant_be_teleported can't be teleported
 			# Default: 1.0
@@ -3353,18 +3349,12 @@
 			[level_3.Mobs.Targeting."Better hurt by target"]
 				#Enhanced AI: Mobs.Targeting.Better hurt by target.Enable. Mobs will actually switch target when attacked unless it's the same or if the current one it's closer. Only entity types in the entity type tag `enhancedai:mobs/targeting/better_hurt_by` tag will be affected by this. Use the entity type tag `enhancedai:mobs/targeting/allow_target_switch` to allow more entity types to switch targets (e.g. creepers in vanilla can't switch targets).
 				Enable = true
-				#Enhanced AI: Mobs.Targeting.Better hurt by target.Player only. Setting this to true allows overriding target AI only for players.
-				"Player only" = false
 				#Enhanced AI: Mobs.Targeting.Better hurt by target.Prefer players. Mobs will prefer to attack players instead of other mobs (Note that 'Prevent infighting' should be disabled).
 				"Prefer players" = false
-				#Enhanced AI: Mobs.Targeting.Better hurt by target.Prevent infighting. Change for a mob to not attack other mobs when hit.
+				#Enhanced AI: Mobs.Targeting.Better hurt by target.Prevent infighting. Chance for a mob to not attack other mobs when hit.
 				# Default: 0.9
 				# Range: 0.0 ~ 1.0
 				"Prevent infighting" = 0.3
-				#Enhanced AI: Mobs.Targeting.Better hurt by target.Target chance. 1 in x chance every other tick for a mob to target a nearby entity. Vanilla is 10. Setting to 0 will make the mob instantly target entities. The higher the more time will take mobs to target entities.
-				# Default: 7
-				# Range: > -2147483648
-				"Target chance" = 9
 
 			[level_3.Mobs.Targeting.Alert]
 				#Enhanced AI: Mobs.Targeting.Alert.Range. Mobs in the entity type tag `enhancedai:mobs/targeting/alert_nearby` will alert nearby mobs in this range and target the player.
@@ -3379,6 +3369,12 @@
 			[level_3.Mobs.Targeting."Better nearby targeting"]
 				#Enhanced AI: Mobs.Targeting.Better nearby targeting.Enable. Mobs NearestAttackableTargetGoal will be replaced with mod's one for better configuration and targeting.
 				Enable = true
+				#Enhanced AI: Mobs.Targeting.Better nearby targeting.Player only. Setting this to true allows overriding target AI only for players.
+				"Player only" = false
+				#Enhanced AI: Mobs.Targeting.Better nearby targeting.Target chance. 1 in x chance every other tick for a mob to target a nearby entity. Vanilla is 10. Setting to 0 will make the mob instantly target entities. The higher the more time will take mobs to target entities.
+				# Default: 7
+				# Range: > -2147483648
+				"Target chance" = 7
 
 				[level_3.Mobs.Targeting."Better nearby targeting"."Neutral chances"]
 					#Enhanced AI: Mobs.Targeting.Better nearby targeting.Neutral chances.Easy/Peaceful.  Default: 0.15
@@ -3477,18 +3473,18 @@
 				"Attribute based" = true
 				#Enhanced AI: Mobs.Melee attacking.Attack speed.Maximum. The maximum attack speed a mob can attack with (in attacks per second, 2 is an attack every 0.5 seconds, 1.25 is an attack every 0.8s, 1 is an attack every 1s).
 				# Default: 4.0
-				# Range: 0.0 ~ 4.0
+				# Range: 0.009999999776482582 ~ 4.0
 				Maximum = 1.0
 
 				[level_3.Mobs."Melee attacking"."Attack speed".Multiplier]
 					#Enhanced AI: Mobs.Melee attacking.Attack speed.Multiplier.Easy/Peaceful.  Default: 0.25
-					# Range: 0.0 ~ 4.0
+					# Range: 0.01 ~ 4.0
 					"Easy/Peaceful" = 0.25
 					#Enhanced AI: Mobs.Melee attacking.Attack speed.Multiplier.Normal.  Default: 0.25
-					# Range: 0.0 ~ 4.0
+					# Range: 0.01 ~ 4.0
 					Normal = 0.25
 					#Enhanced AI: Mobs.Melee attacking.Attack speed.Multiplier.Hard.  Default: 0.25
-					# Range: 0.0 ~ 4.0
+					# Range: 0.01 ~ 4.0
 					Hard = 0.25
 
 		[level_3.Mobs.Swimmers]
@@ -3764,6 +3760,17 @@
 			# Range: 0.0 ~ 1.0
 			"Blindness range multiplier" = 0.15
 
+		[level_3.Mobs."Healed by snowballs"]
+			#Enhanced AI: Mobs.Healed by snowballs.Amount.  Default: 1.0
+			# Range: 0.0 ~ 1.7976931348623157E308
+			Amount = 1.0
+
+		[level_3.Mobs."Vehicle anti cheese"]
+			#Enhanced AI: Mobs.Vehicle anti cheese.Prevent riding vehicles. If true, entity types in the enhancedai:mobs/vehicle_anti_cheese/prevent_riding tag will not be able to mount vehicles in `enhancedai:mobs/vehicle_anti_cheese/valid_vehicles`.
+			"Prevent riding vehicles" = false
+			#Enhanced AI: Mobs.Vehicle anti cheese.Break vehicles. If true, entity types in the enhancedai:mobs/vehicle_anti_cheese/break_vehicle tag will get an AI to break vehicles in `enhancedai:mobs/vehicle_anti_cheese/valid_vehicles` tag.
+			"Break vehicles" = true
+
 	[level_3.Villagers]
 		#Enhanced AI: Villagers.Enable Villager alert protectors. Villagers will alert Iron Golems and Village Guards when panicking
 		"Enable Villager alert protectors" = true
@@ -3802,7 +3809,7 @@
 		[level_3.Bugs."Silverfish wake up friends"]
 			#Enhanced AI: Bugs.Silverfish wake up friends.Ticks after hurt to wake up friends. Vanilla is 20.
 			# Default: 10
-			# Range: > 0
+			# Range: > 1
 			"Ticks after hurt to wake up friends" = 18
 			#Enhanced AI: Bugs.Silverfish wake up friends.Chance to stop waking up friends. In vanilla everytime a silverfish is woken up there is 1 in 2 chance to stop waking up more silverfish. This changes the 1 in x chance.
 			# Default: 5
@@ -3880,19 +3887,12 @@
 				Maximum = 4.0
 
 	[level_3."Snow Golems"]
-		#Enhanced AI: Snow Golems.Enable Snow golems healed by snowballs. Snow golems are healed when hit by snowballs. Only entity types in enhancedai:snow_golem/healed_by_snowballs tag are affected by this feature.
-		"Enable Snow golems healed by snowballs" = true
 		#Enhanced AI: Snow Golems.Enable Snowballs invulnerability frames. Makes snowballs not trigger invulnerability frames.
 		"Enable Snowballs invulnerability frames" = true
 		#Enhanced AI: Snow Golems.Enable Snow golems freezing snowballs. Snow golems snowballs freeze entities hit. Only entity types in enhancedai:snow_golem/freezing_snowballs tag are affected by this feature.
 		"Enable Snow golems freezing snowballs" = true
 		#Enhanced AI: Snow Golems.Enable Snow golems damaging snowballs. Snow golems snowballs deal damage. Only entity types in enhancedai:snow_golem/damaging_snowballs tag are affected by this feature.
 		"Enable Snow golems damaging snowballs" = true
-
-		[level_3."Snow Golems"."Snow golems healed by snowballs"]
-			#Enhanced AI: Snow Golems.Snow golems healed by snowballs.Amount.  Default: 1.0
-			# Range: 0.0 ~ 1.7976931348623157E308
-			Amount = 1.0
 
 		[level_3."Snow Golems"."Snow golems freezing snowballs"]
 			#Enhanced AI: Snow Golems.Snow golems freezing snowballs.Ticks. How many ticks the entity hit is frozen for.
@@ -3924,13 +3924,13 @@
 		[level_3.Warden."Warden sonic boom range"]
 			#Enhanced AI: Warden.Warden sonic boom range.Range. Vanilla is 15 horizontal and 20 vertical
 			# Default: 50
-			# Range: > -2147483648
+			# Range: > 1
 			Range = 15
 
 		[level_3.Warden."Warden darkness range"]
 			#Enhanced AI: Warden.Warden darkness range.Range. Vanilla is 20
 			# Default: 50
-			# Range: > -2147483648
+			# Range: > 1
 			Range = 20
 
 	[level_3.Shulkers]
@@ -4288,7 +4288,7 @@
 				"Speed modifier" = -0.65
 
 			[level_4.Creepers."Creeper swell".Breach]
-				#Enhanced AI: Creepers.Creeper swell.Breach.Chance. Breaching creepers will try to open a hole in the wall to let mobs in.
+				#Enhanced AI: Creepers.Creeper swell.Breach.Chance. Breaching creepers will try to open a hole in the wall to let mobs in. Without Mobs > Targeting, creepers must see the target first and breaching range is limited by their follow range (16 in vanilla).
 				# Default: 0.075
 				# Range: 0.0 ~ 1.0
 				Chance = 0.02
@@ -4487,14 +4487,12 @@
 		"Enable Air steal" = false
 		#Enhanced AI: Mobs.Enable Climbing. Makes mobs be able to climb ladders and similar blocks. Only entity types in `enhancedai:mobs/can_climb` tag are affected by this feature.
 		"Enable Climbing" = true
-		#Enhanced AI: Mobs.Enable Spawning. 
+		#Enhanced AI: Mobs.Enable Spawning. You can also list any entity from getting any feature by giving them the 'NeoForgeData.enhancedai.spawning.unaffected_by_features' boolean nbt tag
 		"Enable Spawning" = true
 		#Enhanced AI: Mobs.Enable Falling shockwave. Mobs will jump off the ground to emit a shockwave when falling damaging nearby entities. Only entity types in enhancedai:mobs/shockwave/can_use tag are affected by this feature and entity types in the enhancedai:mobs/shockwave/damage_invulnerable tag will not be damaged by the shockwave.
 		"Enable Falling shockwave" = false
 		#Enhanced AI: Mobs.Enable Drowning targets. Makes mobs pick up targets to drown them. Only entity types in the enhancedai:mobs/drowning_targets tag are affected by this feature.
 		"Enable Drowning targets" = false
-		#Enhanced AI: Mobs.Enable Anti-Cheese. Allows mobs to break vehicles to escape.
-		"Enable Anti-Cheese" = false
 		#Enhanced AI: Mobs.Enable Teleport anti-cheese. Prevent players from abusing water or 2 high gaps to bully endermen.
 		"Enable Teleport anti-cheese" = false
 		#Enhanced AI: Mobs.Enable Teleport to target. Makes mobs teleport other mobs close to the target. Mobs in the `enhancedai:mobs/teleport_to_target/can_be_teleported` tag will be able to be picked up, while mobs in the `enhancedai:mobs/teleport_to_target/can_teleport` tag will be able to pick up other mobs.
@@ -4543,12 +4541,16 @@
 		"Enable Open doors" = true
 		#Enhanced AI: Mobs.Enable Avoid explosions. Mobs will run away from exploding creepers / TNT. Only entity types in `enhancedai:mobs/can_run_from_explosions` tag will be affected by this feature
 		"Enable Avoid explosions" = true
-		#Enhanced AI: Mobs.Enable Shielding. Gives mobs a chance to negate damage when equipped with a shield. Only entity types in `enhancedai:mobs/can_equip_shield` tag will be equipped a shield.
+		#Enhanced AI: Mobs.Enable Shielding. Gives mobs a chance to negate damage coming from the front (like a shield) when equipped with a shield. Only entity types in `enhancedai:mobs/can_equip_shield` tag will be equipped a shield.
 		"Enable Shielding" = true
-		#Enhanced AI: Mobs.Enable Biting mobs. Mobs can bite if are attacked with non-weapons. Only mobs in the enhancedai:mobs/biting_mobs/can_bite entity type tag can bite. Entity types in `mobs/biting_mobs/unaffected_by_bite` tag are unaffected by bites. Damage types in `biting_mobs/doesnt_trigger_bite` tag don't trigger biting mobs.
+		#Enhanced AI: Mobs.Enable Biting mobs. Mobs can bite if are attacked with non-weapons. Only mobs in the enhancedai:mobs/biting_mobs/can_bite entity type tag can bite. Entity types in `mobs/biting_mobs/unaffected_by_bite` tag are unaffected by bites. Damage types in `enhancedai:doesnt_trigger_bite` tag don't trigger biting mobs.
 		"Enable Biting mobs" = true
 		#Enhanced AI: Mobs.Enable Actual blindness. Makes mobs follow range actually affected by blindness effect. Only entity types in `enhancedai:mobs/blindness_range_multiplier` tag will be affected by this.
 		"Enable Actual blindness" = true
+		#Enhanced AI: Mobs.Enable Healed by snowballs. Mobs are healed when hit by snowballs. Only entity types in enhancedai:mobs/healed_by_snowballs tag are affected by this feature.
+		"Enable Healed by snowballs" = true
+		#Enhanced AI: Mobs.Enable Vehicle anti cheese. Allows mobs to break vehicles to escape.
+		"Enable Vehicle anti cheese" = true
 
 		[level_4.Mobs."Fire immune ticks"]
 			#Enhanced AI: Mobs.Fire immune ticks.Fire immune ticks. How many ticks in fire before setting an entity on fire? Vanilla is 1 for all entities except players where it's 20
@@ -4626,12 +4628,6 @@
 			# Range: 0.0 ~ 1.7976931348623157E308
 			"Vertical range per block" = 0.1
 
-		[level_4.Mobs.Anti-Cheese]
-			#Enhanced AI: Mobs.Anti-Cheese.Prevent riding vehicles. If true, entity types in the enhancedai:mobs/vehicle_anti_cheese/prevent_riding tag will not be able to mount vehicles in `enhancedai:mobs/vehicle_anti_cheese/valid_vehicles`.
-			"Prevent riding vehicles" = false
-			#Enhanced AI: Mobs.Anti-Cheese.Break vehicles. If true, entity types in the enhancedai:mobs/vehicle_anti_cheese/break_vehicle tag will get an AI to break vehicles in `enhancedai:mobs/vehicle_anti_cheese/valid_vehicles` tag.
-			"Break vehicles" = false
-
 		[level_4.Mobs."Teleport anti-cheese"]
 			#Enhanced AI: Mobs.Teleport anti-cheese.Chance. Chance for entity types in the enhancedai:mobs/teleport_anti_cheese/can_use tag to get the Teleport Anti-Cheese AI, teleporting the target near them after not being able to reach them. Entity types in the tag enhancedai:mobs/teleport_anti_cheese/cant_be_teleported can't be teleported
 			# Default: 1.0
@@ -4694,18 +4690,12 @@
 			[level_4.Mobs.Targeting."Better hurt by target"]
 				#Enhanced AI: Mobs.Targeting.Better hurt by target.Enable. Mobs will actually switch target when attacked unless it's the same or if the current one it's closer. Only entity types in the entity type tag `enhancedai:mobs/targeting/better_hurt_by` tag will be affected by this. Use the entity type tag `enhancedai:mobs/targeting/allow_target_switch` to allow more entity types to switch targets (e.g. creepers in vanilla can't switch targets).
 				Enable = true
-				#Enhanced AI: Mobs.Targeting.Better hurt by target.Player only. Setting this to true allows overriding target AI only for players.
-				"Player only" = false
 				#Enhanced AI: Mobs.Targeting.Better hurt by target.Prefer players. Mobs will prefer to attack players instead of other mobs (Note that 'Prevent infighting' should be disabled).
 				"Prefer players" = false
-				#Enhanced AI: Mobs.Targeting.Better hurt by target.Prevent infighting. Change for a mob to not attack other mobs when hit.
+				#Enhanced AI: Mobs.Targeting.Better hurt by target.Prevent infighting. Chance for a mob to not attack other mobs when hit.
 				# Default: 0.9
 				# Range: 0.0 ~ 1.0
 				"Prevent infighting" = 0.45
-				#Enhanced AI: Mobs.Targeting.Better hurt by target.Target chance. 1 in x chance every other tick for a mob to target a nearby entity. Vanilla is 10. Setting to 0 will make the mob instantly target entities. The higher the more time will take mobs to target entities.
-				# Default: 7
-				# Range: > -2147483648
-				"Target chance" = 8
 
 			[level_4.Mobs.Targeting.Alert]
 				#Enhanced AI: Mobs.Targeting.Alert.Range. Mobs in the entity type tag `enhancedai:mobs/targeting/alert_nearby` will alert nearby mobs in this range and target the player.
@@ -4720,6 +4710,12 @@
 			[level_4.Mobs.Targeting."Better nearby targeting"]
 				#Enhanced AI: Mobs.Targeting.Better nearby targeting.Enable. Mobs NearestAttackableTargetGoal will be replaced with mod's one for better configuration and targeting.
 				Enable = true
+				#Enhanced AI: Mobs.Targeting.Better nearby targeting.Player only. Setting this to true allows overriding target AI only for players.
+				"Player only" = false
+				#Enhanced AI: Mobs.Targeting.Better nearby targeting.Target chance. 1 in x chance every other tick for a mob to target a nearby entity. Vanilla is 10. Setting to 0 will make the mob instantly target entities. The higher the more time will take mobs to target entities.
+				# Default: 7
+				# Range: > -2147483648
+				"Target chance" = 7
 
 				[level_4.Mobs.Targeting."Better nearby targeting"."Neutral chances"]
 					#Enhanced AI: Mobs.Targeting.Better nearby targeting.Neutral chances.Easy/Peaceful.  Default: 0.15
@@ -4818,18 +4814,18 @@
 				"Attribute based" = true
 				#Enhanced AI: Mobs.Melee attacking.Attack speed.Maximum. The maximum attack speed a mob can attack with (in attacks per second, 2 is an attack every 0.5 seconds, 1.25 is an attack every 0.8s, 1 is an attack every 1s).
 				# Default: 4.0
-				# Range: 0.0 ~ 4.0
+				# Range: 0.009999999776482582 ~ 4.0
 				Maximum = 1.05
 
 				[level_4.Mobs."Melee attacking"."Attack speed".Multiplier]
 					#Enhanced AI: Mobs.Melee attacking.Attack speed.Multiplier.Easy/Peaceful.  Default: 0.25
-					# Range: 0.0 ~ 4.0
+					# Range: 0.01 ~ 4.0
 					"Easy/Peaceful" = 0.25
 					#Enhanced AI: Mobs.Melee attacking.Attack speed.Multiplier.Normal.  Default: 0.25
-					# Range: 0.0 ~ 4.0
+					# Range: 0.01 ~ 4.0
 					Normal = 0.26
 					#Enhanced AI: Mobs.Melee attacking.Attack speed.Multiplier.Hard.  Default: 0.25
-					# Range: 0.0 ~ 4.0
+					# Range: 0.01 ~ 4.0
 					Hard = 0.2625
 
 		[level_4.Mobs.Swimmers]
@@ -5105,6 +5101,17 @@
 			# Range: 0.0 ~ 1.0
 			"Blindness range multiplier" = 0.15
 
+		[level_4.Mobs."Healed by snowballs"]
+			#Enhanced AI: Mobs.Healed by snowballs.Amount.  Default: 1.0
+			# Range: 0.0 ~ 1.7976931348623157E308
+			Amount = 1.0
+
+		[level_4.Mobs."Vehicle anti cheese"]
+			#Enhanced AI: Mobs.Vehicle anti cheese.Prevent riding vehicles. If true, entity types in the enhancedai:mobs/vehicle_anti_cheese/prevent_riding tag will not be able to mount vehicles in `enhancedai:mobs/vehicle_anti_cheese/valid_vehicles`.
+			"Prevent riding vehicles" = false
+			#Enhanced AI: Mobs.Vehicle anti cheese.Break vehicles. If true, entity types in the enhancedai:mobs/vehicle_anti_cheese/break_vehicle tag will get an AI to break vehicles in `enhancedai:mobs/vehicle_anti_cheese/valid_vehicles` tag.
+			"Break vehicles" = true
+
 	[level_4.Villagers]
 		#Enhanced AI: Villagers.Enable Villager alert protectors. Villagers will alert Iron Golems and Village Guards when panicking
 		"Enable Villager alert protectors" = true
@@ -5143,7 +5150,7 @@
 		[level_4.Bugs."Silverfish wake up friends"]
 			#Enhanced AI: Bugs.Silverfish wake up friends.Ticks after hurt to wake up friends. Vanilla is 20.
 			# Default: 10
-			# Range: > 0
+			# Range: > 1
 			"Ticks after hurt to wake up friends" = 16
 			#Enhanced AI: Bugs.Silverfish wake up friends.Chance to stop waking up friends. In vanilla everytime a silverfish is woken up there is 1 in 2 chance to stop waking up more silverfish. This changes the 1 in x chance.
 			# Default: 5
@@ -5221,19 +5228,12 @@
 				Maximum = 3.75
 
 	[level_4."Snow Golems"]
-		#Enhanced AI: Snow Golems.Enable Snow golems healed by snowballs. Snow golems are healed when hit by snowballs. Only entity types in enhancedai:snow_golem/healed_by_snowballs tag are affected by this feature.
-		"Enable Snow golems healed by snowballs" = true
 		#Enhanced AI: Snow Golems.Enable Snowballs invulnerability frames. Makes snowballs not trigger invulnerability frames.
 		"Enable Snowballs invulnerability frames" = true
 		#Enhanced AI: Snow Golems.Enable Snow golems freezing snowballs. Snow golems snowballs freeze entities hit. Only entity types in enhancedai:snow_golem/freezing_snowballs tag are affected by this feature.
 		"Enable Snow golems freezing snowballs" = true
 		#Enhanced AI: Snow Golems.Enable Snow golems damaging snowballs. Snow golems snowballs deal damage. Only entity types in enhancedai:snow_golem/damaging_snowballs tag are affected by this feature.
 		"Enable Snow golems damaging snowballs" = true
-
-		[level_4."Snow Golems"."Snow golems healed by snowballs"]
-			#Enhanced AI: Snow Golems.Snow golems healed by snowballs.Amount.  Default: 1.0
-			# Range: 0.0 ~ 1.7976931348623157E308
-			Amount = 1.0
 
 		[level_4."Snow Golems"."Snow golems freezing snowballs"]
 			#Enhanced AI: Snow Golems.Snow golems freezing snowballs.Ticks. How many ticks the entity hit is frozen for.
@@ -5265,13 +5265,13 @@
 		[level_4.Warden."Warden sonic boom range"]
 			#Enhanced AI: Warden.Warden sonic boom range.Range. Vanilla is 15 horizontal and 20 vertical
 			# Default: 50
-			# Range: > -2147483648
+			# Range: > 1
 			Range = 15
 
 		[level_4.Warden."Warden darkness range"]
 			#Enhanced AI: Warden.Warden darkness range.Range. Vanilla is 20
 			# Default: 50
-			# Range: > -2147483648
+			# Range: > 1
 			Range = 22
 
 	[level_4.Shulkers]
@@ -5629,7 +5629,7 @@
 				"Speed modifier" = -0.6
 
 			[level_5.Creepers."Creeper swell".Breach]
-				#Enhanced AI: Creepers.Creeper swell.Breach.Chance. Breaching creepers will try to open a hole in the wall to let mobs in.
+				#Enhanced AI: Creepers.Creeper swell.Breach.Chance. Breaching creepers will try to open a hole in the wall to let mobs in. Without Mobs > Targeting, creepers must see the target first and breaching range is limited by their follow range (16 in vanilla).
 				# Default: 0.075
 				# Range: 0.0 ~ 1.0
 				Chance = 0.04
@@ -5828,14 +5828,12 @@
 		"Enable Air steal" = true
 		#Enhanced AI: Mobs.Enable Climbing. Makes mobs be able to climb ladders and similar blocks. Only entity types in `enhancedai:mobs/can_climb` tag are affected by this feature.
 		"Enable Climbing" = true
-		#Enhanced AI: Mobs.Enable Spawning. 
+		#Enhanced AI: Mobs.Enable Spawning. You can also list any entity from getting any feature by giving them the 'NeoForgeData.enhancedai.spawning.unaffected_by_features' boolean nbt tag
 		"Enable Spawning" = true
 		#Enhanced AI: Mobs.Enable Falling shockwave. Mobs will jump off the ground to emit a shockwave when falling damaging nearby entities. Only entity types in enhancedai:mobs/shockwave/can_use tag are affected by this feature and entity types in the enhancedai:mobs/shockwave/damage_invulnerable tag will not be damaged by the shockwave.
 		"Enable Falling shockwave" = false
 		#Enhanced AI: Mobs.Enable Drowning targets. Makes mobs pick up targets to drown them. Only entity types in the enhancedai:mobs/drowning_targets tag are affected by this feature.
 		"Enable Drowning targets" = false
-		#Enhanced AI: Mobs.Enable Anti-Cheese. Allows mobs to break vehicles to escape.
-		"Enable Anti-Cheese" = true
 		#Enhanced AI: Mobs.Enable Teleport anti-cheese. Prevent players from abusing water or 2 high gaps to bully endermen.
 		"Enable Teleport anti-cheese" = false
 		#Enhanced AI: Mobs.Enable Teleport to target. Makes mobs teleport other mobs close to the target. Mobs in the `enhancedai:mobs/teleport_to_target/can_be_teleported` tag will be able to be picked up, while mobs in the `enhancedai:mobs/teleport_to_target/can_teleport` tag will be able to pick up other mobs.
@@ -5884,12 +5882,16 @@
 		"Enable Open doors" = true
 		#Enhanced AI: Mobs.Enable Avoid explosions. Mobs will run away from exploding creepers / TNT. Only entity types in `enhancedai:mobs/can_run_from_explosions` tag will be affected by this feature
 		"Enable Avoid explosions" = true
-		#Enhanced AI: Mobs.Enable Shielding. Gives mobs a chance to negate damage when equipped with a shield. Only entity types in `enhancedai:mobs/can_equip_shield` tag will be equipped a shield.
+		#Enhanced AI: Mobs.Enable Shielding. Gives mobs a chance to negate damage coming from the front (like a shield) when equipped with a shield. Only entity types in `enhancedai:mobs/can_equip_shield` tag will be equipped a shield.
 		"Enable Shielding" = true
-		#Enhanced AI: Mobs.Enable Biting mobs. Mobs can bite if are attacked with non-weapons. Only mobs in the enhancedai:mobs/biting_mobs/can_bite entity type tag can bite. Entity types in `mobs/biting_mobs/unaffected_by_bite` tag are unaffected by bites. Damage types in `biting_mobs/doesnt_trigger_bite` tag don't trigger biting mobs.
+		#Enhanced AI: Mobs.Enable Biting mobs. Mobs can bite if are attacked with non-weapons. Only mobs in the enhancedai:mobs/biting_mobs/can_bite entity type tag can bite. Entity types in `mobs/biting_mobs/unaffected_by_bite` tag are unaffected by bites. Damage types in `enhancedai:doesnt_trigger_bite` tag don't trigger biting mobs.
 		"Enable Biting mobs" = true
 		#Enhanced AI: Mobs.Enable Actual blindness. Makes mobs follow range actually affected by blindness effect. Only entity types in `enhancedai:mobs/blindness_range_multiplier` tag will be affected by this.
 		"Enable Actual blindness" = true
+		#Enhanced AI: Mobs.Enable Healed by snowballs. Mobs are healed when hit by snowballs. Only entity types in enhancedai:mobs/healed_by_snowballs tag are affected by this feature.
+		"Enable Healed by snowballs" = true
+		#Enhanced AI: Mobs.Enable Vehicle anti cheese. Allows mobs to break vehicles to escape.
+		"Enable Vehicle anti cheese" = true
 
 		[level_5.Mobs."Fire immune ticks"]
 			#Enhanced AI: Mobs.Fire immune ticks.Fire immune ticks. How many ticks in fire before setting an entity on fire? Vanilla is 1 for all entities except players where it's 20
@@ -5967,12 +5969,6 @@
 			# Range: 0.0 ~ 1.7976931348623157E308
 			"Vertical range per block" = 0.1
 
-		[level_5.Mobs.Anti-Cheese]
-			#Enhanced AI: Mobs.Anti-Cheese.Prevent riding vehicles. If true, entity types in the enhancedai:mobs/vehicle_anti_cheese/prevent_riding tag will not be able to mount vehicles in `enhancedai:mobs/vehicle_anti_cheese/valid_vehicles`.
-			"Prevent riding vehicles" = false
-			#Enhanced AI: Mobs.Anti-Cheese.Break vehicles. If true, entity types in the enhancedai:mobs/vehicle_anti_cheese/break_vehicle tag will get an AI to break vehicles in `enhancedai:mobs/vehicle_anti_cheese/valid_vehicles` tag.
-			"Break vehicles" = true
-
 		[level_5.Mobs."Teleport anti-cheese"]
 			#Enhanced AI: Mobs.Teleport anti-cheese.Chance. Chance for entity types in the enhancedai:mobs/teleport_anti_cheese/can_use tag to get the Teleport Anti-Cheese AI, teleporting the target near them after not being able to reach them. Entity types in the tag enhancedai:mobs/teleport_anti_cheese/cant_be_teleported can't be teleported
 			# Default: 1.0
@@ -6035,18 +6031,12 @@
 			[level_5.Mobs.Targeting."Better hurt by target"]
 				#Enhanced AI: Mobs.Targeting.Better hurt by target.Enable. Mobs will actually switch target when attacked unless it's the same or if the current one it's closer. Only entity types in the entity type tag `enhancedai:mobs/targeting/better_hurt_by` tag will be affected by this. Use the entity type tag `enhancedai:mobs/targeting/allow_target_switch` to allow more entity types to switch targets (e.g. creepers in vanilla can't switch targets).
 				Enable = true
-				#Enhanced AI: Mobs.Targeting.Better hurt by target.Player only. Setting this to true allows overriding target AI only for players.
-				"Player only" = false
 				#Enhanced AI: Mobs.Targeting.Better hurt by target.Prefer players. Mobs will prefer to attack players instead of other mobs (Note that 'Prevent infighting' should be disabled).
 				"Prefer players" = false
-				#Enhanced AI: Mobs.Targeting.Better hurt by target.Prevent infighting. Change for a mob to not attack other mobs when hit.
+				#Enhanced AI: Mobs.Targeting.Better hurt by target.Prevent infighting. Chance for a mob to not attack other mobs when hit.
 				# Default: 0.9
 				# Range: 0.0 ~ 1.0
 				"Prevent infighting" = 0.6
-				#Enhanced AI: Mobs.Targeting.Better hurt by target.Target chance. 1 in x chance every other tick for a mob to target a nearby entity. Vanilla is 10. Setting to 0 will make the mob instantly target entities. The higher the more time will take mobs to target entities.
-				# Default: 7
-				# Range: > -2147483648
-				"Target chance" = 7
 
 			[level_5.Mobs.Targeting.Alert]
 				#Enhanced AI: Mobs.Targeting.Alert.Range. Mobs in the entity type tag `enhancedai:mobs/targeting/alert_nearby` will alert nearby mobs in this range and target the player.
@@ -6061,6 +6051,12 @@
 			[level_5.Mobs.Targeting."Better nearby targeting"]
 				#Enhanced AI: Mobs.Targeting.Better nearby targeting.Enable. Mobs NearestAttackableTargetGoal will be replaced with mod's one for better configuration and targeting.
 				Enable = true
+				#Enhanced AI: Mobs.Targeting.Better nearby targeting.Player only. Setting this to true allows overriding target AI only for players.
+				"Player only" = false
+				#Enhanced AI: Mobs.Targeting.Better nearby targeting.Target chance. 1 in x chance every other tick for a mob to target a nearby entity. Vanilla is 10. Setting to 0 will make the mob instantly target entities. The higher the more time will take mobs to target entities.
+				# Default: 7
+				# Range: > -2147483648
+				"Target chance" = 7
 
 				[level_5.Mobs.Targeting."Better nearby targeting"."Neutral chances"]
 					#Enhanced AI: Mobs.Targeting.Better nearby targeting.Neutral chances.Easy/Peaceful.  Default: 0.15
@@ -6159,18 +6155,18 @@
 				"Attribute based" = true
 				#Enhanced AI: Mobs.Melee attacking.Attack speed.Maximum. The maximum attack speed a mob can attack with (in attacks per second, 2 is an attack every 0.5 seconds, 1.25 is an attack every 0.8s, 1 is an attack every 1s).
 				# Default: 4.0
-				# Range: 0.0 ~ 4.0
+				# Range: 0.009999999776482582 ~ 4.0
 				Maximum = 1.1
 
 				[level_5.Mobs."Melee attacking"."Attack speed".Multiplier]
 					#Enhanced AI: Mobs.Melee attacking.Attack speed.Multiplier.Easy/Peaceful.  Default: 0.25
-					# Range: 0.0 ~ 4.0
+					# Range: 0.01 ~ 4.0
 					"Easy/Peaceful" = 0.26
 					#Enhanced AI: Mobs.Melee attacking.Attack speed.Multiplier.Normal.  Default: 0.25
-					# Range: 0.0 ~ 4.0
+					# Range: 0.01 ~ 4.0
 					Normal = 0.275
 					#Enhanced AI: Mobs.Melee attacking.Attack speed.Multiplier.Hard.  Default: 0.25
-					# Range: 0.0 ~ 4.0
+					# Range: 0.01 ~ 4.0
 					Hard = 0.275
 
 		[level_5.Mobs.Swimmers]
@@ -6446,6 +6442,17 @@
 			# Range: 0.0 ~ 1.0
 			"Blindness range multiplier" = 0.15
 
+		[level_5.Mobs."Healed by snowballs"]
+			#Enhanced AI: Mobs.Healed by snowballs.Amount.  Default: 1.0
+			# Range: 0.0 ~ 1.7976931348623157E308
+			Amount = 1.0
+
+		[level_5.Mobs."Vehicle anti cheese"]
+			#Enhanced AI: Mobs.Vehicle anti cheese.Prevent riding vehicles. If true, entity types in the enhancedai:mobs/vehicle_anti_cheese/prevent_riding tag will not be able to mount vehicles in `enhancedai:mobs/vehicle_anti_cheese/valid_vehicles`.
+			"Prevent riding vehicles" = false
+			#Enhanced AI: Mobs.Vehicle anti cheese.Break vehicles. If true, entity types in the enhancedai:mobs/vehicle_anti_cheese/break_vehicle tag will get an AI to break vehicles in `enhancedai:mobs/vehicle_anti_cheese/valid_vehicles` tag.
+			"Break vehicles" = true
+
 	[level_5.Villagers]
 		#Enhanced AI: Villagers.Enable Villager alert protectors. Villagers will alert Iron Golems and Village Guards when panicking
 		"Enable Villager alert protectors" = true
@@ -6484,7 +6491,7 @@
 		[level_5.Bugs."Silverfish wake up friends"]
 			#Enhanced AI: Bugs.Silverfish wake up friends.Ticks after hurt to wake up friends. Vanilla is 20.
 			# Default: 10
-			# Range: > 0
+			# Range: > 1
 			"Ticks after hurt to wake up friends" = 14
 			#Enhanced AI: Bugs.Silverfish wake up friends.Chance to stop waking up friends. In vanilla everytime a silverfish is woken up there is 1 in 2 chance to stop waking up more silverfish. This changes the 1 in x chance.
 			# Default: 5
@@ -6562,19 +6569,12 @@
 				Maximum = 3.5
 
 	[level_5."Snow Golems"]
-		#Enhanced AI: Snow Golems.Enable Snow golems healed by snowballs. Snow golems are healed when hit by snowballs. Only entity types in enhancedai:snow_golem/healed_by_snowballs tag are affected by this feature.
-		"Enable Snow golems healed by snowballs" = true
 		#Enhanced AI: Snow Golems.Enable Snowballs invulnerability frames. Makes snowballs not trigger invulnerability frames.
 		"Enable Snowballs invulnerability frames" = true
 		#Enhanced AI: Snow Golems.Enable Snow golems freezing snowballs. Snow golems snowballs freeze entities hit. Only entity types in enhancedai:snow_golem/freezing_snowballs tag are affected by this feature.
 		"Enable Snow golems freezing snowballs" = true
 		#Enhanced AI: Snow Golems.Enable Snow golems damaging snowballs. Snow golems snowballs deal damage. Only entity types in enhancedai:snow_golem/damaging_snowballs tag are affected by this feature.
 		"Enable Snow golems damaging snowballs" = true
-
-		[level_5."Snow Golems"."Snow golems healed by snowballs"]
-			#Enhanced AI: Snow Golems.Snow golems healed by snowballs.Amount.  Default: 1.0
-			# Range: 0.0 ~ 1.7976931348623157E308
-			Amount = 1.0
 
 		[level_5."Snow Golems"."Snow golems freezing snowballs"]
 			#Enhanced AI: Snow Golems.Snow golems freezing snowballs.Ticks. How many ticks the entity hit is frozen for.
@@ -6606,13 +6606,13 @@
 		[level_5.Warden."Warden sonic boom range"]
 			#Enhanced AI: Warden.Warden sonic boom range.Range. Vanilla is 15 horizontal and 20 vertical
 			# Default: 50
-			# Range: > -2147483648
+			# Range: > 1
 			Range = 15
 
 		[level_5.Warden."Warden darkness range"]
 			#Enhanced AI: Warden.Warden darkness range.Range. Vanilla is 20
 			# Default: 50
-			# Range: > -2147483648
+			# Range: > 1
 			Range = 24
 
 	[level_5.Shulkers]
@@ -6970,7 +6970,7 @@
 				"Speed modifier" = -0.55
 
 			[level_6.Creepers."Creeper swell".Breach]
-				#Enhanced AI: Creepers.Creeper swell.Breach.Chance. Breaching creepers will try to open a hole in the wall to let mobs in.
+				#Enhanced AI: Creepers.Creeper swell.Breach.Chance. Breaching creepers will try to open a hole in the wall to let mobs in. Without Mobs > Targeting, creepers must see the target first and breaching range is limited by their follow range (16 in vanilla).
 				# Default: 0.075
 				# Range: 0.0 ~ 1.0
 				Chance = 0.08
@@ -7169,14 +7169,12 @@
 		"Enable Air steal" = true
 		#Enhanced AI: Mobs.Enable Climbing. Makes mobs be able to climb ladders and similar blocks. Only entity types in `enhancedai:mobs/can_climb` tag are affected by this feature.
 		"Enable Climbing" = true
-		#Enhanced AI: Mobs.Enable Spawning. 
+		#Enhanced AI: Mobs.Enable Spawning. You can also list any entity from getting any feature by giving them the 'NeoForgeData.enhancedai.spawning.unaffected_by_features' boolean nbt tag
 		"Enable Spawning" = true
 		#Enhanced AI: Mobs.Enable Falling shockwave. Mobs will jump off the ground to emit a shockwave when falling damaging nearby entities. Only entity types in enhancedai:mobs/shockwave/can_use tag are affected by this feature and entity types in the enhancedai:mobs/shockwave/damage_invulnerable tag will not be damaged by the shockwave.
 		"Enable Falling shockwave" = false
 		#Enhanced AI: Mobs.Enable Drowning targets. Makes mobs pick up targets to drown them. Only entity types in the enhancedai:mobs/drowning_targets tag are affected by this feature.
 		"Enable Drowning targets" = false
-		#Enhanced AI: Mobs.Enable Anti-Cheese. Allows mobs to break vehicles to escape.
-		"Enable Anti-Cheese" = true
 		#Enhanced AI: Mobs.Enable Teleport anti-cheese. Prevent players from abusing water or 2 high gaps to bully endermen.
 		"Enable Teleport anti-cheese" = false
 		#Enhanced AI: Mobs.Enable Teleport to target. Makes mobs teleport other mobs close to the target. Mobs in the `enhancedai:mobs/teleport_to_target/can_be_teleported` tag will be able to be picked up, while mobs in the `enhancedai:mobs/teleport_to_target/can_teleport` tag will be able to pick up other mobs.
@@ -7225,12 +7223,16 @@
 		"Enable Open doors" = true
 		#Enhanced AI: Mobs.Enable Avoid explosions. Mobs will run away from exploding creepers / TNT. Only entity types in `enhancedai:mobs/can_run_from_explosions` tag will be affected by this feature
 		"Enable Avoid explosions" = true
-		#Enhanced AI: Mobs.Enable Shielding. Gives mobs a chance to negate damage when equipped with a shield. Only entity types in `enhancedai:mobs/can_equip_shield` tag will be equipped a shield.
+		#Enhanced AI: Mobs.Enable Shielding. Gives mobs a chance to negate damage coming from the front (like a shield) when equipped with a shield. Only entity types in `enhancedai:mobs/can_equip_shield` tag will be equipped a shield.
 		"Enable Shielding" = true
-		#Enhanced AI: Mobs.Enable Biting mobs. Mobs can bite if are attacked with non-weapons. Only mobs in the enhancedai:mobs/biting_mobs/can_bite entity type tag can bite. Entity types in `mobs/biting_mobs/unaffected_by_bite` tag are unaffected by bites. Damage types in `biting_mobs/doesnt_trigger_bite` tag don't trigger biting mobs.
+		#Enhanced AI: Mobs.Enable Biting mobs. Mobs can bite if are attacked with non-weapons. Only mobs in the enhancedai:mobs/biting_mobs/can_bite entity type tag can bite. Entity types in `mobs/biting_mobs/unaffected_by_bite` tag are unaffected by bites. Damage types in `enhancedai:doesnt_trigger_bite` tag don't trigger biting mobs.
 		"Enable Biting mobs" = true
 		#Enhanced AI: Mobs.Enable Actual blindness. Makes mobs follow range actually affected by blindness effect. Only entity types in `enhancedai:mobs/blindness_range_multiplier` tag will be affected by this.
 		"Enable Actual blindness" = true
+		#Enhanced AI: Mobs.Enable Healed by snowballs. Mobs are healed when hit by snowballs. Only entity types in enhancedai:mobs/healed_by_snowballs tag are affected by this feature.
+		"Enable Healed by snowballs" = true
+		#Enhanced AI: Mobs.Enable Vehicle anti cheese. Allows mobs to break vehicles to escape.
+		"Enable Vehicle anti cheese" = true
 
 		[level_6.Mobs."Fire immune ticks"]
 			#Enhanced AI: Mobs.Fire immune ticks.Fire immune ticks. How many ticks in fire before setting an entity on fire? Vanilla is 1 for all entities except players where it's 20
@@ -7308,12 +7310,6 @@
 			# Range: 0.0 ~ 1.7976931348623157E308
 			"Vertical range per block" = 0.1
 
-		[level_6.Mobs.Anti-Cheese]
-			#Enhanced AI: Mobs.Anti-Cheese.Prevent riding vehicles. If true, entity types in the enhancedai:mobs/vehicle_anti_cheese/prevent_riding tag will not be able to mount vehicles in `enhancedai:mobs/vehicle_anti_cheese/valid_vehicles`.
-			"Prevent riding vehicles" = false
-			#Enhanced AI: Mobs.Anti-Cheese.Break vehicles. If true, entity types in the enhancedai:mobs/vehicle_anti_cheese/break_vehicle tag will get an AI to break vehicles in `enhancedai:mobs/vehicle_anti_cheese/valid_vehicles` tag.
-			"Break vehicles" = true
-
 		[level_6.Mobs."Teleport anti-cheese"]
 			#Enhanced AI: Mobs.Teleport anti-cheese.Chance. Chance for entity types in the enhancedai:mobs/teleport_anti_cheese/can_use tag to get the Teleport Anti-Cheese AI, teleporting the target near them after not being able to reach them. Entity types in the tag enhancedai:mobs/teleport_anti_cheese/cant_be_teleported can't be teleported
 			# Default: 1.0
@@ -7376,18 +7372,12 @@
 			[level_6.Mobs.Targeting."Better hurt by target"]
 				#Enhanced AI: Mobs.Targeting.Better hurt by target.Enable. Mobs will actually switch target when attacked unless it's the same or if the current one it's closer. Only entity types in the entity type tag `enhancedai:mobs/targeting/better_hurt_by` tag will be affected by this. Use the entity type tag `enhancedai:mobs/targeting/allow_target_switch` to allow more entity types to switch targets (e.g. creepers in vanilla can't switch targets).
 				Enable = true
-				#Enhanced AI: Mobs.Targeting.Better hurt by target.Player only. Setting this to true allows overriding target AI only for players.
-				"Player only" = false
 				#Enhanced AI: Mobs.Targeting.Better hurt by target.Prefer players. Mobs will prefer to attack players instead of other mobs (Note that 'Prevent infighting' should be disabled).
 				"Prefer players" = false
-				#Enhanced AI: Mobs.Targeting.Better hurt by target.Prevent infighting. Change for a mob to not attack other mobs when hit.
+				#Enhanced AI: Mobs.Targeting.Better hurt by target.Prevent infighting. Chance for a mob to not attack other mobs when hit.
 				# Default: 0.9
 				# Range: 0.0 ~ 1.0
 				"Prevent infighting" = 0.7
-				#Enhanced AI: Mobs.Targeting.Better hurt by target.Target chance. 1 in x chance every other tick for a mob to target a nearby entity. Vanilla is 10. Setting to 0 will make the mob instantly target entities. The higher the more time will take mobs to target entities.
-				# Default: 7
-				# Range: > -2147483648
-				"Target chance" = 6
 
 			[level_6.Mobs.Targeting.Alert]
 				#Enhanced AI: Mobs.Targeting.Alert.Range. Mobs in the entity type tag `enhancedai:mobs/targeting/alert_nearby` will alert nearby mobs in this range and target the player.
@@ -7402,6 +7392,12 @@
 			[level_6.Mobs.Targeting."Better nearby targeting"]
 				#Enhanced AI: Mobs.Targeting.Better nearby targeting.Enable. Mobs NearestAttackableTargetGoal will be replaced with mod's one for better configuration and targeting.
 				Enable = true
+				#Enhanced AI: Mobs.Targeting.Better nearby targeting.Player only. Setting this to true allows overriding target AI only for players.
+				"Player only" = false
+				#Enhanced AI: Mobs.Targeting.Better nearby targeting.Target chance. 1 in x chance every other tick for a mob to target a nearby entity. Vanilla is 10. Setting to 0 will make the mob instantly target entities. The higher the more time will take mobs to target entities.
+				# Default: 7
+				# Range: > -2147483648
+				"Target chance" = 7
 
 				[level_6.Mobs.Targeting."Better nearby targeting"."Neutral chances"]
 					#Enhanced AI: Mobs.Targeting.Better nearby targeting.Neutral chances.Easy/Peaceful.  Default: 0.15
@@ -7500,18 +7496,18 @@
 				"Attribute based" = true
 				#Enhanced AI: Mobs.Melee attacking.Attack speed.Maximum. The maximum attack speed a mob can attack with (in attacks per second, 2 is an attack every 0.5 seconds, 1.25 is an attack every 0.8s, 1 is an attack every 1s).
 				# Default: 4.0
-				# Range: 0.0 ~ 4.0
+				# Range: 0.009999999776482582 ~ 4.0
 				Maximum = 1.2
 
 				[level_6.Mobs."Melee attacking"."Attack speed".Multiplier]
 					#Enhanced AI: Mobs.Melee attacking.Attack speed.Multiplier.Easy/Peaceful.  Default: 0.25
-					# Range: 0.0 ~ 4.0
+					# Range: 0.01 ~ 4.0
 					"Easy/Peaceful" = 0.275
 					#Enhanced AI: Mobs.Melee attacking.Attack speed.Multiplier.Normal.  Default: 0.25
-					# Range: 0.0 ~ 4.0
+					# Range: 0.01 ~ 4.0
 					Normal = 0.3
 					#Enhanced AI: Mobs.Melee attacking.Attack speed.Multiplier.Hard.  Default: 0.25
-					# Range: 0.0 ~ 4.0
+					# Range: 0.01 ~ 4.0
 					Hard = 0.3
 
 		[level_6.Mobs.Swimmers]
@@ -7787,6 +7783,17 @@
 			# Range: 0.0 ~ 1.0
 			"Blindness range multiplier" = 0.15
 
+		[level_6.Mobs."Healed by snowballs"]
+			#Enhanced AI: Mobs.Healed by snowballs.Amount.  Default: 1.0
+			# Range: 0.0 ~ 1.7976931348623157E308
+			Amount = 1.0
+
+		[level_6.Mobs."Vehicle anti cheese"]
+			#Enhanced AI: Mobs.Vehicle anti cheese.Prevent riding vehicles. If true, entity types in the enhancedai:mobs/vehicle_anti_cheese/prevent_riding tag will not be able to mount vehicles in `enhancedai:mobs/vehicle_anti_cheese/valid_vehicles`.
+			"Prevent riding vehicles" = false
+			#Enhanced AI: Mobs.Vehicle anti cheese.Break vehicles. If true, entity types in the enhancedai:mobs/vehicle_anti_cheese/break_vehicle tag will get an AI to break vehicles in `enhancedai:mobs/vehicle_anti_cheese/valid_vehicles` tag.
+			"Break vehicles" = true
+
 	[level_6.Villagers]
 		#Enhanced AI: Villagers.Enable Villager alert protectors. Villagers will alert Iron Golems and Village Guards when panicking
 		"Enable Villager alert protectors" = true
@@ -7825,7 +7832,7 @@
 		[level_6.Bugs."Silverfish wake up friends"]
 			#Enhanced AI: Bugs.Silverfish wake up friends.Ticks after hurt to wake up friends. Vanilla is 20.
 			# Default: 10
-			# Range: > 0
+			# Range: > 1
 			"Ticks after hurt to wake up friends" = 12
 			#Enhanced AI: Bugs.Silverfish wake up friends.Chance to stop waking up friends. In vanilla everytime a silverfish is woken up there is 1 in 2 chance to stop waking up more silverfish. This changes the 1 in x chance.
 			# Default: 5
@@ -7903,19 +7910,12 @@
 				Maximum = 3.25
 
 	[level_6."Snow Golems"]
-		#Enhanced AI: Snow Golems.Enable Snow golems healed by snowballs. Snow golems are healed when hit by snowballs. Only entity types in enhancedai:snow_golem/healed_by_snowballs tag are affected by this feature.
-		"Enable Snow golems healed by snowballs" = true
 		#Enhanced AI: Snow Golems.Enable Snowballs invulnerability frames. Makes snowballs not trigger invulnerability frames.
 		"Enable Snowballs invulnerability frames" = true
 		#Enhanced AI: Snow Golems.Enable Snow golems freezing snowballs. Snow golems snowballs freeze entities hit. Only entity types in enhancedai:snow_golem/freezing_snowballs tag are affected by this feature.
 		"Enable Snow golems freezing snowballs" = true
 		#Enhanced AI: Snow Golems.Enable Snow golems damaging snowballs. Snow golems snowballs deal damage. Only entity types in enhancedai:snow_golem/damaging_snowballs tag are affected by this feature.
 		"Enable Snow golems damaging snowballs" = true
-
-		[level_6."Snow Golems"."Snow golems healed by snowballs"]
-			#Enhanced AI: Snow Golems.Snow golems healed by snowballs.Amount.  Default: 1.0
-			# Range: 0.0 ~ 1.7976931348623157E308
-			Amount = 1.0
 
 		[level_6."Snow Golems"."Snow golems freezing snowballs"]
 			#Enhanced AI: Snow Golems.Snow golems freezing snowballs.Ticks. How many ticks the entity hit is frozen for.
@@ -7947,13 +7947,13 @@
 		[level_6.Warden."Warden sonic boom range"]
 			#Enhanced AI: Warden.Warden sonic boom range.Range. Vanilla is 15 horizontal and 20 vertical
 			# Default: 50
-			# Range: > -2147483648
+			# Range: > 1
 			Range = 15
 
 		[level_6.Warden."Warden darkness range"]
 			#Enhanced AI: Warden.Warden darkness range.Range. Vanilla is 20
 			# Default: 50
-			# Range: > -2147483648
+			# Range: > 1
 			Range = 28
 
 	[level_6.Shulkers]
@@ -8311,7 +8311,7 @@
 				"Speed modifier" = -0.5
 
 			[level_7.Creepers."Creeper swell".Breach]
-				#Enhanced AI: Creepers.Creeper swell.Breach.Chance. Breaching creepers will try to open a hole in the wall to let mobs in.
+				#Enhanced AI: Creepers.Creeper swell.Breach.Chance. Breaching creepers will try to open a hole in the wall to let mobs in. Without Mobs > Targeting, creepers must see the target first and breaching range is limited by their follow range (16 in vanilla).
 				# Default: 0.075
 				# Range: 0.0 ~ 1.0
 				Chance = 0.12
@@ -8510,14 +8510,12 @@
 		"Enable Air steal" = true
 		#Enhanced AI: Mobs.Enable Climbing. Makes mobs be able to climb ladders and similar blocks. Only entity types in `enhancedai:mobs/can_climb` tag are affected by this feature.
 		"Enable Climbing" = true
-		#Enhanced AI: Mobs.Enable Spawning. 
+		#Enhanced AI: Mobs.Enable Spawning. You can also list any entity from getting any feature by giving them the 'NeoForgeData.enhancedai.spawning.unaffected_by_features' boolean nbt tag
 		"Enable Spawning" = true
 		#Enhanced AI: Mobs.Enable Falling shockwave. Mobs will jump off the ground to emit a shockwave when falling damaging nearby entities. Only entity types in enhancedai:mobs/shockwave/can_use tag are affected by this feature and entity types in the enhancedai:mobs/shockwave/damage_invulnerable tag will not be damaged by the shockwave.
 		"Enable Falling shockwave" = false
 		#Enhanced AI: Mobs.Enable Drowning targets. Makes mobs pick up targets to drown them. Only entity types in the enhancedai:mobs/drowning_targets tag are affected by this feature.
 		"Enable Drowning targets" = false
-		#Enhanced AI: Mobs.Enable Anti-Cheese. Allows mobs to break vehicles to escape.
-		"Enable Anti-Cheese" = true
 		#Enhanced AI: Mobs.Enable Teleport anti-cheese. Prevent players from abusing water or 2 high gaps to bully endermen.
 		"Enable Teleport anti-cheese" = false
 		#Enhanced AI: Mobs.Enable Teleport to target. Makes mobs teleport other mobs close to the target. Mobs in the `enhancedai:mobs/teleport_to_target/can_be_teleported` tag will be able to be picked up, while mobs in the `enhancedai:mobs/teleport_to_target/can_teleport` tag will be able to pick up other mobs.
@@ -8566,12 +8564,16 @@
 		"Enable Open doors" = true
 		#Enhanced AI: Mobs.Enable Avoid explosions. Mobs will run away from exploding creepers / TNT. Only entity types in `enhancedai:mobs/can_run_from_explosions` tag will be affected by this feature
 		"Enable Avoid explosions" = true
-		#Enhanced AI: Mobs.Enable Shielding. Gives mobs a chance to negate damage when equipped with a shield. Only entity types in `enhancedai:mobs/can_equip_shield` tag will be equipped a shield.
+		#Enhanced AI: Mobs.Enable Shielding. Gives mobs a chance to negate damage coming from the front (like a shield) when equipped with a shield. Only entity types in `enhancedai:mobs/can_equip_shield` tag will be equipped a shield.
 		"Enable Shielding" = true
-		#Enhanced AI: Mobs.Enable Biting mobs. Mobs can bite if are attacked with non-weapons. Only mobs in the enhancedai:mobs/biting_mobs/can_bite entity type tag can bite. Entity types in `mobs/biting_mobs/unaffected_by_bite` tag are unaffected by bites. Damage types in `biting_mobs/doesnt_trigger_bite` tag don't trigger biting mobs.
+		#Enhanced AI: Mobs.Enable Biting mobs. Mobs can bite if are attacked with non-weapons. Only mobs in the enhancedai:mobs/biting_mobs/can_bite entity type tag can bite. Entity types in `mobs/biting_mobs/unaffected_by_bite` tag are unaffected by bites. Damage types in `enhancedai:doesnt_trigger_bite` tag don't trigger biting mobs.
 		"Enable Biting mobs" = true
 		#Enhanced AI: Mobs.Enable Actual blindness. Makes mobs follow range actually affected by blindness effect. Only entity types in `enhancedai:mobs/blindness_range_multiplier` tag will be affected by this.
 		"Enable Actual blindness" = true
+		#Enhanced AI: Mobs.Enable Healed by snowballs. Mobs are healed when hit by snowballs. Only entity types in enhancedai:mobs/healed_by_snowballs tag are affected by this feature.
+		"Enable Healed by snowballs" = true
+		#Enhanced AI: Mobs.Enable Vehicle anti cheese. Allows mobs to break vehicles to escape.
+		"Enable Vehicle anti cheese" = true
 
 		[level_7.Mobs."Fire immune ticks"]
 			#Enhanced AI: Mobs.Fire immune ticks.Fire immune ticks. How many ticks in fire before setting an entity on fire? Vanilla is 1 for all entities except players where it's 20
@@ -8649,12 +8651,6 @@
 			# Range: 0.0 ~ 1.7976931348623157E308
 			"Vertical range per block" = 0.1
 
-		[level_7.Mobs.Anti-Cheese]
-			#Enhanced AI: Mobs.Anti-Cheese.Prevent riding vehicles. If true, entity types in the enhancedai:mobs/vehicle_anti_cheese/prevent_riding tag will not be able to mount vehicles in `enhancedai:mobs/vehicle_anti_cheese/valid_vehicles`.
-			"Prevent riding vehicles" = false
-			#Enhanced AI: Mobs.Anti-Cheese.Break vehicles. If true, entity types in the enhancedai:mobs/vehicle_anti_cheese/break_vehicle tag will get an AI to break vehicles in `enhancedai:mobs/vehicle_anti_cheese/valid_vehicles` tag.
-			"Break vehicles" = true
-
 		[level_7.Mobs."Teleport anti-cheese"]
 			#Enhanced AI: Mobs.Teleport anti-cheese.Chance. Chance for entity types in the enhancedai:mobs/teleport_anti_cheese/can_use tag to get the Teleport Anti-Cheese AI, teleporting the target near them after not being able to reach them. Entity types in the tag enhancedai:mobs/teleport_anti_cheese/cant_be_teleported can't be teleported
 			# Default: 1.0
@@ -8717,18 +8713,12 @@
 			[level_7.Mobs.Targeting."Better hurt by target"]
 				#Enhanced AI: Mobs.Targeting.Better hurt by target.Enable. Mobs will actually switch target when attacked unless it's the same or if the current one it's closer. Only entity types in the entity type tag `enhancedai:mobs/targeting/better_hurt_by` tag will be affected by this. Use the entity type tag `enhancedai:mobs/targeting/allow_target_switch` to allow more entity types to switch targets (e.g. creepers in vanilla can't switch targets).
 				Enable = true
-				#Enhanced AI: Mobs.Targeting.Better hurt by target.Player only. Setting this to true allows overriding target AI only for players.
-				"Player only" = false
 				#Enhanced AI: Mobs.Targeting.Better hurt by target.Prefer players. Mobs will prefer to attack players instead of other mobs (Note that 'Prevent infighting' should be disabled).
 				"Prefer players" = false
-				#Enhanced AI: Mobs.Targeting.Better hurt by target.Prevent infighting. Change for a mob to not attack other mobs when hit.
+				#Enhanced AI: Mobs.Targeting.Better hurt by target.Prevent infighting. Chance for a mob to not attack other mobs when hit.
 				# Default: 0.9
 				# Range: 0.0 ~ 1.0
 				"Prevent infighting" = 0.8
-				#Enhanced AI: Mobs.Targeting.Better hurt by target.Target chance. 1 in x chance every other tick for a mob to target a nearby entity. Vanilla is 10. Setting to 0 will make the mob instantly target entities. The higher the more time will take mobs to target entities.
-				# Default: 7
-				# Range: > -2147483648
-				"Target chance" = 5
 
 			[level_7.Mobs.Targeting.Alert]
 				#Enhanced AI: Mobs.Targeting.Alert.Range. Mobs in the entity type tag `enhancedai:mobs/targeting/alert_nearby` will alert nearby mobs in this range and target the player.
@@ -8743,6 +8733,12 @@
 			[level_7.Mobs.Targeting."Better nearby targeting"]
 				#Enhanced AI: Mobs.Targeting.Better nearby targeting.Enable. Mobs NearestAttackableTargetGoal will be replaced with mod's one for better configuration and targeting.
 				Enable = true
+				#Enhanced AI: Mobs.Targeting.Better nearby targeting.Player only. Setting this to true allows overriding target AI only for players.
+				"Player only" = false
+				#Enhanced AI: Mobs.Targeting.Better nearby targeting.Target chance. 1 in x chance every other tick for a mob to target a nearby entity. Vanilla is 10. Setting to 0 will make the mob instantly target entities. The higher the more time will take mobs to target entities.
+				# Default: 7
+				# Range: > -2147483648
+				"Target chance" = 7
 
 				[level_7.Mobs.Targeting."Better nearby targeting"."Neutral chances"]
 					#Enhanced AI: Mobs.Targeting.Better nearby targeting.Neutral chances.Easy/Peaceful.  Default: 0.15
@@ -8841,18 +8837,18 @@
 				"Attribute based" = true
 				#Enhanced AI: Mobs.Melee attacking.Attack speed.Maximum. The maximum attack speed a mob can attack with (in attacks per second, 2 is an attack every 0.5 seconds, 1.25 is an attack every 0.8s, 1 is an attack every 1s).
 				# Default: 4.0
-				# Range: 0.0 ~ 4.0
+				# Range: 0.009999999776482582 ~ 4.0
 				Maximum = 1.25
 
 				[level_7.Mobs."Melee attacking"."Attack speed".Multiplier]
 					#Enhanced AI: Mobs.Melee attacking.Attack speed.Multiplier.Easy/Peaceful.  Default: 0.25
-					# Range: 0.0 ~ 4.0
+					# Range: 0.01 ~ 4.0
 					"Easy/Peaceful" = 0.3
 					#Enhanced AI: Mobs.Melee attacking.Attack speed.Multiplier.Normal.  Default: 0.25
-					# Range: 0.0 ~ 4.0
+					# Range: 0.01 ~ 4.0
 					Normal = 0.3125
 					#Enhanced AI: Mobs.Melee attacking.Attack speed.Multiplier.Hard.  Default: 0.25
-					# Range: 0.0 ~ 4.0
+					# Range: 0.01 ~ 4.0
 					Hard = 0.3125
 
 		[level_7.Mobs.Swimmers]
@@ -9128,6 +9124,17 @@
 			# Range: 0.0 ~ 1.0
 			"Blindness range multiplier" = 0.15
 
+		[level_7.Mobs."Healed by snowballs"]
+			#Enhanced AI: Mobs.Healed by snowballs.Amount.  Default: 1.0
+			# Range: 0.0 ~ 1.7976931348623157E308
+			Amount = 1.0
+
+		[level_7.Mobs."Vehicle anti cheese"]
+			#Enhanced AI: Mobs.Vehicle anti cheese.Prevent riding vehicles. If true, entity types in the enhancedai:mobs/vehicle_anti_cheese/prevent_riding tag will not be able to mount vehicles in `enhancedai:mobs/vehicle_anti_cheese/valid_vehicles`.
+			"Prevent riding vehicles" = false
+			#Enhanced AI: Mobs.Vehicle anti cheese.Break vehicles. If true, entity types in the enhancedai:mobs/vehicle_anti_cheese/break_vehicle tag will get an AI to break vehicles in `enhancedai:mobs/vehicle_anti_cheese/valid_vehicles` tag.
+			"Break vehicles" = true
+
 	[level_7.Villagers]
 		#Enhanced AI: Villagers.Enable Villager alert protectors. Villagers will alert Iron Golems and Village Guards when panicking
 		"Enable Villager alert protectors" = true
@@ -9166,7 +9173,7 @@
 		[level_7.Bugs."Silverfish wake up friends"]
 			#Enhanced AI: Bugs.Silverfish wake up friends.Ticks after hurt to wake up friends. Vanilla is 20.
 			# Default: 10
-			# Range: > 0
+			# Range: > 1
 			"Ticks after hurt to wake up friends" = 10
 			#Enhanced AI: Bugs.Silverfish wake up friends.Chance to stop waking up friends. In vanilla everytime a silverfish is woken up there is 1 in 2 chance to stop waking up more silverfish. This changes the 1 in x chance.
 			# Default: 5
@@ -9244,19 +9251,12 @@
 				Maximum = 3.0
 
 	[level_7."Snow Golems"]
-		#Enhanced AI: Snow Golems.Enable Snow golems healed by snowballs. Snow golems are healed when hit by snowballs. Only entity types in enhancedai:snow_golem/healed_by_snowballs tag are affected by this feature.
-		"Enable Snow golems healed by snowballs" = true
 		#Enhanced AI: Snow Golems.Enable Snowballs invulnerability frames. Makes snowballs not trigger invulnerability frames.
 		"Enable Snowballs invulnerability frames" = true
 		#Enhanced AI: Snow Golems.Enable Snow golems freezing snowballs. Snow golems snowballs freeze entities hit. Only entity types in enhancedai:snow_golem/freezing_snowballs tag are affected by this feature.
 		"Enable Snow golems freezing snowballs" = true
 		#Enhanced AI: Snow Golems.Enable Snow golems damaging snowballs. Snow golems snowballs deal damage. Only entity types in enhancedai:snow_golem/damaging_snowballs tag are affected by this feature.
 		"Enable Snow golems damaging snowballs" = true
-
-		[level_7."Snow Golems"."Snow golems healed by snowballs"]
-			#Enhanced AI: Snow Golems.Snow golems healed by snowballs.Amount.  Default: 1.0
-			# Range: 0.0 ~ 1.7976931348623157E308
-			Amount = 1.0
 
 		[level_7."Snow Golems"."Snow golems freezing snowballs"]
 			#Enhanced AI: Snow Golems.Snow golems freezing snowballs.Ticks. How many ticks the entity hit is frozen for.
@@ -9288,13 +9288,13 @@
 		[level_7.Warden."Warden sonic boom range"]
 			#Enhanced AI: Warden.Warden sonic boom range.Range. Vanilla is 15 horizontal and 20 vertical
 			# Default: 50
-			# Range: > -2147483648
+			# Range: > 1
 			Range = 15
 
 		[level_7.Warden."Warden darkness range"]
 			#Enhanced AI: Warden.Warden darkness range.Range. Vanilla is 20
 			# Default: 50
-			# Range: > -2147483648
+			# Range: > 1
 			Range = 32
 
 	[level_7.Shulkers]

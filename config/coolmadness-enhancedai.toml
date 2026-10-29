@@ -454,8 +454,6 @@
 	[level_1.Mobs]
 		#Enhanced AI: Mobs.Enable Fire immune ticks. 
 		"Enable Fire immune ticks" = false
-		#Enhanced AI: Mobs.Enable MPR data pack. Enables a Mobs Properties Randomness data pack that adds even more buffs to mobs. Only gets enabled if MPR is installed
-		"Enable MPR data pack" = false
 		#Enhanced AI: Mobs.Enable Panic on fire. Makes mobs panic when on fire.
 		"Enable Panic on fire" = true
 		#Enhanced AI: Mobs.Enable Pathfinding. 
@@ -873,9 +871,13 @@
 			# Default: 0.07
 			# Range: 0.0 ~ 1.0
 			"Miner chance" = 0.0
-			#Enhanced AI: Mobs.Miner mobs.Tool requirement. NONE: No item is required. ANY_TOOL: Any item that can break blocks in the off-hand is required. CORRECT_TOOL_FOR_REQUIRED: The mob is able to mine any blocks that don't require a tool, and require a tool for blocks that require it (e.g. can always mine dirt but can't mine stone). CORRECT_TOOL_FOR_ANY_BLOCK: The mob can only mine blocks if the tool is the right one for the block (e.g. can mine dirt only with a shovel).
-			#Allowed Values: NONE, ANY_TOOL, CORRECT_TOOL_FOR_REQUIRED, CORRECT_TOOL_FOR_ANY_BLOCK
-			"Tool requirement" = "CORRECT_TOOL_FOR_REQUIRED"
+			#Enhanced AI: Mobs.Miner mobs.Tool requirement. Which tool the mob needs (in the off-hand by default) to mine blocks.
+			#NO_TOOL: Can mine any block, even with an empty hand.
+			#ANY_TOOL: Needs any tool (pickaxe, axe, shovel, hoe), then can mine any block (e.g. can mine stone with a shovel).
+			#HARVEST: Can mine any block that drops without a tool, but needs the correct tool for blocks that require it (e.g. can mine dirt, planks and glass with anything, stone only with a pickaxe).
+			#MATCHING_TOOL: Needs the tool that matches the block (e.g. dirt only with a shovel, planks only with an axe, stone only with a pickaxe). Blocks not in the block tag enhancedai:miner/has_correct_tool (e.g. glass, wool) can be mined with any tool.
+			#Allowed Values: NO_TOOL, ANY_TOOL, HARVEST, MATCHING_TOOL
+			"Tool requirement" = "HARVEST"
 			#Enhanced AI: Mobs.Miner mobs.Max y. Mobs can mine from the bottom of the world to this Y level.
 			# Default: 320
 			# Range: -512 ~ 1024
@@ -1795,8 +1797,6 @@
 	[level_2.Mobs]
 		#Enhanced AI: Mobs.Enable Fire immune ticks. 
 		"Enable Fire immune ticks" = true
-		#Enhanced AI: Mobs.Enable MPR data pack. Enables a Mobs Properties Randomness data pack that adds even more buffs to mobs. Only gets enabled if MPR is installed
-		"Enable MPR data pack" = false
 		#Enhanced AI: Mobs.Enable Panic on fire. Makes mobs panic when on fire.
 		"Enable Panic on fire" = true
 		#Enhanced AI: Mobs.Enable Pathfinding. 
@@ -2214,9 +2214,13 @@
 			# Default: 0.07
 			# Range: 0.0 ~ 1.0
 			"Miner chance" = 0.0
-			#Enhanced AI: Mobs.Miner mobs.Tool requirement. NONE: No item is required. ANY_TOOL: Any item that can break blocks in the off-hand is required. CORRECT_TOOL_FOR_REQUIRED: The mob is able to mine any blocks that don't require a tool, and require a tool for blocks that require it (e.g. can always mine dirt but can't mine stone). CORRECT_TOOL_FOR_ANY_BLOCK: The mob can only mine blocks if the tool is the right one for the block (e.g. can mine dirt only with a shovel).
-			#Allowed Values: NONE, ANY_TOOL, CORRECT_TOOL_FOR_REQUIRED, CORRECT_TOOL_FOR_ANY_BLOCK
-			"Tool requirement" = "CORRECT_TOOL_FOR_REQUIRED"
+			#Enhanced AI: Mobs.Miner mobs.Tool requirement. Which tool the mob needs (in the off-hand by default) to mine blocks.
+			#NO_TOOL: Can mine any block, even with an empty hand.
+			#ANY_TOOL: Needs any tool (pickaxe, axe, shovel, hoe), then can mine any block (e.g. can mine stone with a shovel).
+			#HARVEST: Can mine any block that drops without a tool, but needs the correct tool for blocks that require it (e.g. can mine dirt, planks and glass with anything, stone only with a pickaxe).
+			#MATCHING_TOOL: Needs the tool that matches the block (e.g. dirt only with a shovel, planks only with an axe, stone only with a pickaxe). Blocks not in the block tag enhancedai:miner/has_correct_tool (e.g. glass, wool) can be mined with any tool.
+			#Allowed Values: NO_TOOL, ANY_TOOL, HARVEST, MATCHING_TOOL
+			"Tool requirement" = "HARVEST"
 			#Enhanced AI: Mobs.Miner mobs.Max y. Mobs can mine from the bottom of the world to this Y level.
 			# Default: 320
 			# Range: -512 ~ 1024
@@ -3136,8 +3140,6 @@
 	[level_3.Mobs]
 		#Enhanced AI: Mobs.Enable Fire immune ticks. 
 		"Enable Fire immune ticks" = true
-		#Enhanced AI: Mobs.Enable MPR data pack. Enables a Mobs Properties Randomness data pack that adds even more buffs to mobs. Only gets enabled if MPR is installed
-		"Enable MPR data pack" = false
 		#Enhanced AI: Mobs.Enable Panic on fire. Makes mobs panic when on fire.
 		"Enable Panic on fire" = true
 		#Enhanced AI: Mobs.Enable Pathfinding. 
@@ -3555,9 +3557,13 @@
 			# Default: 0.07
 			# Range: 0.0 ~ 1.0
 			"Miner chance" = 0.0
-			#Enhanced AI: Mobs.Miner mobs.Tool requirement. NONE: No item is required. ANY_TOOL: Any item that can break blocks in the off-hand is required. CORRECT_TOOL_FOR_REQUIRED: The mob is able to mine any blocks that don't require a tool, and require a tool for blocks that require it (e.g. can always mine dirt but can't mine stone). CORRECT_TOOL_FOR_ANY_BLOCK: The mob can only mine blocks if the tool is the right one for the block (e.g. can mine dirt only with a shovel).
-			#Allowed Values: NONE, ANY_TOOL, CORRECT_TOOL_FOR_REQUIRED, CORRECT_TOOL_FOR_ANY_BLOCK
-			"Tool requirement" = "CORRECT_TOOL_FOR_REQUIRED"
+			#Enhanced AI: Mobs.Miner mobs.Tool requirement. Which tool the mob needs (in the off-hand by default) to mine blocks.
+			#NO_TOOL: Can mine any block, even with an empty hand.
+			#ANY_TOOL: Needs any tool (pickaxe, axe, shovel, hoe), then can mine any block (e.g. can mine stone with a shovel).
+			#HARVEST: Can mine any block that drops without a tool, but needs the correct tool for blocks that require it (e.g. can mine dirt, planks and glass with anything, stone only with a pickaxe).
+			#MATCHING_TOOL: Needs the tool that matches the block (e.g. dirt only with a shovel, planks only with an axe, stone only with a pickaxe). Blocks not in the block tag enhancedai:miner/has_correct_tool (e.g. glass, wool) can be mined with any tool.
+			#Allowed Values: NO_TOOL, ANY_TOOL, HARVEST, MATCHING_TOOL
+			"Tool requirement" = "HARVEST"
 			#Enhanced AI: Mobs.Miner mobs.Max y. Mobs can mine from the bottom of the world to this Y level.
 			# Default: 320
 			# Range: -512 ~ 1024
@@ -4477,8 +4483,6 @@
 	[level_4.Mobs]
 		#Enhanced AI: Mobs.Enable Fire immune ticks. 
 		"Enable Fire immune ticks" = true
-		#Enhanced AI: Mobs.Enable MPR data pack. Enables a Mobs Properties Randomness data pack that adds even more buffs to mobs. Only gets enabled if MPR is installed
-		"Enable MPR data pack" = false
 		#Enhanced AI: Mobs.Enable Panic on fire. Makes mobs panic when on fire.
 		"Enable Panic on fire" = true
 		#Enhanced AI: Mobs.Enable Pathfinding. 
@@ -4896,9 +4900,13 @@
 			# Default: 0.07
 			# Range: 0.0 ~ 1.0
 			"Miner chance" = 0.03
-			#Enhanced AI: Mobs.Miner mobs.Tool requirement. NONE: No item is required. ANY_TOOL: Any item that can break blocks in the off-hand is required. CORRECT_TOOL_FOR_REQUIRED: The mob is able to mine any blocks that don't require a tool, and require a tool for blocks that require it (e.g. can always mine dirt but can't mine stone). CORRECT_TOOL_FOR_ANY_BLOCK: The mob can only mine blocks if the tool is the right one for the block (e.g. can mine dirt only with a shovel).
-			#Allowed Values: NONE, ANY_TOOL, CORRECT_TOOL_FOR_REQUIRED, CORRECT_TOOL_FOR_ANY_BLOCK
-			"Tool requirement" = "CORRECT_TOOL_FOR_REQUIRED"
+			#Enhanced AI: Mobs.Miner mobs.Tool requirement. Which tool the mob needs (in the off-hand by default) to mine blocks.
+			#NO_TOOL: Can mine any block, even with an empty hand.
+			#ANY_TOOL: Needs any tool (pickaxe, axe, shovel, hoe), then can mine any block (e.g. can mine stone with a shovel).
+			#HARVEST: Can mine any block that drops without a tool, but needs the correct tool for blocks that require it (e.g. can mine dirt, planks and glass with anything, stone only with a pickaxe).
+			#MATCHING_TOOL: Needs the tool that matches the block (e.g. dirt only with a shovel, planks only with an axe, stone only with a pickaxe). Blocks not in the block tag enhancedai:miner/has_correct_tool (e.g. glass, wool) can be mined with any tool.
+			#Allowed Values: NO_TOOL, ANY_TOOL, HARVEST, MATCHING_TOOL
+			"Tool requirement" = "HARVEST"
 			#Enhanced AI: Mobs.Miner mobs.Max y. Mobs can mine from the bottom of the world to this Y level.
 			# Default: 320
 			# Range: -512 ~ 1024
@@ -5818,8 +5826,6 @@
 	[level_5.Mobs]
 		#Enhanced AI: Mobs.Enable Fire immune ticks. 
 		"Enable Fire immune ticks" = true
-		#Enhanced AI: Mobs.Enable MPR data pack. Enables a Mobs Properties Randomness data pack that adds even more buffs to mobs. Only gets enabled if MPR is installed
-		"Enable MPR data pack" = false
 		#Enhanced AI: Mobs.Enable Panic on fire. Makes mobs panic when on fire.
 		"Enable Panic on fire" = true
 		#Enhanced AI: Mobs.Enable Pathfinding. 
@@ -6237,9 +6243,13 @@
 			# Default: 0.07
 			# Range: 0.0 ~ 1.0
 			"Miner chance" = 0.07
-			#Enhanced AI: Mobs.Miner mobs.Tool requirement. NONE: No item is required. ANY_TOOL: Any item that can break blocks in the off-hand is required. CORRECT_TOOL_FOR_REQUIRED: The mob is able to mine any blocks that don't require a tool, and require a tool for blocks that require it (e.g. can always mine dirt but can't mine stone). CORRECT_TOOL_FOR_ANY_BLOCK: The mob can only mine blocks if the tool is the right one for the block (e.g. can mine dirt only with a shovel).
-			#Allowed Values: NONE, ANY_TOOL, CORRECT_TOOL_FOR_REQUIRED, CORRECT_TOOL_FOR_ANY_BLOCK
-			"Tool requirement" = "CORRECT_TOOL_FOR_REQUIRED"
+			#Enhanced AI: Mobs.Miner mobs.Tool requirement. Which tool the mob needs (in the off-hand by default) to mine blocks.
+			#NO_TOOL: Can mine any block, even with an empty hand.
+			#ANY_TOOL: Needs any tool (pickaxe, axe, shovel, hoe), then can mine any block (e.g. can mine stone with a shovel).
+			#HARVEST: Can mine any block that drops without a tool, but needs the correct tool for blocks that require it (e.g. can mine dirt, planks and glass with anything, stone only with a pickaxe).
+			#MATCHING_TOOL: Needs the tool that matches the block (e.g. dirt only with a shovel, planks only with an axe, stone only with a pickaxe). Blocks not in the block tag enhancedai:miner/has_correct_tool (e.g. glass, wool) can be mined with any tool.
+			#Allowed Values: NO_TOOL, ANY_TOOL, HARVEST, MATCHING_TOOL
+			"Tool requirement" = "HARVEST"
 			#Enhanced AI: Mobs.Miner mobs.Max y. Mobs can mine from the bottom of the world to this Y level.
 			# Default: 320
 			# Range: -512 ~ 1024
@@ -7159,8 +7169,6 @@
 	[level_6.Mobs]
 		#Enhanced AI: Mobs.Enable Fire immune ticks. 
 		"Enable Fire immune ticks" = true
-		#Enhanced AI: Mobs.Enable MPR data pack. Enables a Mobs Properties Randomness data pack that adds even more buffs to mobs. Only gets enabled if MPR is installed
-		"Enable MPR data pack" = false
 		#Enhanced AI: Mobs.Enable Panic on fire. Makes mobs panic when on fire.
 		"Enable Panic on fire" = true
 		#Enhanced AI: Mobs.Enable Pathfinding. 
@@ -7578,9 +7586,13 @@
 			# Default: 0.07
 			# Range: 0.0 ~ 1.0
 			"Miner chance" = 0.12
-			#Enhanced AI: Mobs.Miner mobs.Tool requirement. NONE: No item is required. ANY_TOOL: Any item that can break blocks in the off-hand is required. CORRECT_TOOL_FOR_REQUIRED: The mob is able to mine any blocks that don't require a tool, and require a tool for blocks that require it (e.g. can always mine dirt but can't mine stone). CORRECT_TOOL_FOR_ANY_BLOCK: The mob can only mine blocks if the tool is the right one for the block (e.g. can mine dirt only with a shovel).
-			#Allowed Values: NONE, ANY_TOOL, CORRECT_TOOL_FOR_REQUIRED, CORRECT_TOOL_FOR_ANY_BLOCK
-			"Tool requirement" = "CORRECT_TOOL_FOR_REQUIRED"
+			#Enhanced AI: Mobs.Miner mobs.Tool requirement. Which tool the mob needs (in the off-hand by default) to mine blocks.
+			#NO_TOOL: Can mine any block, even with an empty hand.
+			#ANY_TOOL: Needs any tool (pickaxe, axe, shovel, hoe), then can mine any block (e.g. can mine stone with a shovel).
+			#HARVEST: Can mine any block that drops without a tool, but needs the correct tool for blocks that require it (e.g. can mine dirt, planks and glass with anything, stone only with a pickaxe).
+			#MATCHING_TOOL: Needs the tool that matches the block (e.g. dirt only with a shovel, planks only with an axe, stone only with a pickaxe). Blocks not in the block tag enhancedai:miner/has_correct_tool (e.g. glass, wool) can be mined with any tool.
+			#Allowed Values: NO_TOOL, ANY_TOOL, HARVEST, MATCHING_TOOL
+			"Tool requirement" = "HARVEST"
 			#Enhanced AI: Mobs.Miner mobs.Max y. Mobs can mine from the bottom of the world to this Y level.
 			# Default: 320
 			# Range: -512 ~ 1024
@@ -8500,8 +8512,6 @@
 	[level_7.Mobs]
 		#Enhanced AI: Mobs.Enable Fire immune ticks. 
 		"Enable Fire immune ticks" = true
-		#Enhanced AI: Mobs.Enable MPR data pack. Enables a Mobs Properties Randomness data pack that adds even more buffs to mobs. Only gets enabled if MPR is installed
-		"Enable MPR data pack" = false
 		#Enhanced AI: Mobs.Enable Panic on fire. Makes mobs panic when on fire.
 		"Enable Panic on fire" = true
 		#Enhanced AI: Mobs.Enable Pathfinding. 
@@ -8919,9 +8929,13 @@
 			# Default: 0.07
 			# Range: 0.0 ~ 1.0
 			"Miner chance" = 0.2
-			#Enhanced AI: Mobs.Miner mobs.Tool requirement. NONE: No item is required. ANY_TOOL: Any item that can break blocks in the off-hand is required. CORRECT_TOOL_FOR_REQUIRED: The mob is able to mine any blocks that don't require a tool, and require a tool for blocks that require it (e.g. can always mine dirt but can't mine stone). CORRECT_TOOL_FOR_ANY_BLOCK: The mob can only mine blocks if the tool is the right one for the block (e.g. can mine dirt only with a shovel).
-			#Allowed Values: NONE, ANY_TOOL, CORRECT_TOOL_FOR_REQUIRED, CORRECT_TOOL_FOR_ANY_BLOCK
-			"Tool requirement" = "CORRECT_TOOL_FOR_REQUIRED"
+			#Enhanced AI: Mobs.Miner mobs.Tool requirement. Which tool the mob needs (in the off-hand by default) to mine blocks.
+			#NO_TOOL: Can mine any block, even with an empty hand.
+			#ANY_TOOL: Needs any tool (pickaxe, axe, shovel, hoe), then can mine any block (e.g. can mine stone with a shovel).
+			#HARVEST: Can mine any block that drops without a tool, but needs the correct tool for blocks that require it (e.g. can mine dirt, planks and glass with anything, stone only with a pickaxe).
+			#MATCHING_TOOL: Needs the tool that matches the block (e.g. dirt only with a shovel, planks only with an axe, stone only with a pickaxe). Blocks not in the block tag enhancedai:miner/has_correct_tool (e.g. glass, wool) can be mined with any tool.
+			#Allowed Values: NO_TOOL, ANY_TOOL, HARVEST, MATCHING_TOOL
+			"Tool requirement" = "HARVEST"
 			#Enhanced AI: Mobs.Miner mobs.Max y. Mobs can mine from the bottom of the world to this Y level.
 			# Default: 320
 			# Range: -512 ~ 1024

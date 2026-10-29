@@ -1,13 +1,3 @@
-# CoolMadness / Enhanced AI balance: 10 -> 4 player hearts across levels 1 -> 7.
-# L1: calm start; L2: smarter mobs; L3: rare specialists; L4: first sieges;
-# L5: combined threats; L6: relentless pursuit; L7: prepared endgame survival.
-# Leaders remain enabled at L1-L2 ONLY to suppress vanilla reinforcements; chance = 0.
-# Leaders gain 4x health and +10 armor from L3; their reinforcement budget is limited.
-# No death explosions, forced teleports or high-level levitation.
-# MPR pack and custom targeting stay disabled: their overrides are not stage-safe.
-# Generated 'Default' comments below describe upstream defaults, not these presets.
-# Restart the game/server after editing. Test with newly spawned mobs at each stage.
-# See docs/coolmadness-balance.md for the progression and playtest checklist.
 [level_1]
 	#Enhanced AI: Enable Animals. 
 	"Enable Animals" = true

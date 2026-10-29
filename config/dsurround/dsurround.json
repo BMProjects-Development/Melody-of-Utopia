@@ -1,4 +1,14 @@
 {
+  // General configuration options for the mod
+  "generalOptions": {
+    // Enable/disable chat window notification of newer updates available
+    // Default: true
+    "enableModUpdateChatMessage": true,
+    // Enable/disable registration of client side commands
+    // Default: true
+    // Changes take effect after restarting Minecraft
+    "registerCommands": true
+  },
   // Configuration options for modifying Minecraft's Sound System behavior
   "soundSystem": {
     // The number of sound channels to reserve for streaming sounds (music, biome sounds, records, etc.)
@@ -61,9 +71,6 @@
     // Enables replacement of thunder sounds with Dynamic Surroundings' version
     // Default: true
     "replaceThunderSounds": true,
-    // Enables playing sounds that are considered scary
-    // Default: true
-    "allowScarySounds": true,
     // Enables playing biome background music while in creative
     // Default: false
     "playBiomeMusicWhileCreative": false,
@@ -74,14 +81,26 @@
     // Default: true
     "remapSounds": true
   },
+  // Configuration options for content some players find frightening
+  "scaryContent": {
+    // Enables content that is considered scary: sounds marked as scary, and lightning
+    // Default: true
+    "allowScaryContent": true,
+    // Enable/disable lightning: branching bolts in place of vanilla's, flashes in the sky during thunderstorms, and their thunder. Off while scary content is off
+    // Default: true
+    "enableLightning": true
+  },
   // Configuration options for block effects
   "blockEffects": {
-    // Distance that will be scanned when generating block effects
-    // Range: 16 - 64, default: 32
+    // Radius around the player, in blocks, where block effects (waterfalls, steam, random block effects) are found and shown. Past 32, effects show farther than vanilla particles, at more cost.
+    // Range: 16 - 64, default: 40
     "blockEffectRange": 32,
     // Enable/disable steam column effect when liquids are adjacent to hot sources, like lava and magma
     // Default: true
     "steamColumnEnabled": true,
+    // Enable/disable little flames burning in the eyes of skeleton skulls placed in the world (blue soul fire for wither skeleton skulls)
+    // Default: true
+    "skullFlamesEnabled": true,
     // Enable/disable bubble columns generated underwater
     // Default: true
     "bubbleColumnEnabled": true,
@@ -112,7 +131,7 @@
     // Enable/disable flame jets over lava and nether wart
     // Default: true
     "enableFlameJets": true,
-    // Enable/disable the flicker of flame jets' light on their surroundings
+    // Enable/disable the flicker of flame jets' and burning mobs' light on their surroundings
     // Default: true
     "enableLight": true
   },
@@ -131,7 +150,7 @@
   // Configuration options for entity effects
   "entityEffects": {
     // The maximum range at which entity special effects are applied
-    // Range: 16 - 64, default: 24
+    // Range: 16 - 64, default: 32
     "entityEffectRange": 24,
     // Enable/disable bow pull sound effect
     // Default: true
@@ -139,18 +158,39 @@
     // Enable/disable breath effect in cold biomes and underwater
     // Default: true
     "enableBreathEffect": true,
+    // Enable/disable breath from animals (cows, sheep, horses, wolves...) near you, along with the breath effect
+    // Default: true
+    "enableAnimalBreath": true,
     // Enable/disable player toolbar sound effects
     // Default: true
     "enablePlayerToolbarEffect": true,
-    // Enable/disable sound effects for blocks on the toolbar
-    // Default: false
-    "enableToolbarBlockSounds": false,
     // Enable/disable item swing sound effects from players and mobs
     // Default: true
     "enableSwingEffect": true,
+    // Enable/disable a breath when you jump, heard by you only
+    // Default: false
+    "enableJumpSound": false,
     // Enable/disable sound effect when walking through dense brush
     // Default: true
-    "enableBrushStepEffect": true
+    "enableBrushStepEffect": true,
+    // Enable/disable flames like a flame jet's on burning mobs, in place of vanilla's flat fire. Vanilla's fire stays past the entity effect range, with Particles on Minimal and while a shader pack is in use
+    // Default: true
+    "enableBurningEffect": true,
+    // Enable/disable dark mist where a mob's body vanishes when it dies, in place of vanilla's white puffs
+    // Default: true
+    "enableDeathPuffs": true,
+    // Enable/disable numbers popping off mobs and players when their health changes: red for damage, green for healing
+    // Default: true
+    "enableDamagePopoffs": true,
+    // Enable/disable a comic book word over a heavy blow's number
+    // Default: true
+    "showCritWords": true,
+    // Enable/disable footprints left by players and mobs walking on soft ground: dirt, sand, gravel, snow, mud
+    // Default: true
+    "enableFootprints": true,
+    // The look of players' footprints
+    // Values: SHOE, SQUARE, HORSESHOE, BIRD, PAW, SQUARE_SOLID, LOWRES_SQUARE, default: "SQUARE"
+    "footprintStyle": "SQUARE"
   },
   // Configuration options for footstep accent effects
   "footstepAccents": {
@@ -236,12 +276,12 @@
     // Range: 25 - 100, default: 100
     "precipitationDensity": 100,
     // How far from the player, in blocks, particle rain, snow and dust are drawn
-    // Range: 8 - 32, default: 12
+    // Range: 8 - 32, default: 14
     "precipitationRange": 12,
     // How big particle rain drops are drawn, as a percent of their usual size
     // Range: 50 - 250, default: 100
     "rainDropScale": 100,
-    // How blue particle rain is: 0 is a nearly colourless pale grey, 100 a deep blue
+    // How blue particle rain is: 0 is a nearly colorless pale gray, 100 a deep blue
     // Range: 0 - 100, default: 15
     "rainTint": 15,
     // How big particle snowflakes are drawn, as a percent of their usual size
@@ -267,7 +307,13 @@
     "enableWindowFrost": true,
     // Mist lying low over the ground in swamps and eerie biomes: off, or how finely it is drawn. Fast costs least; Fabulous costs several times Fancy
     // Values: NONE, FAST, FANCY, FABULOUS, default: "FANCY"
-    "groundFogQuality": "FANCY"
+    "groundFogQuality": "FANCY",
+    // Clouds that change with the weather: scattered puffs that build up through fair afternoons, a low dark deck in a storm, towering in a thunderstorm. Drawn in place of vanilla's clouds
+    // Default: true
+    "enableDynamicClouds": true,
+    // How far dynamic clouds reach, in chunks, whatever the render distance
+    // Range: 8 - 32, default: 24
+    "cloudDistance": 24
   },
   // Configuration options for fog effects
   "fogOptions": {
@@ -307,31 +353,24 @@
     "reduceWaitTime": 0
   },
   // Configuration options for modifying diagnostic behavior
-  "logging": {
+  "diagnostics": {
     // Enables/disables debug logging of the mod
     // Default: false
     "enableDebugLogging": false,
     // Bitmask for toggling various debug traces
     // Default: 0
     "traceMask": 0,
-    // Enable/disable chat window notification of newer updates available
-    // Default: true
-    "enableModUpdateChatMessage": true,
     // Enable/disable filtering display of tags in the diagnostics overlay
     // Default: true
     "filteredTagView": true,
-    // Enable/disable registration of client side commands
-    // Default: true
-    // Changes take effect after restarting Minecraft
-    "registerCommands": true,
     // Play your own Simple Voice Chat voice back to you, with enhanced sound processing, for testing
     // Default: false
-    "voiceChatHearSelf": false
-  },
-  // Configuration options for other things
-  "otherOptions": {
-    // Enable/disable playing random sound at the Minecraft finish loading to main screen
-    // Default: true
-    "playRandomSoundOnStartup": true
+    "voiceChatHearSelf": false,
+    // Fixes for problems other mods cause, each of which can be turned off should it cause a problem of its own
+    "guards": {
+      // Put back the drawing state another mod's particle changes while Minecraft's particles are drawn, which draws them as squares, and draw that particle on its own. Turn off if it causes a problem
+      // Default: true
+      "repairParticleBatches": true
+    }
   }
 }
