@@ -2414,7 +2414,7 @@
 			id: "55BC1E74DE7C0F2C"
 			tasks: [{
 				id: "2FB7FA90E8CE2673"
-				item: { components: { "minecraft:custom_model_data": 1, "minecraft:potion_contents": { custom_effects: [ { duration: 3600, id: "minecraft:speed", "neoforge:cures": [ "milk", "protected_by_totem" ], show_icon: 1b }, { duration: 1, id: "minecraft:instant_health", "neoforge:cures": [ "milk", "protected_by_totem" ], show_icon: 1b }, { duration: 3600, id: "minecraft:strength", "neoforge:cures": [ "milk", "protected_by_totem" ], show_icon: 1b } ] } }, count: 1, id: "herbalbrews:flask" }
+				item: { components: { "minecraft:custom_model_data": 1, "minecraft:potion_contents": { custom_effects: [ { duration: 3600, id: "minecraft:speed", "neoforge:cures": [ "protected_by_totem", "milk" ], show_icon: 1b }, { duration: 1, id: "minecraft:instant_health", "neoforge:cures": [ "protected_by_totem", "milk" ], show_icon: 1b }, { duration: 3600, id: "minecraft:strength", "neoforge:cures": [ "protected_by_totem", "milk" ], show_icon: 1b } ] } }, count: 1, id: "herbalbrews:flask" }
 				type: "item"
 			}]
 			x: 12.5d
