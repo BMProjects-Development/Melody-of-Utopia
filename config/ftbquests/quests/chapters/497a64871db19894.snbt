@@ -73,9 +73,15 @@
 			dependencies: ["305AC21BEA05ECB8"]
 			id: "3B252282D0772E56"
 			tasks: [{
-				id: "110731FCA3C5CD42"
-				item: { count: 1, id: "farm_and_charm:lettuce_seeds" }
-				type: "item"
+				icon: {
+					id: "farm_and_charm:wild_lettuce"
+				}
+				id: "05D7481F24BCAFCF"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "farm_and_charm:wild_lettuce"
+				type: "observation"
 			}]
 			x: 7.5d
 			y: 2.0d
@@ -106,9 +112,15 @@
 			dependencies: ["305AC21BEA05ECB8"]
 			id: "3F86E9977AB93A2F"
 			tasks: [{
-				id: "62FAC9B5497CE99B"
-				item: { count: 1, id: "farm_and_charm:tomato_seeds" }
-				type: "item"
+				icon: {
+					id: "farm_and_charm:wild_tomatoes"
+				}
+				id: "2BBE7CC4E967C152"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "farm_and_charm:wild_tomatoes"
+				type: "observation"
 			}]
 			x: 7.5d
 			y: -2.0d
@@ -128,9 +140,15 @@
 			dependencies: ["305AC21BEA05ECB8"]
 			id: "13C67581BA01DF68"
 			tasks: [{
-				id: "61593E3D3E22061E"
-				item: { count: 1, id: "farm_and_charm:strawberry_seeds" }
-				type: "item"
+				icon: {
+					id: "farm_and_charm:wild_strawberries"
+				}
+				id: "2E2BEC68ED9F412D"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "farm_and_charm:wild_strawberries"
+				type: "observation"
 			}]
 			x: 6.0d
 			y: -2.0d
@@ -150,9 +168,15 @@
 			dependencies: ["305AC21BEA05ECB8"]
 			id: "127FC8DDDC0239D3"
 			tasks: [{
-				id: "4765D7642A7622B6"
-				item: { count: 1, id: "farm_and_charm:kernels" }
-				type: "item"
+				icon: {
+					id: "farm_and_charm:wild_corn"
+				}
+				id: "363F06D37E746684"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "farm_and_charm:wild_corn"
+				type: "observation"
 			}]
 			x: 4.5d
 			y: -2.0d
@@ -172,9 +196,15 @@
 			dependencies: ["305AC21BEA05ECB8"]
 			id: "5A40CFEDE7FA9732"
 			tasks: [{
-				id: "1D586D0EBAFB1F2A"
-				item: { count: 1, id: "farm_and_charm:oat_seeds" }
-				type: "item"
+				icon: {
+					id: "farm_and_charm:wild_oat"
+				}
+				id: "6E8405646662E199"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "farm_and_charm:wild_oat"
+				type: "observation"
 			}]
 			x: 3.0d
 			y: 0.0d
@@ -194,9 +224,15 @@
 			dependencies: ["305AC21BEA05ECB8"]
 			id: "76CBEF5B3CDC5FDC"
 			tasks: [{
-				id: "13544B1A418163DD"
-				item: { count: 1, id: "farm_and_charm:barley_seeds" }
-				type: "item"
+				icon: {
+					id: "farm_and_charm:wild_barley"
+				}
+				id: "3264810D74C873E4"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "farm_and_charm:wild_barley"
+				type: "observation"
 			}]
 			x: 6.0d
 			y: 2.0d
@@ -587,7 +623,7 @@
 				type: "item"
 			}]
 			x: 0.0d
-			y: 6.0d
+			y: 3.0d
 		}
 		{
 			dependencies: ["7DFE1D5740737F03"]
@@ -728,6 +764,9 @@
 			}
 			id: "67CC1944400A2199"
 			tasks: [{
+				icon: {
+					id: "herbalbrews:wild_coffee_plant"
+				}
 				id: "17A5C3DFAF09C400"
 				observation_type: "block"
 				observe_type: 0
@@ -745,6 +784,9 @@
 			}
 			id: "17B086528653F2C0"
 			tasks: [{
+				icon: {
+					id: "herbalbrews:lavender"
+				}
 				id: "3AD2C724092CE1DB"
 				observation_type: "block"
 				observe_type: 0
@@ -762,6 +804,9 @@
 			}
 			id: "337F7603BB6FB50A"
 			tasks: [{
+				icon: {
+					id: "herbalbrews:wild_yerba_mate_plant"
+				}
 				id: "6575BE9C0087A975"
 				observation_type: "block"
 				observe_type: 0
@@ -779,6 +824,9 @@
 			}
 			id: "53BC5CF6DFEE5E1D"
 			tasks: [{
+				icon: {
+					id: "herbalbrews:wild_rooibos_plant"
+				}
 				id: "23FD684835181F43"
 				observation_type: "block"
 				observe_type: 0
@@ -796,6 +844,9 @@
 			}
 			id: "74374553E86B3907"
 			tasks: [{
+				icon: {
+					id: "farm_and_charm:wild_onions"
+				}
 				id: "10D81900A4A45D42"
 				observation_type: "block"
 				observe_type: 0
@@ -824,6 +875,9 @@
 			}
 			id: "0D01E0BD98D106DA"
 			tasks: [{
+				icon: {
+					id: "minecraft:cookie"
+				}
 				id: "4284F81EF0EF2BCE"
 				observation_type: "block"
 				observe_type: 0
@@ -841,6 +895,9 @@
 			}
 			id: "506CB30FE168228E"
 			tasks: [{
+				icon: {
+					id: "farm_and_charm:wild_beetroots"
+				}
 				id: "73B46450DE8FEBEF"
 				observation_type: "block"
 				observe_type: 0
@@ -858,6 +915,9 @@
 			}
 			id: "7DFE1D5740737F03"
 			tasks: [{
+				icon: {
+					id: "farm_and_charm:wild_carrots"
+				}
 				id: "5EFA83DD1459189F"
 				observation_type: "block"
 				observe_type: 0
@@ -875,6 +935,9 @@
 			}
 			id: "34BB403B5E93B0E9"
 			tasks: [{
+				icon: {
+					id: "farm_and_charm:wild_potatoes"
+				}
 				id: "579C355475A04389"
 				observation_type: "block"
 				observe_type: 0
@@ -883,7 +946,7 @@
 				type: "observation"
 			}]
 			x: 0.0d
-			y: 3.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["305AC21BEA05ECB8"]
@@ -895,6 +958,9 @@
 			}
 			id: "53D1CA1D7B3A7118"
 			tasks: [{
+				icon: {
+					id: "caupona:wolfberries"
+				}
 				id: "5F2809D1A7F9DBC5"
 				observation_type: "block"
 				observe_type: 0
@@ -915,6 +981,9 @@
 			}
 			id: "3C9000220A78AC52"
 			tasks: [{
+				icon: {
+					id: "starcatcher:glowing_bobber"
+				}
 				id: "7382062DC31020E3"
 				observation_type: "block"
 				observe_type: 0
@@ -932,6 +1001,9 @@
 			}
 			id: "70B710BA389AB2BA"
 			tasks: [{
+				icon: {
+					id: "vinery:apple_tree_sapling"
+				}
 				id: "207759637389C4D8"
 				observation_type: "block"
 				observe_type: 0
@@ -949,6 +1021,9 @@
 			}
 			id: "732CEB21CBD1ADB0"
 			tasks: [{
+				icon: {
+					id: "vinery:dark_cherry_sapling"
+				}
 				id: "3E464B88CB468A42"
 				observation_type: "block"
 				observe_type: 0
@@ -969,6 +1044,9 @@
 			}
 			id: "02B4C6F460AFAF53"
 			tasks: [{
+				icon: {
+					id: "minecraft:sugar_cane"
+				}
 				id: "3B4E1777BF493102"
 				observation_type: "block"
 				observe_type: 0
