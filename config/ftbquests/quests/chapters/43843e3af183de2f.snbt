@@ -760,17 +760,6 @@
 		}
 		{
 			dependencies: ["55F36D23015435B6"]
-			id: "533230F66EF4D121"
-			tasks: [{
-				id: "0A0D3BE2488A2CAF"
-				item: { count: 1, id: "minecraft:campfire" }
-				type: "item"
-			}]
-			x: 11.0d
-			y: -3.5d
-		}
-		{
-			dependencies: ["55F36D23015435B6"]
 			id: "1304AF22BD6EC85E"
 			tasks: [{
 				id: "7C7035FD6137FD27"
@@ -924,6 +913,9 @@
 			dependencies: ["55F36D23015435B6"]
 			id: "4F4B2896418668DB"
 			tasks: [{
+				icon: {
+					id: "ecologics:coconut_seedling"
+				}
 				id: "547E5FF263B87CFF"
 				observation_type: "block"
 				observe_type: 0
@@ -1937,7 +1929,10 @@
 			y: -8.0d
 		}
 		{
-			dependencies: ["6A57D75874EEFF85"]
+			dependencies: [
+				"6A57D75874EEFF85"
+				"44D6B1C70CE5D71D"
+			]
 			id: "0FBDE9C52297C5BD"
 			tasks: [{
 				id: "00923854BD75309E"
@@ -2542,6 +2537,18 @@
 			}]
 			x: -1.5d
 			y: -12.5d
+		}
+		{
+			dependencies: ["55F36D23015435B6"]
+			hide_dependent_lines: true
+			id: "533230F66EF4D121"
+			tasks: [{
+				id: "0A0D3BE2488A2CAF"
+				item: { count: 1, id: "minecraft:campfire" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: -3.5d
 		}
 	]
 }
