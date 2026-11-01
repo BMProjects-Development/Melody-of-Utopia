@@ -240,8 +240,8 @@
 				item: { count: 1, id: "brewery:whiskey_ak" }
 				type: "item"
 			}]
-			x: 7.5d
-			y: -1.5d
+			x: 5.5d
+			y: -2.5d
 		}
 		{
 			dependencies: [
@@ -282,8 +282,8 @@
 				item: { count: 1, id: "brewery:whiskey_jamesons_malt" }
 				type: "item"
 			}]
-			x: 5.5d
-			y: -2.5d
+			x: 7.5d
+			y: -1.5d
 		}
 		{
 			dependencies: ["7602B74C20CBFF0E"]
@@ -440,8 +440,8 @@
 				item: { count: 1, id: "vinery:red_taiga_grapejuice" }
 				type: "item"
 			}]
-			x: 1.0d
-			y: 9.5d
+			x: 2.0d
+			y: 8.5d
 		}
 		{
 			dependencies: ["1061D561DD160F2F"]
@@ -451,8 +451,8 @@
 				item: { count: 1, id: "vinery:white_taiga_grapejuice" }
 				type: "item"
 			}]
-			x: 2.0d
-			y: 8.5d
+			x: 1.0d
+			y: 9.5d
 		}
 		{
 			dependencies: ["1061D561DD160F2F"]
@@ -462,7 +462,7 @@
 				item: { count: 1, id: "vinery:red_jungle_grapejuice" }
 				type: "item"
 			}]
-			x: 2.0d
+			x: -2.0d
 			y: 6.5d
 		}
 		{
@@ -484,7 +484,7 @@
 				item: { count: 1, id: "vinery:red_savanna_grapejuice" }
 				type: "item"
 			}]
-			x: -2.0d
+			x: 2.0d
 			y: 6.5d
 		}
 		{
