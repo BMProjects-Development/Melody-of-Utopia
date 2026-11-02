@@ -1,17 +1,11 @@
 #Broadcast accepted POI coordinates in server chat for debugging.
 structureDebugBroadcastEnabled = false
-#Emit detailed accepted/rejected structure placement logs.
-structureVerboseLogsEnabled = false
 #Master toggle for Sky Archipelago structure debug output (verbose placement logs + debug broadcasts).
 structureDebugEnabled = false
 #Place category-colored wool pillars and log coordinates for structure generation attempts.
 structureAttemptPillarsEnabled = false
 #Experimental: retain only a verified native start-to-portal path when fitting strongholds on islands.
 strongholdCompactMode = false
-#Suppress per-structure verbose logs for SMALL LAND placements; aggregate summary still records them.
-suppressSmallLandVerboseLogs = false
-#When enabled, only emit verbose logs related to UNDERGROUND structure placement.
-undergroundVerboseOnly = false
 #Emit periodic worldgen cache metrics (hit/miss/eviction age) for tuning cache unload behavior.
 cacheMetricsLogsEnabled = false
 #Emit periodic worldgen performance metrics. Intended for profiling; includes terrain and structure timings.
@@ -52,3 +46,7 @@ structurePlacementCrashShieldStrict = false
 # Default: 30
 # Range: 1 ~ 3600
 structurePlacementCrashShieldRateLimitSeconds = 30
+#Place river debug wool pillars: blue lake centers, cyan channel centerlines, and white waterfall lips.
+riverDebugPillarsEnabled = false
+#Emit the first 96 slow cold-worldgen events (terrain, river planning, and column resolution). Enable only while diagnosing new-world startup stalls.
+worldgenStartupDiagnosticsEnabled = false

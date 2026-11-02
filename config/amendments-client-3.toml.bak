@@ -135,3 +135,7 @@
 	[projectiles.dragon_fireball]
 		#Makes dragon's breath particles emissive to better match new visuals
 		dragon_breath_emissive = true
+
+[buckets]
+	#Axolotl buckets show the color of the axolotl inside
+	axolotl_variants = true
