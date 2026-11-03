@@ -41,7 +41,7 @@
 	#Show item durability bar
 	armBars = false
 	#Move all items at once or each one
-	moveAll = true
+	moveAll = false
 	#Show/Hide empty slot icon
 	showEmpty = true
 	#Show overall count of items in main/off hand
@@ -105,15 +105,15 @@
 	armValign = "BOTTOM"
 	#Armor HUD horizontal align
 	#Allowed Values: LEFT, MIDDLE, RIGHT
-	armHalign = "MIDDLE"
+	armHalign = "LEFT"
 	#Armor HUD position (X)
 	# Default: 0
 	# Range: -9999 ~ 9999
-	xArmPos = 0
+	xArmPos = 122
 	#Armor HUD position (Y)
 	# Default: 70
 	# Range: -9999 ~ 9999
-	yArmPos = 72
+	yArmPos = 70
 	#Potion HUD vertical align
 	#Allowed Values: TOP, CENTER, BOTTOM
 	potValign = "TOP"
@@ -123,120 +123,120 @@
 	#Potion HUD position (X)
 	# Default: 20
 	# Range: -9999 ~ 9999
-	xPotionPos = 20
+	xPotionPos = 0
 	#Potion HUD position (Y)
 	# Default: 20
 	# Range: -9999 ~ 9999
-	yPotionPos = 20
+	yPotionPos = 16
 	#Helmet position (X)
 	# Default: 103
 	# Range: -9999 ~ 9999
-	helmPosX = 103
+	helmPosX = 157
 	#Helmet position (Y)
 	# Default: 54
 	# Range: -9999 ~ 9999
-	helmPosY = 54
+	helmPosY = 35
 	#Chestplate position (X)
 	# Default: 103
 	# Range: -9999 ~ 9999
-	chestPosX = 103
+	chestPosX = 157
 	#Chestplate position (Y)
 	# Default: 37
 	# Range: -9999 ~ 9999
-	chestPosY = 37
+	chestPosY = 18
 	#Leggings position (X)
 	# Default: -103
 	# Range: -9999 ~ 9999
-	legPosX = -103
+	legPosX = 189
 	#Leggings position (Y)
 	# Default: 54
 	# Range: -9999 ~ 9999
-	legPosY = 54
+	legPosY = 35
 	#Boots position (X)
 	# Default: -103
 	# Range: -9999 ~ 9999
-	bootPosX = -103
+	bootPosX = 189
 	#Boots position (Y)
 	# Default: 37
 	# Range: -9999 ~ 9999
-	bootPosY = 37
+	bootPosY = 18
 	#MainHand position (X)
 	# Default: 103
 	# Range: -9999 ~ 9999
-	mainPosX = 103
+	mainPosX = 157
 	#MainHand position (Y)
 	# Default: 71
 	# Range: -9999 ~ 9999
-	mainPosY = 71
+	mainPosY = 52
 	#OffHand position (X)
 	# Default: -103
 	# Range: -9999 ~ 9999
-	offPosX = -103
+	offPosX = 189
 	#OffHand position (Y)
 	# Default: 71
 	# Range: -9999 ~ 9999
-	offPosY = 71
+	offPosY = 52
 	#Arrows position (X)
 	# Default: 103
 	# Range: -9999 ~ 9999
-	arrPosX = 103
+	arrPosX = 130
 	#Arrows position (Y)
 	# Default: 20
 	# Range: -9999 ~ 9999
-	arrPosY = 20
+	arrPosY = 18
 	#InvIcon position (X)
 	# Default: -103
 	# Range: -9999 ~ 9999
-	invPosX = -103
+	invPosX = 155
 	#InvIcon position (Y)
 	# Default: 20
 	# Range: -9999 ~ 9999
-	invPosY = 20
+	invPosY = 18
 	#Helmet horizontal align
 	#Allowed Values: LEFT, MIDDLE, RIGHT
-	helmHal = "MIDDLE"
+	helmHal = "LEFT"
 	#Helmet vertical align
 	#Allowed Values: TOP, CENTER, BOTTOM
 	helmVal = "BOTTOM"
 	#Chestplate horizontal align
 	#Allowed Values: LEFT, MIDDLE, RIGHT
-	chestHal = "MIDDLE"
+	chestHal = "LEFT"
 	#Chestplate vertical align
 	#Allowed Values: TOP, CENTER, BOTTOM
 	chestVal = "BOTTOM"
 	#Leggings horizontal align
 	#Allowed Values: LEFT, MIDDLE, RIGHT
-	legHal = "MIDDLE"
+	legHal = "RIGHT"
 	#Leggings vertical align
 	#Allowed Values: TOP, CENTER, BOTTOM
 	legVal = "BOTTOM"
 	#Boots horizontal align
 	#Allowed Values: LEFT, MIDDLE, RIGHT
-	bootHal = "MIDDLE"
+	bootHal = "RIGHT"
 	#Boots vertical align
 	#Allowed Values: TOP, CENTER, BOTTOM
 	bootVal = "BOTTOM"
 	#MainHand horizontal align
 	#Allowed Values: LEFT, MIDDLE, RIGHT
-	mainHal = "MIDDLE"
+	mainHal = "LEFT"
 	#MainHand vertical align
 	#Allowed Values: TOP, CENTER, BOTTOM
 	mainVal = "BOTTOM"
 	#OffHand horizontal align
 	#Allowed Values: LEFT, MIDDLE, RIGHT
-	offHal = "MIDDLE"
+	offHal = "RIGHT"
 	#OffHand vertical align
 	#Allowed Values: TOP, CENTER, BOTTOM
 	offVal = "BOTTOM"
 	#Arrows horizontal align
 	#Allowed Values: LEFT, MIDDLE, RIGHT
-	arrHal = "MIDDLE"
+	arrHal = "LEFT"
 	#Arrows vertical align
 	#Allowed Values: TOP, CENTER, BOTTOM
 	arrVal = "BOTTOM"
 	#InvIcon horizontal align
 	#Allowed Values: LEFT, MIDDLE, RIGHT
-	invHal = "MIDDLE"
+	invHal = "RIGHT"
 	#InvIcon vertical align
 	#Allowed Values: TOP, CENTER, BOTTOM
 	invVal = "BOTTOM"
