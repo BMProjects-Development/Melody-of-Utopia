@@ -10,13 +10,14 @@
 	id: "7E99BD5DF271AE39"
 	images: [{
 		click_action: "none:"
+		dependency: "21C34B171E4AC939"
 		height: 15.0d
 		id: "1E440D49BBA07340"
 		image: "geore:block/tungsten_cluster"
 		rotation: 0.0d
 		width: 15.0d
 		x: 0.0d
-		y: 0.0d
+		y: -0.5d
 	}]
 	order_index: 0
 	quest_links: [ ]
@@ -60,8 +61,8 @@
 					type: "item"
 				}
 			]
-			x: -1.5d
-			y: 5.5d
+			x: -2.0d
+			y: 5.0d
 		}
 		{
 			dependencies: ["21C34B171E4AC939"]
@@ -93,7 +94,7 @@
 				}
 			]
 			x: 0.0d
-			y: 5.5d
+			y: 5.0d
 		}
 		{
 			dependencies: ["21C34B171E4AC939"]
@@ -134,8 +135,8 @@
 					type: "item"
 				}
 			]
-			x: 1.5d
-			y: 5.5d
+			x: 2.0d
+			y: 5.0d
 		}
 		{
 			dependencies: ["21C34B171E4AC939"]
@@ -166,8 +167,8 @@
 					type: "item"
 				}
 			]
-			x: 2.5d
-			y: 3.5d
+			x: 4.5d
+			y: 2.5d
 		}
 		{
 			dependencies: ["21C34B171E4AC939"]
@@ -186,11 +187,10 @@
 					type: "item"
 				}
 				{
-					count: 2
-					id: "487BE8391E05F1C6"
+					id: "2CED55E998885DF3"
 					item: {
 						count: 1
-						id: "minecraft:golden_apple"
+						id: "sophisticatedstorage:iron_to_gold_tier_upgrade"
 					}
 					type: "item"
 				}
@@ -209,8 +209,8 @@
 					type: "item"
 				}
 			]
-			x: 3.0d
-			y: 4.5d
+			x: 3.5d
+			y: 4.0d
 		}
 		{
 			dependencies: ["21C34B171E4AC939"]
@@ -241,8 +241,8 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: 3.0d
+			x: 5.5d
+			y: 0.5d
 		}
 		{
 			dependencies: ["21C34B171E4AC939"]
@@ -284,8 +284,8 @@
 					type: "item"
 				}
 			]
-			x: -2.5d
-			y: 3.5d
+			x: -4.5d
+			y: 2.5d
 		}
 		{
 			dependencies: ["21C34B171E4AC939"]
@@ -316,8 +316,8 @@
 					type: "item"
 				}
 			]
-			x: -4.0d
-			y: 3.0d
+			x: -5.5d
+			y: 0.5d
 		}
 		{
 			dependencies: ["21C34B171E4AC939"]
@@ -358,8 +358,8 @@
 					type: "item"
 				}
 			]
-			x: -3.0d
-			y: 4.5d
+			x: -3.5d
+			y: 4.0d
 		}
 		{
 			dependencies: ["21C34B171E4AC939"]
@@ -383,8 +383,8 @@
 				item: { count: 1, id: "geore:uranium_shard" }
 				type: "item"
 			}]
-			x: -3.0d
-			y: 1.0d
+			x: -2.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["21C34B171E4AC939"]
@@ -407,8 +407,8 @@
 				item: { count: 1, id: "geore:uraninite_shard" }
 				type: "item"
 			}]
-			x: -2.0d
-			y: 2.0d
+			x: -3.0d
+			y: 1.5d
 		}
 		{
 			dependencies: ["21C34B171E4AC939"]
@@ -426,13 +426,21 @@
 				type: "item"
 			}]
 			size: 1.0d
-			tasks: [{
-				id: "52FCB08F871578B9"
-				item: { count: 1, id: "geore:lead_shard" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "52FCB08F871578B9"
+					item: { count: 1, id: "geore:lead_shard" }
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "5F4E3FEFEDEB1007"
+					item: { count: 1, id: "ytech:lead_ingot" }
+					type: "item"
+				}
+			]
 			x: -1.5d
-			y: -3.5d
+			y: -4.5d
 		}
 		{
 			dependencies: ["21C34B171E4AC939"]
@@ -463,8 +471,8 @@
 					type: "item"
 				}
 			]
-			x: 1.5d
-			y: -3.5d
+			x: 1.0d
+			y: -4.5d
 		}
 		{
 			dependencies: ["21C34B171E4AC939"]
@@ -489,7 +497,7 @@
 				type: "item"
 			}]
 			x: -2.5d
-			y: -2.0d
+			y: -3.0d
 		}
 		{
 			dependencies: ["21C34B171E4AC939"]
@@ -507,13 +515,21 @@
 				type: "item"
 			}]
 			size: 1.0d
-			tasks: [{
-				id: "071868C5652A52D7"
-				item: { count: 1, id: "geore:tin_shard" }
-				type: "item"
-			}]
-			x: 0.0d
-			y: -4.5d
+			tasks: [
+				{
+					id: "071868C5652A52D7"
+					item: { count: 1, id: "geore:tin_shard" }
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "2FAE72206951E2C6"
+					item: { count: 1, id: "ytech:tin_ingot" }
+					type: "item"
+				}
+			]
+			x: -0.5d
+			y: -5.5d
 		}
 		{
 			dependencies: ["21C34B171E4AC939"]
@@ -544,8 +560,8 @@
 					type: "item"
 				}
 			]
-			x: 3.0d
-			y: 1.0d
+			x: 2.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["21C34B171E4AC939"]
@@ -563,13 +579,21 @@
 				type: "item"
 			}]
 			size: 1.0d
-			tasks: [{
-				id: "2F6889146A1638F0"
-				item: { count: 1, id: "geore:silver_shard" }
-				type: "item"
-			}]
-			x: 2.5d
-			y: -2.0d
+			tasks: [
+				{
+					id: "2F6889146A1638F0"
+					item: { count: 1, id: "geore:silver_shard" }
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "4CA15E1AA74D54B5"
+					item: { count: 1, id: "roots:silver_ingot" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: -3.0d
 		}
 		{
 			dependencies: ["21C34B171E4AC939"]
@@ -578,14 +602,24 @@
 				id: "geore:ancient_debris_shard"
 			}
 			id: "508EA3763351ED4F"
-			rewards: [{
-				id: "41DCDCF74C76DFCA"
-				item: {
-					count: 1
-					id: "geore:budding_ancient_debris"
+			rewards: [
+				{
+					id: "41DCDCF74C76DFCA"
+					item: {
+						count: 1
+						id: "geore:budding_ancient_debris"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "2DEB6F99DEC021B8"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:diamond_to_netherite_tier_upgrade"
+					}
+					type: "item"
+				}
+			]
 			size: 1.0d
 			tasks: [
 				{
@@ -601,8 +635,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: 2.0d
+			x: 3.0d
+			y: 1.5d
 		}
 		{
 			dependencies: ["21C34B171E4AC939"]
@@ -614,52 +648,11 @@
 				item: { components: { "ftbfiltersystem:filter": "only_one(item(geore:coal_spyglass)item(geore:copper_spyglass)item(geore:diamond_spyglass)item(geore:emerald_spyglass)item(geore:gold_spyglass)item(geore:iron_spyglass)item(geore:lapis_spyglass)item(geore:quartz_spyglass)item(geore:redstone_spyglass)item(geore:ancient_debris_spyglass)item(geore:uraninite_spyglass)item(geore:lead_spyglass)item(geore:nickel_spyglass)item(geore:osmium_spyglass)item(geore:platinum_spyglass)item(geore:silver_spyglass)item(geore:tin_spyglass)item(geore:uranium_spyglass))", "minecraft:custom_name": "\"Подзорная труба\"" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			x: 3.5d
-			y: -0.5d
+			x: 2.5d
+			y: -1.5d
 		}
 		{
-			dependencies: [
-				"78E5FFAD586AE003"
-				"42B1D2DA71673F68"
-				"735B2E289DB9502D"
-				"03FEE110DAEB2A2F"
-				"2F0FBCDDF5CFC698"
-				"4181F69C57953884"
-				"6EA0C9B2EF63CDC3"
-				"26194469B7895720"
-				"2823F0738EF85349"
-				"508EA3763351ED4F"
-				"771974693FD77C4D"
-				"262F09F528E6BC3B"
-				"2D5BBFD016AD0821"
-				"725F066DBB732A93"
-				"42A07A9606FCF055"
-				"1BC838CFDF352F21"
-				"582DD102E8D163EC"
-				"081A109CFAAD2631"
-				"56E60C929680B465"
-				"21C34B171E4AC939"
-				"724BE515DC41BE32"
-				"021D6493E8EA1315"
-			]
-			dependency_requirement: "all_started"
-			hide_dependency_lines: true
-			hide_until_deps_complete: true
-			icon: {
-				id: "geore:uranium_cluster"
-			}
-			id: "4B70F25AB238D61F"
-			require_sequential_tasks: true
-			shape: "story"
-			size: 1.0d
-			tasks: [{
-				id: "448941EE0ACCB17A"
-				type: "checkmark"
-			}]
-			x: 0.0d
-			y: 0.0d
-		}
-		{
+			dependencies: ["310C4716B0F03DE5"]
 			hide_dependency_lines: true
 			hide_dependent_lines: true
 			id: "21C34B171E4AC939"
@@ -675,7 +668,7 @@
 				type: "checkmark"
 			}]
 			x: 0.0d
-			y: 2.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["21C34B171E4AC939"]
@@ -686,27 +679,8 @@
 				item: { components: { "ftbfiltersystem:filter": "only_one(item(geore:redstone_tinted_glass)item(geore:aluminum_tinted_glass)item(geore:coal_tinted_glass)item(geore:lead_tinted_glass)item(geore:copper_tinted_glass)item(geore:nickel_tinted_glass)item(geore:diamond_tinted_glass)item(geore:osmium_tinted_glass)item(geore:emerald_tinted_glass)item(geore:platinum_tinted_glass)item(geore:gold_tinted_glass)item(geore:silver_tinted_glass)item(geore:iron_tinted_glass)item(geore:uraninite_tinted_glass)item(geore:tin_tinted_glass)item(geore:lapis_tinted_glass)item(geore:quartz_tinted_glass)item(geore:uranium_tinted_glass))", "minecraft:custom_name": "\"Тонированное стекло\"" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			x: -3.5d
-			y: -0.5d
-		}
-		{
-			dependencies: [
-				"21C34B171E4AC939"
-				"724BE515DC41BE32"
-				"735B2E289DB9502D"
-			]
-			dependency_requirement: "one_completed"
-			hide_dependency_lines: true
-			hide_dependent_lines: true
-			hide_until_deps_complete: true
-			id: "021D6493E8EA1315"
-			shape: "story"
-			tasks: [{
-				id: "038C4FAF22413B99"
-				type: "checkmark"
-			}]
-			x: 0.0d
-			y: -2.0d
+			x: -3.0d
+			y: -1.5d
 		}
 	]
 }

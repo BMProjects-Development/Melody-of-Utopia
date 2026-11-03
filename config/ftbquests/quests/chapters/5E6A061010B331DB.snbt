@@ -26,6 +26,11 @@
 		{
 			dependencies: ["3EB7B82D6134AB27"]
 			id: "07061D564C8D625F"
+			rewards: [{
+				id: "6BD3304A42A2E3E4"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
 			tasks: [{
 				id: "68B99F4C77DC4E93"
 				item: { count: 1, id: "immersive_melodies:ender_bass" }
@@ -37,6 +42,11 @@
 		{
 			dependencies: ["3EB7B82D6134AB27"]
 			id: "101C5F67AC7932B4"
+			rewards: [{
+				id: "23A6716D710A94FF"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
 			tasks: [{
 				id: "7DDA8F0580B6EA7E"
 				item: { count: 1, id: "immersive_melodies:lute" }
@@ -48,6 +58,11 @@
 		{
 			dependencies: ["3EB7B82D6134AB27"]
 			id: "63978D988723CA2A"
+			rewards: [{
+				id: "0D7CACFB2E5ACD08"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
 			tasks: [{
 				id: "2F51E427328EC14C"
 				item: { count: 1, id: "immersive_melodies:piano" }
@@ -59,6 +74,11 @@
 		{
 			dependencies: ["3EB7B82D6134AB27"]
 			id: "51D4A08262F70986"
+			rewards: [{
+				id: "5632DB4401BB5E01"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
 			tasks: [{
 				id: "2FDB6631B638D191"
 				item: { count: 1, id: "immersive_melodies:bagpipe" }
@@ -70,6 +90,11 @@
 		{
 			dependencies: ["3EB7B82D6134AB27"]
 			id: "7FDB8B69B8F8380E"
+			rewards: [{
+				id: "2AC1E33DA349C40B"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
 			tasks: [{
 				id: "760C5EED67D1F601"
 				item: { count: 1, id: "immersive_melodies:flute" }
@@ -81,6 +106,11 @@
 		{
 			dependencies: ["3EB7B82D6134AB27"]
 			id: "313CC56604F30734"
+			rewards: [{
+				id: "0FCF0E68F4D566A6"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
 			tasks: [{
 				id: "12295BD89B1D500E"
 				item: { count: 1, id: "immersive_melodies:handpan" }
@@ -92,6 +122,11 @@
 		{
 			dependencies: ["3EB7B82D6134AB27"]
 			id: "0E0B38845D6EDD20"
+			rewards: [{
+				id: "06A79EF0296829C7"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
 			tasks: [{
 				id: "3C336EDF65B43B29"
 				item: { count: 1, id: "immersive_melodies:triangle" }
@@ -103,6 +138,11 @@
 		{
 			dependencies: ["3EB7B82D6134AB27"]
 			id: "138C4DB12CC0C492"
+			rewards: [{
+				id: "31449584EAD31DE9"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
 			tasks: [{
 				id: "7829C926427A54AD"
 				item: { count: 1, id: "immersive_melodies:tiny_drum" }
@@ -114,6 +154,11 @@
 		{
 			dependencies: ["3EB7B82D6134AB27"]
 			id: "5272A8AED21D410E"
+			rewards: [{
+				id: "579BC2239A74C9B8"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
 			tasks: [{
 				id: "63EF30C78DDFF95A"
 				item: { count: 1, id: "immersive_melodies:didgeridoo" }
@@ -125,6 +170,11 @@
 		{
 			dependencies: ["3EB7B82D6134AB27"]
 			id: "5679CBB3487D57BA"
+			rewards: [{
+				id: "3FC628056A12C1AE"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
 			tasks: [{
 				id: "01EAF55C4972EE06"
 				item: { count: 1, id: "immersive_melodies:vielle" }
@@ -136,6 +186,11 @@
 		{
 			dependencies: ["3EB7B82D6134AB27"]
 			id: "616F866D98A60AB4"
+			rewards: [{
+				id: "63A3EAEDB05420EA"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
 			tasks: [{
 				id: "3B1C75A03F27466D"
 				item: { count: 1, id: "immersive_melodies:trumpet" }

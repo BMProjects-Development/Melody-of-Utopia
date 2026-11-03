@@ -13,7 +13,14 @@
 	quests: [
 		{
 			dependencies: ["2D6D76A5F31EB99F"]
+			hide_until_deps_complete: true
 			id: "29449C505D4A2CB9"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6609EDA3D8DF9BAF"
+				table_id: 9029175199647549032L
+				type: "random"
+			}]
 			tasks: [{
 				id: "08B91136193A818C"
 				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(functionalstorage:drawer)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
@@ -24,7 +31,14 @@
 		}
 		{
 			dependencies: ["2D6D76A5F31EB99F"]
+			hide_until_deps_complete: true
 			id: "5C64B09CBDECDF36"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "14EA6F4DF4C3B9AD"
+				table_id: 9029175199647549032L
+				type: "random"
+			}]
 			tasks: [{
 				id: "0F914DDAE3E8CE8A"
 				item: { count: 1, id: "functionalstorage:compacting_drawer" }
@@ -34,8 +48,15 @@
 			y: -1.5d
 		}
 		{
+			dependencies: ["2F4602062454F25B"]
 			hide_until_deps_complete: true
 			id: "2D6D76A5F31EB99F"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "45C4E6AE57468429"
+				table_id: 9029175199647549032L
+				type: "random"
+			}]
 			tasks: [{
 				id: "58650E77FC47B82B"
 				item: { count: 1, id: "functionalstorage:storage_controller" }
@@ -46,7 +67,14 @@
 		}
 		{
 			dependencies: ["2D6D76A5F31EB99F"]
+			hide_until_deps_complete: true
 			id: "1E05BBAC18DB77D6"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0F16E804BB88F2EF"
+				table_id: 9029175199647549032L
+				type: "random"
+			}]
 			tasks: [{
 				id: "79AEA2C20E5764EA"
 				item: { count: 1, id: "functionalstorage:controller_extension" }
@@ -57,7 +85,14 @@
 		}
 		{
 			dependencies: ["2D6D76A5F31EB99F"]
+			hide_until_deps_complete: true
 			id: "5309FD4D42B7CCF8"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0FA8C76C8C6FD2A6"
+				table_id: 9029175199647549032L
+				type: "random"
+			}]
 			tasks: [{
 				id: "10B817FB2BC81FF8"
 				item: { count: 1, id: "functionalstorage:linking_tool" }
@@ -68,7 +103,14 @@
 		}
 		{
 			dependencies: ["2D6D76A5F31EB99F"]
+			hide_until_deps_complete: true
 			id: "09C58C915833ADFB"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "10A05E236D175AB5"
+				table_id: 9029175199647549032L
+				type: "random"
+			}]
 			tasks: [{
 				id: "24A44E585D52646D"
 				item: { count: 1, id: "functionalstorage:configuration_tool" }
@@ -79,7 +121,14 @@
 		}
 		{
 			dependencies: ["2D6D76A5F31EB99F"]
+			hide_until_deps_complete: true
 			id: "5BE88BD98CF99264"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "58A693144EF09B69"
+				table_id: 9029175199647549032L
+				type: "random"
+			}]
 			tasks: [{
 				id: "48CC027796ED0C40"
 				item: { count: 1, id: "functionalstorage:copper_upgrade" }
@@ -91,6 +140,12 @@
 		{
 			dependencies: ["5BE88BD98CF99264"]
 			id: "36B4C456E10B5641"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1B7F0449493EC525"
+				table_id: 9029175199647549032L
+				type: "random"
+			}]
 			tasks: [{
 				id: "3ED61F50A1182EC0"
 				item: { count: 1, id: "functionalstorage:gold_upgrade" }
@@ -102,6 +157,12 @@
 		{
 			dependencies: ["36B4C456E10B5641"]
 			id: "7D1DFBAED310DAA5"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5187E0967E976A50"
+				table_id: 9029175199647549032L
+				type: "random"
+			}]
 			tasks: [{
 				id: "65B1730F0775571D"
 				item: { count: 1, id: "functionalstorage:diamond_upgrade" }
@@ -113,6 +174,12 @@
 		{
 			dependencies: ["7D1DFBAED310DAA5"]
 			id: "46AD934835B05CE4"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1793EFDC590C7972"
+				table_id: 9029175199647549032L
+				type: "random"
+			}]
 			tasks: [{
 				id: "18AF91FAAF2DE475"
 				item: { count: 1, id: "functionalstorage:netherite_upgrade" }
@@ -124,6 +191,12 @@
 		{
 			dependencies: ["5BE88BD98CF99264"]
 			id: "45593DD7B57EE817"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "53A240A62C0B130B"
+				table_id: 9029175199647549032L
+				type: "random"
+			}]
 			tasks: [{
 				id: "614BB6F2E7935A77"
 				item: { count: 1, id: "functionalstorage:iron_downgrade" }
@@ -134,7 +207,14 @@
 		}
 		{
 			dependencies: ["2D6D76A5F31EB99F"]
+			hide_until_deps_complete: true
 			id: "0EE7D549B99CBBBB"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "426DB07A387B2A64"
+				table_id: 9029175199647549032L
+				type: "random"
+			}]
 			tasks: [{
 				id: "05DA1B1E403D85FB"
 				item: { count: 1, id: "functionalstorage:simple_compacting_drawer" }
@@ -147,6 +227,12 @@
 			dependencies: ["18DCAFE2A48919AC"]
 			hide_until_deps_complete: true
 			id: "6AB38D79D16D95EE"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "14E9F555861E63BE"
+				table_id: 9029175199647549032L
+				type: "random"
+			}]
 			tasks: [{
 				id: "39896C7AFAC03C8D"
 				item: { components: { "functionalstorage:direction": "north" }, count: 1, id: "functionalstorage:collector_upgrade" }
@@ -159,6 +245,12 @@
 			dependencies: ["18DCAFE2A48919AC"]
 			hide_until_deps_complete: true
 			id: "4E5D79AA46AB0658"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "646F63BC475EC545"
+				table_id: 9029175199647549032L
+				type: "random"
+			}]
 			tasks: [{
 				id: "47FE4BBA8A19C18B"
 				item: { components: { "functionalstorage:direction": "north" }, count: 1, id: "functionalstorage:puller_upgrade" }
@@ -171,6 +263,12 @@
 			dependencies: ["18DCAFE2A48919AC"]
 			hide_until_deps_complete: true
 			id: "6FF2F47A81D5B463"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "22E26FD2771B7351"
+				table_id: 9029175199647549032L
+				type: "random"
+			}]
 			tasks: [{
 				id: "64F7566216698945"
 				item: { components: { "functionalstorage:direction": "north" }, count: 1, id: "functionalstorage:pusher_upgrade" }
@@ -183,6 +281,12 @@
 			dependencies: ["18DCAFE2A48919AC"]
 			hide_until_deps_complete: true
 			id: "5A1E1F29E78E653E"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "27DB8DF141896668"
+				table_id: 9029175199647549032L
+				type: "random"
+			}]
 			tasks: [{
 				id: "76AE99C595AF108D"
 				item: { count: 1, id: "functionalstorage:void_upgrade" }
@@ -193,7 +297,14 @@
 		}
 		{
 			dependencies: ["2D6D76A5F31EB99F"]
+			hide_until_deps_complete: true
 			id: "22C8BF2AA5AC9BFF"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "33AD8BADC21B81A8"
+				table_id: 9029175199647549032L
+				type: "random"
+			}]
 			tasks: [{
 				id: "17F67C77F70F69B3"
 				item: { count: 1, id: "functionalstorage:ender_drawer" }
@@ -206,6 +317,12 @@
 			dependencies: ["18DCAFE2A48919AC"]
 			hide_until_deps_complete: true
 			id: "79CDDA4AAC549F28"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1003D52FEDADFD1A"
+				table_id: 9029175199647549032L
+				type: "random"
+			}]
 			tasks: [{
 				id: "5E89BC71966BE810"
 				item: { components: { "functionalstorage:slot": 0 }, count: 1, id: "functionalstorage:redstone_upgrade" }
@@ -218,6 +335,12 @@
 			dependencies: ["18DCAFE2A48919AC"]
 			hide_until_deps_complete: true
 			id: "297A668E4F6DD892"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "35A3A1D7B405E50F"
+				table_id: 9029175199647549032L
+				type: "random"
+			}]
 			tasks: [{
 				id: "1DEBCC428364BBA1"
 				item: { count: 1, id: "functionalstorage:dripping_upgrade" }
@@ -230,6 +353,12 @@
 			dependencies: ["18DCAFE2A48919AC"]
 			hide_until_deps_complete: true
 			id: "7E3B0F8D70717F12"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "43EC40A7D8C7E2C0"
+				table_id: 9029175199647549032L
+				type: "random"
+			}]
 			tasks: [{
 				id: "3FFA55E22975DC86"
 				item: { count: 1, id: "functionalstorage:water_generator_upgrade" }
@@ -242,6 +371,12 @@
 			dependencies: ["18DCAFE2A48919AC"]
 			hide_until_deps_complete: true
 			id: "2E361A041763A21A"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "05D068C954B1C55B"
+				table_id: 9029175199647549032L
+				type: "random"
+			}]
 			tasks: [{
 				id: "002996FAB91EA8BB"
 				item: { count: 1, id: "functionalstorage:obsidian_upgrade" }
@@ -252,7 +387,14 @@
 		}
 		{
 			dependencies: ["2D6D76A5F31EB99F"]
+			hide_until_deps_complete: true
 			id: "3A22005015140579"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "68F7D1B3F65FAD10"
+				table_id: 9029175199647549032L
+				type: "random"
+			}]
 			tasks: [{
 				id: "1FE68CD2C9D438C5"
 				item: { count: 1, id: "functionalstorage:fluid_1" }
@@ -263,7 +405,14 @@
 		}
 		{
 			dependencies: ["2D6D76A5F31EB99F"]
+			hide_until_deps_complete: true
 			id: "4D652FC110DDA258"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7056D1E99236FC04"
+				table_id: 9029175199647549032L
+				type: "random"
+			}]
 			tasks: [{
 				id: "22C0162052CDE378"
 				item: { count: 1, id: "functionalstorage:fluid_2" }
@@ -274,7 +423,14 @@
 		}
 		{
 			dependencies: ["2D6D76A5F31EB99F"]
+			hide_until_deps_complete: true
 			id: "58DA771967222FF3"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6C3EA6495A840A7B"
+				table_id: 9029175199647549032L
+				type: "random"
+			}]
 			tasks: [{
 				id: "4B649BBC5FACA48F"
 				item: { count: 1, id: "functionalstorage:fluid_4" }
@@ -284,8 +440,16 @@
 			y: 2.0d
 		}
 		{
+			dependencies: ["2D6D76A5F31EB99F"]
+			hide_dependency_lines: true
 			hide_until_deps_complete: true
 			id: "18DCAFE2A48919AC"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2FECCF0BD8B3B8B5"
+				table_id: 9029175199647549032L
+				type: "random"
+			}]
 			tasks: [{
 				id: "4B7146CD7E55E4D4"
 				type: "checkmark"

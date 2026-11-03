@@ -1,0 +1,102 @@
+{
+	icon: {
+		id: "functionalstorage:storage_controller"
+	}
+	id: "7D4E130165C24668"
+	loot_size: 1
+	order_index: 7
+	rewards: [
+		{ id: "6B8D4320E76668EC", item: { count: 1, id: "functionalstorage:water_generator_upgrade" } }
+		{
+			id: "3095557D1789D511"
+			item: {
+				components: {
+					"functionalstorage:direction": "north"
+				}
+				count: 1
+				id: "functionalstorage:collector_upgrade"
+			}
+			weight: 0.8f
+		}
+		{
+			id: "7D02942C5A983918"
+			item: {
+				count: 1
+				id: "functionalstorage:dripping_upgrade"
+			}
+			weight: 0.7f
+		}
+		{
+			id: "41859C2AA6FEE2D4"
+			item: {
+				count: 1
+				id: "functionalstorage:void_upgrade"
+			}
+			weight: 0.5f
+		}
+		{
+			id: "5F75C7FE2FBBB96A"
+			item: {
+				count: 1
+				id: "functionalstorage:diamond_upgrade"
+			}
+			weight: 0.2f
+		}
+		{
+			id: "0D8D2B4F9C4C45BD"
+			item: {
+				count: 1
+				id: "functionalstorage:gold_upgrade"
+			}
+			weight: 0.5f
+		}
+		{
+			id: "417CFEC23189C101"
+			item: {
+				count: 1
+				id: "functionalstorage:copper_upgrade"
+			}
+			weight: 0.8f
+		}
+		{
+			id: "1F04678008571B6C"
+			item: {
+				count: 1
+				id: "functionalstorage:compacting_drawer"
+			}
+			weight: 0.8f
+		}
+		{
+			id: "7F5A24DB4FC62547"
+			item: {
+				count: 1
+				id: "functionalstorage:simple_compacting_drawer"
+			}
+			weight: 0.9f
+		}
+		{
+			count: 2
+			id: "55814EC84FA608A9"
+			item: {
+				count: 1
+				id: "functionalstorage:fluid_1"
+			}
+		}
+		{
+			count: 4
+			id: "282DC79BD299B7AC"
+			item: {
+				count: 1
+				id: "functionalstorage:oak_1"
+			}
+		}
+		{
+			count: 2
+			id: "62B958CC3A8B7517"
+			item: {
+				count: 1
+				id: "functionalstorage:oak_4"
+			}
+		}
+	]
+}
