@@ -61,6 +61,12 @@
 			hide_dependent_lines: true
 			hide_until_deps_complete: true
 			id: "7602B74C20CBFF0E"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6C717031B501D35D"
+				table_id: 9140797782716628893L
+				type: "random"
+			}]
 			size: 2.0d
 			tasks: [{
 				id: "09C02815D07F1827"
@@ -76,6 +82,12 @@
 				"7DEB675FDFB076F1"
 			]
 			id: "686148EA8785FCEB"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "056C77EDEC6B2DDA"
+				table_id: 9140797782716628893L
+				type: "random"
+			}]
 			tasks: [{
 				id: "6CC9A0B2D285CB07"
 				item: { count: 1, id: "brewery:beer_barley" }
@@ -91,6 +103,12 @@
 				"7DEB675FDFB076F1"
 			]
 			id: "22DD31A2E6E7DAA7"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6C3B732AAE92AC4A"
+				table_id: 9140797782716628893L
+				type: "random"
+			}]
 			tasks: [{
 				id: "32C15014B02DECFB"
 				item: { count: 1, id: "brewery:beer_oat" }
@@ -106,6 +124,12 @@
 				"7DEB675FDFB076F1"
 			]
 			id: "68F23ED00E37DF0D"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3A03F578F216DDEA"
+				table_id: 9140797782716628893L
+				type: "random"
+			}]
 			tasks: [{
 				id: "0C4D26D50FC0233A"
 				item: { count: 1, id: "brewery:beer_nettle" }
@@ -121,6 +145,12 @@
 				"7DEB675FDFB076F1"
 			]
 			id: "3254B663BFFF690C"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2CEA18685EB02B74"
+				table_id: 9140797782716628893L
+				type: "random"
+			}]
 			tasks: [{
 				id: "7851EAD0773C1C50"
 				item: { count: 1, id: "brewery:beer_haley" }
@@ -136,6 +166,12 @@
 				"7DEB675FDFB076F1"
 			]
 			id: "6FA976B1C30E8804"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2BCEABB6B722E04F"
+				table_id: 9140797782716628893L
+				type: "random"
+			}]
 			tasks: [{
 				id: "5892B99F16432584"
 				item: { count: 1, id: "brewery:beer_hops" }
@@ -151,6 +187,12 @@
 				"7DEB675FDFB076F1"
 			]
 			id: "52F5FDB683BC5998"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2081DB8217B3FFFB"
+				table_id: 9140797782716628893L
+				type: "random"
+			}]
 			tasks: [{
 				id: "4D578291CDF351B6"
 				item: { count: 1, id: "brewery:beer_wheat" }
@@ -165,6 +207,12 @@
 				"664CFCF05467FF94"
 			]
 			id: "490E4860853FF1C2"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1902D7646F93FF29"
+				table_id: 9140797782716628893L
+				type: "random"
+			}]
 			tasks: [{
 				id: "21B3D9254F1344AF"
 				item: { count: 1, id: "brewery:whiskey_jojannik" }
@@ -179,6 +227,12 @@
 				"664CFCF05467FF94"
 			]
 			id: "4F058D4D25C26D5F"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1BB66D756B0C2F2D"
+				table_id: 9140797782716628893L
+				type: "random"
+			}]
 			tasks: [{
 				id: "201F0E1C29CD7C5E"
 				item: { count: 1, id: "brewery:whiskey_smokey_reverie" }
@@ -193,6 +247,12 @@
 				"664CFCF05467FF94"
 			]
 			id: "4813B58FCBDB1855"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "234C72B1398986C4"
+				table_id: 9140797782716628893L
+				type: "random"
+			}]
 			tasks: [{
 				id: "3E2F60B8595CBC5A"
 				item: { count: 1, id: "brewery:whiskey_cristelwalker" }
@@ -207,6 +267,12 @@
 				"664CFCF05467FF94"
 			]
 			id: "2AD2FCB55F77BB19"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0E38D6162072FB52"
+				table_id: 9140797782716628893L
+				type: "random"
+			}]
 			tasks: [{
 				id: "73C92BD2869C9FCC"
 				item: { count: 1, id: "brewery:whiskey_lilitusinglemalt" }
@@ -221,6 +287,12 @@
 				"664CFCF05467FF94"
 			]
 			id: "6F2AE6B5A56E4118"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1AF18E2640FA6ECA"
+				table_id: 9140797782716628893L
+				type: "random"
+			}]
 			tasks: [{
 				id: "5B18AD98A8470B16"
 				item: { count: 1, id: "brewery:whiskey_maggoallan" }
@@ -235,6 +307,12 @@
 				"664CFCF05467FF94"
 			]
 			id: "6E013F932D2722BE"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "621336F063FFAD6C"
+				table_id: 9140797782716628893L
+				type: "random"
+			}]
 			tasks: [{
 				id: "12FFC14DAF6401D9"
 				item: { count: 1, id: "brewery:whiskey_ak" }
@@ -249,6 +327,12 @@
 				"664CFCF05467FF94"
 			]
 			id: "2252FECE65D6EBD6"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "61D8A6247A33ABB1"
+				table_id: 9140797782716628893L
+				type: "random"
+			}]
 			tasks: [{
 				id: "211057A54F03B810"
 				item: { count: 1, id: "brewery:whiskey_carrasconlabel" }
@@ -263,6 +347,12 @@
 				"664CFCF05467FF94"
 			]
 			id: "7FD3D0E050E87068"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2B42C4A49C7FAE8D"
+				table_id: 9140797782716628893L
+				type: "random"
+			}]
 			tasks: [{
 				id: "0030087A8076FFD7"
 				item: { count: 1, id: "brewery:whiskey_highland_hearth" }
@@ -277,6 +367,12 @@
 				"664CFCF05467FF94"
 			]
 			id: "118B5F68D6E3395C"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "04B33A68C5402A87"
+				table_id: 9140797782716628893L
+				type: "random"
+			}]
 			tasks: [{
 				id: "3262C6A269E2A68B"
 				item: { count: 1, id: "brewery:whiskey_jamesons_malt" }
@@ -289,6 +385,12 @@
 			dependencies: ["7602B74C20CBFF0E"]
 			hide_dependent_lines: true
 			id: "03E392AACC883B7E"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "139A2148BB369BBD"
+				table_id: 9140797782716628893L
+				type: "random"
+			}]
 			tasks: [{
 				id: "2F82B5140D789698"
 				item: { count: 1, id: "brewery:beer_mug" }
@@ -300,6 +402,12 @@
 		{
 			dependencies: ["7602B74C20CBFF0E"]
 			id: "215ECAB3DD4A4BB8"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4363E6B434D256D1"
+				table_id: 9140797782716628893L
+				type: "random"
+			}]
 			tasks: [{
 				id: "416B354827CDFBA4"
 				item: { count: 1, id: "farm_and_charm:silo_wood" }
@@ -311,6 +419,12 @@
 		{
 			dependencies: ["7602B74C20CBFF0E"]
 			id: "0600787E7C020190"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "597E77CD4F956DD0"
+				table_id: 9140797782716628893L
+				type: "random"
+			}]
 			tasks: [{
 				id: "463184F823146C07"
 				item: { count: 1, id: "brewery:wooden_brewingstation" }
@@ -322,6 +436,12 @@
 		{
 			dependencies: ["215ECAB3DD4A4BB8"]
 			id: "715B410C0C9B0B3B"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0130C78C329FC90F"
+				table_id: 9140797782716628893L
+				type: "random"
+			}]
 			tasks: [{
 				id: "64BAC4F33FBD886C"
 				item: { count: 1, id: "brewery:dried_barley" }
@@ -333,6 +453,12 @@
 		{
 			dependencies: ["215ECAB3DD4A4BB8"]
 			id: "6FAF669F144A4444"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3C18513F62286051"
+				table_id: 9140797782716628893L
+				type: "random"
+			}]
 			tasks: [{
 				id: "7066CC0473BF4FDE"
 				item: { count: 1, id: "brewery:dried_wheat" }
@@ -344,6 +470,12 @@
 		{
 			dependencies: ["215ECAB3DD4A4BB8"]
 			id: "0BE0714A9884F5C8"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4D1E51250F86761E"
+				table_id: 9140797782716628893L
+				type: "random"
+			}]
 			tasks: [{
 				id: "22A3A03DEF78FEC6"
 				item: { count: 1, id: "brewery:dried_corn" }
@@ -355,6 +487,12 @@
 		{
 			dependencies: ["215ECAB3DD4A4BB8"]
 			id: "1A0553E9AAC72FC5"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "07E4A3678773D0B8"
+				table_id: 9140797782716628893L
+				type: "random"
+			}]
 			tasks: [{
 				id: "494CEAA64F556101"
 				item: { count: 1, id: "brewery:dried_oat" }
@@ -367,6 +505,12 @@
 			dependencies: ["7602B74C20CBFF0E"]
 			hide_dependent_lines: true
 			id: "7DEB675FDFB076F1"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2DDFCA94C2DBEC42"
+				table_id: 9140797782716628893L
+				type: "random"
+			}]
 			tasks: [{
 				id: "7AE6D77AB8923357"
 				item: { count: 1, id: "brewery:hops" }
@@ -379,6 +523,12 @@
 			dependencies: ["7602B74C20CBFF0E"]
 			hide_dependent_lines: true
 			id: "2DC9A8DD5835EF13"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "79BEB6D3313E84C4"
+				table_id: 9140797782716628893L
+				type: "random"
+			}]
 			tasks: [{
 				id: "68AD1080A2471967"
 				item: { count: 1, id: "brewery:copper_brewingstation" }
@@ -391,6 +541,12 @@
 			dependencies: ["7602B74C20CBFF0E"]
 			hide_dependent_lines: true
 			id: "5CF3D1FD0FE95FBA"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "26B66195CC226D2C"
+				table_id: 9140797782716628893L
+				type: "random"
+			}]
 			tasks: [{
 				id: "52102D2B6721F819"
 				item: { count: 1, id: "brewery:netherite_brewingstation" }
@@ -402,6 +558,12 @@
 		{
 			dependencies: ["7602B74C20CBFF0E"]
 			id: "664CFCF05467FF94"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7E18ECB5984A5EBD"
+				table_id: 9140797782716628893L
+				type: "random"
+			}]
 			tasks: [{
 				id: "27A8A391C1DEB0F5"
 				item: { count: 1, id: "minecraft:glass_bottle" }
@@ -413,6 +575,12 @@
 		{
 			dependencies: ["1061D561DD160F2F"]
 			id: "570751CD78E597DE"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "10EE71312A6A4E9C"
+				table_id: 9140797782716628893L
+				type: "random"
+			}]
 			tasks: [{
 				id: "29FF7872CF66D684"
 				item: { count: 1, id: "vinery:red_grapejuice" }
@@ -424,6 +592,12 @@
 		{
 			dependencies: ["1061D561DD160F2F"]
 			id: "2C3306404F3F3AE1"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "35B68691D2DA3919"
+				table_id: 9140797782716628893L
+				type: "random"
+			}]
 			tasks: [{
 				id: "7D486DD144008858"
 				item: { count: 1, id: "vinery:white_grapejuice" }
@@ -435,6 +609,12 @@
 		{
 			dependencies: ["1061D561DD160F2F"]
 			id: "1B46C3EE23A588D7"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0587719DBA271B1B"
+				table_id: 9140797782716628893L
+				type: "random"
+			}]
 			tasks: [{
 				id: "23FFB7FB68705FAF"
 				item: { count: 1, id: "vinery:red_taiga_grapejuice" }
@@ -446,6 +626,12 @@
 		{
 			dependencies: ["1061D561DD160F2F"]
 			id: "1D0C1C36233F24F9"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3CBB185D0E2452C5"
+				table_id: 9140797782716628893L
+				type: "random"
+			}]
 			tasks: [{
 				id: "79AB627DB1F922C8"
 				item: { count: 1, id: "vinery:white_taiga_grapejuice" }
@@ -457,6 +643,12 @@
 		{
 			dependencies: ["1061D561DD160F2F"]
 			id: "2C524E9709790ACE"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "18B9104E35C29727"
+				table_id: 9140797782716628893L
+				type: "random"
+			}]
 			tasks: [{
 				id: "57B82C94FC5DCE59"
 				item: { count: 1, id: "vinery:red_jungle_grapejuice" }
@@ -468,6 +660,12 @@
 		{
 			dependencies: ["1061D561DD160F2F"]
 			id: "017B129624A455E4"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "55A5E81CA70778D6"
+				table_id: 9140797782716628893L
+				type: "random"
+			}]
 			tasks: [{
 				id: "39B04142415F07FF"
 				item: { count: 1, id: "vinery:white_jungle_grapejuice" }
@@ -479,6 +677,12 @@
 		{
 			dependencies: ["1061D561DD160F2F"]
 			id: "60954F79CCDA8C27"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3BE6F7681B6B18AF"
+				table_id: 9140797782716628893L
+				type: "random"
+			}]
 			tasks: [{
 				id: "260C7628E1AC5A64"
 				item: { count: 1, id: "vinery:red_savanna_grapejuice" }
@@ -490,6 +694,12 @@
 		{
 			dependencies: ["1061D561DD160F2F"]
 			id: "0625FC74EE42E8D4"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6D6543938B9B129F"
+				table_id: 9140797782716628893L
+				type: "random"
+			}]
 			tasks: [{
 				id: "09AB1C47570E8104"
 				item: { count: 1, id: "vinery:white_savanna_grapejuice" }
@@ -504,6 +714,12 @@
 				"05FE73D3F849C651"
 			]
 			id: "7C684CEA73264F72"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6744121763790BD0"
+				table_id: 9140797782716628893L
+				type: "random"
+			}]
 			tasks: [{
 				id: "5728828C5D3832B0"
 				item: { count: 1, id: "vinery:apple_juice" }
@@ -515,6 +731,12 @@
 		{
 			dependencies: ["7DFDCCD60EDA51AE"]
 			id: "584856A62D917DED"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4D9A92A3CBD7EE9C"
+				table_id: 9140797782716628893L
+				type: "random"
+			}]
 			tasks: [{
 				id: "593696770A018F39"
 				item: { components: { "vinery:wine_year": { brewedDay: 22, year: 0 } }, count: 1, id: "vinery:mead" }
@@ -526,6 +748,12 @@
 		{
 			dependencies: ["7DFDCCD60EDA51AE"]
 			id: "7C2147540FA4B843"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7B01ABD67ABD686E"
+				table_id: 9140797782716628893L
+				type: "random"
+			}]
 			tasks: [{
 				id: "58DFCE3155892B95"
 				item: { components: { "vinery:wine_year": { brewedDay: 22, year: 0 } }, count: 1, id: "vinery:apple_cider" }
@@ -537,6 +765,12 @@
 		{
 			dependencies: ["7DFDCCD60EDA51AE"]
 			id: "502676A46B0E36A5"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1A097B7097379DCA"
+				table_id: 9140797782716628893L
+				type: "random"
+			}]
 			tasks: [{
 				id: "7CE32B2E6277FE3B"
 				item: { components: { "vinery:wine_year": { brewedDay: 22, year: 0 } }, count: 1, id: "vinery:apple_wine" }
@@ -548,6 +782,12 @@
 		{
 			dependencies: ["7DFDCCD60EDA51AE"]
 			id: "4C194CD3F68E6E61"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0AD1DCCB7612759D"
+				table_id: 9140797782716628893L
+				type: "random"
+			}]
 			tasks: [{
 				id: "73BC6AC1B7B5B63C"
 				item: { components: { "vinery:wine_year": { brewedDay: 22, startDuration: 1, year: 0 } }, count: 1, id: "vinery:mellohi_wine" }
@@ -559,6 +799,12 @@
 		{
 			dependencies: ["7DFDCCD60EDA51AE"]
 			id: "52A487834A82113A"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1FE580EE3658A630"
+				table_id: 9140797782716628893L
+				type: "random"
+			}]
 			tasks: [{
 				id: "6CDA0751BD494658"
 				item: { components: { "vinery:wine_year": { brewedDay: 22, year: 0 } }, count: 1, id: "vinery:glowing_wine" }
@@ -570,6 +816,12 @@
 		{
 			dependencies: ["7DFDCCD60EDA51AE"]
 			id: "643593D8BE1D4464"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "27F7A13597E4F1CB"
+				table_id: 9140797782716628893L
+				type: "random"
+			}]
 			tasks: [{
 				id: "7AB61CB3E14E20EE"
 				item: { components: { "vinery:wine_year": { brewedDay: 22, year: 0 } }, count: 1, id: "vinery:solaris_wine" }
@@ -581,6 +833,12 @@
 		{
 			dependencies: ["7DFDCCD60EDA51AE"]
 			id: "181C0919A2D437AA"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "40352671785B8C9F"
+				table_id: 9140797782716628893L
+				type: "random"
+			}]
 			tasks: [{
 				id: "04AF3E206513DD0B"
 				item: { components: { "vinery:wine_year": { brewedDay: 22, year: 0 } }, count: 1, id: "vinery:noir_wine" }
@@ -592,6 +850,12 @@
 		{
 			dependencies: ["7DFDCCD60EDA51AE"]
 			id: "1424C07D05297747"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "28B3E72F876EC357"
+				table_id: 9140797782716628893L
+				type: "random"
+			}]
 			tasks: [{
 				id: "612C9076F8078E60"
 				item: { components: { "vinery:wine_year": { brewedDay: 22, year: 0 } }, count: 1, id: "vinery:red_wine" }
@@ -603,6 +867,12 @@
 		{
 			dependencies: ["7DFDCCD60EDA51AE"]
 			id: "73F66B2F261DA424"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5A42D822C55C6E7D"
+				table_id: 9140797782716628893L
+				type: "random"
+			}]
 			tasks: [{
 				id: "7376A7FB8BAB6717"
 				item: { components: { "vinery:wine_year": { brewedDay: 22, year: 0 } }, count: 1, id: "vinery:strad_wine" }
@@ -614,6 +884,12 @@
 		{
 			dependencies: ["7DFDCCD60EDA51AE"]
 			id: "752D088BAD487D9C"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4D90B78629E97734"
+				table_id: 9140797782716628893L
+				type: "random"
+			}]
 			tasks: [{
 				id: "45992F0497692492"
 				item: { components: { "vinery:wine_year": { brewedDay: 22, year: 0 } }, count: 1, id: "vinery:cherry_wine" }
@@ -625,6 +901,12 @@
 		{
 			dependencies: ["7DFDCCD60EDA51AE"]
 			id: "019444352489E2A4"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3D9E7D9AB788AB61"
+				table_id: 9140797782716628893L
+				type: "random"
+			}]
 			tasks: [{
 				id: "36B91F32160455F3"
 				item: { components: { "vinery:wine_year": { brewedDay: 22, year: 0 } }, count: 1, id: "vinery:cristel_wine" }
@@ -636,6 +918,12 @@
 		{
 			dependencies: ["7DFDCCD60EDA51AE"]
 			id: "6F706CDA80780F2F"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6D47AD61000EA7BA"
+				table_id: 9140797782716628893L
+				type: "random"
+			}]
 			tasks: [{
 				id: "37A42D9609910098"
 				item: { components: { "vinery:wine_year": { brewedDay: 22, startDuration: 100, year: 0 } }, count: 1, id: "vinery:creepers_crush" }
@@ -647,6 +935,12 @@
 		{
 			dependencies: ["7DFDCCD60EDA51AE"]
 			id: "6824F27CD54D0931"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "44E4277F05C4E7AF"
+				table_id: 9140797782716628893L
+				type: "random"
+			}]
 			tasks: [{
 				id: "51435866186E59C9"
 				item: { components: { "vinery:wine_year": { brewedDay: 22, year: 0 } }, count: 1, id: "vinery:kelp_cider" }
@@ -658,6 +952,12 @@
 		{
 			dependencies: ["7DFDCCD60EDA51AE"]
 			id: "0257792364B0C148"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5523DF81709DF055"
+				table_id: 9140797782716628893L
+				type: "random"
+			}]
 			tasks: [{
 				id: "62EEB72CC31C918D"
 				item: { components: { "vinery:wine_year": { brewedDay: 22, year: 0 } }, count: 1, id: "vinery:lilitu_wine" }
@@ -669,6 +969,12 @@
 		{
 			dependencies: ["7DFDCCD60EDA51AE"]
 			id: "1EB04845A96B619F"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4ADE330B0275E51C"
+				table_id: 9140797782716628893L
+				type: "random"
+			}]
 			tasks: [{
 				id: "0263D34A4388CC06"
 				item: { components: { "vinery:wine_year": { brewedDay: 22, year: 0 } }, count: 1, id: "vinery:jo_special_mixture" }
@@ -680,6 +986,12 @@
 		{
 			dependencies: ["7DFDCCD60EDA51AE"]
 			id: "6FD8E8B46E2C982A"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1CA8E17BCD44094B"
+				table_id: 9140797782716628893L
+				type: "random"
+			}]
 			tasks: [{
 				id: "2E49CFCFD1CC31FB"
 				item: { components: { "vinery:wine_year": { brewedDay: 22, year: 0 } }, count: 1, id: "vinery:eiswein" }
@@ -691,6 +1003,12 @@
 		{
 			dependencies: ["7DFDCCD60EDA51AE"]
 			id: "50D4285C3DD80C3B"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "23D1A5FAC5D99983"
+				table_id: 9140797782716628893L
+				type: "random"
+			}]
 			tasks: [{
 				id: "01C2CE12C8AC988F"
 				item: { components: { "vinery:wine_year": { brewedDay: 22, year: 0 } }, count: 1, id: "vinery:aegis_wine" }
@@ -702,6 +1020,12 @@
 		{
 			dependencies: ["7DFDCCD60EDA51AE"]
 			id: "25C4DCF918433A03"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5492DED2EEB4A38C"
+				table_id: 9140797782716628893L
+				type: "random"
+			}]
 			tasks: [{
 				id: "47F2F7ACED2D2688"
 				item: { components: { "vinery:wine_year": { brewedDay: 22, year: 0 } }, count: 1, id: "vinery:bolvar_wine" }
@@ -713,6 +1037,12 @@
 		{
 			dependencies: ["7DFDCCD60EDA51AE"]
 			id: "3E69FB567ED2EE8C"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "74BBAF7FEE297012"
+				table_id: 9140797782716628893L
+				type: "random"
+			}]
 			tasks: [{
 				id: "16FA58FF967F4F8E"
 				item: { components: { "vinery:wine_year": { brewedDay: 22, startDuration: 10, year: 0 } }, count: 1, id: "vinery:chorus_wine" }
@@ -724,6 +1054,12 @@
 		{
 			dependencies: ["7DFDCCD60EDA51AE"]
 			id: "656904FB8BCBC06E"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4F3F379E5A6F2925"
+				table_id: 9140797782716628893L
+				type: "random"
+			}]
 			tasks: [{
 				id: "01A086502D31EFEB"
 				item: { components: { "vinery:wine_year": { brewedDay: 22, year: 0 } }, count: 1, id: "vinery:villagers_fright" }
@@ -735,6 +1071,12 @@
 		{
 			dependencies: ["7DFDCCD60EDA51AE"]
 			id: "43D3A7B40D7AD514"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5C3859096BF23422"
+				table_id: 9140797782716628893L
+				type: "random"
+			}]
 			tasks: [{
 				id: "2E26B5DBCF91ECCA"
 				item: { components: { "vinery:wine_year": { brewedDay: 22, year: 0 } }, count: 1, id: "vinery:clark_wine" }
@@ -746,6 +1088,12 @@
 		{
 			dependencies: ["7DFDCCD60EDA51AE"]
 			id: "09C234E03A5739F1"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "07E7D85B00A72810"
+				table_id: 9140797782716628893L
+				type: "random"
+			}]
 			tasks: [{
 				id: "7A318D5E3EB20AB0"
 				item: { components: { "vinery:wine_year": { brewedDay: 22, year: 0 } }, count: 1, id: "vinery:magnetic_wine" }
@@ -757,6 +1105,12 @@
 		{
 			dependencies: ["7DFDCCD60EDA51AE"]
 			id: "616509C3069EAD30"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "70DA3DBC07676F69"
+				table_id: 9140797782716628893L
+				type: "random"
+			}]
 			tasks: [{
 				id: "770F7D55D2996669"
 				item: { components: { "vinery:wine_year": { brewedDay: 22, year: 0 } }, count: 1, id: "vinery:stal_wine" }
@@ -768,6 +1122,12 @@
 		{
 			dependencies: ["7DFDCCD60EDA51AE"]
 			id: "46796D646EA9DB7E"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "514335D845067B35"
+				table_id: 9140797782716628893L
+				type: "random"
+			}]
 			tasks: [{
 				id: "275010CEF16DF871"
 				item: { components: { "vinery:wine_year": { brewedDay: 22, year: 0 } }, count: 1, id: "vinery:chenet_wine" }
@@ -779,6 +1139,12 @@
 		{
 			dependencies: ["7DFDCCD60EDA51AE"]
 			id: "3725261297907208"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1643FEE9AAAB95A0"
+				table_id: 9140797782716628893L
+				type: "random"
+			}]
 			tasks: [{
 				id: "360D852D331C5254"
 				item: { components: { "vinery:wine_year": { brewedDay: 22, year: 0 } }, count: 1, id: "vinery:bottle_mojang_noir" }
@@ -790,6 +1156,12 @@
 		{
 			dependencies: ["7DFDCCD60EDA51AE"]
 			id: "03AA5363D998E1F3"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5F5F19FF1E91CFD3"
+				table_id: 9140797782716628893L
+				type: "random"
+			}]
 			tasks: [{
 				id: "4689C70C0A437FB2"
 				item: { components: { "vinery:wine_year": { brewedDay: 22, year: 0 } }, count: 1, id: "vinery:jellie_wine" }
@@ -801,6 +1173,12 @@
 		{
 			dependencies: ["7602B74C20CBFF0E"]
 			id: "43CEE8A75ECCDC64"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "733073630394D4BF"
+				table_id: 9140797782716628893L
+				type: "random"
+			}]
 			tasks: [{
 				id: "5AB36A49DC899177"
 				item: { count: 1, id: "vinery:apple_press" }
@@ -812,6 +1190,12 @@
 		{
 			dependencies: ["7602B74C20CBFF0E"]
 			id: "1061D561DD160F2F"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "14F8D70242FD1606"
+				table_id: 9140797782716628893L
+				type: "random"
+			}]
 			tasks: [{
 				id: "1FE1A202CD52D6A9"
 				item: { count: 1, id: "vinery:grapevine_pot" }
@@ -824,6 +1208,12 @@
 			dependencies: ["7602B74C20CBFF0E"]
 			hide_dependent_lines: true
 			id: "7DFDCCD60EDA51AE"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "303F31940CC11D6D"
+				table_id: 9140797782716628893L
+				type: "random"
+			}]
 			tasks: [{
 				id: "5402F57D147D922E"
 				item: { count: 1, id: "vinery:fermentation_barrel" }
@@ -835,6 +1225,12 @@
 		{
 			dependencies: ["43CEE8A75ECCDC64"]
 			id: "05FE73D3F849C651"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3A6EE5BD3A70C6EC"
+				table_id: 9140797782716628893L
+				type: "random"
+			}]
 			tasks: [{
 				id: "59BDCDF88657D118"
 				item: { count: 1, id: "vinery:apple_mash" }

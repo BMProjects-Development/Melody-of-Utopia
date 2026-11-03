@@ -1,0 +1,31 @@
+{
+	icon: {
+		components: {
+			"sophisticatedcore:number_of_inventory_slots": 27
+			"sophisticatedcore:number_of_upgrade_slots": 1
+		}
+		id: "sophisticatedbackpacks:backpack"
+	}
+	id: "5E8D3BD1E5DB5E1B"
+	loot_size: 1
+	order_index: 6
+	rewards: [
+		{
+			count: 4
+			id: "0B4B2F716AF9F293"
+			item: {
+				count: 1
+				id: "sophisticatedbackpacks:upgrade_base"
+			}
+		}
+		{
+			count: 4
+			id: "32D0538B509EF455"
+			item: {
+				count: 1
+				id: "sophisticatedstorage:upgrade_base"
+			}
+		}
+		{ id: "3B5515AA2E8EC609", item: { count: 1, id: "sophisticatedstorage:packing_tape" } }
+	]
+}

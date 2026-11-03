@@ -1,0 +1,108 @@
+{
+	icon: {
+		id: "starcatcher:starcatcher_rod"
+	}
+	id: "5D455F54BDA82E72"
+	loot_size: 1
+	order_index: 2
+	rewards: [
+		{
+			count: 16
+			id: "4F684B8796FEEC45"
+			item: {
+				count: 1
+				id: "starcatcher:worm"
+			}
+		}
+		{
+			count: 8
+			id: "3D393B6A1D9173B4"
+			item: {
+				count: 1
+				id: "starcatcher:almighty_worm"
+			}
+		}
+		{
+			count: 4
+			id: "0DD79E1D7805CBF5"
+			item: {
+				count: 1
+				id: "starcatcher:seeking_worm"
+			}
+		}
+		{
+			count: 8
+			id: "1FCA15F7B82790F2"
+			item: {
+				count: 1
+				id: "starcatcher:gunpowder_bait"
+			}
+		}
+		{
+			count: 8
+			id: "22E7C936852F5EAA"
+			item: {
+				count: 1
+				id: "starcatcher:cherry_bait"
+			}
+		}
+		{
+			count: 8
+			id: "18B2063B53324908"
+			item: {
+				count: 1
+				id: "starcatcher:lush_bait"
+			}
+		}
+		{
+			count: 4
+			id: "05B7631B58B703BC"
+			item: {
+				count: 1
+				id: "starcatcher:sculk_bait"
+			}
+		}
+		{
+			count: 8
+			id: "6539A6436D00DB5D"
+			item: {
+				count: 1
+				id: "starcatcher:dripstone_bait"
+			}
+		}
+		{
+			count: 8
+			id: "451B0F2FA6365DA0"
+			item: {
+				count: 1
+				id: "starcatcher:murkwater_bait"
+			}
+		}
+		{
+			count: 2
+			id: "4FC0421431465446"
+			item: {
+				count: 1
+				id: "starcatcher:legendary_bait"
+			}
+			weight: 0.2f
+		}
+		{
+			count: 2
+			id: "6E0D769D8788966E"
+			item: {
+				count: 1
+				id: "starcatcher:meteorological_bait"
+			}
+		}
+		{
+			count: 4
+			id: "64D0349833568E93"
+			item: {
+				count: 1
+				id: "starcatcher:lilac_minnow"
+			}
+		}
+		{ id: "14221447912B1DED", item: { count: 1, id: "starcatcher:fish_radar" } }
+	]
+}

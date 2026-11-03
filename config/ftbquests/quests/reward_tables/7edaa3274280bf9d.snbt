@@ -1,0 +1,131 @@
+{
+	icon: {
+		id: "brewery:beer_wheat"
+	}
+	id: "7EDAA3274280BF9D"
+	loot_size: 1
+	order_index: 4
+	rewards: [
+		{
+			count: 8
+			id: "6ACE05176663D973"
+			item: {
+				count: 1
+				id: "brewery:hops"
+			}
+		}
+		{
+			count: 4
+			id: "3AC217B3D5A34A7C"
+			item: {
+				count: 1
+				id: "brewery:dried_wheat"
+			}
+		}
+		{
+			count: 4
+			id: "3D1EB19FC6FD76C0"
+			item: {
+				count: 1
+				id: "brewery:dried_barley"
+			}
+		}
+		{
+			count: 4
+			id: "5A0B42C35563914E"
+			item: {
+				count: 1
+				id: "brewery:dried_corn"
+			}
+		}
+		{
+			count: 4
+			id: "68494955FC76839E"
+			item: {
+				count: 1
+				id: "brewery:dried_oat"
+			}
+		}
+		{
+			id: "452D58BB7F30F7DC"
+			item: {
+				count: 1
+				id: "brewery:netherite_brewingstation"
+			}
+			only_one: true
+			weight: 0.5f
+		}
+		{
+			count: 2
+			id: "0F40D212248C95EE"
+			item: {
+				count: 1
+				id: "vinery:red_grapejuice"
+			}
+		}
+		{
+			count: 2
+			id: "0AE34B9DAF74431D"
+			item: {
+				count: 1
+				id: "vinery:white_grapejuice"
+			}
+		}
+		{
+			count: 2
+			id: "7CC5A7BBCBB86180"
+			item: {
+				count: 1
+				id: "vinery:red_taiga_grapejuice"
+			}
+		}
+		{
+			count: 2
+			id: "060B0C2A90BF7CFF"
+			item: {
+				count: 1
+				id: "vinery:white_taiga_grapejuice"
+			}
+		}
+		{
+			count: 2
+			id: "77B3A2DBBCC4D702"
+			item: {
+				count: 1
+				id: "vinery:red_jungle_grapejuice"
+			}
+		}
+		{
+			count: 2
+			id: "3B452D13AA0830D6"
+			item: {
+				count: 1
+				id: "vinery:white_jungle_grapejuice"
+			}
+		}
+		{
+			count: 2
+			id: "4F77D9D9DBB2DF07"
+			item: {
+				count: 1
+				id: "vinery:red_savanna_grapejuice"
+			}
+		}
+		{
+			count: 2
+			id: "19A58CB59981DAC9"
+			item: {
+				count: 1
+				id: "vinery:white_savanna_grapejuice"
+			}
+		}
+		{
+			count: 2
+			id: "6484281F8387EDFD"
+			item: {
+				count: 1
+				id: "vinery:apple_juice"
+			}
+		}
+	]
+}

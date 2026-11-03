@@ -83,6 +83,12 @@
 			hide_dependent_lines: true
 			hide_until_deps_complete: true
 			id: "55F36D23015435B6"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4B7A05D15F78871D"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			size: 2.0d
 			tasks: [{
 				id: "24F2245FB9699B37"
@@ -97,6 +103,12 @@
 				"7398DB4E79871856"
 			]
 			id: "425C6A4D3FA11F1C"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5DDFB2B9B770D829"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "3477059E53C96458"
 				item: { count: 1, id: "bakery:apple_jam" }
@@ -111,6 +123,12 @@
 				"7398DB4E79871856"
 			]
 			id: "7E77378803C4BCDA"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7F678B8414F6994C"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "4D062FECC4C7FC38"
 				item: { count: 1, id: "bakery:glowberry_jam" }
@@ -125,6 +143,12 @@
 				"7398DB4E79871856"
 			]
 			id: "39B182D62A095077"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4CBC8A5562E306FE"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "7E7859192510B1A7"
 				item: { count: 1, id: "bakery:strawberry_jam" }
@@ -139,6 +163,12 @@
 				"7398DB4E79871856"
 			]
 			id: "7D3DC22E847A8296"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5572523D223B2DD2"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "664DB0909634F4AD"
 				item: { count: 1, id: "bakery:chocolate_jam" }
@@ -153,6 +183,12 @@
 				"7398DB4E79871856"
 			]
 			id: "26DF2FBBA3F91F92"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "28FDA1DF876ECB72"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "1BC1FEF1CD39D444"
 				item: { count: 1, id: "bakery:sweetberry_jam" }
@@ -164,6 +200,12 @@
 		{
 			dependencies: ["5DFC8AE13A57142C"]
 			id: "64831D4B2277DB6E"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "501C737EEBE941D4"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "65FD21A188E29543"
 				item: { count: 1, id: "bakery:cornet_shell" }
@@ -175,6 +217,12 @@
 		{
 			dependencies: ["5DFC8AE13A57142C"]
 			id: "4BFF39ADA416852D"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "30B8F084AA8D55A8"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "3DF4B0557E19AA1D"
 				item: { count: 1, id: "bakery:sponge_sheet" }
@@ -186,6 +234,12 @@
 		{
 			dependencies: ["5DFC8AE13A57142C"]
 			id: "4579C137D5903043"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "454721EFC7781E9A"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "264C64844F582981"
 				item: { count: 1, id: "bakery:waffle" }
@@ -198,6 +252,12 @@
 			dependencies: ["5E149F51CEC95B1E"]
 			hide_dependent_lines: true
 			id: "0949AE80FBA572C9"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0C2D8BE2B483082D"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "7063E25849A9AAFF"
 				item: { count: 1, id: "bakery:cake_dough" }
@@ -210,6 +270,12 @@
 			dependencies: ["5E149F51CEC95B1E"]
 			hide_dependent_lines: true
 			id: "17EBE6D95E933C58"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5898BBD688D0CF20"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "22BB451AA83F61E6"
 				item: { count: 1, id: "bakery:sweet_dough" }
@@ -222,6 +288,12 @@
 			dependencies: ["09E2B2EB7309B204"]
 			hide_dependent_lines: true
 			id: "675154A9CF705BE7"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2D9D21BDDBA24844"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "4283DFB8E263D97B"
 				item: { count: 1, id: "farm_and_charm:yeast" }
@@ -233,6 +305,12 @@
 		{
 			dependencies: ["5E149F51CEC95B1E"]
 			id: "4EA525D06C9327B7"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0F32AEE5716C35C9"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "46BCE26B27030A8F"
 				item: { count: 1, id: "farm_and_charm:butter" }
@@ -244,6 +322,12 @@
 		{
 			dependencies: ["5E149F51CEC95B1E"]
 			id: "655B80EC075F2CE0"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5D990F39779462E9"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "698E006C089AB4BA"
 				item: { count: 1, id: "farm_and_charm:dough" }
@@ -255,6 +339,12 @@
 		{
 			dependencies: ["5DFC8AE13A57142C"]
 			id: "518931DAA52B2C72"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7AD05F1E26BCFD83"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "683D3AC796094274"
 				item: { count: 1, id: "bakery:linzer_tart" }
@@ -266,6 +356,12 @@
 		{
 			dependencies: ["5DFC8AE13A57142C"]
 			id: "7229B4BE46D8D2D9"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1516B9932DC2A0B3"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "52BA758D4EC94159"
 				item: { count: 1, id: "bakery:grilled_bacon_sandwich" }
@@ -277,6 +373,12 @@
 		{
 			dependencies: ["6C2F3B53D2D30DFD"]
 			id: "12D85E72235A5CA6"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "48F69A16607B1985"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "1F11459A8D45C317"
 				item: { count: 1, id: "bakery:grilled_salmon_sandwich" }
@@ -288,6 +390,12 @@
 		{
 			dependencies: ["5DFC8AE13A57142C"]
 			id: "2A7210D449CA3C17"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0E28FCEE4640C15E"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "4CABBC93F6D01715"
 				item: { count: 1, id: "bakery:apple_pie" }
@@ -299,6 +407,12 @@
 		{
 			dependencies: ["5DFC8AE13A57142C"]
 			id: "1BFB894A4C83F494"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1A759E5402FF21F0"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "5078B5852D380806"
 				item: { count: 1, id: "bakery:bun" }
@@ -310,6 +424,12 @@
 		{
 			dependencies: ["5DFC8AE13A57142C"]
 			id: "0EBC7C6145E92817"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2148F06D2B3DAA14"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "7D75F649F2A07236"
 				item: { count: 1, id: "bakery:braided_bread" }
@@ -321,6 +441,12 @@
 		{
 			dependencies: ["5DFC8AE13A57142C"]
 			id: "08F24CB9D4C26E57"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "275F499E552E3417"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "496858F3BD48DF7B"
 				item: { count: 1, id: "bakery:toast" }
@@ -332,6 +458,12 @@
 		{
 			dependencies: ["5DFC8AE13A57142C"]
 			id: "631344CD234B2C29"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "61B9EB9C47DC3B1F"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "22E9F398BE191E31"
 				item: { count: 1, id: "bakery:baguette" }
@@ -343,6 +475,12 @@
 		{
 			dependencies: ["5DFC8AE13A57142C"]
 			id: "42C39241F00B4470"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4BC7F0E39AC62E8E"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "7852B314866BA16C"
 				item: { count: 1, id: "bakery:bread" }
@@ -354,6 +492,12 @@
 		{
 			dependencies: ["6C2F3B53D2D30DFD"]
 			id: "1AF23BCCF6B999E3"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1265BB872CBD98D9"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "0ED8950067F4C779"
 				item: { count: 1, id: "bakery:bread_with_jam" }
@@ -366,6 +510,12 @@
 			dependencies: ["09E2B2EB7309B204"]
 			hide_dependent_lines: true
 			id: "1A638BD153B3A8E1"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "221C9951D98C5AC2"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "688122B0077C42E4"
 				item: { count: 1, id: "bakery:chocolate_truffle" }
@@ -377,6 +527,12 @@
 		{
 			dependencies: ["5DFC8AE13A57142C"]
 			id: "30C12CB967F34C99"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "505115600904099A"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "3FCDD6CE24B9FF84"
 				item: { count: 1, id: "bakery:crusty_bread" }
@@ -388,6 +544,12 @@
 		{
 			dependencies: ["5DFC8AE13A57142C"]
 			id: "72BBC897B23C7438"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3E1A4D5FA29B65BC"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "701109FFBD37304F"
 				item: { count: 1, id: "bakery:croissant" }
@@ -399,6 +561,12 @@
 		{
 			dependencies: ["6C2F3B53D2D30DFD"]
 			id: "214B0720129EF9E5"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "515A40598A237838"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "24AD87F9258AE608"
 				item: { count: 1, id: "bakery:sandwich" }
@@ -410,6 +578,12 @@
 		{
 			dependencies: ["6C2F3B53D2D30DFD"]
 			id: "0DDB7A0FD97EAFC5"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "502A36D58A77D5F1"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "4EF7C3D74BC088E6"
 				item: { count: 1, id: "bakery:vegetable_sandwich" }
@@ -421,6 +595,12 @@
 		{
 			dependencies: ["5DFC8AE13A57142C"]
 			id: "147FC930BD353303"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2E0C282D659599AE"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "792538CBE7475663"
 				item: { count: 1, id: "bakery:chocolate_tart" }
@@ -432,6 +612,12 @@
 		{
 			dependencies: ["5DFC8AE13A57142C"]
 			id: "6E0B1181E7A1F3D2"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5327C9B89470016B"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "753EB0FFB3FB6852"
 				item: { count: 1, id: "bakery:glowberry_tart" }
@@ -446,6 +632,12 @@
 				"675154A9CF705BE7"
 			]
 			id: "528B0F4D08E72580"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "306B6E90B1B24721"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "0EB596B63ACF9937"
 				item: { count: 1, id: "bakery:bundt_cake" }
@@ -461,6 +653,12 @@
 				"0949AE80FBA572C9"
 			]
 			id: "52C8DAB8AE4E8E5A"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "276E83812E11C32B"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "13654C5284BF262E"
 				item: { count: 1, id: "bakery:strawberry_cake" }
@@ -476,6 +674,12 @@
 				"0949AE80FBA572C9"
 			]
 			id: "0AFE37961C8607F7"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "44E131BC93CD6E88"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "497702C87A30CBFD"
 				item: { count: 1, id: "bakery:sweetberry_cake" }
@@ -491,6 +695,12 @@
 				"0949AE80FBA572C9"
 			]
 			id: "388B98BCE9951DDC"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "03548D661D1AECFE"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			size: 0.8d
 			tasks: [{
 				id: "1D52880FF9B14949"
@@ -507,6 +717,12 @@
 				"0949AE80FBA572C9"
 			]
 			id: "3511F2D3E2E138E5"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5C03D2855FC74C3E"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "7E56E238F513277F"
 				item: { count: 1, id: "bakery:chocolate_cake" }
@@ -521,6 +737,12 @@
 				"71A069346CB43CC8"
 			]
 			id: "6797709393CE165B"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "75749FEDBF8D04A4"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "507E7EE2193A965F"
 				item: { count: 1, id: "bakery:bundt_cake_slice" }
@@ -535,6 +757,12 @@
 				"71A069346CB43CC8"
 			]
 			id: "540E7B61D50DEC82"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6CD0C32F994DB363"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "170475FF2E7C7AA7"
 				item: { count: 1, id: "bakery:strawberry_cake_slice" }
@@ -549,6 +777,12 @@
 				"71A069346CB43CC8"
 			]
 			id: "4F63A1D5A515EC59"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "18F5E7845DAB5F71"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "6C7A883D36EC6471"
 				item: { count: 1, id: "bakery:sweetberry_cake_slice" }
@@ -563,6 +797,12 @@
 				"71A069346CB43CC8"
 			]
 			id: "084CF62993F154FC"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7DAB6E60017EA62D"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "42A672159A659D62"
 				item: { count: 1, id: "bakery:chocolate_gateau_slice" }
@@ -577,6 +817,12 @@
 				"71A069346CB43CC8"
 			]
 			id: "08DB2D0164C7356D"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3CD0C57442E3C26D"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "75AE3E8428797729"
 				item: { count: 1, id: "bakery:chocolate_cake_slice" }
@@ -588,6 +834,12 @@
 		{
 			dependencies: ["09E2B2EB7309B204"]
 			id: "2E1373A9AF8BBF82"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "11AE684BE718E396"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "0EDC40A3047E6F56"
 				item: { count: 1, id: "bakery:pudding" }
@@ -602,6 +854,12 @@
 				"71A069346CB43CC8"
 			]
 			id: "1F59E6A5197F5620"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3AEDA20B29B3645B"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "4B38C92B7274FAAD"
 				item: { count: 1, id: "bakery:pudding_slice" }
@@ -618,6 +876,12 @@
 				"60EDCFCA905F4C5B"
 			]
 			id: "792E6C64D8D3CAA9"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1C84D0AC43F5DAF6"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "033DD0CC223B7B49"
 				item: { count: 1, id: "bakery:apple_cupcake" }
@@ -634,6 +898,12 @@
 				"60EDCFCA905F4C5B"
 			]
 			id: "6E95F85740637DB2"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5730F7AA40D61AA5"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "3F5746C98CCA1C0E"
 				item: { count: 1, id: "bakery:sweetberry_cupcake" }
@@ -650,6 +920,12 @@
 				"60EDCFCA905F4C5B"
 			]
 			id: "0E5985DDB912A907"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "248B92D8D086D32F"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "2A3FCC77C65AEEF5"
 				item: { count: 1, id: "bakery:strawberry_cupcake" }
@@ -666,6 +942,12 @@
 				"60EDCFCA905F4C5B"
 			]
 			id: "0E4BFD2FCD03C896"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "432631D4A5C94550"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			size: 0.8d
 			tasks: [{
 				id: "63B31ED0ACC4B608"
@@ -683,6 +965,12 @@
 				"60EDCFCA905F4C5B"
 			]
 			id: "213E439352F3AE91"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6A9931A3215513BA"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "3980ACF01EEA262F"
 				item: { count: 1, id: "bakery:sweetberry_glazed_cookie" }
@@ -699,6 +987,12 @@
 				"60EDCFCA905F4C5B"
 			]
 			id: "37A22E4DF49032F1"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7C582D0D30ECA914"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "1C083EF1951F257C"
 				item: { count: 1, id: "bakery:strawberry_glazed_cookie" }
@@ -714,6 +1008,12 @@
 			]
 			hide_dependent_lines: true
 			id: "09E2B2EB7309B204"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "07A98F8BCC10EFE5"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "18A148A12A20D815"
 				item: { count: 1, id: "farm_and_charm:cooking_pot" }
@@ -726,6 +1026,12 @@
 			dependencies: ["55F36D23015435B6"]
 			hide_dependent_lines: true
 			id: "5E149F51CEC95B1E"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "77F349F07CA838FD"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "1D6F2AD3978DF3EB"
 				item: { count: 1, id: "farm_and_charm:crafting_bowl" }
@@ -738,6 +1044,12 @@
 			dependencies: ["55F36D23015435B6"]
 			hide_dependent_lines: true
 			id: "6C2F3B53D2D30DFD"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4DE628467489CEB7"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "318EA5CEE2D814BE"
 				item: { count: 1, id: "farm_and_charm:cutting_board" }
@@ -750,6 +1062,12 @@
 			dependencies: ["55F36D23015435B6"]
 			hide_dependent_lines: true
 			id: "5DFC8AE13A57142C"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "63737EED27E3A9C5"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "6A2EDA305668277D"
 				item: { count: 1, id: "farm_and_charm:stove" }
@@ -761,6 +1079,12 @@
 		{
 			dependencies: ["55F36D23015435B6"]
 			id: "1304AF22BD6EC85E"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "02262A0035BBEA56"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "7C7035FD6137FD27"
 				item: { count: 1, id: "bakery:small_cooking_pot" }
@@ -773,6 +1097,12 @@
 			dependencies: ["55F36D23015435B6"]
 			hide_dependent_lines: true
 			id: "60EDCFCA905F4C5B"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4CE66B1E3F11EFAD"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "76208FB8A74FFE92"
 				item: { count: 1, id: "bakery:baker_station" }
@@ -785,6 +1115,12 @@
 			dependencies: ["55F36D23015435B6"]
 			hide_dependent_lines: true
 			id: "1EE345B9710C5456"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "48D844FC1067B607"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "4C334B30BF526554"
 				item: { count: 1, id: "bakery:rolling_pin" }
@@ -797,6 +1133,12 @@
 			dependencies: ["55F36D23015435B6"]
 			hide_dependent_lines: true
 			id: "71A069346CB43CC8"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2CE04A1CC78F2EC1"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "55B5586FC86D82DB"
 				item: { count: 1, id: "bakery:bread_knife" }
@@ -809,6 +1151,12 @@
 			dependencies: ["55F36D23015435B6"]
 			hide_dependent_lines: true
 			id: "45423903708541C5"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5FD29328A1418252"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "54A178C0FD2E4451"
 				item: { count: 1, id: "farm_and_charm:roaster" }
@@ -821,6 +1169,12 @@
 			dependencies: ["55F36D23015435B6"]
 			hide_dependent_lines: true
 			id: "7398DB4E79871856"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1B735C80B6B7C677"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "43F4E13CC0C11092"
 				item: { count: 1, id: "bakery:jar" }
@@ -833,6 +1187,12 @@
 			dependencies: ["55F36D23015435B6"]
 			hide_dependent_lines: true
 			id: "086E170643236110"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "77C01E449D1B9307"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "06FB5948E6B01E85"
 				item: { count: 1, id: "farm_and_charm:mincer" }
@@ -845,6 +1205,12 @@
 			dependencies: ["55F36D23015435B6"]
 			hide_dependent_lines: true
 			id: "212F368869C0D226"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6B083355C9C96933"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			size: 0.8d
 			tasks: [{
 				id: "37824D46C392789A"
@@ -857,6 +1223,12 @@
 		{
 			dependencies: ["55F36D23015435B6"]
 			id: "0E3E968983C38267"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6459779BB7B83316"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "33539B7614646541"
 				item: { count: 1, id: "beachparty:mini_fridge" }
@@ -868,6 +1240,12 @@
 		{
 			dependencies: ["212F368869C0D226"]
 			id: "20E353B2F9C0FEC2"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1E0D91B083314889"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "0C7C5A4260E5DFC6"
 				item: { count: 1, id: "beachparty:cocoa_cocktail" }
@@ -879,6 +1257,12 @@
 		{
 			dependencies: ["212F368869C0D226"]
 			id: "291CC7E9337EB721"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "28CAE6C2954FFC47"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "5DC81C9B47931590"
 				item: { count: 1, id: "beachparty:pumpkin_cocktail" }
@@ -890,6 +1274,12 @@
 		{
 			dependencies: ["212F368869C0D226"]
 			id: "63DF8E92BFCF6460"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "22B877EE8CFE4B90"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "7E59C6E29A1F86F8"
 				item: { count: 1, id: "beachparty:melon_cocktail" }
@@ -901,6 +1291,12 @@
 		{
 			dependencies: ["212F368869C0D226"]
 			id: "0EDAEB4330869DBA"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3324B05728156296"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "28FACD8F425FF3DC"
 				item: { count: 1, id: "beachparty:honey_cocktail" }
@@ -912,6 +1308,12 @@
 		{
 			dependencies: ["55F36D23015435B6"]
 			id: "4F4B2896418668DB"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "706197CD26FAB22E"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				icon: {
 					id: "ecologics:coconut_seedling"
@@ -929,6 +1331,12 @@
 		{
 			dependencies: ["094A003D370E5AD0"]
 			id: "6AD2D472DE22D997"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4B2679F2CF7AD54A"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "1A89689574887F35"
 				item: { count: 1, id: "beachparty:coconut_open" }
@@ -943,6 +1351,12 @@
 				"212F368869C0D226"
 			]
 			id: "1807E1F55FB16F32"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5CCC6337A458AA0B"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "28EAAA01EE04B1A4"
 				item: { count: 1, id: "beachparty:coconut_cocktail" }
@@ -954,6 +1368,12 @@
 		{
 			dependencies: ["212F368869C0D226"]
 			id: "297A3AF469F5A43D"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0F4FE428A77C7736"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "2E34A9F9F0ADA96E"
 				item: { count: 1, id: "beachparty:sweetberries_cocktail" }
@@ -965,6 +1385,12 @@
 		{
 			dependencies: ["5DFC8AE13A57142C"]
 			id: "33BAC99604AEBC8B"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "539629ED2CEA2A51"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "5EBA5176C2D29C5D"
 				item: { count: 1, id: "candlelight:lasagne" }
@@ -976,6 +1402,12 @@
 		{
 			dependencies: ["5DFC8AE13A57142C"]
 			id: "6B4FE1171F988C7F"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0BB2B5BEFE4ABF71"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "7CC6AEC47781504A"
 				item: { count: 1, id: "candlelight:chicken_with_vegetables" }
@@ -987,6 +1419,12 @@
 		{
 			dependencies: ["5DFC8AE13A57142C"]
 			id: "12AE1EF99FEF29F4"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6C792CC0C291C77F"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "42EAA18C96300A3D"
 				item: { count: 1, id: "candlelight:chicken_alfredo" }
@@ -998,6 +1436,12 @@
 		{
 			dependencies: ["09E2B2EB7309B204"]
 			id: "36E6A47D55BA9847"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "14BBE3A46F70A9B5"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "6B4F1D864AD05CA4"
 				item: { count: 1, id: "candlelight:salmon_on_white_wine" }
@@ -1009,6 +1453,12 @@
 		{
 			dependencies: ["45423903708541C5"]
 			id: "1D57ED9D137FC972"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "17BA697A43A8C3D7"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "5303433CC654085E"
 				item: { count: 1, id: "candlelight:fillet_steak" }
@@ -1020,6 +1470,12 @@
 		{
 			dependencies: ["5DFC8AE13A57142C"]
 			id: "378E54B0A2A0297D"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7C5AE4AE91B5F18B"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "7C472B7E23716E49"
 				item: { count: 1, id: "candlelight:tropical_fish_supreme" }
@@ -1031,6 +1487,12 @@
 		{
 			dependencies: ["45423903708541C5"]
 			id: "155231FB9AFDCB56"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7C0D495BE5C462D8"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "682D84F7CF450618"
 				item: { count: 1, id: "candlelight:roasted_lamb_with_lettuce" }
@@ -1042,6 +1504,12 @@
 		{
 			dependencies: ["5DFC8AE13A57142C"]
 			id: "3E598D764ABF0FF3"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5DEE987D667079A5"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "5806E8205F92EE69"
 				item: { count: 1, id: "candlelight:roastbeef_with_glazed_carrots" }
@@ -1053,6 +1521,12 @@
 		{
 			dependencies: ["5DFC8AE13A57142C"]
 			id: "198431BBD1B639E2"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "48A4B694AC9438BE"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "60D405543108EA16"
 				item: { count: 1, id: "candlelight:beef_wellington" }
@@ -1064,6 +1538,12 @@
 		{
 			dependencies: ["6C2F3B53D2D30DFD"]
 			id: "1F709A059C3304FD"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1613A30532C0CCA6"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "40D5EEBC02EDA136"
 				item: { count: 1, id: "candlelight:beef_tartare" }
@@ -1075,6 +1555,12 @@
 		{
 			dependencies: ["09E2B2EB7309B204"]
 			id: "53FD739067DBC77B"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "498C3749AEC7B318"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "4AC7138D05D528D7"
 				item: { count: 1, id: "candlelight:tomato_soup" }
@@ -1086,6 +1572,12 @@
 		{
 			dependencies: ["09E2B2EB7309B204"]
 			id: "43A4E5DC550BD9EA"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0F48300805E6A205"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "1336045A36F8A7B9"
 				item: { count: 1, id: "candlelight:mushroom_soup" }
@@ -1097,6 +1589,12 @@
 		{
 			dependencies: ["5E149F51CEC95B1E"]
 			id: "16180774E6F19DEA"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "19E99F070E51D84F"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "23A360010344D4D0"
 				item: { count: 1, id: "candlelight:beetroot_salad" }
@@ -1108,6 +1606,12 @@
 		{
 			dependencies: ["09E2B2EB7309B204"]
 			id: "5B4D661A881C4E1E"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7C6CB8D56DF84812"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "51DC0B671D3FD94C"
 				item: { count: 1, id: "candlelight:pasta_with_mozzarella" }
@@ -1119,6 +1623,12 @@
 		{
 			dependencies: ["45423903708541C5"]
 			id: "1FB037874C81A635"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6663F6D212F3DF47"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "2A6DBCAD0E0B04C8"
 				item: { count: 1, id: "candlelight:bolognese" }
@@ -1130,6 +1640,12 @@
 		{
 			dependencies: ["09E2B2EB7309B204"]
 			id: "765DD1BEC64CD71C"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3B73ACB53D4F35F5"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "53B6BC8A5A87E45C"
 				item: { count: 1, id: "candlelight:chicken_teriyaki" }
@@ -1141,6 +1657,12 @@
 		{
 			dependencies: ["5E149F51CEC95B1E"]
 			id: "1768FCD4D7A9C8F2"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4565516D5657BCBF"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "5CAC524214198565"
 				item: { count: 1, id: "candlelight:salad" }
@@ -1152,6 +1674,12 @@
 		{
 			dependencies: ["09E2B2EB7309B204"]
 			id: "0E8613D3C6E1DE67"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "09DB409A0C07F42B"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "35FF3B778FD66E8C"
 				item: { count: 1, id: "candlelight:chocolate_mousse" }
@@ -1163,6 +1691,12 @@
 		{
 			dependencies: ["5E149F51CEC95B1E"]
 			id: "12C4F0965D0F5800"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3E2A83A7581FADBD"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "794689FA46BE5978"
 				item: { count: 1, id: "candlelight:mozzarella" }
@@ -1174,6 +1708,12 @@
 		{
 			dependencies: ["5DFC8AE13A57142C"]
 			id: "5870773C4FF0102E"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "229C83AE7297AA8B"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "5E818D7BE7B99E05"
 				item: { count: 1, id: "candlelight:pork_ribs" }
@@ -1185,6 +1725,12 @@
 		{
 			dependencies: ["6C2F3B53D2D30DFD"]
 			id: "653749CD186EFC0F"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1FFE98AE47BB7680"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "2F4094AE854BE37D"
 				item: { count: 1, id: "candlelight:tomato_mozzarella_salad" }
@@ -1196,6 +1742,12 @@
 		{
 			dependencies: ["45423903708541C5"]
 			id: "2D397CFD47A44301"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5DE3B4534E8D47D1"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "504AB6B87963A77B"
 				item: { count: 1, id: "candlelight:beef_with_mushroom_in_wine_and_potatoes" }
@@ -1207,6 +1759,12 @@
 		{
 			dependencies: ["6C2F3B53D2D30DFD"]
 			id: "681E03816048DDE9"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7D7E2974DD8D1BF1"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "39C02F542019E3B3"
 				item: { count: 1, id: "candlelight:harvest_plate" }
@@ -1218,6 +1776,12 @@
 		{
 			dependencies: ["5E149F51CEC95B1E"]
 			id: "67C47952AA165F39"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "007C2C09B3434102"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "330F20908240DE21"
 				item: { count: 1, id: "candlelight:fresh_garden_salad" }
@@ -1229,6 +1793,12 @@
 		{
 			dependencies: ["45423903708541C5"]
 			id: "37AACE7F32EF2723"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "01E78E8C1C31BCB9"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "3522C7BA468ABA55"
 				item: { count: 1, id: "candlelight:omelet" }
@@ -1240,6 +1810,12 @@
 		{
 			dependencies: ["45423903708541C5"]
 			id: "07C91938473B609A"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "523478DBC1F723CE"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "46728D17A801B58A"
 				item: { count: 1, id: "candlelight:pasta_with_lettuce" }
@@ -1251,6 +1827,12 @@
 		{
 			dependencies: ["45423903708541C5"]
 			id: "77E8203189A0D18C"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "080A8FFF50B780F6"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "36ADE52328AAD279"
 				item: { count: 1, id: "candlelight:pasta_with_bolognese" }
@@ -1262,6 +1844,12 @@
 		{
 			dependencies: ["09E2B2EB7309B204"]
 			id: "23B0627AA4B3A2E8"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5C364A04897E43AB"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "6A7D41908EBF6DC6"
 				item: { count: 1, id: "candlelight:potroast" }
@@ -1273,6 +1861,12 @@
 		{
 			dependencies: ["086E170643236110"]
 			id: "0FA7F124F9396248"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "39851B8053DF0FC0"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "740E7439B93232BE"
 				item: { count: 1, id: "farm_and_charm:flour" }
@@ -1284,6 +1878,12 @@
 		{
 			dependencies: ["086E170643236110"]
 			id: "59238EDE70D00A8A"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1ABC31A41ACC7892"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "6FE96356195FBF24"
 				item: { count: 1, id: "farm_and_charm:minced_beef" }
@@ -1295,6 +1895,12 @@
 		{
 			dependencies: ["086E170643236110"]
 			id: "400A15E3C916A42E"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1A84B637E4AA6AD3"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "191F84F4D4825E41"
 				item: { count: 1, id: "farm_and_charm:lamb_ham" }
@@ -1306,6 +1912,12 @@
 		{
 			dependencies: ["086E170643236110"]
 			id: "13D1B7140613455C"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "56DB5A8055D01EC2"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "141571564CC0B0D8"
 				item: { count: 1, id: "farm_and_charm:chicken_parts" }
@@ -1317,6 +1929,12 @@
 		{
 			dependencies: ["086E170643236110"]
 			id: "6D8DC47FF44FD5B9"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "548CBB5E2F0AA30C"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "17EA0BADFB749655"
 				item: { count: 1, id: "farm_and_charm:bacon" }
@@ -1328,6 +1946,12 @@
 		{
 			dependencies: ["5DFC8AE13A57142C"]
 			id: "3E036F29CACB42A2"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "29670930E61DDF60"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "79EA9EE1B13DAE8E"
 				item: { count: 1, id: "farm_and_charm:grandmothers_strawberry_cake" }
@@ -1339,6 +1963,12 @@
 		{
 			dependencies: ["5DFC8AE13A57142C"]
 			id: "4B90F40E40ACA253"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7714210315A072D6"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "6A817FC2A88FF593"
 				item: { count: 1, id: "farm_and_charm:farmers_bread" }
@@ -1350,6 +1980,12 @@
 		{
 			dependencies: ["5DFC8AE13A57142C"]
 			id: "3B29C1656CA6C966"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3D5FB246387F5B94"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "08F995934F28E48D"
 				item: { count: 1, id: "farm_and_charm:stuffed_rabbit" }
@@ -1361,6 +1997,12 @@
 		{
 			dependencies: ["5DFC8AE13A57142C"]
 			id: "449F322E039502DD"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5BDCE2B3F3BF2E2F"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "6DA1DEEC098684C9"
 				item: { count: 1, id: "farm_and_charm:stuffed_chicken" }
@@ -1372,6 +2014,12 @@
 		{
 			dependencies: ["5DFC8AE13A57142C"]
 			id: "65C09A6A23D543C0"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3396E6A901959C7D"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "3D630997609F03D8"
 				item: { count: 1, id: "farm_and_charm:potato_with_roast_meat" }
@@ -1383,6 +2031,12 @@
 		{
 			dependencies: ["5DFC8AE13A57142C"]
 			id: "74AB3EBF9CEEF84B"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "61F33CD4278D1A20"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "65F88938145850CE"
 				item: { count: 1, id: "farm_and_charm:baked_lamb_ham" }
@@ -1394,6 +2048,12 @@
 		{
 			dependencies: ["086E170643236110"]
 			id: "773775F5E7E394A3"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "584EDA826ADD7564"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "794EF88D97AE9D05"
 				item: { count: 1, id: "farm_and_charm:raw_pasta" }
@@ -1405,6 +2065,12 @@
 		{
 			dependencies: ["5E149F51CEC95B1E"]
 			id: "4777CD412B0036C3"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4D6B26EDF2C0A777"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "4853139F5DBC7667"
 				item: { count: 1, id: "farm_and_charm:farmer_salad" }
@@ -1416,6 +2082,12 @@
 		{
 			dependencies: ["5E149F51CEC95B1E"]
 			id: "726848F08CD47B7B"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6C441DA4E32DA009"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "5551E7DCFCB3D670"
 				item: { count: 1, id: "farm_and_charm:oatmeal_with_strawberries" }
@@ -1427,6 +2099,12 @@
 		{
 			dependencies: ["09E2B2EB7309B204"]
 			id: "785D2A525B862F9E"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7824E0982A66F443"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "7E95C168C3C0F10E"
 				item: { count: 1, id: "farm_and_charm:simple_tomato_soup" }
@@ -1438,6 +2116,12 @@
 		{
 			dependencies: ["09E2B2EB7309B204"]
 			id: "6E130A02E7A9710A"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1CAC85B927B17214"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "0FCB2EF43145CB8D"
 				item: { count: 1, id: "farm_and_charm:barley_soup" }
@@ -1449,6 +2133,12 @@
 		{
 			dependencies: ["09E2B2EB7309B204"]
 			id: "5765FC1FD4188375"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "23DD8313A21C0745"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "2C06560F4B448480"
 				item: { count: 1, id: "farm_and_charm:onion_soup" }
@@ -1460,6 +2150,12 @@
 		{
 			dependencies: ["09E2B2EB7309B204"]
 			id: "447B2FDAAD1507C8"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6879EA4A4B7DCECE"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "0C60AD428D8E37E2"
 				item: { count: 1, id: "farm_and_charm:potato_soup" }
@@ -1471,6 +2167,12 @@
 		{
 			dependencies: ["09E2B2EB7309B204"]
 			id: "7DE7E0F82ED58F3E"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3BA34A050921915E"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "7F6ED84C6A3C4ED2"
 				item: { count: 1, id: "farm_and_charm:goulash" }
@@ -1482,6 +2184,12 @@
 		{
 			dependencies: ["5DFC8AE13A57142C"]
 			id: "5311D257166711A1"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "228036025D1DFBFF"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "6D61428B3D5B4334"
 				item: { count: 1, id: "farm_and_charm:pasta_with_onion_sauce" }
@@ -1493,6 +2201,12 @@
 		{
 			dependencies: ["09E2B2EB7309B204"]
 			id: "18A21AA9212DA190"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4FC038BF6F8774A5"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "6D000409CCBDBFC2"
 				item: { count: 1, id: "farm_and_charm:corn_grits" }
@@ -1504,6 +2218,12 @@
 		{
 			dependencies: ["45423903708541C5"]
 			id: "7413005E028E3DD3"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "06FDE1F44B02853C"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "53B2E4973387985A"
 				item: { count: 1, id: "farm_and_charm:barley_patties_with_potatoes" }
@@ -1515,6 +2235,12 @@
 		{
 			dependencies: ["45423903708541C5"]
 			id: "08F1FFA5AF1F01B5"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4E4EE5BE6513DFC5"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "01BBD898604FC42E"
 				item: { count: 1, id: "farm_and_charm:beef_patty_with_vegetables" }
@@ -1526,6 +2252,12 @@
 		{
 			dependencies: ["45423903708541C5"]
 			id: "1AB5387F85C54E3B"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "59DD388E4BDA0FFC"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "0F8CCD2BC7D5610F"
 				item: { count: 1, id: "farm_and_charm:sausage_with_oat_patty" }
@@ -1537,6 +2269,12 @@
 		{
 			dependencies: ["5DFC8AE13A57142C"]
 			id: "49215FF0151A85D8"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7C2C8645643A177D"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "7D57E0DD0B199262"
 				item: { count: 1, id: "farm_and_charm:roasted_chicken" }
@@ -1548,6 +2286,12 @@
 		{
 			dependencies: ["5DFC8AE13A57142C"]
 			id: "33D278FF5372EF6E"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2CD47D44EFF206EF"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "150F04002AAC31C6"
 				item: { count: 1, id: "farm_and_charm:roasted_corn" }
@@ -1559,6 +2303,12 @@
 		{
 			dependencies: ["45423903708541C5"]
 			id: "688D5AFCB63C2C25"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "24FEF89142EC24A4"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "13059D955BF22A5E"
 				item: { count: 1, id: "farm_and_charm:cooked_salmon" }
@@ -1570,6 +2320,12 @@
 		{
 			dependencies: ["45423903708541C5"]
 			id: "0A4596610E4EF3A2"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "04F6AC3412E39D26"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "24E7501020C28567"
 				item: { count: 1, id: "farm_and_charm:cooked_cod" }
@@ -1581,6 +2337,12 @@
 		{
 			dependencies: ["45423903708541C5"]
 			id: "41EF5FB2B25F1053"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "602DBDBAF034705C"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "3D54EFA94BBEC9DE"
 				item: { count: 1, id: "farm_and_charm:chicken_wrapped_in_bacon" }
@@ -1592,6 +2354,12 @@
 		{
 			dependencies: ["45423903708541C5"]
 			id: "363A0314FF807070"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "23E205BFD55DD923"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "220F745F9DE4C7CD"
 				item: { count: 1, id: "farm_and_charm:lamb_with_corn" }
@@ -1603,6 +2371,12 @@
 		{
 			dependencies: ["45423903708541C5"]
 			id: "4472A896F378E107"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3ECF7DC494351528"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "2869C90957EA34F4"
 				item: { count: 1, id: "farm_and_charm:bacon_with_eggs" }
@@ -1614,6 +2388,12 @@
 		{
 			dependencies: ["45423903708541C5"]
 			id: "16033E99C7273065"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4F1DAE5FABC62121"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "2540186C49A738DD"
 				item: { count: 1, id: "farm_and_charm:oat_pancake" }
@@ -1628,6 +2408,12 @@
 				"33D278FF5372EF6E"
 			]
 			id: "3FA0FC166CEDCE1C"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "48177452B6A600E3"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "6EFCC3D691E6DB7A"
 				item: { count: 1, id: "farm_and_charm:farmers_breakfast" }
@@ -1639,6 +2425,12 @@
 		{
 			dependencies: ["5E939EF10A5A58A1"]
 			id: "4B5E3A52CA736277"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5A26D6BED4287CE6"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "2DBA67E6BA9D9496"
 				item: { count: 1, id: "herbalbrews:yerba_mate_tea" }
@@ -1650,6 +2442,12 @@
 		{
 			dependencies: ["5E939EF10A5A58A1"]
 			id: "64821E98ED44F8C1"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "287FB115D1BF0791"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "4BF857636B43E8EE"
 				item: { count: 1, id: "herbalbrews:green_tea" }
@@ -1661,6 +2459,12 @@
 		{
 			dependencies: ["5E939EF10A5A58A1"]
 			id: "2A8C283FB00CC22F"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5F2F6C4177758F2F"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "27EBD66C867B4F32"
 				item: { count: 1, id: "herbalbrews:black_tea" }
@@ -1672,6 +2476,12 @@
 		{
 			dependencies: ["5E939EF10A5A58A1"]
 			id: "16FE57463454BE82"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6F157B11D93E7C2C"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "26E9823791831A01"
 				item: { count: 1, id: "herbalbrews:lavender_tea" }
@@ -1683,6 +2493,12 @@
 		{
 			dependencies: ["5E939EF10A5A58A1"]
 			id: "3FDE3C3D69EBC776"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "50827F11E19AA5CA"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "061CCE834FE7EB4A"
 				item: { count: 1, id: "herbalbrews:coffee" }
@@ -1694,6 +2510,12 @@
 		{
 			dependencies: ["5E939EF10A5A58A1"]
 			id: "2F2A9D3D378C6C47"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6496D7A1593E4AC4"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "30E9CA0A7F2390AF"
 				item: { count: 1, id: "herbalbrews:milk_coffee" }
@@ -1705,6 +2527,12 @@
 		{
 			dependencies: ["5E939EF10A5A58A1"]
 			id: "28DFEFB4584A06FB"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5E97FD323F16B750"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "7080C5809BB8AA33"
 				item: { count: 1, id: "herbalbrews:rooibos_tea" }
@@ -1716,6 +2544,12 @@
 		{
 			dependencies: ["5E939EF10A5A58A1"]
 			id: "4338B1315C098742"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "14A938DCB3CEA88E"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "6A3CFC48E1E5AF49"
 				item: { count: 1, id: "herbalbrews:oolong_tea" }
@@ -1727,6 +2561,12 @@
 		{
 			dependencies: ["059CBCBC172F93E6"]
 			id: "44186966F9DBEB91"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5059562753BF6233"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "595721FE9D200A9F"
 				item: { count: 1, id: "farm_and_charm:strawberry_tea_cup" }
@@ -1738,6 +2578,12 @@
 		{
 			dependencies: ["09E2B2EB7309B204"]
 			id: "688CC6809059A6BA"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "192CCF0554AAD607"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "3B55F05DE141B156"
 				item: { count: 1, id: "farm_and_charm:nettle_tea" }
@@ -1749,6 +2595,12 @@
 		{
 			dependencies: ["09E2B2EB7309B204"]
 			id: "059CBCBC172F93E6"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "29911D2E28B16D58"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "56C47262157DA70E"
 				item: { count: 1, id: "farm_and_charm:strawberry_tea" }
@@ -1763,6 +2615,12 @@
 				"55F36D23015435B6"
 			]
 			id: "4349359209D0B4AE"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2FD6A62A975D2B0B"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "04288F7EE44283B9"
 				item: { count: 1, id: "farm_and_charm:ribwort_tea_cup" }
@@ -1774,6 +2632,12 @@
 		{
 			dependencies: ["09E2B2EB7309B204"]
 			id: "2C7B510EF3EB8EAD"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "42EEC4D119B22A46"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "4A80D58C8384FF3C"
 				item: { count: 1, id: "farm_and_charm:ribwort_tea" }
@@ -1785,6 +2649,12 @@
 		{
 			dependencies: ["688CC6809059A6BA"]
 			id: "33C3471E4AE30212"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7FE6FA31CB60A435"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "747FF78405B694EA"
 				item: { count: 1, id: "farm_and_charm:nettle_tea_cup" }
@@ -1796,6 +2666,12 @@
 		{
 			dependencies: ["5E939EF10A5A58A1"]
 			id: "1C51B240936ABD09"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "08BF7680CBB4C788"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "11B9DD908E2C005E"
 				item: { count: 1, id: "herbalbrews:hibiscus_tea" }
@@ -1808,6 +2684,12 @@
 			dependencies: ["55F36D23015435B6"]
 			hide_dependent_lines: true
 			id: "5E939EF10A5A58A1"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1F0318A85CB3EA6E"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "0626FF10FDF61FBB"
 				item: { count: 1, id: "herbalbrews:tea_kettle" }
@@ -1820,6 +2702,12 @@
 			dependencies: ["55F36D23015435B6"]
 			hide_dependent_lines: true
 			id: "50E4B24818AB43C3"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3E472D4DCF8040E8"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "0F5EB878D0DE6E2C"
 				item: { count: 1, id: "herbalbrews:cauldron" }
@@ -1831,6 +2719,12 @@
 		{
 			dependencies: ["55F36D23015435B6"]
 			id: "6A7578665F3C1C42"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7FE5373E0C53F573"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "2070D4C3EA2B6E39"
 				item: { count: 1, id: "herbalbrews:herbal_infusion" }
@@ -1842,6 +2736,12 @@
 		{
 			dependencies: ["55F36D23015435B6"]
 			id: "229D423CA6D19E85"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "670F8E441A767FC1"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "63E1C81FDBC6A777"
 				item: { count: 1, id: "lilis_lucky_lures:uncooked_cod_meal" }
@@ -1853,6 +2753,12 @@
 		{
 			dependencies: ["229D423CA6D19E85"]
 			id: "0DB5B88B90747822"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4B2DF0F57A82D04F"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "1529B60A6AF40385"
 				item: { count: 1, id: "lilis_lucky_lures:cooked_cod_meal" }
@@ -1864,6 +2770,12 @@
 		{
 			dependencies: ["55F36D23015435B6"]
 			id: "70B7C66461AB6B75"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "032FA1AB2B6FD5A4"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "744D10A18E31BEAA"
 				item: { count: 1, id: "lilis_lucky_lures:uncooked_tropical_fish" }
@@ -1875,6 +2787,12 @@
 		{
 			dependencies: ["70B7C66461AB6B75"]
 			id: "28C7E5D0074019E3"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6AD9931DC04C3066"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "051711C4B3EFD1DC"
 				item: { count: 1, id: "lilis_lucky_lures:grilled_tropical_fish" }
@@ -1886,6 +2804,12 @@
 		{
 			dependencies: ["55F36D23015435B6"]
 			id: "67787F0716D45E8C"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "68F1424E8B28EC93"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "1228E62E8F487D50"
 				item: { count: 1, id: "lilis_lucky_lures:uncooked_puffer_plater" }
@@ -1897,6 +2821,12 @@
 		{
 			dependencies: ["67787F0716D45E8C"]
 			id: "3ED95A43BD5023FE"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "68D2D7C91D5E0287"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "383E1AE4B0DC33E3"
 				item: { count: 1, id: "lilis_lucky_lures:puffer_plater" }
@@ -1908,6 +2838,12 @@
 		{
 			dependencies: ["55F36D23015435B6"]
 			id: "7D9B4790C8CE2ADA"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6B10F173F9C5C824"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "67D2C4EB798774E1"
 				item: { count: 1, id: "lilis_lucky_lures:salmon_rolls" }
@@ -1920,6 +2856,12 @@
 			dependencies: ["6A57D75874EEFF85"]
 			hide_dependent_lines: true
 			id: "0E7B754E5FAA3BA5"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "40E41FE421CCDD14"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "4918E06A83FA64CE"
 				item: { count: 1, id: "meadow:rennet" }
@@ -1934,6 +2876,12 @@
 				"44D6B1C70CE5D71D"
 			]
 			id: "0FBDE9C52297C5BD"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5F8AAA8CDB4F88E9"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "00923854BD75309E"
 				item: { count: 1, id: "meadow:wooden_amethyst_milk_bucket" }
@@ -1945,6 +2893,12 @@
 		{
 			dependencies: ["15AFDF7E01C88312"]
 			id: "1B889539B772EEF9"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7061A86C5523A240"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "5B4344B7B5EEC12C"
 				item: { count: 1, id: "meadow:wooden_milk_bucket" }
@@ -1956,6 +2910,12 @@
 		{
 			dependencies: ["15AFDF7E01C88312"]
 			id: "7E5CD271D9E31F93"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "219AF537A86C4FD4"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "52EAC78B7F28A662"
 				item: { count: 1, id: "meadow:wooden_goat_milk_bucket" }
@@ -1967,6 +2927,12 @@
 		{
 			dependencies: ["15AFDF7E01C88312"]
 			id: "30CFB72F3070C9C2"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6B909E81A069D071"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "278F0B83432EA1E9"
 				item: { count: 1, id: "meadow:wooden_buffalo_milk_bucket" }
@@ -1978,6 +2944,12 @@
 		{
 			dependencies: ["15AFDF7E01C88312"]
 			id: "0D46254BE844F0E9"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0631B52D042069FA"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "4DDF1F721C2F33CF"
 				item: { count: 1, id: "meadow:wooden_sheep_milk_bucket" }
@@ -1992,6 +2964,12 @@
 				"15AFDF7E01C88312"
 			]
 			id: "069319D4DC86237F"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "47C67F730AE2C3AE"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "32EE8E7726EBE099"
 				item: { count: 1, id: "meadow:wooden_grain_milk_bucket" }
@@ -2003,6 +2981,12 @@
 		{
 			dependencies: ["55F36D23015435B6"]
 			id: "6A57D75874EEFF85"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6F5EF97C3E14DB8A"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "666262AC0F272786"
 				item: { count: 1, id: "meadow:alpine_salt" }
@@ -2014,6 +2998,12 @@
 		{
 			dependencies: ["55F36D23015435B6"]
 			id: "52B2B4F60E54DAAE"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "40695831C03F4EAA"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "1685E09CBAA8671B"
 				item: { count: 1, id: "meadow:raw_buffalo_meat" }
@@ -2025,6 +3015,12 @@
 		{
 			dependencies: ["52B2B4F60E54DAAE"]
 			id: "1E45A43B280E94AE"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3C88C4F59FC9CA30"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "2E230A45352928F5"
 				item: { count: 1, id: "meadow:cooked_buffalo_meat" }
@@ -2039,6 +3035,12 @@
 				"1E45A43B280E94AE"
 			]
 			id: "74B506A2AE41346D"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7E09D7AAD5E49410"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "4E677EB73BF04DFD"
 				item: { count: 1, id: "meadow:roasted_buffalo_ham" }
@@ -2053,6 +3055,12 @@
 				"52B2B4F60E54DAAE"
 			]
 			id: "57E329604E174138"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "18C4840641D96C28"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "0936EC90C92F1CB1"
 				item: { count: 1, id: "meadow:sausage_with_cheese" }
@@ -2064,6 +3072,12 @@
 		{
 			dependencies: ["503213B788C1C105"]
 			id: "21CFE9932DE11822"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "181C63BD5B4325C7"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "12D6DBDD836DE61C"
 				item: { count: 1, id: "meadow:cheesecake" }
@@ -2075,6 +3089,12 @@
 		{
 			dependencies: ["503213B788C1C105"]
 			id: "3EA1CED3FBC75ECC"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "69CD7F0BB92CE154"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "1A3E955AF5189EB6"
 				item: { count: 1, id: "meadow:cheese_sandwich" }
@@ -2091,6 +3111,12 @@
 			]
 			hide_dependent_lines: true
 			id: "65358231DD8C79E1"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "31CF19C297F071D8"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "594E453BAF167AC3"
 				item: { count: 1, id: "meadow:cheese_wheel" }
@@ -2107,6 +3133,12 @@
 			]
 			hide_dependent_lines: true
 			id: "4C009224A3F55BCE"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "42BDE46A15573CBA"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "386977AA9FCCB867"
 				item: { count: 1, id: "meadow:sheep_cheese_wheel" }
@@ -2123,6 +3155,12 @@
 			]
 			hide_dependent_lines: true
 			id: "0AAE6EB56792F968"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "39C0C8AF130229CA"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "4EB04D276B1A16AA"
 				item: { count: 1, id: "meadow:goat_cheese_wheel" }
@@ -2139,6 +3177,12 @@
 			]
 			hide_dependent_lines: true
 			id: "1DC980381DB623AB"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "714939BD4A96A281"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "43C32F060CC9ED3C"
 				item: { count: 1, id: "meadow:grain_cheese_wheel" }
@@ -2155,6 +3199,12 @@
 			]
 			hide_dependent_lines: true
 			id: "38EA7E04370CC319"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3740A5870546EAEB"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "6F5BD232EE8B8B5A"
 				item: { count: 1, id: "meadow:amethyst_cheese_wheel" }
@@ -2167,6 +3217,12 @@
 			dependencies: ["65358231DD8C79E1"]
 			hide_dependent_lines: true
 			id: "503213B788C1C105"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5AFFACFEDB8FEC2A"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "369E1FD88F64FA08"
 				item: { count: 1, id: "meadow:cheese_slice" }
@@ -2178,6 +3234,12 @@
 		{
 			dependencies: ["4C009224A3F55BCE"]
 			id: "7E224133DD50D963"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "04F9117B97B73644"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "6508159974F64076"
 				item: { count: 1, id: "meadow:sheep_cheese_slice" }
@@ -2189,6 +3251,12 @@
 		{
 			dependencies: ["0AAE6EB56792F968"]
 			id: "0F31A090783032FD"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "55DF5F301CBAB46E"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "1E81887ED4195D96"
 				item: { count: 1, id: "meadow:goat_cheese_slice" }
@@ -2200,6 +3268,12 @@
 		{
 			dependencies: ["1DC980381DB623AB"]
 			id: "4A350FB2A8983C9E"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "08EF95111474F8EB"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "6A8103F0BE7B2E22"
 				item: { count: 1, id: "meadow:grain_cheese_slice" }
@@ -2211,6 +3285,12 @@
 		{
 			dependencies: ["38EA7E04370CC319"]
 			id: "1FA0F8261CDE2D32"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "12445C905CE1E44B"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "6C2482126E97A0BE"
 				item: { count: 1, id: "meadow:amethyst_cheese_slice" }
@@ -2227,6 +3307,12 @@
 			]
 			hide_dependent_lines: true
 			id: "19F4D28A2E18891E"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "19660C7886E0806D"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "11E11FCD4011BCA4"
 				item: { count: 1, id: "meadow:buffalo_cheese_wheel" }
@@ -2238,6 +3324,12 @@
 		{
 			dependencies: ["503213B788C1C105"]
 			id: "4429350C5F741AB1"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "57DA7845420B8199"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "144D7D103086D18E"
 				item: { count: 1, id: "meadow:cheese_tart" }
@@ -2249,6 +3341,12 @@
 		{
 			dependencies: ["503213B788C1C105"]
 			id: "3C33B421C68D145B"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "69128182A0BAEE98"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "4BA698F34511738C"
 				item: { count: 1, id: "meadow:cheese_roll" }
@@ -2260,6 +3358,12 @@
 		{
 			dependencies: ["19F4D28A2E18891E"]
 			id: "496E30DF75631B88"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "67ACFEEF0CB35615"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "3ADDD1666D378868"
 				item: { count: 1, id: "meadow:buffalo_cheese_slice" }
@@ -2271,6 +3375,12 @@
 		{
 			dependencies: ["4429350C5F741AB1"]
 			id: "68A92603A6CB73EC"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "26E5A4B8B6CED128"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "6417C5CFB5294190"
 				item: { count: 1, id: "meadow:cheese_tart_slice" }
@@ -2282,6 +3392,12 @@
 		{
 			dependencies: ["21CFE9932DE11822"]
 			id: "248043504FB1F247"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3620E9231B819103"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "0E49333FFEA76DD5"
 				item: { count: 1, id: "meadow:cheesecake_slice" }
@@ -2294,6 +3410,12 @@
 			dependencies: ["55F36D23015435B6"]
 			hide_dependent_lines: true
 			id: "26420946BEC7C3D6"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0CCF5D8E2E508C4B"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "4647669B66A79440"
 				item: { count: 1, id: "meadow:cheese_form" }
@@ -2305,6 +3427,12 @@
 		{
 			dependencies: ["55F36D23015435B6"]
 			id: "7F933BCC8ECD09B5"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "34E864955146AFB4"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "474748A7EDB2D7C8"
 				item: { count: 1, id: "wildernature:bison_meat" }
@@ -2316,6 +3444,12 @@
 		{
 			dependencies: ["55F36D23015435B6"]
 			id: "77C7F01B74BA9BCC"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2985C7C767325DE8"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "7ACE56E3FC49764D"
 				item: { count: 1, id: "wildernature:venison" }
@@ -2327,6 +3461,12 @@
 		{
 			dependencies: ["55F36D23015435B6"]
 			id: "7A081056191DF0C9"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4FA284ABC853D075"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "156A015849D1E456"
 				item: { count: 1, id: "wildernature:cassowary_meat" }
@@ -2338,6 +3478,12 @@
 		{
 			dependencies: ["55F36D23015435B6"]
 			id: "1EB5A23A90391B35"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3FAEADD16A0CF984"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "11D065A80C5CC2D9"
 				item: { count: 1, id: "wildernature:turkey_meat" }
@@ -2349,6 +3495,12 @@
 		{
 			dependencies: ["7F933BCC8ECD09B5"]
 			id: "075D7CDFD4B6DA68"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "121076B44F38B13A"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "22998210325447E4"
 				item: { count: 1, id: "wildernature:cooked_bison_meat" }
@@ -2360,6 +3512,12 @@
 		{
 			dependencies: ["77C7F01B74BA9BCC"]
 			id: "28A2099D7D5455A6"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "018B63C4F7963B5C"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "5F2BBDEEAB070806"
 				item: { count: 1, id: "wildernature:cooked_venison" }
@@ -2371,6 +3529,12 @@
 		{
 			dependencies: ["7A081056191DF0C9"]
 			id: "75BC0967C79330E5"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5413B13AD8B2C6CF"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "75B88EDA3BFD8DD1"
 				item: { count: 1, id: "wildernature:cooked_cassowary_meat" }
@@ -2382,6 +3546,12 @@
 		{
 			dependencies: ["1EB5A23A90391B35"]
 			id: "3E264BD35A0ACAD7"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3C5D8742F985FC71"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "10C41F20CBF0DE53"
 				item: { count: 1, id: "wildernature:cooked_turkey_meat" }
@@ -2393,6 +3563,12 @@
 		{
 			dependencies: ["4F4B2896418668DB"]
 			id: "094A003D370E5AD0"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6B65659A02901493"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "1635DCF5B718D008"
 				item: { count: 1, id: "beachparty:coconut" }
@@ -2407,9 +3583,15 @@
 				"50E4B24818AB43C3"
 			]
 			id: "55BC1E74DE7C0F2C"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "389F16C7BD60DD85"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "2FB7FA90E8CE2673"
-				item: { components: { "minecraft:custom_model_data": 1, "minecraft:potion_contents": { custom_effects: [ { duration: 3600, id: "minecraft:speed", "neoforge:cures": [ "protected_by_totem", "milk" ], show_icon: 1b }, { duration: 1, id: "minecraft:instant_health", "neoforge:cures": [ "protected_by_totem", "milk" ], show_icon: 1b }, { duration: 3600, id: "minecraft:strength", "neoforge:cures": [ "protected_by_totem", "milk" ], show_icon: 1b } ] } }, count: 1, id: "herbalbrews:flask" }
+				item: { components: { "minecraft:custom_model_data": 1, "minecraft:potion_contents": { custom_effects: [ { duration: 3600, id: "minecraft:speed", "neoforge:cures": [ "milk", "protected_by_totem" ], show_icon: 1b }, { duration: 1, id: "minecraft:instant_health", "neoforge:cures": [ "milk", "protected_by_totem" ], show_icon: 1b }, { duration: 3600, id: "minecraft:strength", "neoforge:cures": [ "milk", "protected_by_totem" ], show_icon: 1b } ] } }, count: 1, id: "herbalbrews:flask" }
 				type: "item"
 			}]
 			x: 12.5d
@@ -2419,6 +3601,12 @@
 			dependencies: ["55F36D23015435B6"]
 			hide_dependent_lines: true
 			id: "44D6B1C70CE5D71D"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "60114AF4DF6DF4FD"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "2008B26878C2D9BD"
 				item: { count: 1, id: "meadow:cookpot" }
@@ -2430,6 +3618,12 @@
 		{
 			dependencies: ["0E3E968983C38267"]
 			id: "7098A0C90A06CF03"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3A91B2E57221AEA9"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "4064F2195E1A2DC9"
 				item: { count: 1, id: "minecraft:ice" }
@@ -2442,6 +3636,12 @@
 			dependencies: ["55F36D23015435B6"]
 			hide_dependent_lines: true
 			id: "15AFDF7E01C88312"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0BABEFC36BA4E1E8"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "1450E8807B79EF42"
 				item: { count: 1, id: "meadow:wooden_bucket" }
@@ -2453,6 +3653,12 @@
 		{
 			dependencies: ["5DFC8AE13A57142C"]
 			id: "0FDD7E2466673730"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2F1ADA6D58766CC1"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "204FF4ED89AC0752"
 				item: { count: 1, id: "brewery:pork_knuckle" }
@@ -2464,6 +3670,12 @@
 		{
 			dependencies: ["45423903708541C5"]
 			id: "5BF62E3F45208577"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0CF5ACEB4E4FBD4C"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "3CE95AB65048FFC4"
 				item: { count: 1, id: "brewery:fried_chicken" }
@@ -2475,6 +3687,12 @@
 		{
 			dependencies: ["086E170643236110"]
 			id: "3D233BEE50A38A90"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5017219231841F46"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "5A0749DFC9F48B0E"
 				item: { count: 1, id: "brewery:half_chicken" }
@@ -2486,6 +3704,12 @@
 		{
 			dependencies: ["09E2B2EB7309B204"]
 			id: "743D8F9CACE050CF"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "131E68568F7D0ED2"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "642C35551CB177F1"
 				item: { count: 1, id: "brewery:dumplings" }
@@ -2497,6 +3721,12 @@
 		{
 			dependencies: ["086E170643236110"]
 			id: "1CB10D4EE07EF255"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "144A4BE4066B3B74"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "289E1792FFB3886B"
 				item: { count: 1, id: "brewery:mashed_potatoes" }
@@ -2508,6 +3738,12 @@
 		{
 			dependencies: ["5E149F51CEC95B1E"]
 			id: "39EFE55DB09FF29E"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "42AEDE12B7F10756"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "68878029CA6092EF"
 				item: { count: 1, id: "brewery:potato_salad" }
@@ -2519,6 +3755,12 @@
 		{
 			dependencies: ["09E2B2EB7309B204"]
 			id: "10E80888595CB15D"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4C40097A285D9606"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "65F91D86BF281825"
 				item: { count: 1, id: "brewery:sausage" }
@@ -2530,6 +3772,12 @@
 		{
 			dependencies: ["5DFC8AE13A57142C"]
 			id: "7C68DCBEF00C90A4"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "350D4CB97159B13D"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "6195AE8DBD462E50"
 				item: { count: 1, id: "brewery:pretzel" }
@@ -2542,6 +3790,12 @@
 			dependencies: ["55F36D23015435B6"]
 			hide_dependent_lines: true
 			id: "533230F66EF4D121"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "566C27EDBF2D30C0"
+				table_id: 3791440904603910726L
+				type: "random"
+			}]
 			tasks: [{
 				id: "0A0D3BE2488A2CAF"
 				item: { count: 1, id: "minecraft:campfire" }

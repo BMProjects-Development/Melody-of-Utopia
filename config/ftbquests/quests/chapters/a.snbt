@@ -26,6 +26,12 @@
 			hide_dependent_lines: true
 			hide_until_deps_complete: true
 			id: "35698E5C14E9AE1A"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "29755AA72A195C84"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			size: 2.0d
 			tasks: [
 				{
@@ -45,6 +51,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "0516940576593D7C"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "06A30A72E8A6EB8B"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "66E8529E5AB486D0"
 				item: { count: 1, id: "starcatcher:pale_carp" }
@@ -56,6 +68,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "6BDA4499AEF453E4"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "597B7602115B97B1"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "18ABA264BE3A6901"
 				item: { count: 1, id: "starcatcher:pale_pinfish" }
@@ -67,6 +85,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "30BD4C011A0688D3"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "44FED51FCD59E9B3"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "00FF618507AC6F83"
 				item: { count: 1, id: "starcatcher:pinfish" }
@@ -78,6 +102,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "7AA871E1C375A87A"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "363F393919D59A99"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "4CBA9C55B276629A"
 				item: { count: 1, id: "starcatcher:blossomfish" }
@@ -89,6 +119,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "09E5469ABB62D8BB"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0783105B16F8CC29"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "276EB355FE503C7C"
 				item: { count: 1, id: "starcatcher:petaldrift_carp" }
@@ -100,6 +136,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "19547C1178C713B8"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "519BCD432BB8AC21"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "7127D8EE726B61A2"
 				item: { count: 1, id: "starcatcher:pink_koi" }
@@ -111,6 +153,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "6CC2B76B40136B4C"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5A478616DC90248A"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "1BC8DBB778520ED4"
 				item: { count: 1, id: "starcatcher:morganite" }
@@ -122,6 +170,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "34979EC0C1B72D63"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "35B83D8548A5E39D"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "3B8D745175784FC8"
 				item: { count: 1, id: "starcatcher:rose_siamese_fish" }
@@ -133,6 +187,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "79D2C1CA28E5AD14"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "425C5A3481E94BEF"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "50AE07FDF69E0397"
 				item: { count: 1, id: "starcatcher:vesani" }
@@ -144,6 +204,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "28EC777D64830072"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "036D8972B1B58D4B"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "18B88704187AC41D"
 				item: { count: 1, id: "starcatcher:obidontiee" }
@@ -155,6 +221,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "30C7D2A8518CEC6C"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "57A761E084713764"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "301DDF5A3D101D3C"
 				item: { count: 1, id: "starcatcher:driftfin" }
@@ -166,6 +238,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "2243F05B5A2E944C"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6F54EB8A88918E53"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "07F730B6E465AC89"
 				item: { count: 1, id: "starcatcher:rainfin" }
@@ -177,6 +255,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "184A2A794B75C7BE"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "255D07D0332DD426"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "13126DC6E51751C5"
 				item: { count: 1, id: "starcatcher:rockgill" }
@@ -188,6 +272,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "36C64C6443508E8C"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "47731B74931CAC9E"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "12B163125A3373CC"
 				item: { count: 1, id: "starcatcher:peakdweller" }
@@ -199,6 +289,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "218726D24C18207E"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0C50713CF3033076"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "5710916AAF6A6B10"
 				item: { count: 1, id: "starcatcher:silverveil_perch" }
@@ -210,6 +306,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "013C41609782A9A0"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4C4B3D1468BCF118"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "5A10147BAF85FD78"
 				item: { count: 1, id: "starcatcher:elderscale" }
@@ -221,6 +323,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "735DB1D0D8C8ED2E"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5616570F121FF3E1"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "2FDA20E138A20109"
 				item: { count: 1, id: "starcatcher:sunny_sturgeon" }
@@ -232,6 +340,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "6E9D7FF196E5B8BE"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "52992B8C342BD423"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "5E374B1DCC101636"
 				item: { count: 1, id: "starcatcher:twilight_koi" }
@@ -243,6 +357,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "6D828EDC85A16FE1"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3D9526EEDA185B64"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "1B22B8948EBB1CBC"
 				item: { count: 1, id: "starcatcher:ripple_catfish" }
@@ -254,6 +374,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "517CECCF9FCC918A"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5FB6F921C2A9D717"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "61BAF8E88504785F"
 				item: { count: 1, id: "starcatcher:sun_seeking_carp" }
@@ -265,6 +391,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "68A2253C4492E917"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1175BF4BB6BD7EAB"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "1996C73ACEAA7225"
 				item: { count: 1, id: "starcatcher:thunder_bass" }
@@ -276,6 +408,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "2C997780483B788E"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "42F82D6E9F75865D"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "4B0976B6C48E1E98"
 				item: { count: 1, id: "starcatcher:lightning_bass" }
@@ -287,6 +425,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "050ABDD1AB220FCE"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1666B2100234351B"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "32232C8A8E5EEFB6"
 				item: { count: 1, id: "starcatcher:frostjaw_trout" }
@@ -298,6 +442,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "05D6B30A21343118"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0EE92926DEE60118"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "17FB90B120E54680"
 				item: { count: 1, id: "starcatcher:crystalback_trout" }
@@ -309,6 +459,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "27F1819E7AEA2190"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "13D93A9B264580B8"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "25249F7D4F2D4363"
 				item: { count: 1, id: "starcatcher:wintery_pike" }
@@ -320,6 +476,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "0A52E783163AE52C"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "172D8BF167167C18"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "74C9CE0E11A8574F"
 				item: { count: 1, id: "starcatcher:blue_ice_pike" }
@@ -331,6 +493,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "367DCD5616F7B3E2"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "27AF44E59E1F9907"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "102965C2A6B5D47D"
 				item: { count: 1, id: "starcatcher:aurora" }
@@ -342,6 +510,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "3C60AD6938614930"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4CCF1239FDA3AFF6"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "66EA67D2EA6E4F14"
 				item: { count: 1, id: "starcatcher:sandtail" }
@@ -353,6 +527,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "0DDF732D5C66976C"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4E37BAE7EC7B3FDC"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "3BB9C9D5A332214D"
 				item: { count: 1, id: "starcatcher:scorchfish" }
@@ -364,6 +544,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "0006BB632B6E8B6A"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7CD9D038ED1019FD"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "6EE0CC43B9005365"
 				item: { count: 1, id: "starcatcher:mirage_carp" }
@@ -375,6 +561,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "6A5FF9B346FF40E4"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "499E56F840126C9C"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "2416D7CDEAA6CCF8"
 				item: { count: 1, id: "starcatcher:agave_bream" }
@@ -386,6 +578,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "5C81027B3CCE620B"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "766A7CF04E991400"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "28D34E3D13158689"
 				item: { count: 1, id: "starcatcher:cactifish" }
@@ -397,6 +595,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "5380FA3A449B2A7E"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1DFD36C33C006457"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "70E6CB5D7966ED6C"
 				item: { count: 1, id: "starcatcher:oasis_sturgeon" }
@@ -408,6 +612,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "7FA93314D87CE308"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3911154A66EDD1D5"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "53E76787D39D6AF6"
 				item: { count: 1, id: "starcatcher:sludge_catfish" }
@@ -419,6 +629,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "7592D1356BEF8937"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5E4BC3B38E2E01BC"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "3015BC5B39E273E2"
 				item: { count: 1, id: "starcatcher:lily_snapper" }
@@ -430,6 +646,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "1BCAA2CA6CBFB933"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "32B0D43F29EA20B5"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "1ADFF7F26C41774C"
 				item: { count: 1, id: "starcatcher:sage_catfish" }
@@ -441,6 +663,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "1F7014941367A167"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "780E2B833D31A418"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "6FFFCD0C9BB44489"
 				item: { count: 1, id: "starcatcher:petal_bass" }
@@ -452,6 +680,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "33E3090D53218E83"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4A3D811EE80707ED"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "401F5F8A08DC9133"
 				item: { count: 1, id: "starcatcher:sunflower_carp" }
@@ -463,6 +697,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "6B499BBAAFA2AF6A"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "74BFEB9025DEC00C"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "642F6517B4290312"
 				item: { count: 1, id: "starcatcher:cloudfin" }
@@ -474,6 +714,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "79C251686F1F01A3"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0F236F6BE764B715"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "777CE4CE788BDEF6"
 				item: { count: 1, id: "starcatcher:crystalback_sturgeon" }
@@ -485,6 +731,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "1FC215BD546264F2"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0842C2A6BF85BE68"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "5CDAFE1880894973"
 				item: { count: 1, id: "starcatcher:icetooth_sturgeon" }
@@ -496,6 +748,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "41AC1C0316DA6A51"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3627B625000582EE"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "7B94441967DEDF93"
 				item: { count: 1, id: "starcatcher:boreal" }
@@ -507,6 +765,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "3B44F00C7DDD7D13"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0F96861DAEE4E8A3"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "25A489B57552B1B8"
 				item: { count: 1, id: "starcatcher:crystalback_boreal" }
@@ -518,6 +782,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "46E28C00D38F728A"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3D6DDD1268E156C3"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "74BD807D1512C8B0"
 				item: { count: 1, id: "starcatcher:silverfin_pike" }
@@ -529,6 +799,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "166FCDBA4F2149AE"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "11ABB156D696C7F8"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "1FB53A5AD5A4BCBD"
 				item: { count: 1, id: "starcatcher:carpenjoe" }
@@ -540,6 +816,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "03F5CDBA5846AA19"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "077A5BC06E32752D"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "65304E837D4B6A9C"
 				item: { count: 1, id: "starcatcher:sea_bass" }
@@ -551,6 +833,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "065356CD0B51B4F9"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "67D46DAEB148B4BF"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "35FD7F33EDA0294E"
 				item: { count: 1, id: "starcatcher:glimmergill" }
@@ -562,6 +850,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "1B9DD80BF4D29479"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1E8FB62574A6B127"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "2138ED6B3B3E3794"
 				item: { count: 1, id: "starcatcher:cryospine" }
@@ -573,6 +867,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "5B809221E8C16BBB"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "01676A963CA79314"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "22B040978C21A719"
 				item: { count: 1, id: "starcatcher:lilac_minnow" }
@@ -584,6 +884,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "7D7277708ABD9DF7"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3707236DB77B27B1"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "70F4A3186A90607F"
 				item: { count: 1, id: "starcatcher:shroomfish" }
@@ -595,6 +901,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "4B9689880D10AEA6"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2D1872231D2E432D"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "76A08B6AD1BE9F63"
 				item: { count: 1, id: "starcatcher:sporefish" }
@@ -606,6 +918,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "597B4D912293E88F"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6012D27DFB1FCFCD"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "3CE41184CBABA057"
 				item: { count: 1, id: "starcatcher:gold_fan" }
@@ -617,6 +935,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "5425D91B1E82B916"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "565C3D3CA9EE30CA"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "65E8C88D31A0CC67"
 				item: { count: 1, id: "starcatcher:whiteveil" }
@@ -628,6 +952,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "22DD0428AE9CA544"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "16385B778FE56DBB"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "7902ECD8BA1561CA"
 				item: { count: 1, id: "starcatcher:amethystback" }
@@ -639,6 +969,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "6DFD949CF403089E"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6C675BCC5CEE2D96"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "6FF44C61229F57EE"
 				item: { count: 1, id: "starcatcher:azure_crystalback_minnow" }
@@ -650,6 +986,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "45C0F0574A15298F"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5DE37896C13CFC6C"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "46128C9045AF7CEB"
 				item: { count: 1, id: "starcatcher:blue_crystal_fin" }
@@ -661,6 +1003,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "322AD853A94B07D0"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "31B41371BA8338D5"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "1A6DA018274B45D8"
 				item: { count: 1, id: "starcatcher:blue_herring" }
@@ -672,6 +1020,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "697C9955B7591746"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "34D6450B574345EC"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "1EE635219B809693"
 				item: { count: 1, id: "starcatcher:deepjaw_herring" }
@@ -683,6 +1037,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "5D017040EA5FDC4C"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "27360EC268FC0929"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "68EDB83E40B99B36"
 				item: { count: 1, id: "starcatcher:ironjaw_herring" }
@@ -694,6 +1054,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "385039AE535BF904"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "45CF5C2EBB2FEC50"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "53F752F51906AC9E"
 				item: { count: 1, id: "starcatcher:dusktail_snapper" }
@@ -705,6 +1071,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "484393A082F23C3E"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4DC28481A13C5001"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "1AD4A1E662F59B60"
 				item: { count: 1, id: "starcatcher:joel" }
@@ -716,6 +1088,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "4C41D17A297735D5"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "36428A633325C6ED"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "64B47C92E92CE966"
 				item: { count: 1, id: "starcatcher:redscaled_tuna" }
@@ -727,6 +1105,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "0ECA6F93452C8C24"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0388E14992BA508E"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "212F055013BD82DE"
 				item: { count: 1, id: "starcatcher:bigeye_tuna" }
@@ -738,6 +1122,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "059890C826739193"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1FD35D3A85D174CA"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "69475F3498C25491"
 				item: { count: 1, id: "starcatcher:willow_bream" }
@@ -749,6 +1139,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "422B66D83AF59AEA"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "48B77AD69C7ADF7D"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "3D3D2BB0522FA92E"
 				item: { count: 1, id: "starcatcher:drifting_bream" }
@@ -760,6 +1156,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "136DD920464D5131"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "298A03506E10E5FB"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "5906D1F20E16FDEF"
 				item: { count: 1, id: "starcatcher:downfall_bream" }
@@ -771,6 +1173,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "7ADE54D5EF2CFA38"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7A00D9C937736008"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "3EDF645A728F28B6"
 				item: { count: 1, id: "starcatcher:hollowbelly_darter" }
@@ -782,6 +1190,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "37FE93E05C96D7EF"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "655F1BE541A28C95"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "3910E2F2BB7273F7"
 				item: { count: 1, id: "starcatcher:mistback_chub" }
@@ -793,6 +1207,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "6E98519169A8A120"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0E9F1D2530E1C310"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "186582867FB61D80"
 				item: { count: 1, id: "starcatcher:bluegigi" }
@@ -804,6 +1224,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "5A5768E378477AA4"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "09B8E0903CAFE536"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "49E42EB33E6115A1"
 				item: { count: 1, id: "starcatcher:frostgill_chub" }
@@ -815,6 +1241,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "1CFC870C4A27D4F5"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7FFBFCA69CAB8D2F"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "22E1050F89783F9C"
 				item: { count: 1, id: "starcatcher:crystalback_minnow" }
@@ -826,6 +1258,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "406A6B811D3DC56B"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3547682BE47184A9"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "7EBEDE529954101E"
 				item: { count: 1, id: "starcatcher:mothfish" }
@@ -837,6 +1275,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "59D498DCB6CB4B15"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6F6F75774B528D98"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "1ADB51B97271AFD2"
 				item: { count: 1, id: "starcatcher:stonefish" }
@@ -848,6 +1292,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "7D9AD6B4BA488AF2"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0D067AA7DAEF6CA9"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "505CEDE3C49CB662"
 				item: { count: 1, id: "starcatcher:fossilized_angelfish" }
@@ -859,6 +1309,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "0A017C0226DCFD40"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6284DDD4C7457C4A"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "08EF22E40E338E49"
 				item: { count: 1, id: "starcatcher:dripfin" }
@@ -870,6 +1326,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "479084AF185A2DDE"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "215BE4670B5378F1"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "1AAF0884341D31E4"
 				item: { count: 1, id: "starcatcher:yellowstone_fish" }
@@ -881,6 +1343,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "70A2C15BB21B2AEA"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0783EB53BA6086DF"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "72A1BADA418BF0E1"
 				item: { count: 1, id: "starcatcher:lush_pike" }
@@ -892,6 +1360,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "243D066228912177"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4E4595D3FF94331B"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "1DF975403690A3E1"
 				item: { count: 1, id: "starcatcher:vivid_moss" }
@@ -903,6 +1377,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "2E8538EBD34F6E83"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "19C2653A7289F250"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "747AC118AADB623E"
 				item: { count: 1, id: "starcatcher:the_quarrish" }
@@ -914,6 +1394,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "7312A147EE694D10"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "239C0372F863B325"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "31285EE0DF02AD2C"
 				item: { count: 1, id: "starcatcher:shadowfin" }
@@ -925,6 +1411,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "766662EB28BD492B"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "58122E56C535889F"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "6A7B65B997581AAB"
 				item: { count: 1, id: "starcatcher:mossfin" }
@@ -936,6 +1428,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "3FABDB236E270C50"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "372A29E8ADD2AECE"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "1B268755A73B6513"
 				item: { count: 1, id: "starcatcher:cerberay" }
@@ -947,6 +1445,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "18300672CA70FC3E"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "15C368E8E0FDCF46"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "019740168A557494"
 				item: { count: 1, id: "starcatcher:charfish" }
@@ -958,6 +1462,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "5372A722FA94F692"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "15851273AC1501D4"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "23290D97A65F2776"
 				item: { count: 1, id: "starcatcher:end_glow" }
@@ -969,6 +1479,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "4FDC3D6FA0A0AE89"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "763D7D6888722240"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "12276F957FF01F94"
 				item: { count: 1, id: "starcatcher:dreamliner" }
@@ -980,6 +1496,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "7FB6511F55AAE7A3"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3DEBE96D00A86CBF"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "7F9A99BD71F2DA6F"
 				item: { count: 1, id: "starcatcher:voidbiter" }
@@ -991,6 +1513,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "207C770AFF168A9D"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "09828492A41CB291"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "06ECCAE45BA6AADD"
 				item: { count: 1, id: "starcatcher:purple_carp" }
@@ -1002,6 +1530,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "107BC4A6D3A513F8"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "25DCC0F780F521EE"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "70E6EE29220D2AAF"
 				item: { count: 1, id: "starcatcher:voidfin" }
@@ -1013,6 +1547,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "3EF71FE96438D703"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "39824E7730C04189"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "24691F3BA1643EA1"
 				item: { count: 1, id: "starcatcher:chorus_minnow" }
@@ -1024,6 +1564,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "1AD35A5FE65B6E95"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6D67D42BF17036E1"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "420E8994FAA694E6"
 				item: { count: 1, id: "starcatcher:frostbit_jelly" }
@@ -1035,6 +1581,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "6D4BA0EAF8BFF909"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "143FB9AE7AC1FA3D"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "26B45BF04AE42A06"
 				item: { count: 1, id: "starcatcher:glowing_dark" }
@@ -1046,6 +1598,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "265D84BC130F5DAA"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7F3F4B6DFD53787C"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "1C0A39AF549ABF94"
 				item: { count: 1, id: "starcatcher:suneater" }
@@ -1057,6 +1615,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "30A3810DDA001B9B"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7583B01B4B840B3A"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "5652ACBFB7E24B07"
 				item: { count: 1, id: "starcatcher:pyrotrout" }
@@ -1068,6 +1632,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "747EAFE5D87E2AF6"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "737D27F9D5570DF9"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "5444BBC336950016"
 				item: { count: 1, id: "starcatcher:embergill" }
@@ -1079,6 +1649,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "0FDC960B7B1FD7AF"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4FFB8B0A14FFFBFE"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "6AE5CFE920B3C590"
 				item: { count: 1, id: "starcatcher:scalding_pike" }
@@ -1090,6 +1666,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "62817383CA696E5D"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "13B49ED14B475953"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "60D5FBD2146A21DA"
 				item: { count: 1, id: "starcatcher:magma_fish" }
@@ -1101,6 +1683,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "13DA602992849636"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7F11672791689FAA"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "75F5663888D3FB64"
 				item: { count: 1, id: "starcatcher:glowstone_seeker" }
@@ -1112,6 +1700,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "500D12059D6592C7"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "17C9E119A32B045D"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "0B04332C9B9DB652"
 				item: { count: 1, id: "starcatcher:glowstone_pufferfish" }
@@ -1123,6 +1717,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "54BD2BDFF0D6E887"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0595234B3C4605C5"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "3243047DDB9C7801"
 				item: { count: 1, id: "starcatcher:willish" }
@@ -1134,6 +1734,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "7EB22CDA215F8552"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "11F77BBA8ED9F8ED"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "6860E6AC7DA32D67"
 				item: { count: 1, id: "starcatcher:livid_bamboo" }
@@ -1145,6 +1751,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "668859D67094C4DA"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6FD817BD0EB67B34"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "732BE29DD5FADC63"
 				item: { count: 1, id: "starcatcher:ghostly_pike" }
@@ -1156,6 +1768,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "2C711FE36DA0652E"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "24C7979F3D21C335"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "2CFE2C372DB29326"
 				item: { count: 1, id: "starcatcher:aquamarine_pike" }
@@ -1167,6 +1785,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "41164277BF6BEC09"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "342671AD8B6AD6EE"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "5B161EDE1E6FC942"
 				item: { count: 1, id: "starcatcher:garnet_mackerel" }
@@ -1178,6 +1802,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "0A4ADF97DE466729"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "210DA0395CCE57C3"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "56E254E1AF33E985"
 				item: { count: 1, id: "starcatcher:bright_amethyst_snapper" }
@@ -1189,6 +1819,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "2B7D156968D05491"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "33AAA7B9E80E30F4"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "2F9061076B682005"
 				item: { count: 1, id: "starcatcher:dark_amethyst_snapper" }
@@ -1200,6 +1836,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "46D223383CD47E19"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "64173B4D9FA680E0"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "13328725D858D73F"
 				item: { count: 1, id: "starcatcher:deepslatefish" }
@@ -1211,6 +1853,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "0C229452D566D852"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "67216BAB1159E12B"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "41C357B3A4B156CD"
 				item: { count: 1, id: "starcatcher:sculkfish" }
@@ -1222,6 +1870,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "384068A04A866A8C"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3F17886D0ADF2839"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "03E1AC284FCA0EED"
 				item: { count: 1, id: "starcatcher:ward" }
@@ -1233,6 +1887,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "1D5A1E10FCBA61DC"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "21666D66A325641C"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "68094FA2CC4386BC"
 				item: { count: 1, id: "starcatcher:king_of_the_frost" }
@@ -1244,6 +1904,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "7E0E52772E105DE0"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "68C0A50521E2FA52"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "5F520D7E27DFBD95"
 				item: { count: 1, id: "starcatcher:geode_eel" }
@@ -1255,6 +1921,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "078D70EBD45B229C"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2D0483D852762BEF"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "6E27D9227722BBC2"
 				item: { count: 1, id: "starcatcher:black_eel" }
@@ -1266,6 +1938,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "49321B57A0BE8784"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0C16F880C62DEBF0"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "656ECBEAD13701BC"
 				item: { count: 1, id: "starcatcher:obsidian_eel" }
@@ -1277,6 +1955,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "4D1586DC59FEB7B5"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7541E5BF5AFD7AC5"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "1FB24DD5838C1F80"
 				item: { count: 1, id: "starcatcher:molten_shrimp" }
@@ -1288,6 +1972,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "5559B39C1CA26EA9"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7E2C41833291EC18"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "42CBCB655CBB5DAF"
 				item: { count: 1, id: "starcatcher:obsidian_crab" }
@@ -1299,6 +1989,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "41E4947A153BBA6F"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4C37C4D3C72BF151"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "5378D990EB3386F8"
 				item: { count: 1, id: "starcatcher:scorched_bloodsucker" }
@@ -1310,6 +2006,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "36CA0524148FB60A"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4ACB2A6883652C11"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "088DDA5539B831AD"
 				item: { count: 1, id: "starcatcher:molten_deepslate_crab" }
@@ -1321,6 +2023,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "19B53A56B9D6F828"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0C1E4B84F1884744"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "250EF78662C306BC"
 				item: { count: 1, id: "starcatcher:cinder_squid" }
@@ -1332,6 +2040,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "04841778452A0C2E"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "079FE9610DD394B6"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "2DF8D301053670E9"
 				item: { count: 1, id: "starcatcher:lava_crab" }
@@ -1343,6 +2057,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "14A0D7E58A508425"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "75D33BAD35F1D922"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "30C8BD264ED9A8B2"
 				item: { count: 1, id: "starcatcher:chorus_crab" }
@@ -1354,6 +2074,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "7340465DF721E529"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6ED42E4A9B1E3EEA"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "44278116C2251841"
 				item: { count: 1, id: "starcatcher:spacejelly" }
@@ -1365,6 +2091,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "212972654571953F"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "36A91478D362D96E"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "088D77CD4D768046"
 				item: { count: 1, id: "starcatcher:nebula_squid" }
@@ -1376,6 +2108,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "25A9F2AB0F44DFE7"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0ABA57CF9CDA4208"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "758878C6BC637536"
 				item: { count: 1, id: "starcatcher:hook" }
@@ -1387,6 +2125,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "11CF1BD4E0DF30DB"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3CBBE19D7A9C019B"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "3C767C1AE4705B80"
 				item: { count: 1, id: "starcatcher:amethyst_hook" }
@@ -1398,6 +2142,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "497E3CE65B8D2355"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0476113963BF1044"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "7DEE339DB78295BC"
 				item: { count: 1, id: "starcatcher:shiny_hook" }
@@ -1409,6 +2159,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "67DA2DE0A0BD89FB"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "19771C1FC974E08F"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "6069F34BA696CAAB"
 				item: { count: 1, id: "starcatcher:gold_hook" }
@@ -1420,6 +2176,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "11A9BAD870857F6B"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "055A9C388FC0EE75"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "7843159979571B0D"
 				item: { count: 1, id: "starcatcher:mossy_hook" }
@@ -1431,6 +2193,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "2BDE4750FCC81195"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "02209847AE72BBAF"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "73BC5EAF16C4FC35"
 				item: { count: 1, id: "starcatcher:stone_hook" }
@@ -1442,6 +2210,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "78176CCDE48212E4"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "41DB24ECCB123984"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "249BE0E58FD5DEE0"
 				item: { count: 1, id: "starcatcher:split_hook" }
@@ -1453,6 +2227,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "30255662FE84D446"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "660E48B934C5D070"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "3CD9071B5A7B1E49"
 				item: { count: 1, id: "starcatcher:heavy_hook" }
@@ -1464,6 +2244,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "5CFCA556F0151B72"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2B8A39D104AB59D4"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "040CDC2D5EDB7443"
 				item: { count: 1, id: "starcatcher:vanilla_hook" }
@@ -1475,6 +2261,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "49C2116508B1E890"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "020C510E20E839E4"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "0C7CC51F31AE3D9B"
 				item: { count: 1, id: "starcatcher:copper_hook" }
@@ -1486,6 +2278,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "66F07239AFAF9FC7"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "50F1D6116BCF25AB"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "003D1A79991CF831"
 				item: { count: 1, id: "starcatcher:exposed_copper_hook" }
@@ -1497,6 +2295,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "4AD369F1A5D3671B"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0894DA6515F66E25"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "75036E46EB43B188"
 				item: { count: 1, id: "starcatcher:weathered_copper_hook" }
@@ -1508,6 +2312,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "26A6454F092693AE"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "136554E748365F70"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "7C0D00C410DDA990"
 				item: { count: 1, id: "starcatcher:oxidised_copper_hook" }
@@ -1519,6 +2329,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "47BAAA80AB231CBB"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "23E702E083A2CB9A"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "7C2164705529F061"
 				item: { count: 1, id: "starcatcher:echoing_hook" }
@@ -1530,6 +2346,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "49E72F8ABEA566B7"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "12A106FF5C8E98D4"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "16E36993C17CB08E"
 				item: { count: 1, id: "starcatcher:frozen_hook" }
@@ -1541,6 +2363,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "06F47654F253EA36"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3AC1985C7AB5C7B5"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "6CD4AED8B16F08C6"
 				item: { count: 1, id: "starcatcher:rusty_hook" }
@@ -1552,6 +2380,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "725F37AF591AE9A0"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "31B73A9E0A61D979"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "11634511F2E7232A"
 				item: { count: 1, id: "starcatcher:bobber" }
@@ -1563,6 +2397,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "6564B2FCB1E7E9FB"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6D20F8AE62AD74D8"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "22B59CDACE52033D"
 				item: { count: 1, id: "starcatcher:steady_bobber" }
@@ -1574,6 +2414,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "1666E1C3EAC6B34A"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "15310B782EFB3D0D"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "4E50729F4DA87DDB"
 				item: { count: 1, id: "starcatcher:dripstone_bobber" }
@@ -1585,6 +2431,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "75E38913A0666A12"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7B168E3FC3960501"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "303364D22500EF8B"
 				item: { count: 1, id: "starcatcher:clear_bobber" }
@@ -1596,6 +2448,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "22C81D599DB31A30"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7B7719E8C668C00D"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "7F9E43F931306EB7"
 				item: { count: 1, id: "starcatcher:vanilla_bobber" }
@@ -1607,6 +2465,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "0B199371FA174F75"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7711AA1AB185F78E"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "30E1FC9E0C7C1D35"
 				item: { count: 1, id: "starcatcher:leaf_bobber" }
@@ -1618,6 +2482,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "10F985236ED9A550"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "367DD5216C61DF04"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "2ADD8C78CBC2BDB2"
 				item: { count: 1, id: "starcatcher:slimey_bobber" }
@@ -1629,6 +2499,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "77061F750C4307E9"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "21A8EF31259DD075"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "1C105B655E65B7C8"
 				item: { count: 1, id: "starcatcher:glowing_bobber" }
@@ -1640,6 +2516,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "1DDA3F0552911BE8"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7589DAE193593BE7"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "583F390B0BC2D167"
 				item: { count: 1, id: "starcatcher:golden_bobber" }
@@ -1651,6 +2533,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "2FB20CBA514A5F8E"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "348D08D565C9ACEC"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "1A74FAFE73A0EE60"
 				item: { count: 1, id: "starcatcher:cloud_bobber" }
@@ -1662,6 +2550,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "1838F127C5D34330"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3D62AB8C4408ADFA"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "37F326CBFD84C8B0"
 				item: { count: 1, id: "starcatcher:worm" }
@@ -1673,6 +2567,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "0DB86980C0D75649"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "75F10F4514287E18"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "716B5D5E358B20B3"
 				item: { count: 1, id: "starcatcher:almighty_worm" }
@@ -1684,6 +2584,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "4BE2A3E4A05B2353"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "56CEAD8B1F31F49F"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "735FAF5021F97564"
 				item: { count: 1, id: "starcatcher:seeking_worm" }
@@ -1695,6 +2601,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "0BF33813ACB87015"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0974B9ACF55CB8B2"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "3AAE4C7BD204DD0E"
 				item: { count: 1, id: "starcatcher:gunpowder_bait" }
@@ -1706,6 +2618,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "10D3C64F71FF77BF"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "00F554466B2BB361"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "0A1EDEE0145A04CE"
 				item: { count: 1, id: "starcatcher:cherry_bait" }
@@ -1717,6 +2635,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "68509AF96597AA36"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "291654F3A51164D7"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "1D93BB47D9403017"
 				item: { count: 1, id: "starcatcher:lush_bait" }
@@ -1728,6 +2652,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "42299C8298FF9884"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "576BC14914F45396"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "60C1BFB8FEE7BFA4"
 				item: { count: 1, id: "starcatcher:sculk_bait" }
@@ -1739,6 +2669,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "6D58E66349220971"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5C39999DF47E3700"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "3185B24DB2208D28"
 				item: { count: 1, id: "starcatcher:dripstone_bait" }
@@ -1750,6 +2686,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "275BC7C4F986556E"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "205FB2D395D63BC5"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "50AC1D32091FCCEA"
 				item: { count: 1, id: "starcatcher:murkwater_bait" }
@@ -1761,6 +2703,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "40856694F667771E"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4A6AC3E050E74763"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "069DDAD26E9ADCDB"
 				item: { count: 1, id: "starcatcher:legendary_bait" }
@@ -1772,6 +2720,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "571FCBC40E84048F"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6A5B07B1927284AB"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "7A6AB45FEB610955"
 				item: { count: 1, id: "starcatcher:meteorological_bait" }
@@ -1783,6 +2737,12 @@
 		{
 			dependencies: ["35698E5C14E9AE1A"]
 			id: "28DB6E48B13307BC"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5884E5E1C2D40EC5"
+				table_id: 6720882836484140658L
+				type: "random"
+			}]
 			tasks: [{
 				id: "5E3DD34A5BA46B40"
 				item: { count: 1, id: "starcatcher:targeted_bait" }

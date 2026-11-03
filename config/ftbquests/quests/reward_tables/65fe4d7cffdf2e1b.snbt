@@ -1,0 +1,94 @@
+{
+	icon: {
+		id: "farm_and_charm:corn"
+	}
+	id: "65FE4D7CFFDF2E1B"
+	loot_size: 1
+	order_index: 1
+	rewards: [
+		{
+			count: 4
+			id: "6AF6B589EA6946F0"
+			item: {
+				count: 1
+				id: "vinery:white_grape_seeds"
+			}
+		}
+		{
+			count: 2
+			id: "129159BCB137205D"
+			item: {
+				count: 1
+				id: "vinery:savanna_grape_seeds_red"
+			}
+		}
+		{
+			count: 2
+			id: "177FFB78421643B9"
+			item: {
+				count: 1
+				id: "vinery:savanna_grape_seeds_white"
+			}
+		}
+		{ id: "2E17A7D8F4089B52", item: { count: 1, id: "vinery:taiga_grape_seeds_red" } }
+		{ id: "0E8F0DAA9BB57C0C", item: { count: 1, id: "vinery:taiga_grape_seeds_white" } }
+		{ id: "4779D91E434CBB25", item: { count: 1, id: "vinery:jungle_grape_seeds_red" } }
+		{ id: "2D14B9685922D840", item: { count: 1, id: "vinery:jungle_grape_seeds_white" } }
+		{
+			count: 2
+			id: "59774763A53849ED"
+			item: {
+				count: 1
+				id: "vinery:dark_cherry_sapling"
+			}
+		}
+		{
+			count: 2
+			id: "57E934B7121935EA"
+			item: {
+				count: 1
+				id: "vinery:apple_tree_sapling"
+			}
+		}
+		{
+			count: 4
+			id: "711780DD93500A0B"
+			item: {
+				count: 1
+				id: "herbalbrews:green_tea_leaf"
+			}
+		}
+		{
+			count: 4
+			id: "5C7E644B7C1D4610"
+			item: {
+				count: 1
+				id: "herbalbrews:yerba_mate_leaf"
+			}
+		}
+		{
+			count: 4
+			id: "3DF9A1A52FC9A006"
+			item: {
+				count: 1
+				id: "herbalbrews:rooibos_leaf"
+			}
+		}
+		{
+			count: 4
+			id: "00E3185609DF7ECA"
+			item: {
+				count: 1
+				id: "herbalbrews:coffee_beans"
+			}
+		}
+		{
+			count: 4
+			id: "5DCA8AF7E8FC2103"
+			item: {
+				count: 1
+				id: "herbalbrews:lavender_blossom"
+			}
+		}
+	]
+}

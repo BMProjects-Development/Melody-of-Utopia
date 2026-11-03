@@ -1,0 +1,138 @@
+{
+	icon: {
+		id: "beachparty:melon_cocktail"
+	}
+	id: "349DE76A31CD4246"
+	loot_size: 1
+	order_index: 3
+	rewards: [
+		{
+			count: 4
+			id: "484556E2676502EA"
+			item: {
+				count: 1
+				id: "bakery:strawberry_jam"
+			}
+		}
+		{
+			count: 4
+			id: "47EFA28EB26B9C03"
+			item: {
+				count: 1
+				id: "bakery:sweetberry_jam"
+			}
+		}
+		{
+			count: 4
+			id: "79D331CA3750A45D"
+			item: {
+				count: 1
+				id: "bakery:glowberry_jam"
+			}
+		}
+		{
+			count: 4
+			id: "041333B79EB6728E"
+			item: {
+				count: 1
+				id: "bakery:apple_jam"
+			}
+		}
+		{
+			count: 4
+			id: "2B4BEA281DB8D65D"
+			item: {
+				count: 1
+				id: "bakery:chocolate_jam"
+			}
+		}
+		{
+			count: 4
+			id: "32FB262743942699"
+			item: {
+				count: 1
+				id: "meadow:rennet"
+			}
+		}
+		{ id: "35864869CD19EEEC", item: { count: 1, id: "meadow:wooden_milk_bucket" } }
+		{ id: "586E1F00F29D3DD3", item: { count: 1, id: "meadow:wooden_sheep_milk_bucket" } }
+		{ id: "5716BFC0A7A15195", item: { count: 1, id: "meadow:wooden_buffalo_milk_bucket" } }
+		{ id: "0C6C23DC5FCE0F09", item: { count: 1, id: "meadow:wooden_goat_milk_bucket" } }
+		{ id: "1FE3BEA68A0B13E0", item: { count: 1, id: "meadow:wooden_warped_milk_bucket" } }
+		{ id: "6AAADB7120AEAB07", item: { count: 1, id: "meadow:wooden_grain_milk_bucket" } }
+		{ id: "3515BDA87DC0078B", item: { count: 1, id: "meadow:wooden_amethyst_milk_bucket" } }
+		{
+			count: 4
+			id: "11E5ADDB1BCFE47F"
+			item: {
+				count: 1
+				id: "meadow:alpine_salt"
+			}
+		}
+		{
+			count: 4
+			id: "40D9FB02D2D9D070"
+			item: {
+				count: 1
+				id: "farm_and_charm:flour"
+			}
+		}
+		{
+			count: 4
+			id: "364233AFA1966697"
+			item: {
+				count: 1
+				id: "farm_and_charm:yeast"
+			}
+		}
+		{
+			count: 4
+			id: "6580B9FBAE047A37"
+			item: {
+				count: 1
+				id: "farm_and_charm:butter"
+			}
+		}
+		{
+			count: 4
+			id: "0F6974D963655C66"
+			item: {
+				count: 1
+				id: "farm_and_charm:bacon"
+			}
+		}
+		{
+			count: 4
+			id: "042C43819D3BE8FB"
+			item: {
+				count: 1
+				id: "farm_and_charm:chicken_parts"
+			}
+		}
+		{
+			count: 4
+			id: "5E93AC33613AA176"
+			item: {
+				count: 1
+				id: "farm_and_charm:lamb_ham"
+			}
+		}
+		{
+			count: 4
+			id: "4207C3482D7271C3"
+			item: {
+				count: 1
+				id: "farm_and_charm:minced_beef"
+			}
+			only_one: true
+		}
+		{
+			count: 2
+			id: "1DF81375947401F4"
+			item: {
+				count: 1
+				id: "herbalbrews:herbal_infusion"
+			}
+		}
+	]
+}

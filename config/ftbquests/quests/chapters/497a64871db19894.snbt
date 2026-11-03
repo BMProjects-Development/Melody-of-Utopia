@@ -61,6 +61,12 @@
 			hide_dependent_lines: true
 			hide_until_deps_complete: true
 			id: "305AC21BEA05ECB8"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5E9C97FB046FA462"
+				table_id: 7349396841179328027L
+				type: "random"
+			}]
 			size: 2.0d
 			tasks: [{
 				id: "17AF2444B4AF5695"
@@ -72,6 +78,12 @@
 		{
 			dependencies: ["305AC21BEA05ECB8"]
 			id: "3B252282D0772E56"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7054DFEF4E5DA23B"
+				table_id: 7349396841179328027L
+				type: "random"
+			}]
 			tasks: [{
 				icon: {
 					id: "farm_and_charm:wild_lettuce"
@@ -89,6 +101,12 @@
 		{
 			dependencies: ["3B252282D0772E56"]
 			id: "5856E7444190D784"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4875A922CA471EC5"
+				table_id: 7349396841179328027L
+				type: "random"
+			}]
 			tasks: [{
 				id: "2784EAE05FBDBB14"
 				item: { count: 1, id: "farm_and_charm:lettuce" }
@@ -100,6 +118,12 @@
 		{
 			dependencies: ["74374553E86B3907"]
 			id: "0FC86BBA3CF6B2D7"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "09541C269FA76956"
+				table_id: 7349396841179328027L
+				type: "random"
+			}]
 			tasks: [{
 				id: "380B58F5AFA8539B"
 				item: { count: 1, id: "farm_and_charm:onion" }
@@ -111,6 +135,12 @@
 		{
 			dependencies: ["305AC21BEA05ECB8"]
 			id: "3F86E9977AB93A2F"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "32421F5855EDEAF6"
+				table_id: 7349396841179328027L
+				type: "random"
+			}]
 			tasks: [{
 				icon: {
 					id: "farm_and_charm:wild_tomatoes"
@@ -128,6 +158,12 @@
 		{
 			dependencies: ["3F86E9977AB93A2F"]
 			id: "094C8B6A7918A177"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5284C877156420A9"
+				table_id: 7349396841179328027L
+				type: "random"
+			}]
 			tasks: [{
 				id: "1CD8C148CED8BFCB"
 				item: { count: 1, id: "farm_and_charm:tomato" }
@@ -139,6 +175,12 @@
 		{
 			dependencies: ["305AC21BEA05ECB8"]
 			id: "13C67581BA01DF68"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1D1AE102E4FCEB9B"
+				table_id: 7349396841179328027L
+				type: "random"
+			}]
 			tasks: [{
 				icon: {
 					id: "farm_and_charm:wild_strawberries"
@@ -156,6 +198,12 @@
 		{
 			dependencies: ["13C67581BA01DF68"]
 			id: "002CA7ED0AF1C575"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "12D127B22F5047FC"
+				table_id: 7349396841179328027L
+				type: "random"
+			}]
 			tasks: [{
 				id: "5BEF72ED4AA789E0"
 				item: { count: 1, id: "farm_and_charm:strawberry" }
@@ -167,6 +215,12 @@
 		{
 			dependencies: ["305AC21BEA05ECB8"]
 			id: "127FC8DDDC0239D3"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6F44DCB33CD39B13"
+				table_id: 7349396841179328027L
+				type: "random"
+			}]
 			tasks: [{
 				icon: {
 					id: "farm_and_charm:wild_corn"
@@ -184,6 +238,12 @@
 		{
 			dependencies: ["127FC8DDDC0239D3"]
 			id: "08D2C302847FF3EA"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "592A8FB21DD91626"
+				table_id: 7349396841179328027L
+				type: "random"
+			}]
 			tasks: [{
 				id: "21729AB18B141BDA"
 				item: { count: 1, id: "farm_and_charm:corn" }
@@ -195,6 +255,12 @@
 		{
 			dependencies: ["305AC21BEA05ECB8"]
 			id: "5A40CFEDE7FA9732"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2A0AE9F9B072DCA8"
+				table_id: 7349396841179328027L
+				type: "random"
+			}]
 			tasks: [{
 				icon: {
 					id: "farm_and_charm:wild_oat"
@@ -212,6 +278,12 @@
 		{
 			dependencies: ["5A40CFEDE7FA9732"]
 			id: "35709BBAB1045765"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0F2AC19F73055751"
+				table_id: 7349396841179328027L
+				type: "random"
+			}]
 			tasks: [{
 				id: "3B88B6B68A18BE52"
 				item: { count: 1, id: "farm_and_charm:oat" }
@@ -223,6 +295,12 @@
 		{
 			dependencies: ["305AC21BEA05ECB8"]
 			id: "76CBEF5B3CDC5FDC"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "78D9514318B1EC5C"
+				table_id: 7349396841179328027L
+				type: "random"
+			}]
 			tasks: [{
 				icon: {
 					id: "farm_and_charm:wild_barley"
@@ -240,6 +318,12 @@
 		{
 			dependencies: ["76CBEF5B3CDC5FDC"]
 			id: "0659F8A7EA8DAF77"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3F65FFD7514793AF"
+				table_id: 7349396841179328027L
+				type: "random"
+			}]
 			tasks: [{
 				id: "0052B2C0308521BC"
 				item: { count: 1, id: "farm_and_charm:barley" }
@@ -251,6 +335,12 @@
 		{
 			dependencies: ["305AC21BEA05ECB8"]
 			id: "20E12CB14A535539"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "04F54F5657C7BA0D"
+				table_id: 7349396841179328027L
+				type: "random"
+			}]
 			tasks: [{
 				id: "448E406890F7DFA1"
 				item: { count: 1, id: "farm_and_charm:wild_nettle" }
@@ -262,6 +352,12 @@
 		{
 			dependencies: ["305AC21BEA05ECB8"]
 			id: "41925E01077F81E5"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "07B85ED39165B09E"
+				table_id: 7349396841179328027L
+				type: "random"
+			}]
 			tasks: [{
 				id: "594D94C1798898B9"
 				item: { count: 1, id: "farm_and_charm:wild_ribwort" }
@@ -273,6 +369,12 @@
 		{
 			dependencies: ["67CC1944400A2199"]
 			id: "41D3E6DFB1482047"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "77D69C3F1EA9EE70"
+				table_id: 7349396841179328027L
+				type: "random"
+			}]
 			tasks: [{
 				id: "40734225973C4EA2"
 				item: { count: 1, id: "herbalbrews:coffee_beans" }
@@ -284,6 +386,12 @@
 		{
 			dependencies: ["53BC5CF6DFEE5E1D"]
 			id: "33E07677A1B33D50"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1100F029B9D2B813"
+				table_id: 7349396841179328027L
+				type: "random"
+			}]
 			tasks: [{
 				id: "5048C3C435B31CE2"
 				item: { count: 1, id: "herbalbrews:rooibos_leaf" }
@@ -295,6 +403,12 @@
 		{
 			dependencies: ["337F7603BB6FB50A"]
 			id: "6E10E1455C49CFE8"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6797315ACA58B528"
+				table_id: 7349396841179328027L
+				type: "random"
+			}]
 			tasks: [{
 				id: "62CF8CF7E84ED2E1"
 				item: { count: 1, id: "herbalbrews:yerba_mate_leaf" }
@@ -306,6 +420,12 @@
 		{
 			dependencies: ["17B086528653F2C0"]
 			id: "3513301C1DD4828A"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4AC50BA25A9A7D02"
+				table_id: 7349396841179328027L
+				type: "random"
+			}]
 			tasks: [{
 				id: "1F3A6D1CC5CE1B09"
 				item: { count: 1, id: "herbalbrews:lavender_blossom" }
@@ -317,6 +437,12 @@
 		{
 			dependencies: ["305AC21BEA05ECB8"]
 			id: "46EA4F7BBCEEE852"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "07F1967E1230AB33"
+				table_id: 7349396841179328027L
+				type: "random"
+			}]
 			tasks: [{
 				id: "4FB8F27F5AB6ECF9"
 				item: { count: 1, id: "herbalbrews:tea_blossom" }
@@ -328,6 +454,12 @@
 		{
 			dependencies: ["46EA4F7BBCEEE852"]
 			id: "75974C50EAAAB969"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "64933395E8846691"
+				table_id: 7349396841179328027L
+				type: "random"
+			}]
 			tasks: [{
 				id: "10CDD0D0AD02CA44"
 				item: { count: 1, id: "herbalbrews:green_tea_leaf" }
@@ -339,6 +471,12 @@
 		{
 			dependencies: ["75974C50EAAAB969"]
 			id: "120F28C22B5BE053"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "192A12960DE698E0"
+				table_id: 7349396841179328027L
+				type: "random"
+			}]
 			tasks: [{
 				id: "2339C45AB47452BC"
 				item: { count: 1, id: "herbalbrews:green_tea_leaf_block" }
@@ -350,6 +488,12 @@
 		{
 			dependencies: ["120F28C22B5BE053"]
 			id: "221664A65A8FC2C7"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "078EE5F07D81C1F9"
+				table_id: 7349396841179328027L
+				type: "random"
+			}]
 			tasks: [{
 				id: "35751359600A675B"
 				item: { count: 1, id: "herbalbrews:dried_green_tea_leaf_block" }
@@ -361,6 +505,12 @@
 		{
 			dependencies: ["221664A65A8FC2C7"]
 			id: "4502107E7FAC1187"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "497D6514EDC983E1"
+				table_id: 7349396841179328027L
+				type: "random"
+			}]
 			tasks: [{
 				id: "4121D19BCB8613AD"
 				item: { count: 1, id: "herbalbrews:black_tea_leaf_block" }
@@ -372,6 +522,12 @@
 		{
 			dependencies: ["221664A65A8FC2C7"]
 			id: "10E0C02C8CF6DD8C"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "39684D739C0F7738"
+				table_id: 7349396841179328027L
+				type: "random"
+			}]
 			tasks: [{
 				id: "0E2B1E1DF9A39F4C"
 				item: { count: 1, id: "herbalbrews:dried_green_tea" }
@@ -383,6 +539,12 @@
 		{
 			dependencies: ["4502107E7FAC1187"]
 			id: "4D8F35AB0FEFCD15"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7FE9575AA37A4175"
+				table_id: 7349396841179328027L
+				type: "random"
+			}]
 			tasks: [{
 				id: "41EBC2EB27341019"
 				item: { count: 1, id: "herbalbrews:dried_black_tea" }
@@ -397,6 +559,12 @@
 				"4D8F35AB0FEFCD15"
 			]
 			id: "7C631E377698B03C"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2579ED7E4BD7E45C"
+				table_id: 7349396841179328027L
+				type: "random"
+			}]
 			tasks: [{
 				id: "7B99220C3A8F881C"
 				item: { count: 1, id: "herbalbrews:mixed_tea_leaf_block" }
@@ -408,6 +576,12 @@
 		{
 			dependencies: ["7C631E377698B03C"]
 			id: "28EFC381D3D90279"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3CB5911934BAE78D"
+				table_id: 7349396841179328027L
+				type: "random"
+			}]
 			tasks: [{
 				id: "294219B95E158EF5"
 				item: { count: 1, id: "herbalbrews:oolong_tea_leaf_block" }
@@ -419,6 +593,12 @@
 		{
 			dependencies: ["28EFC381D3D90279"]
 			id: "19E1BC5D00BC89E4"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "20C3D9E509EAB4EB"
+				table_id: 7349396841179328027L
+				type: "random"
+			}]
 			tasks: [{
 				id: "426F6BA1FE094225"
 				item: { count: 1, id: "herbalbrews:dried_oolong_tea" }
@@ -430,6 +610,12 @@
 		{
 			dependencies: ["305AC21BEA05ECB8"]
 			id: "1B62284D9C739D53"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2E7ECFFCB4944E9A"
+				table_id: 7349396841179328027L
+				type: "random"
+			}]
 			tasks: [{
 				id: "159B064FEF34675C"
 				item: { count: 1, id: "vinery:taiga_grape_seeds_red" }
@@ -441,6 +627,12 @@
 		{
 			dependencies: ["1B62284D9C739D53"]
 			id: "497E6F0C1B8C7799"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7153D40E933C7B22"
+				table_id: 7349396841179328027L
+				type: "random"
+			}]
 			tasks: [{
 				id: "265D97230B6D26AE"
 				item: { count: 1, id: "vinery:taiga_grapes_red" }
@@ -452,6 +644,12 @@
 		{
 			dependencies: ["305AC21BEA05ECB8"]
 			id: "678D0E4C6D975D50"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0106CFF33E4A8CAD"
+				table_id: 7349396841179328027L
+				type: "random"
+			}]
 			tasks: [{
 				id: "1912C6E3DD0CE2F3"
 				item: { count: 1, id: "vinery:savanna_grape_seeds_white" }
@@ -463,6 +661,12 @@
 		{
 			dependencies: ["678D0E4C6D975D50"]
 			id: "1C7A3CF34689BC13"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0312E7D4E01AF824"
+				table_id: 7349396841179328027L
+				type: "random"
+			}]
 			tasks: [{
 				id: "1B3A9AEC73A6C645"
 				item: { count: 1, id: "vinery:savanna_grapes_white" }
@@ -474,6 +678,12 @@
 		{
 			dependencies: ["305AC21BEA05ECB8"]
 			id: "5747294552B05C12"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "75828D1A5D1E267B"
+				table_id: 7349396841179328027L
+				type: "random"
+			}]
 			tasks: [{
 				id: "75BAC19C427DD216"
 				item: { count: 1, id: "vinery:savanna_grape_seeds_red" }
@@ -485,6 +695,12 @@
 		{
 			dependencies: ["5747294552B05C12"]
 			id: "52F9598EC6874D4B"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "743834A023E6050A"
+				table_id: 7349396841179328027L
+				type: "random"
+			}]
 			tasks: [{
 				id: "1E28A709F809E9C6"
 				item: { count: 1, id: "vinery:savanna_grapes_red" }
@@ -496,6 +712,12 @@
 		{
 			dependencies: ["305AC21BEA05ECB8"]
 			id: "422D68F46F0C7139"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7989086C428FE2AD"
+				table_id: 7349396841179328027L
+				type: "random"
+			}]
 			tasks: [{
 				id: "4CDABDCBBC5480F0"
 				item: { count: 1, id: "vinery:white_grape_seeds" }
@@ -507,6 +729,12 @@
 		{
 			dependencies: ["422D68F46F0C7139"]
 			id: "1380DAC1D9011781"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1B626A83BC11A5BE"
+				table_id: 7349396841179328027L
+				type: "random"
+			}]
 			tasks: [{
 				id: "44B9EE15725B6248"
 				item: { count: 1, id: "vinery:white_grape" }
@@ -518,6 +746,12 @@
 		{
 			dependencies: ["305AC21BEA05ECB8"]
 			id: "0DA38B6B81B3A9E0"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "77931043E4F6470A"
+				table_id: 7349396841179328027L
+				type: "random"
+			}]
 			tasks: [{
 				id: "6AF83CC1CE31A398"
 				item: { count: 1, id: "vinery:red_grape_seeds" }
@@ -529,6 +763,12 @@
 		{
 			dependencies: ["0DA38B6B81B3A9E0"]
 			id: "05F05BC871A7913C"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0A1CCBEB2665ECDC"
+				table_id: 7349396841179328027L
+				type: "random"
+			}]
 			tasks: [{
 				id: "50EA7266B6C78F59"
 				item: { count: 1, id: "vinery:red_grape" }
@@ -540,6 +780,12 @@
 		{
 			dependencies: ["305AC21BEA05ECB8"]
 			id: "3B0B2D380865464C"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "615F7AB3F413E497"
+				table_id: 7349396841179328027L
+				type: "random"
+			}]
 			tasks: [{
 				id: "45EDC5903F223258"
 				item: { count: 1, id: "vinery:jungle_grape_seeds_white" }
@@ -551,6 +797,12 @@
 		{
 			dependencies: ["3B0B2D380865464C"]
 			id: "093BFFE2967C91AC"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7034C5BCC28218B4"
+				table_id: 7349396841179328027L
+				type: "random"
+			}]
 			tasks: [{
 				id: "4647455E2AEDC687"
 				item: { count: 1, id: "vinery:jungle_grapes_white" }
@@ -562,6 +814,12 @@
 		{
 			dependencies: ["305AC21BEA05ECB8"]
 			id: "28360DEE672A210B"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0DFFCA263DD104D2"
+				table_id: 7349396841179328027L
+				type: "random"
+			}]
 			tasks: [{
 				id: "07A5DAC73B42A145"
 				item: { count: 1, id: "vinery:jungle_grape_seeds_red" }
@@ -573,6 +831,12 @@
 		{
 			dependencies: ["28360DEE672A210B"]
 			id: "54A716E47BB2DEB3"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2853EA081BBB8ACA"
+				table_id: 7349396841179328027L
+				type: "random"
+			}]
 			tasks: [{
 				id: "357096264CF73C9D"
 				item: { count: 1, id: "vinery:jungle_grapes_red" }
@@ -584,6 +848,12 @@
 		{
 			dependencies: ["305AC21BEA05ECB8"]
 			id: "5DB9C15998DE8B7B"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "10948E667745FC70"
+				table_id: 7349396841179328027L
+				type: "random"
+			}]
 			tasks: [{
 				id: "5A386DF02C0E0DC1"
 				item: { count: 1, id: "vinery:taiga_grape_seeds_white" }
@@ -595,6 +865,12 @@
 		{
 			dependencies: ["5DB9C15998DE8B7B"]
 			id: "1084957B50AD84D8"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6F7C89447F5EDDF1"
+				table_id: 7349396841179328027L
+				type: "random"
+			}]
 			tasks: [{
 				id: "1C260E6402F9FD54"
 				item: { count: 1, id: "vinery:taiga_grapes_white" }
@@ -606,6 +882,12 @@
 		{
 			dependencies: ["732CEB21CBD1ADB0"]
 			id: "72174F34C6A5CAAF"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "72135AA611ADFEAB"
+				table_id: 7349396841179328027L
+				type: "random"
+			}]
 			tasks: [{
 				id: "0ABDBB6E7281CE05"
 				item: { count: 1, id: "vinery:cherry" }
@@ -617,6 +899,12 @@
 		{
 			dependencies: ["34BB403B5E93B0E9"]
 			id: "428F307BC9D6E48D"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "626B2D800FEB6480"
+				table_id: 7349396841179328027L
+				type: "random"
+			}]
 			tasks: [{
 				id: "3BBB44319BB60465"
 				item: { count: 1, id: "minecraft:potato" }
@@ -628,6 +916,12 @@
 		{
 			dependencies: ["7DFE1D5740737F03"]
 			id: "4F2152FAC4D39A40"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3713DA82A168A9B0"
+				table_id: 7349396841179328027L
+				type: "random"
+			}]
 			tasks: [{
 				id: "7372D84BC810D3F8"
 				item: { count: 1, id: "minecraft:carrot" }
@@ -639,6 +933,12 @@
 		{
 			dependencies: ["506CB30FE168228E"]
 			id: "19ABAFD4B44A9FDA"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2A2FF7EA25A41F41"
+				table_id: 7349396841179328027L
+				type: "random"
+			}]
 			tasks: [{
 				id: "239AD8578FBBD8B8"
 				item: { count: 1, id: "minecraft:beetroot" }
@@ -650,6 +950,12 @@
 		{
 			dependencies: ["0423367CFCF42080"]
 			id: "310D4DC34A1DC3DA"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7D3DC2410AB8E25C"
+				table_id: 7349396841179328027L
+				type: "random"
+			}]
 			tasks: [{
 				id: "3E1F4AA2872D33C0"
 				item: { count: 1, id: "minecraft:pumpkin_seeds" }
@@ -661,6 +967,12 @@
 		{
 			dependencies: ["305AC21BEA05ECB8"]
 			id: "0423367CFCF42080"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6CA391FC457F3E0F"
+				table_id: 7349396841179328027L
+				type: "random"
+			}]
 			tasks: [{
 				id: "623767C4DFBD8D50"
 				item: { count: 1, id: "minecraft:pumpkin" }
@@ -672,6 +984,12 @@
 		{
 			dependencies: ["193320F779CFFE3D"]
 			id: "136711C492389200"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4B6FCDACEE94C0D9"
+				table_id: 7349396841179328027L
+				type: "random"
+			}]
 			tasks: [{
 				id: "60E33924C73CE464"
 				item: { count: 1, id: "minecraft:melon_seeds" }
@@ -683,6 +1001,12 @@
 		{
 			dependencies: ["305AC21BEA05ECB8"]
 			id: "193320F779CFFE3D"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4111448D8DD773BF"
+				table_id: 7349396841179328027L
+				type: "random"
+			}]
 			tasks: [{
 				id: "6B15B38271E07CA6"
 				item: { count: 1, id: "minecraft:melon_slice" }
@@ -694,6 +1018,12 @@
 		{
 			dependencies: ["5752E7990219F059"]
 			id: "61A58C60515613B6"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "742C5EE73D2FC01B"
+				table_id: 7349396841179328027L
+				type: "random"
+			}]
 			tasks: [{
 				id: "5A2E30CE22555C97"
 				item: { count: 1, id: "minecraft:wheat" }
@@ -705,6 +1035,12 @@
 		{
 			dependencies: ["0D01E0BD98D106DA"]
 			id: "2B485962928D2C13"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7C5CA1F34B678CEE"
+				table_id: 7349396841179328027L
+				type: "random"
+			}]
 			tasks: [{
 				id: "52F137E4E39FA204"
 				item: { count: 1, id: "minecraft:cocoa_beans" }
@@ -716,6 +1052,12 @@
 		{
 			dependencies: ["53D1CA1D7B3A7118"]
 			id: "5C606CB207D9E88C"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3FDCEA70D7AAA1C2"
+				table_id: 7349396841179328027L
+				type: "random"
+			}]
 			tasks: [{
 				id: "58DBA8279A423B8F"
 				item: { count: 1, id: "minecraft:sweet_berries" }
@@ -727,6 +1069,12 @@
 		{
 			dependencies: ["3C9000220A78AC52"]
 			id: "43007ADA88BDFDDD"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4B4EF4DB71C97FE7"
+				table_id: 7349396841179328027L
+				type: "random"
+			}]
 			tasks: [{
 				id: "4728E4B567C060BB"
 				item: { count: 1, id: "minecraft:glow_berries" }
@@ -738,6 +1086,12 @@
 		{
 			dependencies: ["02B4C6F460AFAF53"]
 			id: "1AE89C3D52F59AEE"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "34C35C6E212DB76C"
+				table_id: 7349396841179328027L
+				type: "random"
+			}]
 			tasks: [{
 				id: "587C1F39EF5779F9"
 				item: { count: 1, id: "minecraft:sugar_cane" }
@@ -749,6 +1103,12 @@
 		{
 			dependencies: ["70B710BA389AB2BA"]
 			id: "676913237897AE3D"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "60B7E48EE0F89C14"
+				table_id: 7349396841179328027L
+				type: "random"
+			}]
 			tasks: [{
 				id: "05FCFE51F1CF885D"
 				item: { count: 1, id: "minecraft:apple" }
@@ -763,6 +1123,12 @@
 				id: "herbalbrews:wild_coffee_plant"
 			}
 			id: "67CC1944400A2199"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "32956D75C239AA2D"
+				table_id: 7349396841179328027L
+				type: "random"
+			}]
 			tasks: [{
 				icon: {
 					id: "herbalbrews:wild_coffee_plant"
@@ -783,6 +1149,12 @@
 				id: "herbalbrews:lavender"
 			}
 			id: "17B086528653F2C0"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4D45705DB2CBCF6D"
+				table_id: 7349396841179328027L
+				type: "random"
+			}]
 			tasks: [{
 				icon: {
 					id: "herbalbrews:lavender"
@@ -803,6 +1175,12 @@
 				id: "herbalbrews:wild_yerba_mate_plant"
 			}
 			id: "337F7603BB6FB50A"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1F1D53DCD2B9C115"
+				table_id: 7349396841179328027L
+				type: "random"
+			}]
 			tasks: [{
 				icon: {
 					id: "herbalbrews:wild_yerba_mate_plant"
@@ -823,6 +1201,12 @@
 				id: "herbalbrews:wild_rooibos_plant"
 			}
 			id: "53BC5CF6DFEE5E1D"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "297AAB2CF3C5261A"
+				table_id: 7349396841179328027L
+				type: "random"
+			}]
 			tasks: [{
 				icon: {
 					id: "herbalbrews:wild_rooibos_plant"
@@ -843,6 +1227,12 @@
 				id: "farm_and_charm:wild_onions"
 			}
 			id: "74374553E86B3907"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "06BEA37355349920"
+				table_id: 7349396841179328027L
+				type: "random"
+			}]
 			tasks: [{
 				icon: {
 					id: "farm_and_charm:wild_onions"
@@ -860,6 +1250,12 @@
 		{
 			dependencies: ["305AC21BEA05ECB8"]
 			id: "5752E7990219F059"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "746CA3BDBC0D282A"
+				table_id: 7349396841179328027L
+				type: "random"
+			}]
 			tasks: [{
 				id: "64B4DD0DFDEC4A58"
 				item: { count: 1, id: "minecraft:wheat_seeds" }
@@ -874,6 +1270,12 @@
 				id: "minecraft:cookie"
 			}
 			id: "0D01E0BD98D106DA"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6DE196C3E2A60FF4"
+				table_id: 7349396841179328027L
+				type: "random"
+			}]
 			tasks: [{
 				icon: {
 					id: "minecraft:cookie"
@@ -894,6 +1296,12 @@
 				id: "farm_and_charm:wild_beetroots"
 			}
 			id: "506CB30FE168228E"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0A1C5FB957BEB47B"
+				table_id: 7349396841179328027L
+				type: "random"
+			}]
 			tasks: [{
 				icon: {
 					id: "farm_and_charm:wild_beetroots"
@@ -914,6 +1322,12 @@
 				id: "farm_and_charm:wild_carrots"
 			}
 			id: "7DFE1D5740737F03"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "34AEF45332041805"
+				table_id: 7349396841179328027L
+				type: "random"
+			}]
 			tasks: [{
 				icon: {
 					id: "farm_and_charm:wild_carrots"
@@ -934,6 +1348,12 @@
 				id: "farm_and_charm:wild_potatoes"
 			}
 			id: "34BB403B5E93B0E9"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "624500743B4F4A11"
+				table_id: 7349396841179328027L
+				type: "random"
+			}]
 			tasks: [{
 				icon: {
 					id: "farm_and_charm:wild_potatoes"
@@ -957,6 +1377,12 @@
 				id: "ftbquests:custom_icon"
 			}
 			id: "53D1CA1D7B3A7118"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "68B2AFF75ADC37C3"
+				table_id: 7349396841179328027L
+				type: "random"
+			}]
 			tasks: [{
 				icon: {
 					id: "caupona:wolfberries"
@@ -980,6 +1406,12 @@
 				id: "ftbquests:custom_icon"
 			}
 			id: "3C9000220A78AC52"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1F3C756E6B13702A"
+				table_id: 7349396841179328027L
+				type: "random"
+			}]
 			tasks: [{
 				icon: {
 					id: "starcatcher:glowing_bobber"
@@ -1000,6 +1432,12 @@
 				id: "vinery:apple_tree_sapling"
 			}
 			id: "70B710BA389AB2BA"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7AD6C84CCE70B066"
+				table_id: 7349396841179328027L
+				type: "random"
+			}]
 			tasks: [{
 				icon: {
 					id: "vinery:apple_tree_sapling"
@@ -1020,6 +1458,12 @@
 				id: "vinery:dark_cherry_sapling"
 			}
 			id: "732CEB21CBD1ADB0"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "509740EA3C2A0DE5"
+				table_id: 7349396841179328027L
+				type: "random"
+			}]
 			tasks: [{
 				icon: {
 					id: "vinery:dark_cherry_sapling"
@@ -1043,6 +1487,12 @@
 				id: "ftbquests:custom_icon"
 			}
 			id: "02B4C6F460AFAF53"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6F1AD6EC86E1860E"
+				table_id: 7349396841179328027L
+				type: "random"
+			}]
 			tasks: [{
 				icon: {
 					id: "minecraft:sugar_cane"
