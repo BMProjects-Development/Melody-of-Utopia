@@ -305,8 +305,11 @@
     // Frost forms on the outside of clear glass windows when it is cold
     // Default: true
     "enableWindowFrost": true,
-    // Mist lying low over the ground in swamps and eerie biomes: off, or how finely it is drawn. Fast costs least; Fabulous costs several times Fancy
-    // Values: NONE, FAST, FANCY, FABULOUS, default: "FANCY"
+    // Mist lying low over the ground in swamps and eerie biomes, drifting with the wind
+    // Default: true
+    "enableGroundFog": true,
+    // How finely the ground fog is drawn. Fast costs least; Fabulous costs several times Fancy
+    // Values: FAST, FANCY, FABULOUS, default: "FANCY"
     "groundFogQuality": "FANCY",
     // Clouds that change with the weather: scattered puffs that build up through fair afternoons, a low dark deck in a storm, towering in a thunderstorm. Drawn in place of vanilla's clouds
     // Default: true
