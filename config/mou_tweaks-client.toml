@@ -1,0 +1,20 @@
+#Шейдеры эффектов в мире. LITE - упрощённые, для слабых видеокарт
+[shaders]
+	#Купол ока: STANDARD, PIXEL, LITE
+	#Allowed Values: STANDARD, PIXEL, LITE
+	barrierDome = "STANDARD"
+	#Эффект на экране при проходе сквозь купол и свечение внутри него: STANDARD, LITE, OFF
+	#Allowed Values: STANDARD, LITE, OFF
+	barrierScreen = "STANDARD"
+	#Линия пути к куполу: STANDARD, PIXEL, LITE
+	#Allowed Values: STANDARD, PIXEL, LITE
+	guidePath = "STANDARD"
+
+#Облака вместо экранов загрузки. OFF - ванильные экраны
+[loading]
+	#Вход в мир, выход из него и смена измерения: PIXEL, SOFT, LITE, OFF
+	#Allowed Values: PIXEL, SOFT, LITE, OFF
+	worldClouds = "PIXEL"
+	#Приветствие в главном меню после запуска игры: PIXEL, SOFT, LITE, OFF
+	#Allowed Values: PIXEL, SOFT, LITE, OFF
+	menuClouds = "PIXEL"
