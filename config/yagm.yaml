@@ -17,6 +17,9 @@ createSupportBlock: true
 # - curios - Curios API
 # - trinkets - Trinkets (Fabric only)
 # - cosmeticarmorreworked - Cosmetic Armor Reworked
+# - toolbelt - Tool Belt
+# - reliable_requiem - Reliable Requiem
+# - sable - Sable / Create: Aeronautics
 # - backpacked - Backpacked
 # - travelersbackpack - Traveler's Backpack
 # - twilightforest - The Twilight Forest
@@ -62,6 +65,8 @@ randomTierMax: 4
 randomTierMin: 1
 # Should the Restore Key work. If disabled, it can not be used to restore a gravestone
 restoreKeyEnabled: true
+# If enabled, an empty gravestone is created on death even when keepInventory is enabled. The player keeps all items and experience
+spawnGravesWithKeepInventory: true
 # If enabled, the gravestone stores only the experience that vanilla would drop on death (7 points per level, up to 100). The rest is lost, just like in vanilla. xpRetentionPercent is applied to the resulting amount
 storeOnlyVanillaXp: false
 # The maximum distance in blocks from the intended position in which the mod searches for a free cell to place a gravestone

@@ -498,7 +498,7 @@
 		"Enable Jump" = false
 		#Enhanced AI: Mobs.Enable Custom targeting. Use `config/enhancedai/Custom targeting` to set custom targeting. This might not work properly as the targeting system is not meant to be expanded like this. This is not applied through Data Keys, so can't be changed at runtime.
 		"Enable Custom targeting" = false
-		#Enhanced AI: Mobs.Enable Miner mobs. Mobs can mine blocks to reach the target. Uses off-hand item to mine by default, can be changed with Data Keys. Only mobs in the entity type tag enhancedai:mobs/can_mine can spawn with the ability to mine and blocks in the tag enhancedai:miner_blacklist cannot be mined. This feature also adds the block reach attribute to all entities.
+		#Enhanced AI: Mobs.Enable Miner mobs. Mobs can mine blocks to reach the target. Uses off-hand item to mine by default, can be changed with the config or Data Keys. Only mobs in the entity type tag enhancedai:mobs/can_mine can spawn with the ability to mine and blocks in the tag enhancedai:miner_blacklist cannot be mined. This feature also adds the block reach attribute to all entities.
 		"Enable Miner mobs" = false
 		#Enhanced AI: Mobs.Enable Pearler mobs. Let mobs use ender pearls as long as they have them in the either hands and when far enough from the target. Only mobs in the enhancedai:mobs/can_equip_pearl entity type tag will try to be equipped ender pearls.
 		"Enable Pearler mobs" = false
@@ -896,8 +896,10 @@
 			"Block blacklist as whitelist" = false
 			#Enhanced AI: Mobs.Miner mobs.Blacklist tile entities. Mobs with Miner AI will not be able to break tile entities
 			"Blacklist tile entities" = true
-			#Enhanced AI: Mobs.Miner mobs.Equip stone pick. Mobs with Miner AI will spawn with a Stone Pickaxe in the off-hand that never drops.
+			#Enhanced AI: Mobs.Miner mobs.Equip stone pick. Mobs with Miner AI will spawn with a Stone Pickaxe that never drops in the hand used to mine, if empty.
 			"Equip stone pick" = true
+			#Enhanced AI: Mobs.Miner mobs.Offhand. If true, mobs with Miner AI use the item in the off-hand to mine, otherwise the one in the main hand.
+			Offhand = true
 
 		[level_1.Mobs."Pearler mobs"]
 			#Enhanced AI: Mobs.Pearler mobs.Equip ender pearl chance. Chance for a mob to spawn with Ender Pearls in the offhand.
@@ -1841,7 +1843,7 @@
 		"Enable Jump" = false
 		#Enhanced AI: Mobs.Enable Custom targeting. Use `config/enhancedai/Custom targeting` to set custom targeting. This might not work properly as the targeting system is not meant to be expanded like this. This is not applied through Data Keys, so can't be changed at runtime.
 		"Enable Custom targeting" = false
-		#Enhanced AI: Mobs.Enable Miner mobs. Mobs can mine blocks to reach the target. Uses off-hand item to mine by default, can be changed with Data Keys. Only mobs in the entity type tag enhancedai:mobs/can_mine can spawn with the ability to mine and blocks in the tag enhancedai:miner_blacklist cannot be mined. This feature also adds the block reach attribute to all entities.
+		#Enhanced AI: Mobs.Enable Miner mobs. Mobs can mine blocks to reach the target. Uses off-hand item to mine by default, can be changed with the config or Data Keys. Only mobs in the entity type tag enhancedai:mobs/can_mine can spawn with the ability to mine and blocks in the tag enhancedai:miner_blacklist cannot be mined. This feature also adds the block reach attribute to all entities.
 		"Enable Miner mobs" = false
 		#Enhanced AI: Mobs.Enable Pearler mobs. Let mobs use ender pearls as long as they have them in the either hands and when far enough from the target. Only mobs in the enhancedai:mobs/can_equip_pearl entity type tag will try to be equipped ender pearls.
 		"Enable Pearler mobs" = false
@@ -2239,8 +2241,10 @@
 			"Block blacklist as whitelist" = false
 			#Enhanced AI: Mobs.Miner mobs.Blacklist tile entities. Mobs with Miner AI will not be able to break tile entities
 			"Blacklist tile entities" = true
-			#Enhanced AI: Mobs.Miner mobs.Equip stone pick. Mobs with Miner AI will spawn with a Stone Pickaxe in the off-hand that never drops.
+			#Enhanced AI: Mobs.Miner mobs.Equip stone pick. Mobs with Miner AI will spawn with a Stone Pickaxe that never drops in the hand used to mine, if empty.
 			"Equip stone pick" = true
+			#Enhanced AI: Mobs.Miner mobs.Offhand. If true, mobs with Miner AI use the item in the off-hand to mine, otherwise the one in the main hand.
+			Offhand = true
 
 		[level_2.Mobs."Pearler mobs"]
 			#Enhanced AI: Mobs.Pearler mobs.Equip ender pearl chance. Chance for a mob to spawn with Ender Pearls in the offhand.
@@ -3184,7 +3188,7 @@
 		"Enable Jump" = true
 		#Enhanced AI: Mobs.Enable Custom targeting. Use `config/enhancedai/Custom targeting` to set custom targeting. This might not work properly as the targeting system is not meant to be expanded like this. This is not applied through Data Keys, so can't be changed at runtime.
 		"Enable Custom targeting" = false
-		#Enhanced AI: Mobs.Enable Miner mobs. Mobs can mine blocks to reach the target. Uses off-hand item to mine by default, can be changed with Data Keys. Only mobs in the entity type tag enhancedai:mobs/can_mine can spawn with the ability to mine and blocks in the tag enhancedai:miner_blacklist cannot be mined. This feature also adds the block reach attribute to all entities.
+		#Enhanced AI: Mobs.Enable Miner mobs. Mobs can mine blocks to reach the target. Uses off-hand item to mine by default, can be changed with the config or Data Keys. Only mobs in the entity type tag enhancedai:mobs/can_mine can spawn with the ability to mine and blocks in the tag enhancedai:miner_blacklist cannot be mined. This feature also adds the block reach attribute to all entities.
 		"Enable Miner mobs" = false
 		#Enhanced AI: Mobs.Enable Pearler mobs. Let mobs use ender pearls as long as they have them in the either hands and when far enough from the target. Only mobs in the enhancedai:mobs/can_equip_pearl entity type tag will try to be equipped ender pearls.
 		"Enable Pearler mobs" = false
@@ -3582,8 +3586,10 @@
 			"Block blacklist as whitelist" = false
 			#Enhanced AI: Mobs.Miner mobs.Blacklist tile entities. Mobs with Miner AI will not be able to break tile entities
 			"Blacklist tile entities" = true
-			#Enhanced AI: Mobs.Miner mobs.Equip stone pick. Mobs with Miner AI will spawn with a Stone Pickaxe in the off-hand that never drops.
+			#Enhanced AI: Mobs.Miner mobs.Equip stone pick. Mobs with Miner AI will spawn with a Stone Pickaxe that never drops in the hand used to mine, if empty.
 			"Equip stone pick" = true
+			#Enhanced AI: Mobs.Miner mobs.Offhand. If true, mobs with Miner AI use the item in the off-hand to mine, otherwise the one in the main hand.
+			Offhand = true
 
 		[level_3.Mobs."Pearler mobs"]
 			#Enhanced AI: Mobs.Pearler mobs.Equip ender pearl chance. Chance for a mob to spawn with Ender Pearls in the offhand.
@@ -4527,7 +4533,7 @@
 		"Enable Jump" = true
 		#Enhanced AI: Mobs.Enable Custom targeting. Use `config/enhancedai/Custom targeting` to set custom targeting. This might not work properly as the targeting system is not meant to be expanded like this. This is not applied through Data Keys, so can't be changed at runtime.
 		"Enable Custom targeting" = false
-		#Enhanced AI: Mobs.Enable Miner mobs. Mobs can mine blocks to reach the target. Uses off-hand item to mine by default, can be changed with Data Keys. Only mobs in the entity type tag enhancedai:mobs/can_mine can spawn with the ability to mine and blocks in the tag enhancedai:miner_blacklist cannot be mined. This feature also adds the block reach attribute to all entities.
+		#Enhanced AI: Mobs.Enable Miner mobs. Mobs can mine blocks to reach the target. Uses off-hand item to mine by default, can be changed with the config or Data Keys. Only mobs in the entity type tag enhancedai:mobs/can_mine can spawn with the ability to mine and blocks in the tag enhancedai:miner_blacklist cannot be mined. This feature also adds the block reach attribute to all entities.
 		"Enable Miner mobs" = true
 		#Enhanced AI: Mobs.Enable Pearler mobs. Let mobs use ender pearls as long as they have them in the either hands and when far enough from the target. Only mobs in the enhancedai:mobs/can_equip_pearl entity type tag will try to be equipped ender pearls.
 		"Enable Pearler mobs" = false
@@ -4925,8 +4931,10 @@
 			"Block blacklist as whitelist" = false
 			#Enhanced AI: Mobs.Miner mobs.Blacklist tile entities. Mobs with Miner AI will not be able to break tile entities
 			"Blacklist tile entities" = true
-			#Enhanced AI: Mobs.Miner mobs.Equip stone pick. Mobs with Miner AI will spawn with a Stone Pickaxe in the off-hand that never drops.
+			#Enhanced AI: Mobs.Miner mobs.Equip stone pick. Mobs with Miner AI will spawn with a Stone Pickaxe that never drops in the hand used to mine, if empty.
 			"Equip stone pick" = true
+			#Enhanced AI: Mobs.Miner mobs.Offhand. If true, mobs with Miner AI use the item in the off-hand to mine, otherwise the one in the main hand.
+			Offhand = true
 
 		[level_4.Mobs."Pearler mobs"]
 			#Enhanced AI: Mobs.Pearler mobs.Equip ender pearl chance. Chance for a mob to spawn with Ender Pearls in the offhand.
@@ -5870,7 +5878,7 @@
 		"Enable Jump" = true
 		#Enhanced AI: Mobs.Enable Custom targeting. Use `config/enhancedai/Custom targeting` to set custom targeting. This might not work properly as the targeting system is not meant to be expanded like this. This is not applied through Data Keys, so can't be changed at runtime.
 		"Enable Custom targeting" = false
-		#Enhanced AI: Mobs.Enable Miner mobs. Mobs can mine blocks to reach the target. Uses off-hand item to mine by default, can be changed with Data Keys. Only mobs in the entity type tag enhancedai:mobs/can_mine can spawn with the ability to mine and blocks in the tag enhancedai:miner_blacklist cannot be mined. This feature also adds the block reach attribute to all entities.
+		#Enhanced AI: Mobs.Enable Miner mobs. Mobs can mine blocks to reach the target. Uses off-hand item to mine by default, can be changed with the config or Data Keys. Only mobs in the entity type tag enhancedai:mobs/can_mine can spawn with the ability to mine and blocks in the tag enhancedai:miner_blacklist cannot be mined. This feature also adds the block reach attribute to all entities.
 		"Enable Miner mobs" = true
 		#Enhanced AI: Mobs.Enable Pearler mobs. Let mobs use ender pearls as long as they have them in the either hands and when far enough from the target. Only mobs in the enhancedai:mobs/can_equip_pearl entity type tag will try to be equipped ender pearls.
 		"Enable Pearler mobs" = true
@@ -6268,8 +6276,10 @@
 			"Block blacklist as whitelist" = false
 			#Enhanced AI: Mobs.Miner mobs.Blacklist tile entities. Mobs with Miner AI will not be able to break tile entities
 			"Blacklist tile entities" = true
-			#Enhanced AI: Mobs.Miner mobs.Equip stone pick. Mobs with Miner AI will spawn with a Stone Pickaxe in the off-hand that never drops.
+			#Enhanced AI: Mobs.Miner mobs.Equip stone pick. Mobs with Miner AI will spawn with a Stone Pickaxe that never drops in the hand used to mine, if empty.
 			"Equip stone pick" = true
+			#Enhanced AI: Mobs.Miner mobs.Offhand. If true, mobs with Miner AI use the item in the off-hand to mine, otherwise the one in the main hand.
+			Offhand = true
 
 		[level_5.Mobs."Pearler mobs"]
 			#Enhanced AI: Mobs.Pearler mobs.Equip ender pearl chance. Chance for a mob to spawn with Ender Pearls in the offhand.
@@ -7213,7 +7223,7 @@
 		"Enable Jump" = true
 		#Enhanced AI: Mobs.Enable Custom targeting. Use `config/enhancedai/Custom targeting` to set custom targeting. This might not work properly as the targeting system is not meant to be expanded like this. This is not applied through Data Keys, so can't be changed at runtime.
 		"Enable Custom targeting" = false
-		#Enhanced AI: Mobs.Enable Miner mobs. Mobs can mine blocks to reach the target. Uses off-hand item to mine by default, can be changed with Data Keys. Only mobs in the entity type tag enhancedai:mobs/can_mine can spawn with the ability to mine and blocks in the tag enhancedai:miner_blacklist cannot be mined. This feature also adds the block reach attribute to all entities.
+		#Enhanced AI: Mobs.Enable Miner mobs. Mobs can mine blocks to reach the target. Uses off-hand item to mine by default, can be changed with the config or Data Keys. Only mobs in the entity type tag enhancedai:mobs/can_mine can spawn with the ability to mine and blocks in the tag enhancedai:miner_blacklist cannot be mined. This feature also adds the block reach attribute to all entities.
 		"Enable Miner mobs" = true
 		#Enhanced AI: Mobs.Enable Pearler mobs. Let mobs use ender pearls as long as they have them in the either hands and when far enough from the target. Only mobs in the enhancedai:mobs/can_equip_pearl entity type tag will try to be equipped ender pearls.
 		"Enable Pearler mobs" = true
@@ -7611,8 +7621,10 @@
 			"Block blacklist as whitelist" = false
 			#Enhanced AI: Mobs.Miner mobs.Blacklist tile entities. Mobs with Miner AI will not be able to break tile entities
 			"Blacklist tile entities" = true
-			#Enhanced AI: Mobs.Miner mobs.Equip stone pick. Mobs with Miner AI will spawn with a Stone Pickaxe in the off-hand that never drops.
+			#Enhanced AI: Mobs.Miner mobs.Equip stone pick. Mobs with Miner AI will spawn with a Stone Pickaxe that never drops in the hand used to mine, if empty.
 			"Equip stone pick" = true
+			#Enhanced AI: Mobs.Miner mobs.Offhand. If true, mobs with Miner AI use the item in the off-hand to mine, otherwise the one in the main hand.
+			Offhand = true
 
 		[level_6.Mobs."Pearler mobs"]
 			#Enhanced AI: Mobs.Pearler mobs.Equip ender pearl chance. Chance for a mob to spawn with Ender Pearls in the offhand.
@@ -8556,7 +8568,7 @@
 		"Enable Jump" = true
 		#Enhanced AI: Mobs.Enable Custom targeting. Use `config/enhancedai/Custom targeting` to set custom targeting. This might not work properly as the targeting system is not meant to be expanded like this. This is not applied through Data Keys, so can't be changed at runtime.
 		"Enable Custom targeting" = false
-		#Enhanced AI: Mobs.Enable Miner mobs. Mobs can mine blocks to reach the target. Uses off-hand item to mine by default, can be changed with Data Keys. Only mobs in the entity type tag enhancedai:mobs/can_mine can spawn with the ability to mine and blocks in the tag enhancedai:miner_blacklist cannot be mined. This feature also adds the block reach attribute to all entities.
+		#Enhanced AI: Mobs.Enable Miner mobs. Mobs can mine blocks to reach the target. Uses off-hand item to mine by default, can be changed with the config or Data Keys. Only mobs in the entity type tag enhancedai:mobs/can_mine can spawn with the ability to mine and blocks in the tag enhancedai:miner_blacklist cannot be mined. This feature also adds the block reach attribute to all entities.
 		"Enable Miner mobs" = true
 		#Enhanced AI: Mobs.Enable Pearler mobs. Let mobs use ender pearls as long as they have them in the either hands and when far enough from the target. Only mobs in the enhancedai:mobs/can_equip_pearl entity type tag will try to be equipped ender pearls.
 		"Enable Pearler mobs" = true
@@ -8954,8 +8966,10 @@
 			"Block blacklist as whitelist" = false
 			#Enhanced AI: Mobs.Miner mobs.Blacklist tile entities. Mobs with Miner AI will not be able to break tile entities
 			"Blacklist tile entities" = true
-			#Enhanced AI: Mobs.Miner mobs.Equip stone pick. Mobs with Miner AI will spawn with a Stone Pickaxe in the off-hand that never drops.
+			#Enhanced AI: Mobs.Miner mobs.Equip stone pick. Mobs with Miner AI will spawn with a Stone Pickaxe that never drops in the hand used to mine, if empty.
 			"Equip stone pick" = true
+			#Enhanced AI: Mobs.Miner mobs.Offhand. If true, mobs with Miner AI use the item in the off-hand to mine, otherwise the one in the main hand.
+			Offhand = true
 
 		[level_7.Mobs."Pearler mobs"]
 			#Enhanced AI: Mobs.Pearler mobs.Equip ender pearl chance. Chance for a mob to spawn with Ender Pearls in the offhand.
