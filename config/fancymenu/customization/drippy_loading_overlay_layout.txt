@@ -1,0 +1,85 @@
+type = fancymenu_layout
+
+layout-meta {
+  identifier = drippy_loading_overlay
+  render_custom_elements_behind_vanilla = false
+  is_enabled = true
+  randommode = false
+  layout_index = 0
+}
+
+menu_background {
+  instance_identifier = 7678fae6-c38e-4659-af6e-3c926a26934e
+  background_type = image
+  show_background = true
+  image_path = [source:local]/config/fancymenu/assets/loading_screen_1.png
+}
+
+customization {
+  action = backgroundoptions
+  keepaspectratio = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mojang_logo
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = progress_bar
+  is_hidden = true
+}
+
+element {
+  element_type = image
+  instance_identifier = a5fd8762-4592-48f1-a969-c869c7d71ab2
+  custom_element_layer_name = Melody of Utopia
+  source = [source:local]/config/fancymenu/assets/header.png
+  auto_sizing = true
+  auto_sizing_base_gui_width = 342
+  auto_sizing_base_gui_height = 256
+  sticky_anchor = true
+  anchor_point = top-centered
+  x = 0
+  y = 16
+  width = 252
+  height = 69
+}
+
+element {
+  element_type = progress_bar
+  instance_identifier = 1f7b8c67-ab05-4b4d-8187-705276eb72a9
+  custom_element_layer_name = Loading progress
+  progress_source = {"placeholder":"game_loading_progress"}
+  value_mode = percentage
+  direction = right
+  bar_color = #FFFFFFFF
+  background_color = #171527A6
+  auto_sizing = true
+  auto_sizing_base_gui_width = 342
+  auto_sizing_base_gui_height = 256
+  sticky_anchor = true
+  anchor_point = bottom-centered
+  x = 0
+  y = -20
+  width = 176
+  height = 5
+}
+
+element {
+  element_type = image
+  instance_identifier = 4e4adb8c-d143-48fb-ab7d-6d3b67da8629
+  custom_element_layer_name = BMProjects
+  source = [source:local]/config/fancymenu/assets/bmplogo1.png
+  auto_sizing = true
+  auto_sizing_base_gui_width = 342
+  auto_sizing_base_gui_height = 256
+  sticky_anchor = true
+  anchor_point = bottom-right
+  x = -10
+  y = -10
+  width = 44
+  height = 44
+}
