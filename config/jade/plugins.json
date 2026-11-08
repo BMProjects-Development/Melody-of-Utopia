@@ -121,14 +121,6 @@
     "primitive_machines": true,
     "millstone": true
   },
-  "eclipticseasons": {
-    "greenhouse_core": true,
-    "animal": true,
-    "cauldron": true,
-    "crop": true,
-    "snowy_status": true,
-    "crop.shift_hint": true
-  },
   "jadeaddons": {
     "equipment_requirement": ""
   },
@@ -150,6 +142,9 @@
   },
   "supplementaries": {
     "hat_stand": true
+  },
+  "astages": {
+    "block_component_provider": true
   },
   "modular_machinery_reborn": {
     "machine_component_provider": true,

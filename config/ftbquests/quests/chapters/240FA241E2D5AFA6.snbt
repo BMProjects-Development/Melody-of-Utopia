@@ -75,12 +75,22 @@
 		{
 			dependencies: ["67A39D30E69F5A1B"]
 			id: "7D911ED39C4CE0E2"
-			rewards: [{
-				auto: "invisible"
-				command: "/tellraw @a [\"\",{\"text\":\"A modpack created by the \"},{\"text\":\"BMProjects\",\"color\":\"green\",\"underlined\":true,\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://t.me/BMProjects\"},\"hoverEvent\":{\"action\":\"show_text\",\"value\":\"Open BMProjects Telegram\"}},{\"text\":\" team, with contributions from \"},{\"text\":\"Saudade Studio\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://t.me/saudade_studio\"},\"hoverEvent\":{\"action\":\"show_text\",\"value\":\"Open Saudade Studio Telegram\"}},{\"text\":\".\"}]"
-				id: "7990E90FD781B5D5"
-				type: "command"
-			}]
+			rewards: [
+				{
+					auto: "invisible"
+					command: "/tellraw @a {\"text\":\"Сборка создана командой \",\"color\":\"white\",\"extra\":[{\"text\":\"BMProjects\",\"color\":\"green\",\"underlined\":true,\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://t.me/BMProjects\"}},{\"text\":\" при участии \",\"color\":\"white\"},{\"text\":\"Saudade Studio\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://t.me/saudade_studio\"}},{\"text\":\".\",\"color\":\"white\"}]}"
+					id: "2E6AE7FDF7B28580"
+					permission_level: 2
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/tellraw @a {\"text\":\"A modpack created by the \",\"color\":\"white\",\"extra\":[{\"text\":\"BMProjects\",\"color\":\"green\",\"underlined\":true,\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://t.me/BMProjects\"}},{\"text\":\" team, with contributions from \",\"color\":\"white\"},{\"text\":\"Saudade Studio\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://t.me/saudade_studio\"}},{\"text\":\".\",\"color\":\"white\"}]}"
+					id: "55FAF27D6E4A1365"
+					permission_level: 2
+					type: "command"
+				}
+			]
 			tasks: [{
 				id: "56D57D114A91CACA"
 				type: "checkmark"

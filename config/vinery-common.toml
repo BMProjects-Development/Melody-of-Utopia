@@ -89,7 +89,7 @@
 	# Range: 0 ~ 100
 	spawnChance = 0
 	#The wandering winemaker arrives with mules.
-	spawnWithMules = true
+	spawnWithMules = false
 	#Time between spawn attempts in ticks. 24000 ticks = 1 day.
 	# Default: 48000
 	# Range: 1 ~ 168000
