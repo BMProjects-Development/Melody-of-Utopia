@@ -157,10 +157,10 @@
     "enableBowPull": true,
     // Enable/disable breath effect in cold biomes and underwater
     // Default: true
-    "enableBreathEffect": true,
+    "enableBreathEffect": false,
     // Enable/disable breath from animals (cows, sheep, horses, wolves...) near you, along with the breath effect
     // Default: true
-    "enableAnimalBreath": true,
+    "enableAnimalBreath": false,
     // Enable/disable player toolbar sound effects
     // Default: true
     "enablePlayerToolbarEffect": true,
@@ -181,13 +181,13 @@
     "enableDeathPuffs": true,
     // Enable/disable numbers popping off mobs and players when their health changes: red for damage, green for healing
     // Default: true
-    "enableDamagePopoffs": true,
+    "enableDamagePopoffs": false,
     // Enable/disable a comic book word over a heavy blow's number
     // Default: true
-    "showCritWords": true,
+    "showCritWords": false,
     // Enable/disable footprints left by players and mobs walking on soft ground: dirt, sand, gravel, snow, mud
     // Default: true
-    "enableFootprints": true,
+    "enableFootprints": false,
     // The look of players' footprints
     // Values: SHOE, SQUARE, HORSESHOE, BIRD, PAW, SQUARE_SOLID, LOWRES_SQUARE, default: "SQUARE"
     "footprintStyle": "SQUARE"
@@ -196,16 +196,16 @@
   "footstepAccents": {
     // Enable/disable foot step accents globally
     // Default: true
-    "enableAccents": true,
+    "enableAccents": false,
     // Enable/disable accents for armor that is worn
     // Default: true
-    "enableArmorAccents": true,
+    "enableArmorAccents": false,
     // Enable/disable accents when it is raining or blocks are waterlogged
     // Default: true
-    "enableWetSurfaceAccents": true,
+    "enableWetSurfaceAccents": false,
     // Enable/disable accents when the player is walking on squeaky blocks
     // Default: true
-    "enableFloorSqueaks": true
+    "enableFloorSqueaks": false
   },
   // Configuration options for tweaking particle behavior
   "particleTweaks": {
@@ -259,7 +259,7 @@
   "weatherOptions": {
     // Enable/disable simulated storms, each storm has its own strength, from a drizzle to a downpour
     // Default: true
-    "enableStormSimulation": true,
+    "enableStormSimulation": false,
     // The weakest a storm can be, as a percent of full strength
     // Range: 1 - 100, default: 10
     "minStormIntensity": 10,
@@ -271,7 +271,7 @@
     "stormVariation": 40,
     // Draw rain and snow as individual drops instead of vanilla's sheets
     // Default: true
-    "enableParticlePrecipitation": true,
+    "enableParticlePrecipitation": false,
     // How many drops of particle rain and snow there are, as a percent of the most
     // Range: 25 - 100, default: 100
     "precipitationDensity": 100,
@@ -313,7 +313,7 @@
     "groundFogQuality": "FANCY",
     // Clouds that change with the weather: scattered puffs that build up through fair afternoons, a low dark deck in a storm, towering in a thunderstorm. Drawn in place of vanilla's clouds
     // Default: true
-    "enableDynamicClouds": true,
+    "enableDynamicClouds": false,
     // How far dynamic clouds reach, in chunks, whatever the render distance
     // Range: 8 - 32, default: 24
     "cloudDistance": 24
@@ -337,7 +337,7 @@
   "auroraOptions": {
     // Enable/disable auroras: curtains of light in the night sky, on some nights, over cold biomes
     // Default: true
-    "enableAuroras": true,
+    "enableAuroras": false,
     // Percent of nights with an aurora
     // Range: 0 - 100, default: 33
     "chance": 33,

@@ -7,7 +7,17 @@
 		id: "functionalstorage:storage_controller"
 	}
 	id: "0A70170188559B71"
-	images: [ ]
+	images: [{
+		click_action: "none:"
+		dependency: "2D6D76A5F31EB99F"
+		height: 2.0d
+		id: "6DB2997BBC505DED"
+		image: "functionalstorage:block/controller_front"
+		rotation: 0.0d
+		width: 2.0d
+		x: 0.0d
+		y: 0.0d
+	}]
 	order_index: 1
 	quest_links: [ ]
 	quests: [
@@ -57,6 +67,7 @@
 				table_id: 9029175199647549032L
 				type: "random"
 			}]
+			size: 1.3d
 			tasks: [{
 				id: "58650E77FC47B82B"
 				item: { count: 1, id: "functionalstorage:storage_controller" }
