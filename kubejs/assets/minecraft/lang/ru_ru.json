@@ -1,0 +1,8 @@
+{
+  "death.attack.outOfWorld": "Мелодия %1$s навсегда растворилась в пустоте",
+  "death.attack.outOfWorld.player": "После встречи с %2$s мелодия %1$s оборвалась за пределами мира",
+  "death.attack.sonic_boom": "Разрушительный резонанс оборвал мелодию %1$s",
+  "death.attack.sonic_boom.player": "Спасаясь от %2$s, %1$s погиб от разрушительного резонанса",
+  "death.attack.generic": "История %1$s оборвалась при загадочных обстоятельствах",
+  "death.attack.generic.player": "История %1$s оборвалась после встречи с %2$s"
+}

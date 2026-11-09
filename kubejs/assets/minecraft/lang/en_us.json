@@ -1,0 +1,8 @@
+{
+  "death.attack.outOfWorld": "%1$s's melody faded into the endless void",
+  "death.attack.outOfWorld.player": "After an encounter with %2$s, %1$s's melody was silenced beyond the world",
+  "death.attack.sonic_boom": "A devastating resonance silenced %1$s's melody",
+  "death.attack.sonic_boom.player": "%1$s was consumed by a devastating resonance while fleeing %2$s",
+  "death.attack.generic": "%1$s's story ended under mysterious circumstances",
+  "death.attack.generic.player": "%1$s's story ended after an encounter with %2$s"
+}

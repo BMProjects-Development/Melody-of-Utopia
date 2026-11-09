@@ -1542,7 +1542,7 @@
 				auto: "invisible"
 				command: "/astages add @p iron_unlocked"
 				id: "48EBACD795151259"
-				permission_level: 2
+				permission_level: 4
 				type: "command"
 			}]
 			tasks: [

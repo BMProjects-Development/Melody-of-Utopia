@@ -80,14 +80,14 @@
 					auto: "invisible"
 					command: "/tellraw @a {\"text\":\"Сборка создана командой \",\"color\":\"white\",\"extra\":[{\"text\":\"BMProjects\",\"color\":\"green\",\"underlined\":true,\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://t.me/BMProjects\"}},{\"text\":\" при участии \",\"color\":\"white\"},{\"text\":\"Saudade Studio\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://t.me/saudade_studio\"}},{\"text\":\".\",\"color\":\"white\"}]}"
 					id: "2E6AE7FDF7B28580"
-					permission_level: 2
+					permission_level: 4
 					type: "command"
 				}
 				{
 					auto: "invisible"
 					command: "/tellraw @a {\"text\":\"A modpack created by the \",\"color\":\"white\",\"extra\":[{\"text\":\"BMProjects\",\"color\":\"green\",\"underlined\":true,\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://t.me/BMProjects\"}},{\"text\":\" team, with contributions from \",\"color\":\"white\"},{\"text\":\"Saudade Studio\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://t.me/saudade_studio\"}},{\"text\":\".\",\"color\":\"white\"}]}"
 					id: "55FAF27D6E4A1365"
-					permission_level: 2
+					permission_level: 4
 					type: "command"
 				}
 			]
