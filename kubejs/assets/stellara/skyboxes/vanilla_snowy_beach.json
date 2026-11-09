@@ -1,0 +1,429 @@
+{
+  "fade_speed": 0.075,
+  "weight": 181,
+  "time": {
+    "from": 13000,
+    "to": 23000
+  },
+  "biomes": [
+    "minecraft:snowy_beach"
+  ],
+  "layers": [
+    {
+      "type": "stellara:sky_tint",
+      "priority": -100,
+      "color": [
+        0.114,
+        0.582,
+        0.882
+      ],
+      "opacity": 0.08
+    },
+    {
+      "type": "stellara:aurora",
+      "priority": 20,
+      "bands": 3,
+      "segments": 200,
+      "gradient_steps": 16,
+      "center_yaw": 3.549,
+      "sphere_radius": 2,
+      "width": 7,
+      "min_pitch": 0.25,
+      "max_pitch": 0.55,
+      "wave_amplitude": 0.05,
+      "wave_frequency": 5,
+      "depth_amplitude": 10,
+      "ray_strength": 0.5,
+      "edge_softness": 0.5,
+      "speed": 0.01467,
+      "opacity": 0.65,
+      "colors": [
+        [
+          0.02,
+          0.22,
+          0.48
+        ],
+        [
+          0.02,
+          0.72,
+          0.94
+        ],
+        [
+          0.22,
+          1.0,
+          0.74
+        ],
+        [
+          0.72,
+          1.0,
+          0.94
+        ],
+        [
+          0.34,
+          0.58,
+          1.0
+        ],
+        [
+          0.12,
+          0.08,
+          0.34
+        ]
+      ]
+    },
+    {
+      "type": "stellara:star_field",
+      "priority": -5,
+      "textures": [
+        "stellara:textures/sky/frozen/cyan_star_4.png",
+        "stellara:textures/sky/frozen/blue_star_4.png",
+        "stellara:textures/sky/frozen/cyan_star_3.png",
+        "stellara:textures/sky/frozen/cyan_star_1.png",
+        "stellara:textures/sky/frozen/cyan_star_5.png",
+        "stellara:textures/sky/frozen/blue_star_1.png",
+        "stellara:textures/sky/frozen/cyan_star_2.png",
+        "stellara:textures/sky/frozen/blue_star_7.png",
+        "stellara:textures/sky/frozen/blue_star_2.png",
+        "stellara:textures/sky/frozen/blue_star_5.png",
+        "stellara:textures/sky/aquatic/aqua_star_5.png",
+        "stellara:textures/sky/aquatic/cyan_star_6.png",
+        "stellara:textures/sky/aquatic/cyan_star_1.png",
+        "stellara:textures/sky/aquatic/cyan_star_4.png",
+        "stellara:textures/sky/aquatic/aqua_star_1.png"
+      ],
+      "count": 900,
+      "min_size": 0.527,
+      "max_size": 1.461,
+      "color": [
+        0.82,
+        0.96,
+        1.0
+      ],
+      "seed": 341064
+    },
+    {
+      "type": "stellara:shooting_stars",
+      "priority": 24,
+      "count": 3,
+      "interval_ticks": 165,
+      "duration_ticks": 18,
+      "color": [
+        0.76,
+        0.94,
+        1.0
+      ],
+      "seed": 671512
+    },
+    {
+      "type": "stellara:planet_system",
+      "priority": 8,
+      "planets": [
+        {
+          "texture": "stellara:textures/sky/frozen/ice_planet_5.png",
+          "yaw": -2.531,
+          "pitch": 0.476,
+          "size": 5.18,
+          "roll": 0.274,
+          "roll_speed": -0.0014,
+          "color": [
+            0.74,
+            0.9,
+            1.0
+          ],
+          "opacity": 0.64
+        },
+        {
+          "texture": "stellara:textures/sky/frozen/ice_planet_1.png",
+          "yaw": -1.038,
+          "pitch": 0.117,
+          "size": 8.11,
+          "roll": 0.284,
+          "roll_speed": 0.0014,
+          "color": [
+            0.82,
+            0.95,
+            1.0
+          ],
+          "opacity": 0.9
+        },
+        {
+          "texture": "stellara:textures/sky/aquatic/ocean_planet_2.png",
+          "yaw": 1.005,
+          "pitch": -0.207,
+          "size": 8.03,
+          "roll": 0.355,
+          "roll_speed": -0.001,
+          "color": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "opacity": 0.79,
+          "satellites": [
+            {
+              "texture": "stellara:textures/sky/aquatic/ocean_satellite_1.png",
+              "size": 2.8,
+              "orbit_radius": 13.0,
+              "orbit_speed": 0.0055,
+              "orbit_offset": 0.491,
+              "roll": 0.18,
+              "color": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "opacity": 0.79
+            }
+          ]
+        },
+        {
+          "texture": "stellara:textures/sky/aquatic/ocean_planet_3.png",
+          "yaw": 2.56,
+          "pitch": -0.337,
+          "size": 4.5,
+          "roll": 0.185,
+          "roll_speed": 0.0015,
+          "color": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "opacity": 0.64
+        }
+      ]
+    },
+    {
+      "type": "stellara:constellation",
+      "priority": 15,
+      "textures": [
+        "stellara:textures/sky/aquatic/aqua_star_3.png",
+        "stellara:textures/sky/aquatic/aqua_star_4.png",
+        "stellara:textures/sky/aquatic/cyan_star_2.png",
+        "stellara:textures/sky/aquatic/cyan_star_4.png"
+      ],
+      "yaw": -1.1,
+      "pitch": -0.56,
+      "scale": 0.55,
+      "twinkle_speed": 0.022,
+      "line_width": 0.15,
+      "color": [
+        0.72,
+        0.9,
+        1.0
+      ],
+      "stars": [
+        {
+          "u": -0.34,
+          "v": -0.02,
+          "size": 1.0
+        },
+        {
+          "u": -0.18,
+          "v": 0.12,
+          "size": 1.05
+        },
+        {
+          "u": 0.0,
+          "v": 0.02,
+          "size": 1.25
+        },
+        {
+          "u": 0.18,
+          "v": -0.1,
+          "size": 1.05
+        },
+        {
+          "u": 0.36,
+          "v": 0.06,
+          "size": 1.15
+        }
+      ],
+      "lines": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ]
+    },
+    {
+      "type": "stellara:constellation",
+      "priority": 15,
+      "textures": [
+        "stellara:textures/sky/frozen/cyan_star_4.png",
+        "stellara:textures/sky/frozen/cyan_star_6.png",
+        "stellara:textures/sky/frozen/cyan_star_7.png",
+        "stellara:textures/sky/frozen/blue_star_4.png"
+      ],
+      "yaw": -0.45,
+      "pitch": 1.18,
+      "scale": 0.55,
+      "twinkle_speed": 0.022,
+      "line_width": 0.15,
+      "color": [
+        0.72,
+        0.94,
+        1.0
+      ],
+      "stars": [
+        {
+          "u": -0.14,
+          "v": -0.04,
+          "size": 1.1
+        },
+        {
+          "u": 0.0,
+          "v": -0.07,
+          "size": 1.0
+        },
+        {
+          "u": 0.02,
+          "v": 0.05,
+          "size": 1.0
+        },
+        {
+          "u": -0.12,
+          "v": 0.06,
+          "size": 1.1
+        },
+        {
+          "u": 0.14,
+          "v": 0.07,
+          "size": 0.9
+        },
+        {
+          "u": 0.26,
+          "v": 0.13,
+          "size": 0.9
+        },
+        {
+          "u": 0.37,
+          "v": 0.13,
+          "size": 1.4
+        }
+      ],
+      "lines": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          6
+        ]
+      ]
+    },
+    {
+      "type": "stellara:constellation",
+      "priority": 15,
+      "textures": [
+        "stellara:textures/sky/aquatic/aqua_star_1.png",
+        "stellara:textures/sky/aquatic/aqua_star_2.png",
+        "stellara:textures/sky/aquatic/aqua_star_6.png",
+        "stellara:textures/sky/aquatic/cyan_star_3.png"
+      ],
+      "yaw": 2.24,
+      "pitch": -0.48,
+      "scale": 0.52,
+      "twinkle_speed": 0.024,
+      "line_width": 0.14,
+      "color": [
+        0.82,
+        0.96,
+        1.0
+      ],
+      "stars": [
+        {
+          "u": -0.22,
+          "v": -0.18,
+          "size": 0.95
+        },
+        {
+          "u": -0.1,
+          "v": 0.0,
+          "size": 1.0
+        },
+        {
+          "u": 0.0,
+          "v": 0.16,
+          "size": 1.28
+        },
+        {
+          "u": 0.1,
+          "v": 0.0,
+          "size": 1.0
+        },
+        {
+          "u": 0.22,
+          "v": -0.18,
+          "size": 0.95
+        },
+        {
+          "u": 0.0,
+          "v": -0.3,
+          "size": 1.1
+        }
+      ],
+      "lines": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          2,
+          5
+        ]
+      ]
+    }
+  ]
+}

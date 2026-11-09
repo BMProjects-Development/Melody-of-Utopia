@@ -1,0 +1,458 @@
+{
+  "fade_speed": 0.075,
+  "weight": 181,
+  "time": {
+    "from": 13000,
+    "to": 23000
+  },
+  "biomes": [
+    "biomeswevegone:basalt_barrera"
+  ],
+  "layers": [
+    {
+      "type": "stellara:sky_tint",
+      "priority": -100,
+      "color": [
+        0.698,
+        0.587,
+        0.388
+      ],
+      "opacity": 0.063
+    },
+    {
+      "type": "stellara:ribbons",
+      "priority": -12,
+      "segments": 180,
+      "gradient_steps": 10,
+      "center_yaw": 2.8,
+      "base_pitch": 0.04,
+      "spacing": 0,
+      "thickness": 0.08,
+      "arc": 6.28318,
+      "tilt": 1.25,
+      "wave_amplitude": 0.032,
+      "wave_frequency": 3.0,
+      "wobble_amplitude": 0.035,
+      "speed": 0.01,
+      "edge_softness": 0.2,
+      "blur": 0.25,
+      "opacity": 0.182,
+      "seed": 845046,
+      "colors": [
+        [
+          0.1,
+          0.44,
+          0.72
+        ]
+      ]
+    },
+    {
+      "type": "stellara:star_field",
+      "priority": -5,
+      "textures": [
+        "stellara:textures/sky/desert/orange_star_4.png",
+        "stellara:textures/sky/desert/orange_star_5.png",
+        "stellara:textures/sky/desert/yellow_star_2.png",
+        "stellara:textures/sky/desert/orange_star_6.png",
+        "stellara:textures/sky/desert/yellow_star_7.png",
+        "stellara:textures/sky/desert/yellow_star_4.png",
+        "stellara:textures/sky/desert/yellow_star_1.png",
+        "stellara:textures/sky/desert/yellow_star_5.png",
+        "stellara:textures/sky/desert/yellow_star_6.png",
+        "stellara:textures/sky/desert/yellow_star_3.png",
+        "stellara:textures/sky/aquatic/cyan_star_4.png",
+        "stellara:textures/sky/aquatic/cyan_star_7.png",
+        "stellara:textures/sky/aquatic/aqua_star_7.png",
+        "stellara:textures/sky/aquatic/cyan_star_1.png",
+        "stellara:textures/sky/aquatic/aqua_star_4.png"
+      ],
+      "count": 750,
+      "min_size": 0.56,
+      "max_size": 1.61,
+      "color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seed": 340855
+    },
+    {
+      "type": "stellara:shooting_stars",
+      "priority": 24,
+      "count": 2,
+      "interval_ticks": 105,
+      "duration_ticks": 18,
+      "color": [
+        1.0,
+        0.78,
+        0.54
+      ],
+      "seed": 671215
+    },
+    {
+      "type": "stellara:planet_system",
+      "priority": 8,
+      "planets": [
+        {
+          "texture": "stellara:textures/sky/desert/desert_planet_3.png",
+          "yaw": -2.61,
+          "pitch": -0.08,
+          "size": 5.5,
+          "roll": 6.223,
+          "roll_speed": 0.0015,
+          "color": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "opacity": 0.68
+        },
+        {
+          "texture": "stellara:textures/sky/desert/desert_planet_2.png",
+          "yaw": -1.39,
+          "pitch": 0.361,
+          "size": 9.68,
+          "roll": 0.58,
+          "roll_speed": -0.001,
+          "color": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "opacity": 0.78,
+          "satellites": [
+            {
+              "texture": "stellara:textures/sky/desert/desert_satellite_1.png",
+              "size": 2.7,
+              "orbit_radius": 13.2,
+              "orbit_speed": 0.005,
+              "orbit_offset": 0.848,
+              "roll": 0.18,
+              "color": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "opacity": 0.78
+            }
+          ]
+        },
+        {
+          "texture": "stellara:textures/sky/desert/desert_planet_2.png",
+          "yaw": 0.191,
+          "pitch": -0.194,
+          "size": 5.05,
+          "roll": 0.283,
+          "roll_speed": 0.0012,
+          "color": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "opacity": 0.66
+        },
+        {
+          "texture": "stellara:textures/sky/aquatic/ocean_planet_4.png",
+          "yaw": 1.21,
+          "pitch": -0.039,
+          "size": 8.06,
+          "roll": 0.942,
+          "roll_speed": 0.0011,
+          "color": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "opacity": 0.82,
+          "satellites": [
+            {
+              "texture": "stellara:textures/sky/aquatic/ocean_satellite_2.png",
+              "size": 2.4,
+              "orbit_radius": 12.2,
+              "orbit_speed": -0.006,
+              "orbit_offset": 2.414,
+              "roll": 0.38,
+              "color": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "opacity": 0.74
+            }
+          ]
+        },
+        {
+          "texture": "stellara:textures/sky/aquatic/ocean_planet_3.png",
+          "yaw": 2.648,
+          "pitch": 0.076,
+          "size": 6.38,
+          "roll": 0.044,
+          "roll_speed": 0.0017,
+          "color": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "opacity": 0.69
+        }
+      ]
+    },
+    {
+      "type": "stellara:constellation",
+      "priority": 15,
+      "textures": [
+        "stellara:textures/sky/desert/orange_star_1.png",
+        "stellara:textures/sky/desert/orange_star_3.png",
+        "stellara:textures/sky/desert/yellow_star_4.png",
+        "stellara:textures/sky/desert/yellow_star_6.png"
+      ],
+      "yaw": 2.72,
+      "pitch": 1.0,
+      "scale": 0.5,
+      "twinkle_speed": 0.022,
+      "line_width": 0.15,
+      "color": [
+        1.0,
+        0.86,
+        0.58
+      ],
+      "stars": [
+        {
+          "u": 0.0,
+          "v": 0.0,
+          "size": 1.35
+        },
+        {
+          "u": 0.0,
+          "v": 0.28,
+          "size": 0.95
+        },
+        {
+          "u": 0.24,
+          "v": 0.12,
+          "size": 0.9
+        },
+        {
+          "u": 0.24,
+          "v": -0.12,
+          "size": 0.9
+        },
+        {
+          "u": 0.0,
+          "v": -0.28,
+          "size": 0.95
+        },
+        {
+          "u": -0.24,
+          "v": -0.12,
+          "size": 0.9
+        },
+        {
+          "u": -0.24,
+          "v": 0.12,
+          "size": 0.9
+        }
+      ],
+      "lines": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          4
+        ]
+      ]
+    },
+    {
+      "type": "stellara:constellation",
+      "priority": 15,
+      "textures": [
+        "stellara:textures/sky/aquatic/cyan_star_1.png",
+        "stellara:textures/sky/aquatic/cyan_star_3.png",
+        "stellara:textures/sky/aquatic/aqua_star_4.png",
+        "stellara:textures/sky/aquatic/aqua_star_6.png"
+      ],
+      "yaw": 2.58,
+      "pitch": 1.06,
+      "scale": 0.5,
+      "twinkle_speed": 0.022,
+      "line_width": 0.15,
+      "color": [
+        0.86,
+        0.98,
+        1.0
+      ],
+      "stars": [
+        {
+          "u": 0.0,
+          "v": 0.26,
+          "size": 1.2
+        },
+        {
+          "u": 0.0,
+          "v": 0.08,
+          "size": 1.0
+        },
+        {
+          "u": 0.0,
+          "v": -0.14,
+          "size": 1.25
+        },
+        {
+          "u": -0.18,
+          "v": -0.24,
+          "size": 0.95
+        },
+        {
+          "u": 0.18,
+          "v": -0.24,
+          "size": 0.95
+        },
+        {
+          "u": -0.3,
+          "v": -0.08,
+          "size": 0.9
+        },
+        {
+          "u": 0.3,
+          "v": -0.08,
+          "size": 0.9
+        }
+      ],
+      "lines": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          6
+        ]
+      ]
+    },
+    {
+      "type": "stellara:constellation",
+      "priority": 15,
+      "textures": [
+        "stellara:textures/sky/desert/yellow_star_2.png",
+        "stellara:textures/sky/desert/yellow_star_5.png",
+        "stellara:textures/sky/desert/orange_star_2.png",
+        "stellara:textures/sky/desert/orange_star_5.png"
+      ],
+      "yaw": -2.66,
+      "pitch": 0.58,
+      "scale": 0.55,
+      "twinkle_speed": 0.024,
+      "line_width": 0.14,
+      "color": [
+        1.0,
+        0.68,
+        0.42
+      ],
+      "stars": [
+        {
+          "u": -0.34,
+          "v": -0.06,
+          "size": 1.0
+        },
+        {
+          "u": -0.18,
+          "v": 0.12,
+          "size": 1.15
+        },
+        {
+          "u": 0.0,
+          "v": -0.02,
+          "size": 1.0
+        },
+        {
+          "u": 0.18,
+          "v": 0.14,
+          "size": 1.15
+        },
+        {
+          "u": 0.34,
+          "v": -0.08,
+          "size": 1.0
+        },
+        {
+          "u": -0.22,
+          "v": -0.22,
+          "size": 0.88
+        },
+        {
+          "u": 0.22,
+          "v": -0.22,
+          "size": 0.88
+        }
+      ],
+      "lines": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          3,
+          6
+        ]
+      ]
+    }
+  ]
+}

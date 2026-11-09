@@ -1,0 +1,461 @@
+{
+  "fade_speed": 0.075,
+  "weight": 188,
+  "time": {
+    "from": 13000,
+    "to": 23000
+  },
+  "biomes": [
+    "minecraft:taiga"
+  ],
+  "layers": [
+    {
+      "type": "stellara:sky_tint",
+      "priority": -100,
+      "color": [
+        0.096,
+        0.5,
+        0.684
+      ],
+      "opacity": 0.061
+    },
+    {
+      "type": "stellara:aurora",
+      "priority": 20,
+      "bands": 3,
+      "segments": 200,
+      "gradient_steps": 16,
+      "center_yaw": 3.332,
+      "sphere_radius": 2,
+      "width": 7,
+      "min_pitch": 0.25,
+      "max_pitch": 0.55,
+      "wave_amplitude": 0.05,
+      "wave_frequency": 5,
+      "depth_amplitude": 10,
+      "ray_strength": 0.5,
+      "edge_softness": 0.5,
+      "speed": 0.01238,
+      "opacity": 0.65,
+      "colors": [
+        [
+          0.02,
+          0.22,
+          0.48
+        ],
+        [
+          0.02,
+          0.72,
+          0.94
+        ],
+        [
+          0.22,
+          1.0,
+          0.74
+        ],
+        [
+          0.72,
+          1.0,
+          0.94
+        ],
+        [
+          0.34,
+          0.58,
+          1.0
+        ],
+        [
+          0.12,
+          0.08,
+          0.34
+        ]
+      ]
+    },
+    {
+      "type": "stellara:star_field",
+      "priority": -5,
+      "textures": [
+        "stellara:textures/sky/forest/pale_star_1.png",
+        "stellara:textures/sky/forest/pale_star_5.png",
+        "stellara:textures/sky/forest/pale_star_4.png",
+        "stellara:textures/sky/forest/pale_star_6.png",
+        "stellara:textures/sky/forest/cyan_star_4.png",
+        "stellara:textures/sky/forest/pale_star_2.png",
+        "stellara:textures/sky/forest/pale_star_7.png",
+        "stellara:textures/sky/forest/cyan_star_6.png",
+        "stellara:textures/sky/forest/cyan_star_5.png",
+        "stellara:textures/sky/forest/cyan_star_7.png",
+        "stellara:textures/sky/frozen/cyan_star_1.png",
+        "stellara:textures/sky/frozen/blue_star_6.png",
+        "stellara:textures/sky/frozen/blue_star_4.png",
+        "stellara:textures/sky/frozen/cyan_star_5.png",
+        "stellara:textures/sky/frozen/cyan_star_3.png"
+      ],
+      "count": 875,
+      "min_size": 0.533,
+      "max_size": 1.437,
+      "color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seed": 341197
+    },
+    {
+      "type": "stellara:shooting_stars",
+      "priority": 24,
+      "count": 1,
+      "interval_ticks": 135,
+      "duration_ticks": 18,
+      "color": [
+        0.72,
+        1.0,
+        0.78
+      ],
+      "seed": 671701
+    },
+    {
+      "type": "stellara:planet_system",
+      "priority": 8,
+      "planets": [
+        {
+          "texture": "stellara:textures/sky/forest/forest_planet_2.png",
+          "yaw": -2.399,
+          "pitch": -0.016,
+          "size": 4.5,
+          "roll": 0.206,
+          "roll_speed": 0.0012,
+          "color": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "opacity": 0.65
+        },
+        {
+          "texture": "stellara:textures/sky/forest/forest_planet_4.png",
+          "yaw": -1.086,
+          "pitch": 0.198,
+          "size": 6.66,
+          "roll": 0.912,
+          "roll_speed": 0.0011,
+          "color": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "opacity": 0.81,
+          "satellites": [
+            {
+              "texture": "stellara:textures/sky/forest/forest_satellite_2.png",
+              "size": 2.3,
+              "orbit_radius": 11.2,
+              "orbit_speed": -0.0056,
+              "orbit_offset": 2.067,
+              "roll": 0.36,
+              "color": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "opacity": 0.76
+            }
+          ]
+        },
+        {
+          "texture": "stellara:textures/sky/forest/forest_planet_5.png",
+          "yaw": -0.159,
+          "pitch": 0.409,
+          "size": 6.14,
+          "roll": 0.204,
+          "roll_speed": -0.0013,
+          "color": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "opacity": 0.72
+        },
+        {
+          "texture": "stellara:textures/sky/frozen/ice_planet_5.png",
+          "yaw": 1.199,
+          "pitch": 0.455,
+          "size": 5.71,
+          "roll": 0.347,
+          "roll_speed": -0.0014,
+          "color": [
+            0.74,
+            0.9,
+            1.0
+          ],
+          "opacity": 0.69
+        },
+        {
+          "texture": "stellara:textures/sky/frozen/ice_planet_1.png",
+          "yaw": 2.421,
+          "pitch": -0.308,
+          "size": 7.36,
+          "roll": 0.355,
+          "roll_speed": 0.0014,
+          "color": [
+            0.82,
+            0.95,
+            1.0
+          ],
+          "opacity": 0.9
+        }
+      ]
+    },
+    {
+      "type": "stellara:constellation",
+      "priority": 15,
+      "textures": [
+        "stellara:textures/sky/forest/cyan_star_2.png",
+        "stellara:textures/sky/forest/cyan_star_5.png",
+        "stellara:textures/sky/forest/pale_star_2.png",
+        "stellara:textures/sky/forest/pale_star_5.png"
+      ],
+      "yaw": -2.62,
+      "pitch": 0.58,
+      "scale": 0.55,
+      "twinkle_speed": 0.024,
+      "line_width": 0.14,
+      "color": [
+        0.45,
+        0.85,
+        1.0
+      ],
+      "stars": [
+        {
+          "u": -0.3,
+          "v": 0.1,
+          "size": 0.95
+        },
+        {
+          "u": -0.12,
+          "v": 0.24,
+          "size": 1.05
+        },
+        {
+          "u": 0.12,
+          "v": 0.24,
+          "size": 1.05
+        },
+        {
+          "u": 0.3,
+          "v": 0.1,
+          "size": 0.95
+        },
+        {
+          "u": -0.08,
+          "v": -0.04,
+          "size": 1.15
+        },
+        {
+          "u": 0.08,
+          "v": -0.04,
+          "size": 1.15
+        },
+        {
+          "u": 0.0,
+          "v": -0.28,
+          "size": 1.0
+        }
+      ],
+      "lines": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          6
+        ]
+      ]
+    },
+    {
+      "type": "stellara:constellation",
+      "priority": 15,
+      "textures": [
+        "stellara:textures/sky/forest/pale_star_1.png",
+        "stellara:textures/sky/forest/pale_star_4.png",
+        "stellara:textures/sky/forest/cyan_star_5.png",
+        "stellara:textures/sky/forest/cyan_star_7.png"
+      ],
+      "yaw": 0.22,
+      "pitch": 0.82,
+      "scale": 0.54,
+      "twinkle_speed": 0.025,
+      "line_width": 0.14,
+      "color": [
+        0.45,
+        0.85,
+        1.0
+      ],
+      "stars": [
+        {
+          "u": -0.18,
+          "v": 0.16,
+          "size": 1.05
+        },
+        {
+          "u": 0.18,
+          "v": 0.16,
+          "size": 1.05
+        },
+        {
+          "u": 0.0,
+          "v": -0.02,
+          "size": 1.25
+        },
+        {
+          "u": -0.26,
+          "v": -0.16,
+          "size": 0.9
+        },
+        {
+          "u": 0.26,
+          "v": -0.16,
+          "size": 0.9
+        },
+        {
+          "u": 0.0,
+          "v": -0.3,
+          "size": 0.95
+        }
+      ],
+      "lines": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "type": "stellara:constellation",
+      "priority": 15,
+      "textures": [
+        "stellara:textures/sky/frozen/cyan_star_4.png",
+        "stellara:textures/sky/frozen/cyan_star_6.png",
+        "stellara:textures/sky/frozen/cyan_star_7.png",
+        "stellara:textures/sky/frozen/blue_star_4.png"
+      ],
+      "yaw": -0.45,
+      "pitch": 1.18,
+      "scale": 0.55,
+      "twinkle_speed": 0.022,
+      "line_width": 0.15,
+      "color": [
+        0.72,
+        0.94,
+        1.0
+      ],
+      "stars": [
+        {
+          "u": -0.14,
+          "v": -0.04,
+          "size": 1.1
+        },
+        {
+          "u": 0.0,
+          "v": -0.07,
+          "size": 1.0
+        },
+        {
+          "u": 0.02,
+          "v": 0.05,
+          "size": 1.0
+        },
+        {
+          "u": -0.12,
+          "v": 0.06,
+          "size": 1.1
+        },
+        {
+          "u": 0.14,
+          "v": 0.07,
+          "size": 0.9
+        },
+        {
+          "u": 0.26,
+          "v": 0.13,
+          "size": 0.9
+        },
+        {
+          "u": 0.37,
+          "v": 0.13,
+          "size": 1.4
+        }
+      ],
+      "lines": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          6
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "fade_speed": 0.075,
+  "weight": 95,
+  "time": {
+    "from": 13000,
+    "to": 23000
+  },
+  "biomes": [
+    "minecraft:lush_caves"
+  ],
+  "layers": [
+    {
+      "type": "stellara:sky_tint",
+      "priority": -100,
+      "color": [0.12, 0.56, 0.38],
+      "opacity": 0.06
+    },
+    {
+      "type": "stellara:aurora",
+      "priority": 20,
+      "bands": 2,
+      "segments": 200,
+      "gradient_steps": 16,
+      "center_yaw": 3.14,
+      "sphere_radius": 2,
+      "width": 12,
+      "min_pitch": -0.15,
+      "max_pitch": 0.10,
+      "wave_amplitude": 0.05,
+      "wave_frequency": 5,
+      "depth_amplitude": 10,
+      "ray_strength": 0.5,
+      "edge_softness": 0.5,
+      "speed": 0.008,
+      "opacity": 0.10,
+      "colors": [
+        [0.42, 1.0, 0.62],
+        [0.16, 0.82, 0.58],
+        [0.10, 0.46, 0.32]
+      ]
+    },
+    {
+      "type": "stellara:star_field",
+      "priority": -5,
+      "textures": [
+        "stellara:textures/sky/forest/cyan_star_1.png",
+        "stellara:textures/sky/forest/cyan_star_2.png",
+        "stellara:textures/sky/forest/cyan_star_3.png",
+        "stellara:textures/sky/forest/cyan_star_4.png",
+        "stellara:textures/sky/forest/cyan_star_5.png",
+        "stellara:textures/sky/forest/cyan_star_6.png",
+        "stellara:textures/sky/forest/cyan_star_7.png",
+        "stellara:textures/sky/tropic/green_star_1.png",
+        "stellara:textures/sky/tropic/green_star_2.png",
+        "stellara:textures/sky/tropic/green_star_3.png",
+        "stellara:textures/sky/tropic/green_star_4.png",
+        "stellara:textures/sky/tropic/green_star_5.png",
+        "stellara:textures/sky/tropic/green_star_6.png",
+        "stellara:textures/sky/tropic/green_star_7.png"
+      ],
+      "count": 950,
+      "min_size": 0.5,
+      "max_size": 1.5,
+      "color": [1.0, 1.0, 1.0],
+      "seed": 884201
+    },
+    {
+      "type": "stellara:shooting_stars",
+      "priority": 24,
+      "count": 2,
+      "interval_ticks": 110,
+      "duration_ticks": 18,
+      "color": [0.72, 1.0, 0.78],
+      "seed": 884202
+    },
+    {
+      "type": "stellara:planet_system",
+      "priority": 8,
+      "planets": [
+        {
+          "texture": "stellara:textures/sky/forest/forest_planet_1.png",
+          "yaw": -2.5,
+          "pitch": -0.2,
+          "size": 7.8,
+          "roll": 0.18,
+          "roll_speed": 0.001,
+          "color": [1.0, 1.0, 1.0],
+          "opacity": 0.84
+        },
+        {
+          "texture": "stellara:textures/sky/tropic/jungle_planet_2.png",
+          "yaw": -1.55,
+          "pitch": 0.18,
+          "size": 9.8,
+          "roll": 0.42,
+          "roll_speed": -0.001,
+          "color": [1.0, 1.0, 1.0],
+          "opacity": 0.88
+        },
+        {
+          "texture": "stellara:textures/sky/forest/forest_planet_3.png",
+          "yaw": -0.4,
+          "pitch": 0.46,
+          "size": 6.5,
+          "roll": 0.08,
+          "roll_speed": 0.0014,
+          "color": [1.0, 1.0, 1.0],
+          "opacity": 0.76
+        },
+        {
+          "texture": "stellara:textures/sky/tropic/jungle_planet_4.png",
+          "yaw": 0.42,
+          "pitch": -0.3,
+          "size": 8.1,
+          "roll": 0.72,
+          "roll_speed": 0.0011,
+          "color": [1.0, 1.0, 1.0],
+          "opacity": 0.84
+        },
+        {
+          "texture": "stellara:textures/sky/forest/forest_planet_5.png",
+          "yaw": 1.35,
+          "pitch": 0.25,
+          "size": 6.2,
+          "roll": 0.34,
+          "roll_speed": -0.0012,
+          "color": [1.0, 1.0, 1.0],
+          "opacity": 0.76
+        }
+      ]
+    }
+  ]
+}

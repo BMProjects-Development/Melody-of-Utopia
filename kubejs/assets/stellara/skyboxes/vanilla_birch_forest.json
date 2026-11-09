@@ -1,0 +1,449 @@
+{
+  "fade_speed": 0.075,
+  "weight": 187,
+  "time": {
+    "from": 13000,
+    "to": 23000
+  },
+  "biomes": [
+    "minecraft:birch_forest"
+  ],
+  "layers": [
+    {
+      "type": "stellara:sky_tint",
+      "priority": -100,
+      "color": [
+        0.243,
+        0.482,
+        0.619
+      ],
+      "opacity": 0.065
+    },
+    {
+      "type": "stellara:aurora",
+      "priority": 20,
+      "bands": 1,
+      "segments": 200,
+      "gradient_steps": 16,
+      "center_yaw": 3.215,
+      "sphere_radius": 2,
+      "width": 8,
+      "min_pitch": 0.25,
+      "max_pitch": 1,
+      "wave_amplitude": 0.05,
+      "wave_frequency": 5,
+      "depth_amplitude": 10,
+      "ray_strength": 0.5,
+      "edge_softness": 0.5,
+      "speed": 0.01629,
+      "opacity": 0.145,
+      "colors": [
+        [
+          1.0,
+          0.78,
+          0.86
+        ],
+        [
+          1.0,
+          0.58,
+          0.74
+        ],
+        [
+          0.96,
+          0.38,
+          0.62
+        ],
+        [
+          1.0,
+          0.86,
+          0.92
+        ],
+        [
+          0.86,
+          0.24,
+          0.48
+        ],
+        [
+          0.42,
+          0.12,
+          0.26
+        ]
+      ]
+    },
+    {
+      "type": "stellara:star_field",
+      "priority": -5,
+      "textures": [
+        "stellara:textures/sky/forest/pale_star_6.png",
+        "stellara:textures/sky/forest/pale_star_2.png",
+        "stellara:textures/sky/forest/pale_star_5.png",
+        "stellara:textures/sky/forest/cyan_star_1.png",
+        "stellara:textures/sky/forest/pale_star_4.png",
+        "stellara:textures/sky/forest/pale_star_3.png",
+        "stellara:textures/sky/forest/pale_star_1.png",
+        "stellara:textures/sky/forest/cyan_star_7.png",
+        "stellara:textures/sky/forest/pale_star_7.png",
+        "stellara:textures/sky/forest/cyan_star_4.png",
+        "stellara:textures/sky/cherry/red_star_3.png",
+        "stellara:textures/sky/cherry/red_star_5.png",
+        "stellara:textures/sky/cherry/pink_star_4.png",
+        "stellara:textures/sky/cherry/pink_star_2.png",
+        "stellara:textures/sky/cherry/red_star_1.png"
+      ],
+      "count": 850,
+      "min_size": 0.438,
+      "max_size": 1.561,
+      "color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seed": 341178
+    },
+    {
+      "type": "stellara:shooting_stars",
+      "priority": 24,
+      "count": 2,
+      "interval_ticks": 185,
+      "duration_ticks": 18,
+      "color": [
+        0.72,
+        1.0,
+        0.78
+      ],
+      "seed": 671674
+    },
+    {
+      "type": "stellara:planet_system",
+      "priority": 8,
+      "planets": [
+        {
+          "texture": "stellara:textures/sky/forest/forest_planet_1.png",
+          "yaw": -2.703,
+          "pitch": 0.542,
+          "size": 7.51,
+          "roll": 0.13,
+          "roll_speed": 0.001,
+          "color": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "opacity": 0.73
+        },
+        {
+          "texture": "stellara:textures/sky/forest/forest_planet_2.png",
+          "yaw": -1.406,
+          "pitch": 0.007,
+          "size": 5.46,
+          "roll": 0.243,
+          "roll_speed": 0.0012,
+          "color": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "opacity": 0.64
+        },
+        {
+          "texture": "stellara:textures/sky/forest/forest_planet_4.png",
+          "yaw": -0.154,
+          "pitch": 0.561,
+          "size": 5.13,
+          "roll": 0.943,
+          "roll_speed": 0.001,
+          "color": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "opacity": 0.64
+        },
+        {
+          "texture": "stellara:textures/sky/cherry/pink_planet_4.png",
+          "yaw": 1.203,
+          "pitch": 0.419,
+          "size": 4.89,
+          "roll": 0.673,
+          "roll_speed": -0.0008,
+          "color": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "opacity": 0.64
+        },
+        {
+          "texture": "stellara:textures/sky/cherry/pink_planet_1.png",
+          "yaw": 2.493,
+          "pitch": 0.355,
+          "size": 6.58,
+          "roll": 6.144,
+          "roll_speed": 0.0013,
+          "color": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "opacity": 0.66
+        }
+      ]
+    },
+    {
+      "type": "stellara:constellation",
+      "priority": 15,
+      "textures": [
+        "stellara:textures/sky/cherry/pink_star_1.png",
+        "stellara:textures/sky/cherry/pink_star_2.png",
+        "stellara:textures/sky/cherry/pink_star_6.png",
+        "stellara:textures/sky/cherry/red_star_3.png"
+      ],
+      "yaw": 1.86,
+      "pitch": -0.38,
+      "scale": 0.55,
+      "twinkle_speed": 0.026,
+      "line_width": 0.14,
+      "color": [
+        1.0,
+        0.68,
+        0.84
+      ],
+      "stars": [
+        {
+          "u": 0.0,
+          "v": 0.28,
+          "size": 1.2
+        },
+        {
+          "u": -0.16,
+          "v": 0.08,
+          "size": 0.95
+        },
+        {
+          "u": 0.0,
+          "v": -0.02,
+          "size": 1.35
+        },
+        {
+          "u": 0.16,
+          "v": 0.08,
+          "size": 0.95
+        },
+        {
+          "u": -0.08,
+          "v": -0.24,
+          "size": 0.9
+        },
+        {
+          "u": 0.08,
+          "v": -0.24,
+          "size": 0.9
+        }
+      ],
+      "lines": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ]
+      ]
+    },
+    {
+      "type": "stellara:constellation",
+      "priority": 15,
+      "textures": [
+        "stellara:textures/sky/cherry/red_star_1.png",
+        "stellara:textures/sky/cherry/red_star_4.png",
+        "stellara:textures/sky/cherry/red_star_6.png",
+        "stellara:textures/sky/cherry/pink_star_7.png"
+      ],
+      "yaw": 0.22,
+      "pitch": 0.96,
+      "scale": 0.52,
+      "twinkle_speed": 0.023,
+      "line_width": 0.14,
+      "color": [
+        1.0,
+        0.76,
+        0.9
+      ],
+      "stars": [
+        {
+          "u": -0.16,
+          "v": 0.18,
+          "size": 0.95
+        },
+        {
+          "u": 0.16,
+          "v": 0.18,
+          "size": 0.95
+        },
+        {
+          "u": 0.22,
+          "v": -0.02,
+          "size": 1.0
+        },
+        {
+          "u": 0.0,
+          "v": -0.24,
+          "size": 1.35
+        },
+        {
+          "u": -0.22,
+          "v": -0.02,
+          "size": 1.0
+        },
+        {
+          "u": 0.0,
+          "v": 0.32,
+          "size": 0.85
+        },
+        {
+          "u": 0.0,
+          "v": -0.42,
+          "size": 0.9
+        }
+      ],
+      "lines": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          3,
+          6
+        ]
+      ]
+    },
+    {
+      "type": "stellara:constellation",
+      "priority": 15,
+      "textures": [
+        "stellara:textures/sky/forest/cyan_star_2.png",
+        "stellara:textures/sky/forest/cyan_star_5.png",
+        "stellara:textures/sky/forest/pale_star_2.png",
+        "stellara:textures/sky/forest/pale_star_5.png"
+      ],
+      "yaw": -2.62,
+      "pitch": 0.58,
+      "scale": 0.55,
+      "twinkle_speed": 0.024,
+      "line_width": 0.14,
+      "color": [
+        0.45,
+        0.85,
+        1.0
+      ],
+      "stars": [
+        {
+          "u": -0.3,
+          "v": 0.1,
+          "size": 0.95
+        },
+        {
+          "u": -0.12,
+          "v": 0.24,
+          "size": 1.05
+        },
+        {
+          "u": 0.12,
+          "v": 0.24,
+          "size": 1.05
+        },
+        {
+          "u": 0.3,
+          "v": 0.1,
+          "size": 0.95
+        },
+        {
+          "u": -0.08,
+          "v": -0.04,
+          "size": 1.15
+        },
+        {
+          "u": 0.08,
+          "v": -0.04,
+          "size": 1.15
+        },
+        {
+          "u": 0.0,
+          "v": -0.28,
+          "size": 1.0
+        }
+      ],
+      "lines": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          6
+        ]
+      ]
+    }
+  ]
+}

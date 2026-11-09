@@ -1,0 +1,156 @@
+{
+  "fade_speed": 0.075,
+  "weight": 85,
+  "time": {
+    "from": 13000,
+    "to": 23000
+  },
+  "biomes": [
+    "minecraft:stony_shore"
+  ],
+  "layers": [
+    {
+      "type": "stellara:sky_tint",
+      "priority": -100,
+      "color": [0.20, 0.36, 0.48],
+      "opacity": 0.06
+    },
+    {
+      "type": "stellara:ribbons",
+      "priority": -12,
+      "segments": 180,
+      "gradient_steps": 10,
+      "center_yaw": 2.8,
+      "base_pitch": 0.02,
+      "spacing": 0,
+      "thickness": 0.07,
+      "arc": 6.28318,
+      "tilt": 1.18,
+      "wave_amplitude": 0.026,
+      "wave_frequency": 2.8,
+      "wobble_amplitude": 0.03,
+      "speed": 0.008,
+      "edge_softness": 0.2,
+      "blur": 0.22,
+      "opacity": 0.14,
+      "seed": 846201,
+      "colors": [
+        [0.18, 0.46, 0.66]
+      ]
+    },
+    {
+      "type": "stellara:star_field",
+      "priority": -5,
+      "textures": [
+        "stellara:textures/sky/aquatic/aqua_star_1.png",
+        "stellara:textures/sky/aquatic/aqua_star_2.png",
+        "stellara:textures/sky/aquatic/aqua_star_3.png",
+        "stellara:textures/sky/aquatic/aqua_star_4.png",
+        "stellara:textures/sky/aquatic/aqua_star_5.png",
+        "stellara:textures/sky/aquatic/aqua_star_6.png",
+        "stellara:textures/sky/aquatic/aqua_star_7.png",
+        "stellara:textures/sky/aquatic/cyan_star_1.png",
+        "stellara:textures/sky/aquatic/cyan_star_2.png",
+        "stellara:textures/sky/aquatic/cyan_star_3.png",
+        "stellara:textures/sky/aquatic/cyan_star_4.png",
+        "stellara:textures/sky/aquatic/cyan_star_5.png",
+        "stellara:textures/sky/aquatic/cyan_star_6.png",
+        "stellara:textures/sky/aquatic/cyan_star_7.png"
+      ],
+      "count": 900,
+      "min_size": 0.5,
+      "max_size": 1.45,
+      "color": [0.95, 0.98, 1.0],
+      "seed": 846202
+    },
+    {
+      "type": "stellara:shooting_stars",
+      "priority": 24,
+      "count": 2,
+      "interval_ticks": 110,
+      "duration_ticks": 18,
+      "color": [0.78, 0.90, 1.0],
+      "seed": 846203
+    },
+    {
+      "type": "stellara:planet_system",
+      "priority": 8,
+      "planets": [
+        {
+          "texture": "stellara:textures/sky/aquatic/ocean_planet_1.png",
+          "yaw": -2.72,
+          "pitch": -0.24,
+          "size": 7.2,
+          "roll": 0.12,
+          "roll_speed": 0.001,
+          "color": [0.92, 0.97, 1.0],
+          "opacity": 0.82
+        },
+        {
+          "texture": "stellara:textures/sky/aquatic/ocean_planet_2.png",
+          "yaw": -1.84,
+          "pitch": 0.10,
+          "size": 9.4,
+          "roll": 0.42,
+          "roll_speed": -0.001,
+          "color": [0.95, 0.98, 1.0],
+          "opacity": 0.88,
+          "satellites": [
+            {
+              "texture": "stellara:textures/sky/aquatic/ocean_satellite_1.png",
+              "size": 2.5,
+              "orbit_radius": 11.8,
+              "orbit_speed": 0.0052,
+              "orbit_offset": 0.8,
+              "roll": 0.16,
+              "color": [0.95, 0.98, 1.0],
+              "opacity": 0.76
+            }
+          ]
+        },
+        {
+          "texture": "stellara:textures/sky/aquatic/ocean_planet_3.png",
+          "yaw": -0.92,
+          "pitch": 0.34,
+          "size": 6.0,
+          "roll": 0.05,
+          "roll_speed": 0.0015,
+          "color": [0.90, 0.96, 1.0],
+          "opacity": 0.72
+        },
+        {
+          "texture": "stellara:textures/sky/aquatic/ocean_planet_4.png",
+          "yaw": 0.12,
+          "pitch": -0.12,
+          "size": 8.0,
+          "roll": 0.70,
+          "roll_speed": 0.0011,
+          "color": [0.94, 0.98, 1.0],
+          "opacity": 0.82,
+          "satellites": [
+            {
+              "texture": "stellara:textures/sky/aquatic/ocean_satellite_2.png",
+              "size": 2.2,
+              "orbit_radius": 10.8,
+              "orbit_speed": -0.0058,
+              "orbit_offset": 2.1,
+              "roll": 0.34,
+              "color": [0.94, 0.98, 1.0],
+              "opacity": 0.70
+            }
+          ]
+        },
+        {
+          "texture": "stellara:textures/sky/aquatic/ocean_planet_5.png",
+          "yaw": 1.36,
+          "pitch": 0.28,
+          "size": 5.8,
+          "roll": 0.28,
+          "roll_speed": -0.0012,
+          "color": [0.92, 0.97, 1.0],
+          "opacity": 0.70
+        }
+      ]
+    }
+  ]
+}

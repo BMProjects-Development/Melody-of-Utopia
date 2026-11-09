@@ -1,0 +1,313 @@
+{
+  "fade_speed": 0.075,
+  "weight": 181,
+  "time": {
+    "from": 13000,
+    "to": 23000
+  },
+  "biomes": [
+    "minecraft:mangrove_swamp"
+  ],
+  "layers": [
+    {
+      "type": "stellara:sky_tint",
+      "priority": -100,
+      "color": [
+        0.161,
+        0.47,
+        0.261
+      ],
+      "opacity": 0.08
+    },
+    {
+      "type": "stellara:star_field",
+      "priority": -5,
+      "textures": [
+        "stellara:textures/sky/swamp/light_green_star_5.png",
+        "stellara:textures/sky/swamp/light_green_star_4.png",
+        "stellara:textures/sky/swamp/light_green_star_6.png",
+        "stellara:textures/sky/swamp/light_green_star_7.png",
+        "stellara:textures/sky/swamp/light_green_star_2.png",
+        "stellara:textures/sky/swamp/green_star_5.png",
+        "stellara:textures/sky/swamp/light_green_star_3.png",
+        "stellara:textures/sky/swamp/light_green_star_1.png",
+        "stellara:textures/sky/swamp/green_star_1.png",
+        "stellara:textures/sky/swamp/green_star_7.png",
+        "stellara:textures/sky/tropic/lime_star_1.png",
+        "stellara:textures/sky/tropic/green_star_6.png",
+        "stellara:textures/sky/tropic/green_star_3.png",
+        "stellara:textures/sky/tropic/lime_star_5.png",
+        "stellara:textures/sky/tropic/green_star_1.png"
+      ],
+      "count": 1175,
+      "min_size": 0.441,
+      "max_size": 1.429,
+      "color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seed": 341273
+    },
+    {
+      "type": "stellara:shooting_stars",
+      "priority": 24,
+      "count": 2,
+      "interval_ticks": 145,
+      "duration_ticks": 18,
+      "color": [
+        0.68,
+        1.0,
+        0.58
+      ],
+      "seed": 671809
+    },
+    {
+      "type": "stellara:planet_system",
+      "priority": 8,
+      "planets": [
+        {
+          "texture": "stellara:textures/sky/swamp/swamp_planet_4.png",
+          "yaw": -2.482,
+          "pitch": 0.414,
+          "size": 4.5,
+          "roll": 0.79,
+          "roll_speed": 0.001,
+          "color": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "opacity": 0.65
+        },
+        {
+          "texture": "stellara:textures/sky/swamp/swamp_planet_1.png",
+          "yaw": -0.947,
+          "pitch": 0.322,
+          "size": 7.73,
+          "roll": 0.014,
+          "roll_speed": 0.001,
+          "color": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "opacity": 0.79
+        },
+        {
+          "texture": "stellara:textures/sky/tropic/jungle_planet_4.png",
+          "yaw": 1.032,
+          "pitch": -0.082,
+          "size": 4.5,
+          "roll": 0.762,
+          "roll_speed": 0.001,
+          "color": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "opacity": 0.64
+        },
+        {
+          "texture": "stellara:textures/sky/tropic/jungle_planet_2.png",
+          "yaw": 2.743,
+          "pitch": -0.032,
+          "size": 8.94,
+          "roll": 0.435,
+          "roll_speed": -0.001,
+          "color": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "opacity": 0.76,
+          "satellites": [
+            {
+              "texture": "stellara:textures/sky/tropic/jungle_satellite_1.png",
+              "size": 2.65,
+              "orbit_radius": 12.8,
+              "orbit_speed": 0.0052,
+              "orbit_offset": 0.909,
+              "roll": 0.18,
+              "color": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "opacity": 0.83
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "stellara:constellation",
+      "priority": 15,
+      "textures": [
+        "stellara:textures/sky/tropic/lime_star_2.png",
+        "stellara:textures/sky/tropic/lime_star_5.png",
+        "stellara:textures/sky/tropic/green_star_2.png",
+        "stellara:textures/sky/tropic/green_star_5.png"
+      ],
+      "yaw": -2.62,
+      "pitch": 0.58,
+      "scale": 0.55,
+      "twinkle_speed": 0.024,
+      "line_width": 0.14,
+      "color": [
+        0.66,
+        1.0,
+        0.5
+      ],
+      "stars": [
+        {
+          "u": -0.34,
+          "v": -0.18,
+          "size": 0.95
+        },
+        {
+          "u": -0.18,
+          "v": 0.02,
+          "size": 1.05
+        },
+        {
+          "u": 0.0,
+          "v": -0.08,
+          "size": 1.2
+        },
+        {
+          "u": 0.18,
+          "v": 0.12,
+          "size": 1.05
+        },
+        {
+          "u": 0.34,
+          "v": -0.02,
+          "size": 0.95
+        },
+        {
+          "u": -0.08,
+          "v": 0.2,
+          "size": 0.9
+        },
+        {
+          "u": 0.26,
+          "v": 0.28,
+          "size": 0.9
+        }
+      ],
+      "lines": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          6
+        ]
+      ]
+    },
+    {
+      "type": "stellara:constellation",
+      "priority": 15,
+      "textures": [
+        "stellara:textures/sky/tropic/green_star_1.png",
+        "stellara:textures/sky/tropic/green_star_3.png",
+        "stellara:textures/sky/tropic/lime_star_4.png",
+        "stellara:textures/sky/tropic/lime_star_6.png"
+      ],
+      "yaw": 2.68,
+      "pitch": 1.0,
+      "scale": 0.5,
+      "twinkle_speed": 0.022,
+      "line_width": 0.15,
+      "color": [
+        0.72,
+        1.0,
+        0.64
+      ],
+      "stars": [
+        {
+          "u": 0.0,
+          "v": 0.0,
+          "size": 1.35
+        },
+        {
+          "u": 0.0,
+          "v": 0.3,
+          "size": 0.95
+        },
+        {
+          "u": 0.24,
+          "v": 0.1,
+          "size": 0.92
+        },
+        {
+          "u": 0.16,
+          "v": -0.24,
+          "size": 0.92
+        },
+        {
+          "u": -0.16,
+          "v": -0.24,
+          "size": 0.92
+        },
+        {
+          "u": -0.24,
+          "v": 0.1,
+          "size": 0.92
+        }
+      ],
+      "lines": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          5,
+          1
+        ]
+      ]
+    }
+  ]
+}
