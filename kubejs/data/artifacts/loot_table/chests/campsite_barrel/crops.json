@@ -257,6 +257,21 @@
               }
             }
           ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "farm_and_charm:oat",
+          "weight": 4,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 2,
+                "max": 5
+              }
+            }
+          ]
         }
       ],
       "rolls": 2.0

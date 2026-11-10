@@ -200,7 +200,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "farm_and_charm:bacon",
+          "name": "farm_and_charm:cooked_bacon",
           "weight": 9,
           "functions": [
             {
@@ -275,7 +275,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "caupona:bone_gelatin",
+          "name": "bakery:baguette",
           "weight": 4,
           "functions": [
             {
