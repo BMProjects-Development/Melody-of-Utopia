@@ -8,30 +8,36 @@
           "data": {
             "Name": "minecraft:blue_bed"
           },
-          "weight": 3
+          "weight": 5
         },
         {
           "data": {
             "Name": "minecraft:purple_bed"
           },
-          "weight": 3
+          "weight": 5
         },
         {
           "data": {
             "Name": "minecraft:cyan_bed"
           },
-          "weight": 2
+          "weight": 3
         },
         {
           "data": {
             "Name": "minecraft:light_blue_bed"
+          },
+          "weight": 2
+        },
+        {
+          "data": {
+            "Name": "minecraft:magenta_bed"
           },
           "weight": 1
         }
       ]
     },
     "chest": {
-      "chest_loot_table": "artifacts:chests/campsite_chest",
+      "chest_loot_table": "mou_tweaks:chests/starlight_campsite",
       "trapped_chest_chance": 0.125
     },
     "crafting_stations": {
@@ -39,27 +45,219 @@
       "entries": [
         {
           "data": {
-            "Name": "minecraft:crafting_table"
+            "Name": "everythingcopper:copper_anvil",
+            "Properties": {
+              "facing": "north"
+            }
+          },
+          "weight": 6
+        },
+        {
+          "data": {
+            "Name": "everythingcopper:exposed_copper_anvil",
+            "Properties": {
+              "facing": "north"
+            }
           },
           "weight": 5
         },
         {
           "data": {
-            "Name": "minecraft:smithing_table"
+            "Name": "everythingcopper:weathered_copper_anvil",
+            "Properties": {
+              "facing": "north"
+            }
           },
-          "weight": 5
+          "weight": 2
         },
         {
           "data": {
-            "Name": "minecraft:fletching_table"
+            "Name": "everythingcopper:oxidized_copper_anvil",
+            "Properties": {
+              "facing": "north"
+            }
           },
-          "weight": 5
+          "weight": 1
         },
         {
           "data": {
-            "Name": "minecraft:cartography_table"
+            "Name": "everythingcopper:chipped_copper_anvil",
+            "Properties": {
+              "facing": "north"
+            }
           },
-          "weight": 5
+          "weight": 4
+        },
+        {
+          "data": {
+            "Name": "everythingcopper:chipped_exposed_copper_anvil",
+            "Properties": {
+              "facing": "north"
+            }
+          },
+          "weight": 3
+        },
+        {
+          "data": {
+            "Name": "everythingcopper:chipped_weathered_copper_anvil",
+            "Properties": {
+              "facing": "north"
+            }
+          },
+          "weight": 2
+        },
+        {
+          "data": {
+            "Name": "everythingcopper:chipped_oxidized_copper_anvil",
+            "Properties": {
+              "facing": "north"
+            }
+          },
+          "weight": 1
+        },
+        {
+          "data": {
+            "Name": "everythingcopper:damaged_copper_anvil",
+            "Properties": {
+              "facing": "north"
+            }
+          },
+          "weight": 1
+        },
+        {
+          "data": {
+            "Name": "everythingcopper:damaged_exposed_copper_anvil",
+            "Properties": {
+              "facing": "north"
+            }
+          },
+          "weight": 1
+        },
+        {
+          "data": {
+            "Name": "everythingcopper:damaged_weathered_copper_anvil",
+            "Properties": {
+              "facing": "north"
+            }
+          },
+          "weight": 1
+        },
+        {
+          "data": {
+            "Name": "everythingcopper:damaged_oxidized_copper_anvil",
+            "Properties": {
+              "facing": "north"
+            }
+          },
+          "weight": 1
+        },
+        {
+          "data": {
+            "Name": "everythingcopper:waxed_copper_anvil",
+            "Properties": {
+              "facing": "north"
+            }
+          },
+          "weight": 2
+        },
+        {
+          "data": {
+            "Name": "everythingcopper:waxed_exposed_copper_anvil",
+            "Properties": {
+              "facing": "north"
+            }
+          },
+          "weight": 1
+        },
+        {
+          "data": {
+            "Name": "everythingcopper:waxed_weathered_copper_anvil",
+            "Properties": {
+              "facing": "north"
+            }
+          },
+          "weight": 1
+        },
+        {
+          "data": {
+            "Name": "everythingcopper:waxed_oxidized_copper_anvil",
+            "Properties": {
+              "facing": "north"
+            }
+          },
+          "weight": 1
+        },
+        {
+          "data": {
+            "Name": "everythingcopper:waxed_chipped_copper_anvil",
+            "Properties": {
+              "facing": "north"
+            }
+          },
+          "weight": 1
+        },
+        {
+          "data": {
+            "Name": "everythingcopper:waxed_chipped_exposed_copper_anvil",
+            "Properties": {
+              "facing": "north"
+            }
+          },
+          "weight": 1
+        },
+        {
+          "data": {
+            "Name": "everythingcopper:waxed_chipped_weathered_copper_anvil",
+            "Properties": {
+              "facing": "north"
+            }
+          },
+          "weight": 1
+        },
+        {
+          "data": {
+            "Name": "everythingcopper:waxed_chipped_oxidized_copper_anvil",
+            "Properties": {
+              "facing": "north"
+            }
+          },
+          "weight": 1
+        },
+        {
+          "data": {
+            "Name": "everythingcopper:waxed_damaged_copper_anvil",
+            "Properties": {
+              "facing": "north"
+            }
+          },
+          "weight": 1
+        },
+        {
+          "data": {
+            "Name": "everythingcopper:waxed_damaged_exposed_copper_anvil",
+            "Properties": {
+              "facing": "north"
+            }
+          },
+          "weight": 1
+        },
+        {
+          "data": {
+            "Name": "everythingcopper:waxed_damaged_weathered_copper_anvil",
+            "Properties": {
+              "facing": "north"
+            }
+          },
+          "weight": 1
+        },
+        {
+          "data": {
+            "Name": "everythingcopper:waxed_damaged_oxidized_copper_anvil",
+            "Properties": {
+              "facing": "north"
+            }
+          },
+          "weight": 1
         },
         {
           "data": {
@@ -77,7 +275,7 @@
               "facing": "north"
             }
           },
-          "weight": 2
+          "weight": 1
         },
         {
           "data": {
@@ -97,17 +295,22 @@
           "data": {
             "Name": "eternal_starlight:amaramber_candle"
           },
-          "weight": 3
+          "weight": 6
         },
         {
           "data": {
             "Name": "minecraft:potted_blue_orchid"
           },
-          "weight": 1
+          "weight": 2
         },
         {
           "data": {
-            "Name": "minecraft:brewing_stand"
+            "Name": "minecraft:brewing_stand",
+            "Properties": {
+              "has_bottle_0": "false",
+              "has_bottle_1": "false",
+              "has_bottle_2": "false"
+            }
           },
           "weight": 1
         }
@@ -126,11 +329,17 @@
           "data": {
             "Name": "eternal_starlight:cobbled_grimstone_wall"
           },
-          "weight": 4
+          "weight": 7
         },
         {
           "data": {
             "Name": "eternal_starlight:grimstone_brick_wall"
+          },
+          "weight": 5
+        },
+        {
+          "data": {
+            "Name": "eternal_starlight:amaramber_brick_wall"
           },
           "weight": 2
         }
@@ -141,7 +350,27 @@
       "entries": [
         {
           "data": {
-            "Name": "minecraft:furnace",
+            "Name": "quark:deepslate_furnace",
+            "Properties": {
+              "facing": "north",
+              "lit": "false"
+            }
+          },
+          "weight": 6
+        },
+        {
+          "data": {
+            "Name": "quark:blackstone_furnace",
+            "Properties": {
+              "facing": "north",
+              "lit": "false"
+            }
+          },
+          "weight": 3
+        },
+        {
+          "data": {
+            "Name": "minecraft:smoker",
             "Properties": {
               "facing": "north",
               "lit": "false"
@@ -161,7 +390,7 @@
         },
         {
           "data": {
-            "Name": "minecraft:smoker",
+            "Name": "minecraft:furnace",
             "Properties": {
               "facing": "north",
               "lit": "false"
@@ -178,111 +407,59 @@
           "data": {
             "Name": "eternal_starlight:amaramber_lantern"
           },
+          "weight": 12
+        },
+        {
+          "data": {
+            "Name": "eternal_starlight:doomed_torch"
+          },
           "weight": 5
         },
         {
           "data": {
-            "Name": "eternal_starlight:blue_starlight_crystal_lantern"
+            "Name": "chipped:dark_blue_paper_lantern"
           },
           "weight": 3
         },
         {
           "data": {
-            "Name": "minecraft:soul_lantern"
+            "Name": "chipped:donut_lantern"
+          },
+          "weight": 2
+        },
+        {
+          "data": {
+            "Name": "everythingcopper:exposed_copper_lantern"
           },
           "weight": 1
         }
       ]
     },
     "lit_campfires": {
-      "type": "minecraft:weighted_state_provider",
-      "entries": [
-        {
-          "data": {
-            "Name": "minecraft:campfire",
-            "Properties": {
-              "facing": "north",
-              "lit": "true",
-              "signal_fire": "false",
-              "waterlogged": "false"
-            }
-          },
-          "weight": 9
-        },
-        {
-          "data": {
-            "Name": "minecraft:soul_campfire",
-            "Properties": {
-              "facing": "north",
-              "lit": "true",
-              "signal_fire": "false",
-              "waterlogged": "false"
-            }
-          },
-          "weight": 1
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "eternal_starlight:torreya_campfire",
+        "Properties": {
+          "facing": "north",
+          "lit": "true"
         }
-      ]
+      }
     },
     "unlit_campfires": {
       "type": "minecraft:simple_state_provider",
       "state": {
-        "Name": "minecraft:campfire",
+        "Name": "eternal_starlight:torreya_campfire",
         "Properties": {
           "facing": "north",
-          "lit": "false",
-          "signal_fire": "false",
-          "waterlogged": "false"
+          "lit": "false"
         }
       }
     },
     "unlit_light_sources": {
-      "type": "minecraft:weighted_state_provider",
-      "entries": [
-        {
-          "data": {
-            "Name": "minecraft:candle",
-            "Properties": {
-              "candles": "1",
-              "lit": "false",
-              "waterlogged": "false"
-            }
-          },
-          "weight": 1
-        },
-        {
-          "data": {
-            "Name": "minecraft:candle",
-            "Properties": {
-              "candles": "2",
-              "lit": "false",
-              "waterlogged": "false"
-            }
-          },
-          "weight": 1
-        },
-        {
-          "data": {
-            "Name": "minecraft:candle",
-            "Properties": {
-              "candles": "3",
-              "lit": "false",
-              "waterlogged": "false"
-            }
-          },
-          "weight": 1
-        },
-        {
-          "data": {
-            "Name": "minecraft:candle",
-            "Properties": {
-              "candles": "4",
-              "lit": "false",
-              "waterlogged": "false"
-            }
-          },
-          "weight": 1
-        }
-      ]
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "eternal_starlight:amaramber_candle"
+      }
     }
   }
 }
