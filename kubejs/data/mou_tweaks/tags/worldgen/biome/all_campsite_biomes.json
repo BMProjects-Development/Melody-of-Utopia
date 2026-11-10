@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "#c:is_overworld",
+    "#the_afterdark:afterdark_biomes",
+    "#mou_tweaks:starlight_campsite_biomes"
+  ]
+}

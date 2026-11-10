@@ -1,0 +1,9 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#the_afterdark:afterdark_biomes",
+  "features": [
+    "mou_tweaks:afterdark_underground_campsite",
+    "mou_tweaks:afterdark_underground_minimalist_campsite"
+  ],
+  "step": "underground_structures"
+}

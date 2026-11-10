@@ -1,0 +1,9 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#mou_tweaks:starlight_campsite_biomes",
+  "features": [
+    "mou_tweaks:starlight_underground_campsite",
+    "mou_tweaks:starlight_underground_minimalist_campsite"
+  ],
+  "step": "underground_structures"
+}
