@@ -758,7 +758,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "bakery:donut",
+          "name": "bakery:waffle",
           "weight": 5,
           "functions": [
             {
