@@ -1,0 +1,94 @@
+{
+  "items": {
+    "mou_tweaks:afterdark_world_eye": {
+      "theme": "mou_eye_afterdark"
+    },
+    "mou_tweaks:undergarden_world_eye": {
+      "theme": "mou_eye_undergarden"
+    },
+    "mou_tweaks:nether_world_eye": {
+      "theme": "mou_eye_nether"
+    },
+    "mou_tweaks:end_world_eye": {
+      "theme": "mou_eye_end"
+    },
+    "mou_tweaks:infinite_starlight_world_eye": {
+      "theme": "mou_eye_infinite_starlight",
+      "badges": [
+        "∞"
+      ]
+    },
+    "mou_tweaks:infinite_afterdark_world_eye": {
+      "theme": "mou_eye_infinite_afterdark",
+      "badges": [
+        "∞"
+      ]
+    },
+    "mou_tweaks:infinite_undergarden_world_eye": {
+      "theme": "mou_eye_infinite_undergarden",
+      "badges": [
+        "∞"
+      ]
+    },
+    "mou_tweaks:infinite_nether_world_eye": {
+      "theme": "mou_eye_infinite_nether",
+      "badges": [
+        "∞"
+      ]
+    },
+    "mou_tweaks:infinite_end_world_eye": {
+      "theme": "mou_eye_infinite_end",
+      "badges": [
+        "∞"
+      ]
+    },
+    "mou_tweaks:note_seal_1": {
+      "theme": "mou_note_seal_1",
+      "badges": [
+        "I"
+      ]
+    },
+    "mou_tweaks:note_seal_2": {
+      "theme": "mou_note_seal_2",
+      "badges": [
+        "II"
+      ]
+    },
+    "mou_tweaks:note_seal_3": {
+      "theme": "mou_note_seal_3",
+      "badges": [
+        "III"
+      ]
+    },
+    "mou_tweaks:note_seal_4": {
+      "theme": "mou_note_seal_4",
+      "badges": [
+        "IV"
+      ]
+    },
+    "mou_tweaks:note_seal_5": {
+      "theme": "mou_note_seal_5",
+      "badges": [
+        "V"
+      ]
+    },
+    "mou_tweaks:note_seal_6": {
+      "theme": "mou_note_seal_6",
+      "badges": [
+        "VI"
+      ]
+    },
+    "mou_tweaks:note_seal_7": {
+      "theme": "mou_note_seal_7",
+      "badges": [
+        "VII"
+      ]
+    },
+    "mou_tweaks:bounty_tablet": {
+      "theme": "mou_bounty_tablet"
+    },
+    "mou_tweaks:dimension_bar": {
+      "theme": "mou_dimension_bar"
+    }
+  }
+}

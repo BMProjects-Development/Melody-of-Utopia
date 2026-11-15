@@ -1,0 +1,10 @@
+{
+  "pattern": "corrupted_eye",
+  "frame": "0xFFD0BEFF",
+  "frameInner": "0xFF8070B6",
+  "accentA": "0xFFC3AAEF",
+  "accentB": "0xFF6F559C",
+  "accentC": "0xFFFFE5B5",
+  "accentD": "0xFF100A20",
+  "accentE": "0xFFAC91CE"
+}
