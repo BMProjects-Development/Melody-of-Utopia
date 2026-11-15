@@ -4,6 +4,10 @@
     "minecraft:ancient_city",
     "minecraft:mineshaft",
     "toxony:large_silver_mine",
-    "toxony:lost_silver_mine"
+    "toxony:lost_silver_mine",
+    "mou_dungeons_difuculty:afterdark_old_experiment_house",
+    "mou_dungeons_difuculty:afterdark_old_adventure_guild",
+    "mou_dungeons_difuculty:afterdark_barrow",
+    "mou_dungeons_difuculty:afterdark_trial_chambers"
   ]
 }

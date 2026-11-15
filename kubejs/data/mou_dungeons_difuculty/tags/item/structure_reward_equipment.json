@@ -61,6 +61,16 @@
     "eternal_starlight:glacite_sword",
     "eternal_starlight:glacite_axe",
     "eternal_starlight:thermal_springstone_sword",
-    "eternal_starlight:thermal_springstone_pickaxe"
+    "eternal_starlight:thermal_springstone_pickaxe",
+    "eternal_starlight:glacite_shield",
+    "eternal_starlight:glacite_helmet",
+    "eternal_starlight:glacite_chestplate",
+    "eternal_starlight:glacite_leggings",
+    "eternal_starlight:glacite_boots",
+    "eternal_starlight:thermal_springstone_helmet",
+    "eternal_starlight:thermal_springstone_chestplate",
+    "eternal_starlight:thermal_springstone_leggings",
+    "eternal_starlight:thermal_springstone_boots",
+    "farm_and_charm:iron_cleaver"
   ]
 }

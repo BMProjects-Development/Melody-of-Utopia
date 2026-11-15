@@ -1,0 +1,16 @@
+{
+  "replace": false,
+  "values": [
+    "eternal_starlight:starlight_forest",
+    "eternal_starlight:starlight_dense_forest",
+    "eternal_starlight:scarlet_forest",
+    "eternal_starlight:torreya_forest",
+    "eternal_starlight:starlight_taiga",
+    "eternal_starlight:starlight_permafrost_forest",
+    "eternal_starlight:permafrost_peaks",
+    "eternal_starlight:glimmer_scrubland",
+    "eternal_starlight:umbral_plains",
+    "eternal_starlight:crystallized_desert",
+    "eternal_starlight:dark_swamp"
+  ]
+}

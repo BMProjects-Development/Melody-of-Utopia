@@ -1,0 +1,18 @@
+{
+  "structures": [
+    {
+      "structure": "mou_dungeons_difuculty:starlight_aspen_manor_1",
+      "weight": 1
+    },
+    {
+      "structure": "mou_dungeons_difuculty:starlight_aspen_manor_2",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 64,
+    "separation": 24,
+    "salt": 193610104
+  }
+}

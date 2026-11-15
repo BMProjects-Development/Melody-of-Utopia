@@ -45,11 +45,119 @@
             },
             {
               "condition": "neoforge:loot_table_id",
+              "loot_table_id": "toxony:chests/old_experiment_house/attic_chest"
+            },
+            {
+              "condition": "neoforge:loot_table_id",
+              "loot_table_id": "toxony:chests/old_experiment_house/old_experiment_house"
+            },
+            {
+              "condition": "neoforge:loot_table_id",
+              "loot_table_id": "toxony:chests/old_adventure_guild/candle_room_loot"
+            },
+            {
+              "condition": "neoforge:loot_table_id",
+              "loot_table_id": "toxony:chests/old_adventure_guild/old_adventure_guild_common"
+            },
+            {
+              "condition": "neoforge:loot_table_id",
+              "loot_table_id": "toxony:chests/old_adventure_guild/old_adventure_guild_kitchen"
+            },
+            {
+              "condition": "neoforge:loot_table_id",
+              "loot_table_id": "toxony:chests/old_adventure_guild/old_adventure_guild_rare"
+            },
+            {
+              "condition": "neoforge:loot_table_id",
+              "loot_table_id": "roots:barrow"
+            },
+            {
+              "condition": "neoforge:loot_table_id",
+              "loot_table_id": "roots:chests/barrow"
+            },
+            {
+              "condition": "neoforge:loot_table_id",
               "loot_table_id": "eternal_starlight:chests/golem_forge"
             },
             {
               "condition": "neoforge:loot_table_id",
               "loot_table_id": "eternal_starlight:chests/cursed_garden"
+            },
+            {
+              "condition": "neoforge:loot_table_id",
+              "loot_table_id": "minecraft:chests/pillager_outpost"
+            },
+            {
+              "condition": "neoforge:loot_table_id",
+              "loot_table_id": "friendsandfoes:barrels/iceologer_cabin"
+            },
+            {
+              "condition": "neoforge:loot_table_id",
+              "loot_table_id": "friendsandfoes:barrels/illusioner_shack_attic"
+            },
+            {
+              "condition": "neoforge:loot_table_id",
+              "loot_table_id": "friendsandfoes:barrels/illusioner_shack_basement"
+            },
+            {
+              "condition": "neoforge:loot_table_id",
+              "loot_table_id": "friendsandfoes:chests/iceologer_cabin"
+            },
+            {
+              "condition": "neoforge:loot_table_id",
+              "loot_table_id": "friendsandfoes:chests/illusioner_shack"
+            },
+            {
+              "condition": "neoforge:loot_table_id",
+              "loot_table_id": "minecraft:chests/trial_chambers/corridor"
+            },
+            {
+              "condition": "neoforge:loot_table_id",
+              "loot_table_id": "minecraft:chests/trial_chambers/entrance"
+            },
+            {
+              "condition": "neoforge:loot_table_id",
+              "loot_table_id": "minecraft:chests/trial_chambers/intersection"
+            },
+            {
+              "condition": "neoforge:loot_table_id",
+              "loot_table_id": "minecraft:chests/trial_chambers/intersection_barrel"
+            },
+            {
+              "condition": "neoforge:loot_table_id",
+              "loot_table_id": "minecraft:chests/trial_chambers/reward"
+            },
+            {
+              "condition": "neoforge:loot_table_id",
+              "loot_table_id": "minecraft:chests/trial_chambers/reward_common"
+            },
+            {
+              "condition": "neoforge:loot_table_id",
+              "loot_table_id": "minecraft:chests/trial_chambers/reward_ominous"
+            },
+            {
+              "condition": "neoforge:loot_table_id",
+              "loot_table_id": "minecraft:chests/trial_chambers/reward_ominous_common"
+            },
+            {
+              "condition": "neoforge:loot_table_id",
+              "loot_table_id": "minecraft:chests/trial_chambers/reward_ominous_rare"
+            },
+            {
+              "condition": "neoforge:loot_table_id",
+              "loot_table_id": "minecraft:chests/trial_chambers/reward_ominous_unique"
+            },
+            {
+              "condition": "neoforge:loot_table_id",
+              "loot_table_id": "minecraft:chests/trial_chambers/reward_rare"
+            },
+            {
+              "condition": "neoforge:loot_table_id",
+              "loot_table_id": "minecraft:chests/trial_chambers/reward_unique"
+            },
+            {
+              "condition": "neoforge:loot_table_id",
+              "loot_table_id": "minecraft:chests/trial_chambers/supply"
             }
           ]
         }

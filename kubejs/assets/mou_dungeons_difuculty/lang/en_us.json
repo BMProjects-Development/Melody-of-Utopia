@@ -6,5 +6,20 @@
   "structure.toxony.lost_silver_mine": "Lost Silver Mine",
   "structure.eternal_starlight.stranghoul_den": "Stranghoul Den",
   "structure.eternal_starlight.golem_forge": "Golem Forge",
-  "structure.eternal_starlight.cursed_garden": "Cursed Garden"
+  "structure.eternal_starlight.cursed_garden": "Cursed Garden",
+  "structure.mou_dungeons_difuculty.afterdark_old_experiment_house": "Old Experiment House",
+  "structure.mou_dungeons_difuculty.afterdark_old_adventure_guild": "Abandoned Guild",
+  "structure.mou_dungeons_difuculty.afterdark_barrow": "Lost Barrow",
+  "structure.mou_dungeons_difuculty.starlight_iceologer_cabin": "Iceologer Cabin",
+  "structure.mou_dungeons_difuculty.starlight_illusioner_shack": "Illusioner Shack",
+  "structure.mou_dungeons_difuculty.starlight_illusioner_training_grounds": "Illusioner Training Grounds",
+  "structure.mou_dungeons_difuculty.starlight_aspen_manor_1": "Lost Manor",
+  "structure.mou_dungeons_difuculty.starlight_aspen_manor_2": "Forgotten Manor",
+  "structure.mou_dungeons_difuculty.afterdark_trial_chambers": "Lost Trial Chambers",
+  "structure.mou_dungeons_difuculty.starlight_trial_chambers": "Starlight Trial Chambers",
+  "message.mou_dungeons_difuculty.danger.1": "I · Normal — a familiar danger",
+  "message.mou_dungeons_difuculty.danger.2": "II · Dangerous — stay alert",
+  "message.mou_dungeons_difuculty.danger.3": "III · Deadly — mistakes cost dearly",
+  "message.mou_dungeons_difuculty.danger.4": "IV · Nightmare — there is still time to retreat",
+  "message.mou_dungeons_difuculty.danger.5": "V · Extreme — hope fades"
 }

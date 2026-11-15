@@ -3,6 +3,12 @@
   "values": [
     "eternal_starlight:stranghoul_den",
     "eternal_starlight:golem_forge",
-    "eternal_starlight:cursed_garden"
+    "eternal_starlight:cursed_garden",
+    "mou_dungeons_difuculty:starlight_iceologer_cabin",
+    "mou_dungeons_difuculty:starlight_illusioner_shack",
+    "mou_dungeons_difuculty:starlight_illusioner_training_grounds",
+    "mou_dungeons_difuculty:starlight_aspen_manor_1",
+    "mou_dungeons_difuculty:starlight_aspen_manor_2",
+    "mou_dungeons_difuculty:starlight_trial_chambers"
   ]
 }

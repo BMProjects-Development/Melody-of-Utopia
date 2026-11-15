@@ -1,0 +1,731 @@
+{
+  "version": 1,
+  "regions": {
+    "the_afterdark:afterdark": {
+      "region": "afterdark",
+      "structures": [
+        "minecraft:ancient_city",
+        "minecraft:mineshaft",
+        "toxony:large_silver_mine",
+        "toxony:lost_silver_mine",
+        "mou_dungeons_difuculty:afterdark_old_experiment_house",
+        "mou_dungeons_difuculty:afterdark_old_adventure_guild",
+        "mou_dungeons_difuculty:afterdark_barrow",
+        "mou_dungeons_difuculty:afterdark_trial_chambers"
+      ],
+      "tables": [
+        "minecraft:chests/abandoned_mineshaft",
+        "minecraft:chests/ancient_city",
+        "toxony:chests/lost_silver_mine/lost_silver_mine_common",
+        "toxony:chests/lost_silver_mine/lost_silver_mine_rare",
+        "toxony:chests/old_experiment_house/attic_chest",
+        "toxony:chests/old_experiment_house/old_experiment_house",
+        "toxony:chests/old_adventure_guild/candle_room_loot",
+        "toxony:chests/old_adventure_guild/old_adventure_guild_common",
+        "toxony:chests/old_adventure_guild/old_adventure_guild_kitchen",
+        "toxony:chests/old_adventure_guild/old_adventure_guild_rare",
+        "roots:barrow",
+        "minecraft:chests/trial_chambers/corridor",
+        "minecraft:chests/trial_chambers/entrance",
+        "minecraft:chests/trial_chambers/intersection",
+        "minecraft:chests/trial_chambers/intersection_barrel",
+        "minecraft:chests/trial_chambers/reward",
+        "minecraft:chests/trial_chambers/reward_ominous",
+        "minecraft:chests/trial_chambers/supply"
+      ]
+    },
+    "eternal_starlight:starlight": {
+      "region": "starlight",
+      "structures": [
+        "eternal_starlight:stranghoul_den",
+        "eternal_starlight:golem_forge",
+        "eternal_starlight:cursed_garden",
+        "mou_dungeons_difuculty:starlight_iceologer_cabin",
+        "mou_dungeons_difuculty:starlight_illusioner_shack",
+        "mou_dungeons_difuculty:starlight_illusioner_training_grounds",
+        "mou_dungeons_difuculty:starlight_aspen_manor_1",
+        "mou_dungeons_difuculty:starlight_aspen_manor_2",
+        "mou_dungeons_difuculty:starlight_trial_chambers"
+      ],
+      "tables": [
+        "eternal_starlight:chests/golem_forge",
+        "eternal_starlight:chests/cursed_garden",
+        "minecraft:chests/pillager_outpost",
+        "friendsandfoes:barrels/iceologer_cabin",
+        "friendsandfoes:barrels/illusioner_shack_attic",
+        "friendsandfoes:barrels/illusioner_shack_basement",
+        "friendsandfoes:chests/iceologer_cabin",
+        "friendsandfoes:chests/illusioner_shack",
+        "minecraft:chests/trial_chambers/corridor",
+        "minecraft:chests/trial_chambers/entrance",
+        "minecraft:chests/trial_chambers/intersection",
+        "minecraft:chests/trial_chambers/intersection_barrel",
+        "minecraft:chests/trial_chambers/reward",
+        "minecraft:chests/trial_chambers/reward_ominous",
+        "minecraft:chests/trial_chambers/supply"
+      ]
+    }
+  },
+  "tiers": [
+    {
+      "supplyChance": 0.25,
+      "supplyRolls": 1,
+      "materialChance": 0,
+      "equipmentChance": 0,
+      "artifactChance": 0
+    },
+    {
+      "supplyChance": 0.45,
+      "supplyRolls": 1,
+      "materialChance": 0.12,
+      "equipmentChance": 0,
+      "artifactChance": 0
+    },
+    {
+      "supplyChance": 0.65,
+      "supplyRolls": 1,
+      "materialChance": 0.25,
+      "equipmentChance": 0.05,
+      "artifactChance": 0.002
+    },
+    {
+      "supplyChance": 0.85,
+      "supplyRolls": 2,
+      "materialChance": 0.45,
+      "equipmentChance": 0.1,
+      "artifactChance": 0.0075
+    },
+    {
+      "supplyChance": 1,
+      "supplyRolls": 2,
+      "materialChance": 0.65,
+      "equipmentChance": 0.18,
+      "artifactChance": 0.015
+    }
+  ],
+  "pools": {
+    "supplies_afterdark": [
+      {
+        "id": "farm_and_charm:barley_soup",
+        "weight": 8,
+        "min": 1,
+        "max": 1,
+        "minTier": 1
+      },
+      {
+        "id": "farm_and_charm:bacon_with_eggs",
+        "weight": 6,
+        "min": 1,
+        "max": 2,
+        "minTier": 1
+      },
+      {
+        "id": "farm_and_charm:goulash",
+        "weight": 4,
+        "min": 1,
+        "max": 1,
+        "minTier": 3
+      },
+      {
+        "id": "farm_and_charm:chicken_wrapped_in_bacon",
+        "weight": 3,
+        "min": 1,
+        "max": 1,
+        "minTier": 3
+      },
+      {
+        "id": "meadow:cheese_sandwich",
+        "weight": 10,
+        "min": 1,
+        "max": 3,
+        "minTier": 1
+      },
+      {
+        "id": "meadow:cheese_roll",
+        "weight": 8,
+        "min": 1,
+        "max": 3,
+        "minTier": 1
+      },
+      {
+        "id": "meadow:sausage_with_cheese",
+        "weight": 5,
+        "min": 1,
+        "max": 2,
+        "minTier": 2
+      },
+      {
+        "id": "roots:apple_cordial",
+        "weight": 6,
+        "min": 1,
+        "max": 2,
+        "minTier": 1
+      },
+      {
+        "id": "roots:dandelion_cordial",
+        "weight": 4,
+        "min": 1,
+        "max": 2,
+        "minTier": 2
+      },
+      {
+        "id": "roots:lilac_cordial",
+        "weight": 3,
+        "min": 1,
+        "max": 2,
+        "minTier": 3
+      },
+      {
+        "id": "supplementaries:rope",
+        "weight": 8,
+        "min": 3,
+        "max": 8,
+        "minTier": 1
+      },
+      {
+        "id": "supplementaries:bomb",
+        "weight": 3,
+        "min": 1,
+        "max": 2,
+        "minTier": 3
+      },
+      {
+        "id": "toxony:glass_vial",
+        "weight": 8,
+        "min": 2,
+        "max": 4,
+        "minTier": 1
+      },
+      {
+        "id": "toxony:bolt",
+        "weight": 5,
+        "min": 4,
+        "max": 8,
+        "minTier": 2
+      },
+      {
+        "id": "mou_tweaks:sugar_cane_dust",
+        "weight": 6,
+        "min": 1,
+        "max": 3,
+        "minTier": 1
+      }
+    ],
+    "supplies_starlight": [
+      {
+        "id": "farm_and_charm:barley_soup",
+        "weight": 8,
+        "min": 1,
+        "max": 1,
+        "minTier": 1
+      },
+      {
+        "id": "farm_and_charm:bacon_with_eggs",
+        "weight": 6,
+        "min": 1,
+        "max": 2,
+        "minTier": 1
+      },
+      {
+        "id": "farm_and_charm:goulash",
+        "weight": 4,
+        "min": 1,
+        "max": 1,
+        "minTier": 3
+      },
+      {
+        "id": "farm_and_charm:chicken_wrapped_in_bacon",
+        "weight": 3,
+        "min": 1,
+        "max": 1,
+        "minTier": 3
+      },
+      {
+        "id": "meadow:cheese_sandwich",
+        "weight": 10,
+        "min": 1,
+        "max": 3,
+        "minTier": 1
+      },
+      {
+        "id": "meadow:cheese_roll",
+        "weight": 8,
+        "min": 1,
+        "max": 3,
+        "minTier": 1
+      },
+      {
+        "id": "meadow:sausage_with_cheese",
+        "weight": 5,
+        "min": 1,
+        "max": 2,
+        "minTier": 2
+      },
+      {
+        "id": "roots:apple_cordial",
+        "weight": 6,
+        "min": 1,
+        "max": 2,
+        "minTier": 1
+      },
+      {
+        "id": "roots:dandelion_cordial",
+        "weight": 4,
+        "min": 1,
+        "max": 2,
+        "minTier": 2
+      },
+      {
+        "id": "roots:lilac_cordial",
+        "weight": 3,
+        "min": 1,
+        "max": 2,
+        "minTier": 3
+      },
+      {
+        "id": "supplementaries:rope",
+        "weight": 8,
+        "min": 3,
+        "max": 8,
+        "minTier": 1
+      },
+      {
+        "id": "supplementaries:bomb",
+        "weight": 3,
+        "min": 1,
+        "max": 2,
+        "minTier": 3
+      },
+      {
+        "id": "eternal_starlight:jinglestem_sandwich",
+        "weight": 8,
+        "min": 1,
+        "max": 2,
+        "minTier": 1
+      },
+      {
+        "id": "eternal_starlight:crinoa_porridge",
+        "weight": 6,
+        "min": 1,
+        "max": 2,
+        "minTier": 1
+      },
+      {
+        "id": "eternal_starlight:frozen_bomb",
+        "weight": 3,
+        "min": 1,
+        "max": 2,
+        "minTier": 3
+      },
+      {
+        "id": "eternal_starlight:glacite_arrow",
+        "weight": 5,
+        "min": 4,
+        "max": 8,
+        "minTier": 2
+      },
+      {
+        "id": "mou_tweaks:sugar_cane_dust",
+        "weight": 6,
+        "min": 1,
+        "max": 3,
+        "minTier": 1
+      }
+    ],
+    "materials_afterdark": [
+      {
+        "id": "toxony:silver_scrap",
+        "weight": 9,
+        "min": 1,
+        "max": 3,
+        "minTier": 2
+      },
+      {
+        "id": "toxony:toxic_leather",
+        "weight": 7,
+        "min": 1,
+        "max": 2,
+        "minTier": 2
+      },
+      {
+        "id": "toxony:poison_sac",
+        "weight": 6,
+        "min": 1,
+        "max": 3,
+        "minTier": 2
+      },
+      {
+        "id": "toxony:venom_tooth",
+        "weight": 5,
+        "min": 1,
+        "max": 2,
+        "minTier": 3
+      },
+      {
+        "id": "roots:silver_ingot",
+        "weight": 5,
+        "min": 1,
+        "max": 2,
+        "minTier": 3
+      },
+      {
+        "id": "minecraft:amethyst_shard",
+        "weight": 7,
+        "min": 3,
+        "max": 6,
+        "minTier": 2
+      },
+      {
+        "id": "mou_tweaks:amethyst_dust",
+        "weight": 6,
+        "min": 1,
+        "max": 3,
+        "minTier": 2
+      },
+      {
+        "id": "mou_tweaks:sculk_dust",
+        "weight": 3,
+        "min": 1,
+        "max": 2,
+        "minTier": 3
+      }
+    ],
+    "materials_starlight": [
+      {
+        "id": "eternal_starlight:thermal_springstone_ingot",
+        "weight": 9,
+        "min": 1,
+        "max": 3,
+        "minTier": 2
+      },
+      {
+        "id": "eternal_starlight:glacite_shard",
+        "weight": 9,
+        "min": 2,
+        "max": 4,
+        "minTier": 2
+      },
+      {
+        "id": "eternal_starlight:red_starlight_crystal_shard",
+        "weight": 6,
+        "min": 1,
+        "max": 3,
+        "minTier": 3
+      },
+      {
+        "id": "eternal_starlight:blue_starlight_crystal_shard",
+        "weight": 6,
+        "min": 1,
+        "max": 3,
+        "minTier": 3
+      },
+      {
+        "id": "minecraft:amethyst_shard",
+        "weight": 5,
+        "min": 3,
+        "max": 6,
+        "minTier": 2
+      },
+      {
+        "id": "mou_tweaks:amethyst_dust",
+        "weight": 6,
+        "min": 1,
+        "max": 3,
+        "minTier": 2
+      },
+      {
+        "id": "mou_tweaks:sculk_dust",
+        "weight": 3,
+        "min": 1,
+        "max": 2,
+        "minTier": 3
+      }
+    ],
+    "equipment_afterdark": [
+      {
+        "id": "simplyswords:iron_longsword",
+        "weight": 3,
+        "min": 1,
+        "max": 1,
+        "minTier": 3
+      },
+      {
+        "id": "simplyswords:iron_twinblade",
+        "weight": 3,
+        "min": 1,
+        "max": 1,
+        "minTier": 3
+      },
+      {
+        "id": "simplyswords:iron_rapier",
+        "weight": 3,
+        "min": 1,
+        "max": 1,
+        "minTier": 3
+      },
+      {
+        "id": "simplyswords:iron_spear",
+        "weight": 3,
+        "min": 1,
+        "max": 1,
+        "minTier": 3
+      },
+      {
+        "id": "simplyswords:iron_glaive",
+        "weight": 3,
+        "min": 1,
+        "max": 1,
+        "minTier": 3
+      },
+      {
+        "id": "simplyswords:iron_katana",
+        "weight": 3,
+        "min": 1,
+        "max": 1,
+        "minTier": 3
+      },
+      {
+        "id": "simplyswords:iron_sai",
+        "weight": 3,
+        "min": 1,
+        "max": 1,
+        "minTier": 3
+      },
+      {
+        "id": "simplyswords:iron_cutlass",
+        "weight": 3,
+        "min": 1,
+        "max": 1,
+        "minTier": 3
+      },
+      {
+        "id": "supplementaries:quiver",
+        "weight": 3,
+        "min": 1,
+        "max": 1,
+        "minTier": 3
+      },
+      {
+        "id": "roots:charm_of_alertness",
+        "weight": 3,
+        "min": 1,
+        "max": 1,
+        "minTier": 3
+      },
+      {
+        "id": "toxony:tox_gauge",
+        "weight": 2,
+        "min": 1,
+        "max": 1,
+        "minTier": 3
+      },
+      {
+        "id": "farm_and_charm:iron_cleaver",
+        "weight": 3,
+        "min": 1,
+        "max": 1,
+        "minTier": 3
+      }
+    ],
+    "equipment_starlight": [
+      {
+        "id": "simplyswords:iron_longsword",
+        "weight": 3,
+        "min": 1,
+        "max": 1,
+        "minTier": 3
+      },
+      {
+        "id": "simplyswords:iron_twinblade",
+        "weight": 3,
+        "min": 1,
+        "max": 1,
+        "minTier": 3
+      },
+      {
+        "id": "simplyswords:iron_rapier",
+        "weight": 3,
+        "min": 1,
+        "max": 1,
+        "minTier": 3
+      },
+      {
+        "id": "simplyswords:iron_spear",
+        "weight": 3,
+        "min": 1,
+        "max": 1,
+        "minTier": 3
+      },
+      {
+        "id": "simplyswords:iron_glaive",
+        "weight": 3,
+        "min": 1,
+        "max": 1,
+        "minTier": 3
+      },
+      {
+        "id": "simplyswords:iron_katana",
+        "weight": 3,
+        "min": 1,
+        "max": 1,
+        "minTier": 3
+      },
+      {
+        "id": "simplyswords:iron_sai",
+        "weight": 3,
+        "min": 1,
+        "max": 1,
+        "minTier": 3
+      },
+      {
+        "id": "simplyswords:iron_cutlass",
+        "weight": 3,
+        "min": 1,
+        "max": 1,
+        "minTier": 3
+      },
+      {
+        "id": "supplementaries:quiver",
+        "weight": 3,
+        "min": 1,
+        "max": 1,
+        "minTier": 3
+      },
+      {
+        "id": "roots:charm_of_alertness",
+        "weight": 3,
+        "min": 1,
+        "max": 1,
+        "minTier": 3
+      },
+      {
+        "id": "eternal_starlight:glacite_shield",
+        "weight": 3,
+        "min": 1,
+        "max": 1,
+        "minTier": 3
+      },
+      {
+        "id": "eternal_starlight:glacite_helmet",
+        "weight": 3,
+        "min": 1,
+        "max": 1,
+        "minTier": 3
+      },
+      {
+        "id": "eternal_starlight:glacite_chestplate",
+        "weight": 3,
+        "min": 1,
+        "max": 1,
+        "minTier": 3
+      },
+      {
+        "id": "eternal_starlight:glacite_leggings",
+        "weight": 3,
+        "min": 1,
+        "max": 1,
+        "minTier": 3
+      },
+      {
+        "id": "eternal_starlight:glacite_boots",
+        "weight": 3,
+        "min": 1,
+        "max": 1,
+        "minTier": 3
+      },
+      {
+        "id": "eternal_starlight:thermal_springstone_helmet",
+        "weight": 3,
+        "min": 1,
+        "max": 1,
+        "minTier": 3
+      },
+      {
+        "id": "eternal_starlight:thermal_springstone_chestplate",
+        "weight": 3,
+        "min": 1,
+        "max": 1,
+        "minTier": 3
+      },
+      {
+        "id": "eternal_starlight:thermal_springstone_leggings",
+        "weight": 3,
+        "min": 1,
+        "max": 1,
+        "minTier": 3
+      },
+      {
+        "id": "eternal_starlight:thermal_springstone_boots",
+        "weight": 3,
+        "min": 1,
+        "max": 1,
+        "minTier": 3
+      }
+    ],
+    "artifacts": [
+      {
+        "id": "artifacts:digging_claws",
+        "weight": 1,
+        "min": 1,
+        "max": 1,
+        "minTier": 3
+      },
+      {
+        "id": "artifacts:night_vision_goggles",
+        "weight": 1,
+        "min": 1,
+        "max": 1,
+        "minTier": 3
+      },
+      {
+        "id": "artifacts:running_shoes",
+        "weight": 1,
+        "min": 1,
+        "max": 1,
+        "minTier": 3
+      },
+      {
+        "id": "artifacts:antidote_vessel",
+        "weight": 1,
+        "min": 1,
+        "max": 1,
+        "minTier": 3
+      },
+      {
+        "id": "artifacts:cloud_in_a_bottle",
+        "weight": 1,
+        "min": 1,
+        "max": 1,
+        "minTier": 3
+      },
+      {
+        "id": "artifacts:obsidian_skull",
+        "weight": 1,
+        "min": 1,
+        "max": 1,
+        "minTier": 3
+      },
+      {
+        "id": "artifacts:cross_necklace",
+        "weight": 1,
+        "min": 1,
+        "max": 1,
+        "minTier": 3
+      },
+      {
+        "id": "artifacts:snorkel",
+        "weight": 1,
+        "min": 1,
+        "max": 1,
+        "minTier": 3
+      },
+      {
+        "id": "artifacts:flippers",
+        "weight": 1,
+        "min": 1,
+        "max": 1,
+        "minTier": 3
+      }
+    ]
+  }
+}

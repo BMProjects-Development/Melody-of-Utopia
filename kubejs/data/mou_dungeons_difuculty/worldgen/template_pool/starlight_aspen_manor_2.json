@@ -1,0 +1,14 @@
+{
+  "elements": [
+    {
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "mou_dungeons_difuculty:starlight/biomeswevegone/aspen_manor_2",
+        "processors": "mou_dungeons_difuculty:starlight_manors",
+        "projection": "rigid"
+      },
+      "weight": 1
+    }
+  ],
+  "fallback": "minecraft:empty"
+}

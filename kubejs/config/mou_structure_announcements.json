@@ -1,0 +1,48 @@
+{
+  "enabled": true,
+  "sound": true,
+  "particles": true,
+  "maxAgeTicks": 2,
+  "tiers": [
+    {
+      "color": "#FFFFFF",
+      "message": "message.mou_dungeons_difuculty.danger.1",
+      "sound": "minecraft:block.amethyst_block.chime",
+      "volume": 0.3,
+      "pitch": 1.35,
+      "particles": 4
+    },
+    {
+      "color": "#FFD166",
+      "message": "message.mou_dungeons_difuculty.danger.2",
+      "sound": "minecraft:block.note_block.bell",
+      "volume": 0.4,
+      "pitch": 1.1,
+      "particles": 6
+    },
+    {
+      "color": "#F39C45",
+      "message": "message.mou_dungeons_difuculty.danger.3",
+      "sound": "minecraft:block.respawn_anchor.charge",
+      "volume": 0.4,
+      "pitch": 0.85,
+      "particles": 8
+    },
+    {
+      "color": "#E45555",
+      "message": "message.mou_dungeons_difuculty.danger.4",
+      "sound": "minecraft:block.respawn_anchor.deplete",
+      "volume": 0.5,
+      "pitch": 0.7,
+      "particles": 10
+    },
+    {
+      "color": "#A32D46",
+      "message": "message.mou_dungeons_difuculty.danger.5",
+      "sound": "minecraft:entity.warden.heartbeat",
+      "volume": 0.6,
+      "pitch": 0.65,
+      "particles": 12
+    }
+  ]
+}

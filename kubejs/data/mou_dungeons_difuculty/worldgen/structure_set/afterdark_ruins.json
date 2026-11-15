@@ -1,0 +1,22 @@
+{
+  "structures": [
+    {
+      "structure": "mou_dungeons_difuculty:afterdark_old_experiment_house",
+      "weight": 3
+    },
+    {
+      "structure": "mou_dungeons_difuculty:afterdark_old_adventure_guild",
+      "weight": 2
+    },
+    {
+      "structure": "mou_dungeons_difuculty:afterdark_barrow",
+      "weight": 3
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 44,
+    "separation": 14,
+    "salt": 193610101
+  }
+}

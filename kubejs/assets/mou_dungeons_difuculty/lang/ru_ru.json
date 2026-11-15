@@ -6,5 +6,20 @@
   "structure.toxony.lost_silver_mine": "Затерянная серебряная шахта",
   "structure.eternal_starlight.stranghoul_den": "Логово странгуля",
   "structure.eternal_starlight.golem_forge": "Кузница големов",
-  "structure.eternal_starlight.cursed_garden": "Проклятый сад"
+  "structure.eternal_starlight.cursed_garden": "Проклятый сад",
+  "structure.mou_dungeons_difuculty.afterdark_old_experiment_house": "Старый экспериментальный дом",
+  "structure.mou_dungeons_difuculty.afterdark_old_adventure_guild": "Заброшенная гильдия",
+  "structure.mou_dungeons_difuculty.afterdark_barrow": "Затерянный курган",
+  "structure.mou_dungeons_difuculty.starlight_iceologer_cabin": "Хижина ледолога",
+  "structure.mou_dungeons_difuculty.starlight_illusioner_shack": "Хижина иллюзиониста",
+  "structure.mou_dungeons_difuculty.starlight_illusioner_training_grounds": "Лагерь иллюзионистов",
+  "structure.mou_dungeons_difuculty.starlight_aspen_manor_1": "Затерянное поместье",
+  "structure.mou_dungeons_difuculty.starlight_aspen_manor_2": "Забытое поместье",
+  "structure.mou_dungeons_difuculty.afterdark_trial_chambers": "Затерянные палаты испытаний",
+  "structure.mou_dungeons_difuculty.starlight_trial_chambers": "Звёздные палаты испытаний",
+  "message.mou_dungeons_difuculty.danger.1": "I · Обычная — знакомая опасность",
+  "message.mou_dungeons_difuculty.danger.2": "II · Опасная — будьте начеку",
+  "message.mou_dungeons_difuculty.danger.3": "III · Смертельная — цена ошибки растёт",
+  "message.mou_dungeons_difuculty.danger.4": "IV · Кошмарная — отступить ещё не поздно",
+  "message.mou_dungeons_difuculty.danger.5": "V · Запредельная — надежда гаснет"
 }
