@@ -37,10 +37,11 @@
     return new Random(Objects.hashCode(identity)).nextInt(100)
   }
 
-  API.registerLevelResolver(new Resolver({
-    // Stored admin overrides run first (100), vanilla uniform hash last (10000).
-    priority: function () { return 1000 },
-    resolve: function (context) {
+  // Serialize entry through Rhino Context.callSync, including chunk workers.
+  // JavaAdapter construction bypasses that lock and can race other callbacks.
+  // LevelResolver's native default priority is 1000 in Difficulty+ 1.0.6:
+  // stored admin overrides run first (100), uniform hash last (10000).
+  API.registerLevelResolver(Java.cast(Resolver, function (context) {
       try {
         if (context.difficulty() != 'mou_exploration' || context.min() != 1 || context.max() != 5) {
           return OptionalInt.empty()
@@ -48,7 +49,7 @@
         // LevelKJS.kjs$getDimension exposes a ResourceLocation as the JS bean
         // property "dimension", shadowing vanilla Level.dimension().
         // Use function-scoped locals: this Rhino build mishandles repeated
-        // lexical declarations inside try blocks invoked by JavaAdapter.
+        // lexical declarations inside repeated Java-to-JS callbacks.
         var level = context.level()
         var dimension = String(level.dimension)
         var selected = targets[dimension]
@@ -69,8 +70,6 @@
         }
         return OptionalInt.empty()
       }
-    }
   }))
   console.info('[MoU] Registered structure danger weights: 45/30/15/8/2 (Difficulty+ API)')
 })()
-

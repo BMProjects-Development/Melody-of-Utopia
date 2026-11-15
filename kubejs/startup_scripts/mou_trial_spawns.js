@@ -65,11 +65,14 @@
       if (hash != '9630bb4f42d3fb1ff134af5a981618beea716e876eaab6ff8ce291881e6dfe25') {
         throw new Error('CoolMadness build changed; re-audit MonsterUnlocks listeners')
       }
-      var load = new Consumer({ accept: function (event) { original.onLevelLoad(event) } })
-      var potential = new Consumer({ accept: function (event) { original.onPotentialSpawns(event) } })
-      var finalize = new Consumer({ accept: function (event) {
+      // Java.cast uses InterfaceAdapter -> Context.callSync, which holds Rhino's
+      // context lock before entering JS. new Consumer({accept: ...}) generates
+      // JavaAdapter bytecode that bypasses that lock and races chunk workers.
+      var load = Java.cast(Consumer, function (event) { original.onLevelLoad(event) })
+      var potential = Java.cast(Consumer, function (event) { original.onPotentialSpawns(event) })
+      var finalize = Java.cast(Consumer, function (event) {
         if (!isLocalTrial(event)) original.onFinalizeSpawn(event)
-      } })
+      })
       // Add all replacements first; on failure the original remains registered.
       bus.addListener(Priority.NORMAL, false, Load, load)
       added.push(load)

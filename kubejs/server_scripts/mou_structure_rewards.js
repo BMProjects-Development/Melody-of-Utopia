@@ -34,7 +34,9 @@
       var stack = Item.of(entry.id, amount)
       // LootJS runs after global modifiers. Explicitly scale new gear;
       // DD's own whitelist and isScaled guard remain authoritative.
-      ItemScaling.scale(stack, level, pos, ResourceLocation.parse(table))
+      // KubeJS implicit type conversions make DD's two four-argument overloads
+      // ambiguous. Select the BlockPos + loot-table overload explicitly.
+      ItemScaling['scale(net.minecraft.world.item.ItemStack,net.minecraft.server.level.ServerLevel,net.minecraft.core.BlockPos,net.minecraft.resources.ResourceLocation)'](stack, level, pos, ResourceLocation.parse(table))
       prepared.push(stack)
     }
   }

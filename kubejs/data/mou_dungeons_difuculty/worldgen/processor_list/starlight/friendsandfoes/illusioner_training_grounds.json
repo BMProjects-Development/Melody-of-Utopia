@@ -13,7 +13,7 @@
             "predicate_type": "minecraft:always_true"
           },
           "output_state": {
-            "Name": "minecraft:coarse_dirt"
+            "Name": "eternal_starlight:mossy_dusted_gravel"
           }
         },
         {
