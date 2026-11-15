@@ -11,7 +11,7 @@
     "roman_format": true
   },
   "player_effects": {
-    "enabled": true,
+    "enabled": false,
     "duration_margin_seconds": 3,
     "skip_creative": true,
     "rules": []
@@ -20,120 +20,9 @@
     "enabled": false,
     "counting": "EVERYWHERE",
     "cap": 10,
-    "entities": [
-      {
-        "entity_matches": {
-          "attitude": "ANY",
-          "type": ""
-        },
-        "attributes": [
-          {
-            "attribute": "minecraft:generic.attack_damage",
-            "operation": "MULTIPLY_BASE",
-            "randomness": 0.0,
-            "value": 0.1,
-            "offset": 0.0
-          },
-          {
-            "attribute": "minecraft:generic.max_health",
-            "operation": "MULTIPLY_BASE",
-            "randomness": 0.0,
-            "value": 0.2,
-            "offset": 0.0
-          }
-        ],
-        "experience_multiplier": 0.0
-      }
-    ]
+    "entities": []
   },
   "difficulty_types": [
-    {
-      "name": "adventure",
-      "entities": [
-        {
-          "entity_matches": {
-            "attitude": "ANY",
-            "type": ""
-          },
-          "attributes": [
-            {
-              "attribute": "minecraft:generic.attack_damage",
-              "operation": "MULTIPLY_BASE",
-              "randomness": 0.0,
-              "value": 0.2,
-              "offset": 0.0
-            },
-            {
-              "attribute": "minecraft:generic.armor",
-              "operation": "ADDITION",
-              "randomness": 0.0,
-              "value": 1.0,
-              "offset": 0.0
-            },
-            {
-              "attribute": "minecraft:generic.max_health",
-              "operation": "MULTIPLY_BASE",
-              "randomness": 0.1,
-              "value": 0.25,
-              "offset": 0.0
-            }
-          ],
-          "experience_multiplier": 0.2
-        }
-      ],
-      "difficultyplus": {
-        "mob_resistances": [],
-        "player_resistances": [],
-        "zone_effects": []
-      }
-    },
-    {
-      "name": "dungeon",
-      "parent": "adventure",
-      "allow_loot_scaling": true,
-      "entities": [
-        {
-          "entity_matches": {
-            "attitude": "ANY",
-            "type": ""
-          },
-          "spawners": {
-            "spawn_range_multiplier": 0.0,
-            "spawn_count_multiplier": 0.5,
-            "max_nearby_entities_multiplier": 0.25,
-            "min_spawn_delay_multiplier": -0.1,
-            "max_spawn_delay_multiplier": -0.1,
-            "required_player_range_multiplier": 0.0
-          },
-          "attributes": [],
-          "experience_multiplier": 0.0
-        }
-      ],
-      "difficultyplus": {
-        "mob_resistances": [],
-        "player_resistances": [],
-        "zone_effects": []
-      }
-    },
-    {
-      "name": "heroic",
-      "parent": "dungeon",
-      "entities": [],
-      "difficultyplus": {
-        "mob_resistances": [],
-        "player_resistances": [],
-        "zone_effects": []
-      }
-    },
-    {
-      "name": "settlement",
-      "entities": [],
-      "difficultyplus": {
-        "mob_resistances": [],
-        "player_resistances": [],
-        "zone_effects": []
-      }
-    },
     {
       "name": "mou_exploration",
       "allow_loot_scaling": true,
@@ -147,23 +36,23 @@
             {
               "attribute": "minecraft:generic.max_health",
               "operation": "MULTIPLY_BASE",
-              "randomness": 0.0,
+              "randomness": 0,
               "value": 0.15,
-              "offset": 0.0
+              "offset": 0
             },
             {
               "attribute": "minecraft:generic.attack_damage",
               "operation": "MULTIPLY_BASE",
-              "randomness": 0.0,
+              "randomness": 0,
               "value": 0.075,
-              "offset": 0.0
+              "offset": 0
             },
             {
               "attribute": "minecraft:generic.armor",
               "operation": "ADDITION",
-              "randomness": 0.0,
+              "randomness": 0,
               "value": 0.5,
-              "offset": 0.0
+              "offset": 0
             }
           ],
           "experience_multiplier": 0.2
@@ -180,29 +69,6 @@
     "armor": [
       {
         "item_matches": {
-          "id": "",
-          "loot_table_regex": "^(?!(?:minecraft:chests/abandoned_mineshaft|minecraft:chests/ancient_city|toxony:chests/lost_silver_mine/lost_silver_mine_common|toxony:chests/lost_silver_mine/lost_silver_mine_rare|toxony:chests/old_experiment_house/attic_chest|toxony:chests/old_experiment_house/old_experiment_house|toxony:chests/old_adventure_guild/candle_room_loot|toxony:chests/old_adventure_guild/old_adventure_guild_common|toxony:chests/old_adventure_guild/old_adventure_guild_kitchen|toxony:chests/old_adventure_guild/old_adventure_guild_rare|roots:barrow|roots:chests/barrow|eternal_starlight:chests/golem_forge|eternal_starlight:chests/cursed_garden|minecraft:chests/pillager_outpost|friendsandfoes:barrels/iceologer_cabin|friendsandfoes:barrels/illusioner_shack_attic|friendsandfoes:barrels/illusioner_shack_basement|friendsandfoes:chests/iceologer_cabin|friendsandfoes:chests/illusioner_shack|minecraft:chests/trial_chambers/corridor|minecraft:chests/trial_chambers/entrance|minecraft:chests/trial_chambers/intersection|minecraft:chests/trial_chambers/intersection_barrel|minecraft:chests/trial_chambers/reward|minecraft:chests/trial_chambers/reward_common|minecraft:chests/trial_chambers/reward_ominous|minecraft:chests/trial_chambers/reward_ominous_common|minecraft:chests/trial_chambers/reward_ominous_rare|minecraft:chests/trial_chambers/reward_ominous_unique|minecraft:chests/trial_chambers/reward_rare|minecraft:chests/trial_chambers/reward_unique|minecraft:chests/trial_chambers/supply|mou_dungeons_difuculty:chests/trial_supplies_afterdark|mou_dungeons_difuculty:chests/trial_supplies_starlight)$).*$",
-          "rarity_regex": ""
-        },
-        "attributes": [
-          {
-            "attribute": "minecraft:generic.armor",
-            "operation": "MULTIPLY_BASE",
-            "randomness": 0.0,
-            "value": 0.1,
-            "offset": 0.0
-          },
-          {
-            "attribute": "minecraft:generic.max_health",
-            "operation": "ADDITION",
-            "randomness": 0.0,
-            "value": 1.0,
-            "offset": 0.0
-          }
-        ]
-      },
-      {
-        "item_matches": {
           "id": "#mou_dungeons_difuculty:structure_reward_equipment",
           "loot_table_regex": "^(?:minecraft:chests/abandoned_mineshaft|minecraft:chests/ancient_city|toxony:chests/lost_silver_mine/lost_silver_mine_common|toxony:chests/lost_silver_mine/lost_silver_mine_rare|toxony:chests/old_experiment_house/attic_chest|toxony:chests/old_experiment_house/old_experiment_house|toxony:chests/old_adventure_guild/candle_room_loot|toxony:chests/old_adventure_guild/old_adventure_guild_common|toxony:chests/old_adventure_guild/old_adventure_guild_kitchen|toxony:chests/old_adventure_guild/old_adventure_guild_rare|roots:barrow|roots:chests/barrow|eternal_starlight:chests/golem_forge|eternal_starlight:chests/cursed_garden|minecraft:chests/pillager_outpost|friendsandfoes:barrels/iceologer_cabin|friendsandfoes:barrels/illusioner_shack_attic|friendsandfoes:barrels/illusioner_shack_basement|friendsandfoes:chests/iceologer_cabin|friendsandfoes:chests/illusioner_shack|minecraft:chests/trial_chambers/corridor|minecraft:chests/trial_chambers/entrance|minecraft:chests/trial_chambers/intersection|minecraft:chests/trial_chambers/intersection_barrel|minecraft:chests/trial_chambers/reward|minecraft:chests/trial_chambers/reward_common|minecraft:chests/trial_chambers/reward_ominous|minecraft:chests/trial_chambers/reward_ominous_common|minecraft:chests/trial_chambers/reward_ominous_rare|minecraft:chests/trial_chambers/reward_ominous_unique|minecraft:chests/trial_chambers/reward_rare|minecraft:chests/trial_chambers/reward_unique|minecraft:chests/trial_chambers/supply|mou_dungeons_difuculty:chests/trial_supplies_afterdark|mou_dungeons_difuculty:chests/trial_supplies_starlight)$",
           "rarity_regex": ""
@@ -211,37 +77,14 @@
           {
             "attribute": "minecraft:generic.armor",
             "operation": "MULTIPLY_BASE",
-            "randomness": 0.0,
+            "randomness": 0,
             "value": 0.03,
-            "offset": 0.0
+            "offset": 0
           }
         ]
       }
     ],
     "weapons": [
-      {
-        "item_matches": {
-          "id": "",
-          "loot_table_regex": "^(?!(?:minecraft:chests/abandoned_mineshaft|minecraft:chests/ancient_city|toxony:chests/lost_silver_mine/lost_silver_mine_common|toxony:chests/lost_silver_mine/lost_silver_mine_rare|toxony:chests/old_experiment_house/attic_chest|toxony:chests/old_experiment_house/old_experiment_house|toxony:chests/old_adventure_guild/candle_room_loot|toxony:chests/old_adventure_guild/old_adventure_guild_common|toxony:chests/old_adventure_guild/old_adventure_guild_kitchen|toxony:chests/old_adventure_guild/old_adventure_guild_rare|roots:barrow|roots:chests/barrow|eternal_starlight:chests/golem_forge|eternal_starlight:chests/cursed_garden|minecraft:chests/pillager_outpost|friendsandfoes:barrels/iceologer_cabin|friendsandfoes:barrels/illusioner_shack_attic|friendsandfoes:barrels/illusioner_shack_basement|friendsandfoes:chests/iceologer_cabin|friendsandfoes:chests/illusioner_shack|minecraft:chests/trial_chambers/corridor|minecraft:chests/trial_chambers/entrance|minecraft:chests/trial_chambers/intersection|minecraft:chests/trial_chambers/intersection_barrel|minecraft:chests/trial_chambers/reward|minecraft:chests/trial_chambers/reward_common|minecraft:chests/trial_chambers/reward_ominous|minecraft:chests/trial_chambers/reward_ominous_common|minecraft:chests/trial_chambers/reward_ominous_rare|minecraft:chests/trial_chambers/reward_ominous_unique|minecraft:chests/trial_chambers/reward_rare|minecraft:chests/trial_chambers/reward_unique|minecraft:chests/trial_chambers/supply|mou_dungeons_difuculty:chests/trial_supplies_afterdark|mou_dungeons_difuculty:chests/trial_supplies_starlight)$).*$",
-          "rarity_regex": ""
-        },
-        "attributes": [
-          {
-            "attribute": "damage",
-            "operation": "MULTIPLY_BASE",
-            "randomness": 0.05,
-            "value": 0.1,
-            "offset": 0.0
-          },
-          {
-            "attribute": "power",
-            "operation": "MULTIPLY_BASE",
-            "randomness": 0.05,
-            "value": 0.1,
-            "offset": 0.0
-          }
-        ]
-      },
       {
         "item_matches": {
           "id": "#mou_dungeons_difuculty:structure_reward_equipment",
@@ -252,9 +95,9 @@
           {
             "attribute": "minecraft:generic.attack_damage",
             "operation": "MULTIPLY_BASE",
-            "randomness": 0.0,
+            "randomness": 0,
             "value": 0.05,
-            "offset": 0.0
+            "offset": 0
           }
         ]
       }
@@ -262,404 +105,10 @@
     "smithing_upgrade": {
       "enabled": true,
       "add_upon_upgrade": 0,
-      "multiply_upon_upgrade": 1.0
+      "multiply_upon_upgrade": 1
     }
   },
   "dimensions": [
-    {
-      "world_matches": {
-        "dimension": "minecraft:overworld"
-      },
-      "zones": [
-        {
-          "zone_matches": {
-            "structure": "#dungeon_difficulty:level_3"
-          },
-          "difficulty": {
-            "name": "dungeon",
-            "level": 3
-          },
-          "difficultyplus": {
-            "level_range": {
-              "mode": "RELATIVE",
-              "min": 0,
-              "max": 0,
-              "region_size": 512,
-              "biome_fill": false,
-              "biome_fill_cap": 1024,
-              "lock_on_generation": false
-            },
-            "distance_scaling": {
-              "enabled": false,
-              "override": false,
-              "scale_fallback": true,
-              "grace_radius": 0,
-              "per_blocks": 1000,
-              "add_level": 1,
-              "max_add": 0
-            }
-          }
-        },
-        {
-          "zone_matches": {
-            "structure": "#dungeon_difficulty:level_2"
-          },
-          "difficulty": {
-            "name": "dungeon",
-            "level": 2
-          },
-          "difficultyplus": {
-            "level_range": {
-              "mode": "RELATIVE",
-              "min": 0,
-              "max": 0,
-              "region_size": 512,
-              "biome_fill": false,
-              "biome_fill_cap": 1024,
-              "lock_on_generation": false
-            },
-            "distance_scaling": {
-              "enabled": false,
-              "override": false,
-              "scale_fallback": true,
-              "grace_radius": 0,
-              "per_blocks": 1000,
-              "add_level": 1,
-              "max_add": 0
-            }
-          }
-        },
-        {
-          "zone_matches": {
-            "structure": "#dungeon_difficulty:level_1"
-          },
-          "difficulty": {
-            "name": "dungeon",
-            "level": 1
-          },
-          "difficultyplus": {
-            "level_range": {
-              "mode": "RELATIVE",
-              "min": 0,
-              "max": 0,
-              "region_size": 512,
-              "biome_fill": false,
-              "biome_fill_cap": 1024,
-              "lock_on_generation": false
-            },
-            "distance_scaling": {
-              "enabled": false,
-              "override": false,
-              "scale_fallback": true,
-              "grace_radius": 0,
-              "per_blocks": 1000,
-              "add_level": 1,
-              "max_add": 0
-            }
-          }
-        },
-        {
-          "zone_matches": {
-            "structure": "#minecraft:village"
-          },
-          "difficulty": {
-            "name": "settlement",
-            "level": 1
-          },
-          "difficultyplus": {
-            "level_range": {
-              "mode": "RELATIVE",
-              "min": 0,
-              "max": 0,
-              "region_size": 512,
-              "biome_fill": false,
-              "biome_fill_cap": 1024,
-              "lock_on_generation": false
-            },
-            "distance_scaling": {
-              "enabled": false,
-              "override": false,
-              "scale_fallback": true,
-              "grace_radius": 0,
-              "per_blocks": 1000,
-              "add_level": 1,
-              "max_add": 0
-            }
-          }
-        },
-        {
-          "zone_matches": {
-            "biome": "~desert|frozen|snowy|ice|jungle"
-          },
-          "difficulty": {
-            "name": "adventure",
-            "level": 1
-          },
-          "difficultyplus": {
-            "level_range": {
-              "mode": "RELATIVE",
-              "min": 0,
-              "max": 0,
-              "region_size": 512,
-              "biome_fill": false,
-              "biome_fill_cap": 1024,
-              "lock_on_generation": false
-            },
-            "distance_scaling": {
-              "enabled": false,
-              "override": false,
-              "scale_fallback": true,
-              "grace_radius": 0,
-              "per_blocks": 1000,
-              "add_level": 1,
-              "max_add": 0
-            }
-          }
-        }
-      ],
-      "zone_specifiers": [
-        {
-          "zone_matches": {
-            "structure": "#dungeon_difficulty:bosses"
-          },
-          "difficulty_name": "heroic"
-        }
-      ],
-      "entities": [],
-      "difficultyplus": {
-        "distance_scaling": {
-          "enabled": false,
-          "override": false,
-          "scale_fallback": true,
-          "grace_radius": 0,
-          "per_blocks": 1000,
-          "add_level": 1,
-          "max_add": 0
-        }
-      }
-    },
-    {
-      "world_matches": {
-        "dimension": "minecraft:the_nether"
-      },
-      "difficulty": {
-        "name": "adventure",
-        "level": 3
-      },
-      "zones": [
-        {
-          "zone_matches": {
-            "structure": "#dungeon_difficulty:level_4"
-          },
-          "difficulty": {
-            "name": "dungeon",
-            "level": 4
-          },
-          "difficultyplus": {
-            "level_range": {
-              "mode": "RELATIVE",
-              "min": 0,
-              "max": 0,
-              "region_size": 512,
-              "biome_fill": false,
-              "biome_fill_cap": 1024,
-              "lock_on_generation": false
-            },
-            "distance_scaling": {
-              "enabled": false,
-              "override": false,
-              "scale_fallback": true,
-              "grace_radius": 0,
-              "per_blocks": 1000,
-              "add_level": 1,
-              "max_add": 0
-            }
-          }
-        }
-      ],
-      "zone_specifiers": [],
-      "entities": [
-        {
-          "entity_type": "minecraft:wither",
-          "loot_table": "minecraft:entities/wither",
-          "difficulty": {
-            "name": "dungeon",
-            "level": 3
-          },
-          "difficultyplus": {
-            "level_range": {
-              "mode": "RELATIVE",
-              "min": 0,
-              "max": 0,
-              "region_size": 512,
-              "biome_fill": false,
-              "biome_fill_cap": 1024,
-              "lock_on_generation": false
-            },
-            "distance_scaling": {
-              "enabled": false,
-              "override": false,
-              "scale_fallback": true,
-              "grace_radius": 0,
-              "per_blocks": 1000,
-              "add_level": 1,
-              "max_add": 0
-            }
-          }
-        }
-      ],
-      "difficultyplus": {
-        "distance_scaling": {
-          "enabled": false,
-          "override": false,
-          "scale_fallback": true,
-          "grace_radius": 0,
-          "per_blocks": 1000,
-          "add_level": 1,
-          "max_add": 0
-        }
-      }
-    },
-    {
-      "world_matches": {
-        "dimension": "minecraft:the_end"
-      },
-      "difficulty": {
-        "name": "adventure",
-        "level": 4
-      },
-      "zones": [
-        {
-          "zone_matches": {
-            "biome": "minecraft:the_end"
-          },
-          "difficulty": {
-            "name": "heroic",
-            "level": 5
-          },
-          "difficultyplus": {
-            "level_range": {
-              "mode": "RELATIVE",
-              "min": 0,
-              "max": 0,
-              "region_size": 512,
-              "biome_fill": false,
-              "biome_fill_cap": 1024,
-              "lock_on_generation": false
-            },
-            "distance_scaling": {
-              "enabled": false,
-              "override": false,
-              "scale_fallback": true,
-              "grace_radius": 0,
-              "per_blocks": 1000,
-              "add_level": 1,
-              "max_add": 0
-            }
-          }
-        },
-        {
-          "zone_matches": {
-            "structure": "#dungeon_difficulty:level_6"
-          },
-          "difficulty": {
-            "name": "dungeon",
-            "level": 6
-          },
-          "difficultyplus": {
-            "level_range": {
-              "mode": "RELATIVE",
-              "min": 0,
-              "max": 0,
-              "region_size": 512,
-              "biome_fill": false,
-              "biome_fill_cap": 1024,
-              "lock_on_generation": false
-            },
-            "distance_scaling": {
-              "enabled": false,
-              "override": false,
-              "scale_fallback": true,
-              "grace_radius": 0,
-              "per_blocks": 1000,
-              "add_level": 1,
-              "max_add": 0
-            }
-          }
-        },
-        {
-          "zone_matches": {
-            "structure": "#dungeon_difficulty:level_5"
-          },
-          "difficulty": {
-            "name": "dungeon",
-            "level": 5
-          },
-          "difficultyplus": {
-            "level_range": {
-              "mode": "RELATIVE",
-              "min": 0,
-              "max": 0,
-              "region_size": 512,
-              "biome_fill": false,
-              "biome_fill_cap": 1024,
-              "lock_on_generation": false
-            },
-            "distance_scaling": {
-              "enabled": false,
-              "override": false,
-              "scale_fallback": true,
-              "grace_radius": 0,
-              "per_blocks": 1000,
-              "add_level": 1,
-              "max_add": 0
-            }
-          }
-        }
-      ],
-      "zone_specifiers": [],
-      "entities": [
-        {
-          "entity_type": "minecraft:ender_dragon",
-          "loot_table": "minecraft:entities/ender_dragon",
-          "difficulty": {
-            "name": "dungeon",
-            "level": 4
-          },
-          "difficultyplus": {
-            "level_range": {
-              "mode": "RELATIVE",
-              "min": 0,
-              "max": 0,
-              "region_size": 512,
-              "biome_fill": false,
-              "biome_fill_cap": 1024,
-              "lock_on_generation": false
-            },
-            "distance_scaling": {
-              "enabled": false,
-              "override": false,
-              "scale_fallback": true,
-              "grace_radius": 0,
-              "per_blocks": 1000,
-              "add_level": 1,
-              "max_add": 0
-            }
-          }
-        }
-      ],
-      "difficultyplus": {
-        "distance_scaling": {
-          "enabled": false,
-          "override": false,
-          "scale_fallback": true,
-          "grace_radius": 0,
-          "per_blocks": 1000,
-          "add_level": 1,
-          "max_add": 0
-        }
-      }
-    },
     {
       "world_matches": {
         "dimension": "the_afterdark:afterdark"
@@ -771,7 +220,7 @@
     "level_gap": {
       "enabled": false,
       "categories": [],
-      "player_scale": 1.0,
+      "player_scale": 1,
       "mode": "SUM",
       "weights": [],
       "player_below": {
@@ -779,42 +228,42 @@
         "dealt_per_level": 0.15,
         "taken_per_level": 0.1,
         "min_multiplier": 0.25,
-        "max_multiplier": 2.0
+        "max_multiplier": 2
       },
       "player_above": {
         "enabled": false,
         "dealt_per_level": 0.1,
         "taken_per_level": 0.05,
         "min_multiplier": 0.25,
-        "max_multiplier": 2.0
+        "max_multiplier": 2
       },
       "mob_vs_mob": {
         "enabled": false,
         "attacker_below": {
           "enabled": true,
           "dealt_per_level": 0.15,
-          "taken_per_level": 0.0,
+          "taken_per_level": 0,
           "min_multiplier": 0.25,
-          "max_multiplier": 2.0
+          "max_multiplier": 2
         },
         "attacker_above": {
           "enabled": true,
           "dealt_per_level": 0.1,
-          "taken_per_level": 0.0,
+          "taken_per_level": 0,
           "min_multiplier": 0.25,
-          "max_multiplier": 2.0
+          "max_multiplier": 2
         }
       }
     },
     "reward_curve": {
-      "scale": 1.0
+      "scale": 1
     },
     "late_equipment": {
       "enabled": false,
       "scale_within_ticks": 100
     },
     "structure_refresh": {
-      "enabled": true,
+      "enabled": false,
       "cooldown_minutes": 60,
       "chunks_per_tick": 4,
       "clear_owned_entities": true,

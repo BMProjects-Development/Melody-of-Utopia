@@ -1,0 +1,14 @@
+{
+  "elements": [
+    {
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "mou_dungeons_difuculty:trials/afterdark/trial_chambers/chamber/entrance_cap",
+        "processors": "minecraft:trial_chambers_copper_bulb_degradation",
+        "projection": "rigid"
+      },
+      "weight": 1
+    }
+  ],
+  "fallback": "mou_dungeons_difuculty:trials/afterdark/trial_chambers/chamber/entrance_cap"
+}

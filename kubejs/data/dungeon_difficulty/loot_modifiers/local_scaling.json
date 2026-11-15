@@ -2,27 +2,26 @@
   "type": "dungeon_difficulty:local_scaling",
   "conditions": [
     {
-      "condition": "minecraft:any_of",
+      "condition": "minecraft:all_of",
       "terms": [
         {
-          "condition": "minecraft:inverted",
-          "term": {
-            "condition": "minecraft:any_of",
-            "terms": [
-              {
-                "condition": "minecraft:location_check",
-                "predicate": {
-                  "dimension": "the_afterdark:afterdark"
-                }
-              },
-              {
-                "condition": "minecraft:location_check",
-                "predicate": {
-                  "dimension": "eternal_starlight:starlight"
-                }
+          "condition": "minecraft:any_of",
+          "terms": [
+            {
+              "condition": "minecraft:location_check",
+              "predicate": {
+                "dimension": "the_afterdark:afterdark",
+                "structures": "#mou_dungeons_difuculty:random_difficulty_afterdark"
               }
-            ]
-          }
+            },
+            {
+              "condition": "minecraft:location_check",
+              "predicate": {
+                "dimension": "eternal_starlight:starlight",
+                "structures": "#mou_dungeons_difuculty:random_difficulty_starlight"
+              }
+            }
+          ]
         },
         {
           "condition": "minecraft:any_of",

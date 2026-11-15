@@ -3,7 +3,7 @@
     {
       "element": {
         "element_type": "minecraft:single_pool_element",
-        "location": "minecraft:trial_chambers/hallway/corridor_connector_1",
+        "location": "mou_dungeons_difuculty:trials/afterdark/trial_chambers/hallway/corridor_connector_1",
         "processors": {
           "processors": []
         },
@@ -14,7 +14,7 @@
     {
       "element": {
         "element_type": "minecraft:single_pool_element",
-        "location": "minecraft:trial_chambers/hallway/upper_hallway_connector",
+        "location": "mou_dungeons_difuculty:trials/afterdark/trial_chambers/hallway/upper_hallway_connector",
         "processors": "minecraft:trial_chambers_copper_bulb_degradation",
         "projection": "rigid"
       },
@@ -23,7 +23,7 @@
     {
       "element": {
         "element_type": "minecraft:single_pool_element",
-        "location": "minecraft:trial_chambers/hallway/lower_hallway_connector",
+        "location": "mou_dungeons_difuculty:trials/afterdark/trial_chambers/hallway/lower_hallway_connector",
         "processors": "minecraft:trial_chambers_copper_bulb_degradation",
         "projection": "rigid"
       },
@@ -32,7 +32,7 @@
     {
       "element": {
         "element_type": "minecraft:single_pool_element",
-        "location": "minecraft:trial_chambers/hallway/rubble",
+        "location": "mou_dungeons_difuculty:trials/afterdark/trial_chambers/hallway/rubble",
         "processors": {
           "processors": []
         },
@@ -115,7 +115,7 @@
     {
       "element": {
         "element_type": "minecraft:single_pool_element",
-        "location": "minecraft:trial_chambers/hallway/rubble_chamber",
+        "location": "mou_dungeons_difuculty:trials/afterdark/trial_chambers/hallway/rubble_chamber",
         "processors": "minecraft:trial_chambers_copper_bulb_degradation",
         "projection": "rigid"
       },
@@ -124,7 +124,7 @@
     {
       "element": {
         "element_type": "minecraft:single_pool_element",
-        "location": "minecraft:trial_chambers/hallway/rubble_chamber_thin",
+        "location": "mou_dungeons_difuculty:trials/afterdark/trial_chambers/hallway/rubble_chamber_thin",
         "processors": "minecraft:trial_chambers_copper_bulb_degradation",
         "projection": "rigid"
       },
@@ -133,7 +133,7 @@
     {
       "element": {
         "element_type": "minecraft:single_pool_element",
-        "location": "minecraft:trial_chambers/hallway/cache_1",
+        "location": "mou_dungeons_difuculty:trials/afterdark/trial_chambers/hallway/cache_1",
         "processors": "minecraft:trial_chambers_copper_bulb_degradation",
         "projection": "rigid"
       },
@@ -142,7 +142,7 @@
     {
       "element": {
         "element_type": "minecraft:single_pool_element",
-        "location": "minecraft:trial_chambers/hallway/left_corner",
+        "location": "mou_dungeons_difuculty:trials/afterdark/trial_chambers/hallway/left_corner",
         "processors": "minecraft:trial_chambers_copper_bulb_degradation",
         "projection": "rigid"
       },
@@ -151,7 +151,7 @@
     {
       "element": {
         "element_type": "minecraft:single_pool_element",
-        "location": "minecraft:trial_chambers/hallway/right_corner",
+        "location": "mou_dungeons_difuculty:trials/afterdark/trial_chambers/hallway/right_corner",
         "processors": "minecraft:trial_chambers_copper_bulb_degradation",
         "projection": "rigid"
       },
@@ -160,7 +160,7 @@
     {
       "element": {
         "element_type": "minecraft:single_pool_element",
-        "location": "minecraft:trial_chambers/hallway/corner_staircase",
+        "location": "mou_dungeons_difuculty:trials/afterdark/trial_chambers/hallway/corner_staircase",
         "processors": "minecraft:trial_chambers_copper_bulb_degradation",
         "projection": "rigid"
       },
@@ -169,7 +169,7 @@
     {
       "element": {
         "element_type": "minecraft:single_pool_element",
-        "location": "minecraft:trial_chambers/hallway/corner_staircase_down",
+        "location": "mou_dungeons_difuculty:trials/afterdark/trial_chambers/hallway/corner_staircase_down",
         "processors": "minecraft:trial_chambers_copper_bulb_degradation",
         "projection": "rigid"
       },
@@ -178,7 +178,7 @@
     {
       "element": {
         "element_type": "minecraft:single_pool_element",
-        "location": "minecraft:trial_chambers/hallway/long_straight_staircase",
+        "location": "mou_dungeons_difuculty:trials/afterdark/trial_chambers/hallway/long_straight_staircase",
         "processors": "minecraft:trial_chambers_copper_bulb_degradation",
         "projection": "rigid"
       },
@@ -187,7 +187,7 @@
     {
       "element": {
         "element_type": "minecraft:single_pool_element",
-        "location": "minecraft:trial_chambers/hallway/long_straight_staircase_down",
+        "location": "mou_dungeons_difuculty:trials/afterdark/trial_chambers/hallway/long_straight_staircase_down",
         "processors": "minecraft:trial_chambers_copper_bulb_degradation",
         "projection": "rigid"
       },
@@ -196,7 +196,7 @@
     {
       "element": {
         "element_type": "minecraft:single_pool_element",
-        "location": "minecraft:trial_chambers/hallway/straight",
+        "location": "mou_dungeons_difuculty:trials/afterdark/trial_chambers/hallway/straight",
         "processors": "minecraft:trial_chambers_copper_bulb_degradation",
         "projection": "rigid"
       },
@@ -205,7 +205,7 @@
     {
       "element": {
         "element_type": "minecraft:single_pool_element",
-        "location": "minecraft:trial_chambers/hallway/straight_staircase",
+        "location": "mou_dungeons_difuculty:trials/afterdark/trial_chambers/hallway/straight_staircase",
         "processors": "minecraft:trial_chambers_copper_bulb_degradation",
         "projection": "rigid"
       },
@@ -214,12 +214,12 @@
     {
       "element": {
         "element_type": "minecraft:single_pool_element",
-        "location": "minecraft:trial_chambers/hallway/straight_staircase_down",
+        "location": "mou_dungeons_difuculty:trials/afterdark/trial_chambers/hallway/straight_staircase_down",
         "processors": "minecraft:trial_chambers_copper_bulb_degradation",
         "projection": "rigid"
       },
       "weight": 1
     }
   ],
-  "fallback": "minecraft:trial_chambers/hallway/fallback"
+  "fallback": "mou_dungeons_difuculty:trials/afterdark/trial_chambers/hallway/fallback"
 }
