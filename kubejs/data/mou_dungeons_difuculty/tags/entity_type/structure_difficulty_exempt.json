@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:warden",
+    "minecraft:wither",
+    "minecraft:ender_dragon",
+    "eternal_starlight:the_gatekeeper",
+    "eternal_starlight:starlight_golem",
+    "eternal_starlight:lunar_monstrosity",
+    "eternal_starlight:solar_creeper"
+  ]
+}

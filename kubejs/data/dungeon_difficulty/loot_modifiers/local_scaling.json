@@ -1,0 +1,59 @@
+{
+  "type": "dungeon_difficulty:local_scaling",
+  "conditions": [
+    {
+      "condition": "minecraft:any_of",
+      "terms": [
+        {
+          "condition": "minecraft:inverted",
+          "term": {
+            "condition": "minecraft:any_of",
+            "terms": [
+              {
+                "condition": "minecraft:location_check",
+                "predicate": {
+                  "dimension": "the_afterdark:afterdark"
+                }
+              },
+              {
+                "condition": "minecraft:location_check",
+                "predicate": {
+                  "dimension": "eternal_starlight:starlight"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "condition": "minecraft:any_of",
+          "terms": [
+            {
+              "condition": "neoforge:loot_table_id",
+              "loot_table_id": "minecraft:chests/abandoned_mineshaft"
+            },
+            {
+              "condition": "neoforge:loot_table_id",
+              "loot_table_id": "minecraft:chests/ancient_city"
+            },
+            {
+              "condition": "neoforge:loot_table_id",
+              "loot_table_id": "toxony:chests/lost_silver_mine/lost_silver_mine_common"
+            },
+            {
+              "condition": "neoforge:loot_table_id",
+              "loot_table_id": "toxony:chests/lost_silver_mine/lost_silver_mine_rare"
+            },
+            {
+              "condition": "neoforge:loot_table_id",
+              "loot_table_id": "eternal_starlight:chests/golem_forge"
+            },
+            {
+              "condition": "neoforge:loot_table_id",
+              "loot_table_id": "eternal_starlight:chests/cursed_garden"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

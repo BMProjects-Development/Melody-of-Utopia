@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:ancient_city",
+    "minecraft:mineshaft",
+    "toxony:large_silver_mine",
+    "toxony:lost_silver_mine"
+  ]
+}
