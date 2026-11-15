@@ -12,13 +12,13 @@
           "data": [
             {
               "type": "minecraft:direct",
-              "alias": "minecraft:trial_chambers/spawner/contents/ranged",
-              "target": "minecraft:trial_chambers/spawner/ranged/skeleton"
+              "alias": "mou_dungeons_difuculty:trials/starlight/trial_chambers/spawner/contents/ranged",
+              "target": "mou_dungeons_difuculty:trials/starlight/trial_chambers/spawner/ranged/skeleton"
             },
             {
               "type": "minecraft:direct",
-              "alias": "minecraft:trial_chambers/spawner/contents/slow_ranged",
-              "target": "minecraft:trial_chambers/spawner/slow_ranged/skeleton"
+              "alias": "mou_dungeons_difuculty:trials/starlight/trial_chambers/spawner/contents/slow_ranged",
+              "target": "mou_dungeons_difuculty:trials/starlight/trial_chambers/spawner/slow_ranged/skeleton"
             }
           ],
           "weight": 1
@@ -27,13 +27,13 @@
           "data": [
             {
               "type": "minecraft:direct",
-              "alias": "minecraft:trial_chambers/spawner/contents/ranged",
-              "target": "minecraft:trial_chambers/spawner/ranged/stray"
+              "alias": "mou_dungeons_difuculty:trials/starlight/trial_chambers/spawner/contents/ranged",
+              "target": "mou_dungeons_difuculty:trials/starlight/trial_chambers/spawner/ranged/stray"
             },
             {
               "type": "minecraft:direct",
-              "alias": "minecraft:trial_chambers/spawner/contents/slow_ranged",
-              "target": "minecraft:trial_chambers/spawner/slow_ranged/stray"
+              "alias": "mou_dungeons_difuculty:trials/starlight/trial_chambers/spawner/contents/slow_ranged",
+              "target": "mou_dungeons_difuculty:trials/starlight/trial_chambers/spawner/slow_ranged/stray"
             }
           ],
           "weight": 1
@@ -42,13 +42,13 @@
           "data": [
             {
               "type": "minecraft:direct",
-              "alias": "minecraft:trial_chambers/spawner/contents/ranged",
-              "target": "minecraft:trial_chambers/spawner/ranged/poison_skeleton"
+              "alias": "mou_dungeons_difuculty:trials/starlight/trial_chambers/spawner/contents/ranged",
+              "target": "mou_dungeons_difuculty:trials/starlight/trial_chambers/spawner/ranged/poison_skeleton"
             },
             {
               "type": "minecraft:direct",
-              "alias": "minecraft:trial_chambers/spawner/contents/slow_ranged",
-              "target": "minecraft:trial_chambers/spawner/slow_ranged/poison_skeleton"
+              "alias": "mou_dungeons_difuculty:trials/starlight/trial_chambers/spawner/contents/slow_ranged",
+              "target": "mou_dungeons_difuculty:trials/starlight/trial_chambers/spawner/slow_ranged/poison_skeleton"
             }
           ],
           "weight": 1
@@ -57,53 +57,43 @@
     },
     {
       "type": "minecraft:random",
-      "alias": "minecraft:trial_chambers/spawner/contents/melee",
+      "alias": "mou_dungeons_difuculty:trials/starlight/trial_chambers/spawner/contents/melee",
       "targets": [
         {
-          "data": "minecraft:trial_chambers/spawner/melee/zombie",
+          "data": "mou_dungeons_difuculty:trials/starlight/trial_chambers/spawner/melee/zombie",
           "weight": 1
         },
         {
-          "data": "minecraft:trial_chambers/spawner/melee/husk",
+          "data": "mou_dungeons_difuculty:trials/starlight/trial_chambers/spawner/melee/husk",
           "weight": 1
         },
         {
-          "data": "minecraft:trial_chambers/spawner/melee/spider",
+          "data": "mou_dungeons_difuculty:trials/starlight/trial_chambers/spawner/melee/spider",
           "weight": 1
         }
       ]
     },
     {
       "type": "minecraft:random",
-      "alias": "minecraft:trial_chambers/spawner/contents/small_melee",
+      "alias": "mou_dungeons_difuculty:trials/starlight/trial_chambers/spawner/contents/small_melee",
       "targets": [
         {
-          "data": "minecraft:trial_chambers/spawner/small_melee/slime",
+          "data": "mou_dungeons_difuculty:trials/starlight/trial_chambers/spawner/small_melee/slime",
           "weight": 1
         },
         {
-          "data": "minecraft:trial_chambers/spawner/small_melee/cave_spider",
+          "data": "mou_dungeons_difuculty:trials/starlight/trial_chambers/spawner/small_melee/cave_spider",
           "weight": 1
         },
         {
-          "data": "minecraft:trial_chambers/spawner/small_melee/silverfish",
+          "data": "mou_dungeons_difuculty:trials/starlight/trial_chambers/spawner/small_melee/silverfish",
           "weight": 1
         },
         {
-          "data": "minecraft:trial_chambers/spawner/small_melee/baby_zombie",
+          "data": "mou_dungeons_difuculty:trials/starlight/trial_chambers/spawner/small_melee/baby_zombie",
           "weight": 1
         }
       ]
-    },
-    {
-      "type": "minecraft:direct",
-      "alias": "minecraft:trial_chambers/hallway",
-      "target": "mou_dungeons_difuculty:trials/starlight/trial_chambers/hallway"
-    },
-    {
-      "type": "minecraft:direct",
-      "alias": "minecraft:trial_chambers/chambers/end",
-      "target": "mou_dungeons_difuculty:trials/starlight/trial_chambers/chambers/end"
     }
   ],
   "size": 20,
@@ -150,7 +140,7 @@
       "absolute": -20
     }
   },
-  "start_pool": "minecraft:trial_chambers/chamber/end",
+  "start_pool": "mou_dungeons_difuculty:trials/starlight/trial_chambers/chamber/end",
   "step": "underground_structures",
   "terrain_adaptation": "encapsulate",
   "use_expansion_hack": false
