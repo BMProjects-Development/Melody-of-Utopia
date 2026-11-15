@@ -89,6 +89,27 @@
     },
     "mou_tweaks:dimension_bar": {
       "theme": "mou_dimension_bar"
+    },
+    "mou_tweaks:broken_transmitter": {
+      "theme": "mou_broken_transmitter"
+    },
+    "mou_tweaks:transmitter": {
+      "theme": "mou_transmitter"
+    },
+    "mou_tweaks:charm_of_melody_broken": {
+      "theme": "mou_charm_of_melody_broken"
+    },
+    "mou_tweaks:modularium_ore": {
+      "theme": "mou_modularium_ore"
+    },
+    "mou_tweaks:raw_modularium": {
+      "theme": "mou_raw_modularium"
+    },
+    "mou_tweaks:fire_essence": {
+      "theme": "mou_fire_essence"
+    },
+    "mou_tweaks:fade_seal": {
+      "theme": "mou_fade_seal"
     }
   }
 }

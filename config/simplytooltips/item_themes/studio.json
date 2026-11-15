@@ -2,6 +2,18 @@
   "items": {
     "mou_tweaks:starlight_world_eye": {
       "theme": "obfuscated_copy"
+    },
+    "quark:flamerang": {
+      "theme": "netherite"
+    },
+    "quark:pickarang": {
+      "theme": "diamond"
+    },
+    "minecraft:flint_and_steel": {
+      "theme": "ember"
+    },
+    "coolskills:skill_book": {
+      "theme": "tome"
     }
   }
 }

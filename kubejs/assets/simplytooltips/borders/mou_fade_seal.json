@@ -1,0 +1,10 @@
+{
+  "pattern": "runic",
+  "frame": "0xFF827E70",
+  "frameInner": "0xFF44483E",
+  "accentA": "0xFF7C856A",
+  "accentB": "0xFF414E41",
+  "accentC": "0xFFA3A18B",
+  "accentD": "0xFF0E1713",
+  "accentE": "0xFF66715C"
+}

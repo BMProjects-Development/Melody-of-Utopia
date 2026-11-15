@@ -1,0 +1,13 @@
+{
+  "items": {
+    "coolskills:skill_orb": {
+      "theme": "mou_skill_orb"
+    },
+    "coolskills:additional_skill_orb": {
+      "theme": "mou_additional_skill_orb"
+    },
+    "coolskills:skill_book": {
+      "theme": "mou_skill_book"
+    }
+  }
+}
