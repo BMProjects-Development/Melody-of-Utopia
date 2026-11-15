@@ -1,0 +1,31 @@
+{
+  "border": "0xFFE7C891",
+  "borderInner": "0xFF927047",
+  "bgTop": "0xF02B1827",
+  "bgBottom": "0xF80F0915",
+  "name": "0xFFFFEAD2",
+  "badgeBg": "0xFF422C39",
+  "badgeCutout": "0xFFF5D8A1",
+  "sectionHeader": "0xFFF0D09A",
+  "body": "0xFFE9DEDD",
+  "separator": "0xFF997652",
+  "diamondFrame": "0xFFF1D8A8",
+  "diamondFrameInner": "0xFF302032",
+  "footerDot": "0xFFE0AE9B",
+  "stringColor": "0xFFDCB787",
+  "frameColor": "0xFFB38AAD",
+  "runeColor": "0xFFE9B9D4",
+  "slotFilled": "0xFFEAC997",
+  "slotEmpty": "0xFF392538",
+  "hint": "0xFFDCC9CD",
+  "motif": "echo",
+  "borderStyle": "mou_collectible_strings",
+  "itemAnimStyle": "breathe",
+  "titleAnimStyle": "shimmer",
+  "textShadow": true,
+  "itemBorderShape": "diamond",
+  "customTextKeys": [
+    "tooltip.mou.collection.instrument",
+    "tooltip.mou.collection.quest_reward"
+  ]
+}

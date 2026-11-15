@@ -14,6 +14,24 @@
     },
     "coolskills:skill_book": {
       "theme": "tome"
+    },
+    "mou_tweaks:axe_head_cast": {
+      "theme": "iron"
+    },
+    "mou_tweaks:sword_head_cast": {
+      "theme": "iron"
+    },
+    "mou_tweaks:shovel_head_cast": {
+      "theme": "iron"
+    },
+    "mou_tweaks:hoe_head_cast": {
+      "theme": "iron"
+    },
+    "mou_tweaks:pickaxe_head_cast": {
+      "theme": "iron"
+    },
+    "mou_tweaks:hammer_head_cast": {
+      "theme": "iron"
     }
   }
 }

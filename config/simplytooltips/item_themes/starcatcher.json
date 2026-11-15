@@ -1,0 +1,40 @@
+{
+  "items": {
+    "starcatcher:trophy_copper": {
+      "theme": "mou_trophy_copper",
+      "badges": [
+        "I"
+      ]
+    },
+    "starcatcher:trophy_iron": {
+      "theme": "mou_trophy_iron",
+      "badges": [
+        "II"
+      ]
+    },
+    "starcatcher:trophy_gold": {
+      "theme": "mou_trophy_gold",
+      "badges": [
+        "III"
+      ]
+    },
+    "starcatcher:trophy_emerald": {
+      "theme": "mou_trophy_emerald",
+      "badges": [
+        "IV"
+      ]
+    },
+    "starcatcher:trophy_diamond": {
+      "theme": "mou_trophy_diamond",
+      "badges": [
+        "V"
+      ]
+    },
+    "starcatcher:trophy_of_the_older_angler": {
+      "theme": "mou_trophy_older_angler",
+      "badges": [
+        "VI"
+      ]
+    }
+  }
+}

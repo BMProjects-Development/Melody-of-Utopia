@@ -1,0 +1,30 @@
+{
+  "border": "0xFFF1D79E",
+  "borderInner": "0xFFAF9363",
+  "bgTop": "0xEE162C3D",
+  "bgBottom": "0xFA061224",
+  "name": "0xFFFFF2D5",
+  "badgeBg": "0xFF30424D",
+  "badgeCutout": "0xFFFFE8AD",
+  "sectionHeader": "0xFFFFDDA1",
+  "body": "0xFFE7EEF1",
+  "separator": "0xFF9CACAA",
+  "diamondFrame": "0xFFFFE8B6",
+  "diamondFrameInner": "0xFF213547",
+  "footerDot": "0xFFB9EDF0",
+  "stringColor": "0xFFF0D6A4",
+  "frameColor": "0xFF9ACEDC",
+  "runeColor": "0xFFFFF4D6",
+  "slotFilled": "0xFFF2DEAC",
+  "slotEmpty": "0xFF2A424D",
+  "hint": "0xFFD5E5E8",
+  "motif": "ocean",
+  "borderStyle": "mou_trophy_older_angler",
+  "itemAnimStyle": "breathe_spin_bob",
+  "titleAnimStyle": "shimmer",
+  "textShadow": true,
+  "itemBorderShape": "diamond",
+  "customTextKeys": [
+    "tooltip.mou.trophy.master_angler"
+  ]
+}

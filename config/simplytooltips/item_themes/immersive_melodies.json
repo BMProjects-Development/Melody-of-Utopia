@@ -1,0 +1,70 @@
+{
+  "items": {
+    "immersive_melodies:lute": {
+      "theme": "mou_collectible_strings",
+      "badges": [
+        "♫"
+      ]
+    },
+    "immersive_melodies:vielle": {
+      "theme": "mou_collectible_strings",
+      "badges": [
+        "♫"
+      ]
+    },
+    "immersive_melodies:bagpipe": {
+      "theme": "mou_collectible_winds",
+      "badges": [
+        "♫"
+      ]
+    },
+    "immersive_melodies:didgeridoo": {
+      "theme": "mou_collectible_winds",
+      "badges": [
+        "♫"
+      ]
+    },
+    "immersive_melodies:flute": {
+      "theme": "mou_collectible_winds",
+      "badges": [
+        "♫"
+      ]
+    },
+    "immersive_melodies:trumpet": {
+      "theme": "mou_collectible_winds",
+      "badges": [
+        "♫"
+      ]
+    },
+    "immersive_melodies:handpan": {
+      "theme": "mou_collectible_percussion",
+      "badges": [
+        "♫"
+      ]
+    },
+    "immersive_melodies:triangle": {
+      "theme": "mou_collectible_percussion",
+      "badges": [
+        "♫"
+      ]
+    },
+    "immersive_melodies:tiny_drum": {
+      "theme": "mou_collectible_percussion",
+      "badges": [
+        "♫"
+      ]
+    },
+    "immersive_melodies:piano": {
+      "theme": "mou_collectible_keys",
+      "badges": [
+        "♫"
+      ]
+    },
+    "immersive_melodies:ender_bass": {
+      "theme": "mou_collectible_ender_bass",
+      "badges": [
+        "♫"
+      ]
+    }
+  }
+}
