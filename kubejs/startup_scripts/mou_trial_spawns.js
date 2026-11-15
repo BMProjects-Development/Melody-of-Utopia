@@ -31,7 +31,10 @@
       if (structure == null) return false
       // Exact piece containment, including Y. Do not use Difficulty+'s zone
       // cache here: its 4x4x16 cells can straddle the edge of a structure.
-      return level.structureManager().getStructureWithPieceAt(event.getEntity().blockPosition(), structure).isValid()
+      var manager = level.structureManager()
+      var pos = event.getEntity().blockPosition()
+      var start = manager.getStructureAt(pos, structure)
+      return start.isValid() && manager.structureHasPieceAt(pos, start)
     } catch (error) {
       if (!errorReported) {
         errorReported = true
@@ -55,7 +58,9 @@
       // Architectury provides the physical mods directory. Its getFilePaths()
       // returns a mounted resource root, which cannot be hashed as a JAR file.
       // Do not load File, java.nio or FML classes filtered by KubeJS.
-      var path = Platform.getModsFolder().resolve('coolmadness-1.0.0.jar')
+      // Select String explicitly: KubeJS also converts strings to absolute Path,
+      // which can select resolve(Path) and discard the physical mods directory.
+      var path = Platform.getModsFolder()['resolve(java.lang.String)']('coolmadness-1.0.0.jar')
       var hash = String(MoreFiles.asByteSource(path, []).hash(Hashing.sha256()))
       if (hash != '9630bb4f42d3fb1ff134af5a981618beea716e876eaab6ff8ce291881e6dfe25') {
         throw new Error('CoolMadness build changed; re-audit MonsterUnlocks listeners')

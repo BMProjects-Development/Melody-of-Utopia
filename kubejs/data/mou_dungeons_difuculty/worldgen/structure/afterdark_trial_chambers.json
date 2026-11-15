@@ -94,6 +94,16 @@
           "weight": 1
         }
       ]
+    },
+    {
+      "type": "minecraft:direct",
+      "alias": "minecraft:trial_chambers/hallway",
+      "target": "mou_dungeons_difuculty:trials/afterdark/trial_chambers/hallway"
+    },
+    {
+      "type": "minecraft:direct",
+      "alias": "minecraft:trial_chambers/chambers/end",
+      "target": "mou_dungeons_difuculty:trials/afterdark/trial_chambers/chambers/end"
     }
   ],
   "size": 20,

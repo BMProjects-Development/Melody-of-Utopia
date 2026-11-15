@@ -1,23 +1,128 @@
 {
-  "type": "minecraft:jigsaw",
-  "start_pool": "toxony:old_experiment_house",
-  "size": 2,
-  "max_distance_from_center": 80,
-  "biomes": "#mou_dungeons_difuculty:afterdark_laboratories",
-  "step": "underground_structures",
-  "terrain_adaptation": "bury",
-  "start_height": {
-    "type": "minecraft:uniform",
-    "min_inclusive": {
-      "absolute": -48
+  "type": "lithostitched:delegating",
+  "delegate": {
+    "type": "lithostitched:jigsaw",
+    "start_pool": "toxony:old_experiment_house",
+    "size": 2,
+    "max_distance_from_center": 80,
+    "biomes": "#mou_dungeons_difuculty:afterdark_laboratories",
+    "step": "surface_structures",
+    "terrain_adaptation": "beard_thin",
+    "start_height": {
+      "type": "minecraft:uniform",
+      "min_inclusive": {
+        "absolute": 48
+      },
+      "max_inclusive": {
+        "absolute": 160
+      }
     },
-    "max_inclusive": {
-      "absolute": 16
-    }
+    "use_expansion_hack": false,
+    "liquid_settings": "ignore_waterlogging",
+    "spawn_overrides": {},
+    "pool_aliases": [],
+    "dimension_padding": 16,
+    "start_projection": "floor"
   },
-  "use_expansion_hack": false,
-  "liquid_settings": "ignore_waterlogging",
-  "spawn_overrides": {},
-  "pool_aliases": [],
-  "dimension_padding": 16
+  "spawn_condition": {
+    "type": "lithostitched:all_of",
+    "conditions": [
+      {
+        "type": "lithostitched:height_filter",
+        "range_type": "absolute",
+        "permitted_range": {
+          "min_inclusive": -80,
+          "max_inclusive": 160
+        }
+      },
+      {
+        "type": "lithostitched:grid",
+        "radius": 20,
+        "distance_between_points": 10,
+        "allowed_count": {
+          "min_inclusive": 20,
+          "max_inclusive": 25
+        },
+        "condition": {
+          "type": "lithostitched:offset",
+          "offset": [
+            0,
+            -2,
+            0
+          ],
+          "condition": {
+            "type": "lithostitched:sample_noise_router",
+            "target": "final_density",
+            "min_inclusive": 0.001
+          }
+        }
+      },
+      {
+        "type": "lithostitched:grid",
+        "radius": 20,
+        "distance_between_points": 10,
+        "allowed_count": {
+          "min_inclusive": 23,
+          "max_inclusive": 25
+        },
+        "condition": {
+          "type": "lithostitched:offset",
+          "offset": [
+            0,
+            3,
+            0
+          ],
+          "condition": {
+            "type": "lithostitched:sample_noise_router",
+            "target": "final_density",
+            "max_inclusive": 0
+          }
+        }
+      },
+      {
+        "type": "lithostitched:grid",
+        "radius": 20,
+        "distance_between_points": 10,
+        "allowed_count": {
+          "min_inclusive": 23,
+          "max_inclusive": 25
+        },
+        "condition": {
+          "type": "lithostitched:offset",
+          "offset": [
+            0,
+            13,
+            0
+          ],
+          "condition": {
+            "type": "lithostitched:sample_noise_router",
+            "target": "final_density",
+            "max_inclusive": 0
+          }
+        }
+      },
+      {
+        "type": "lithostitched:grid",
+        "radius": 20,
+        "distance_between_points": 10,
+        "allowed_count": {
+          "min_inclusive": 23,
+          "max_inclusive": 25
+        },
+        "condition": {
+          "type": "lithostitched:offset",
+          "offset": [
+            0,
+            26,
+            0
+          ],
+          "condition": {
+            "type": "lithostitched:sample_noise_router",
+            "target": "final_density",
+            "max_inclusive": 0
+          }
+        }
+      }
+    ]
+  }
 }

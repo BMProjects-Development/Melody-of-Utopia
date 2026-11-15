@@ -158,6 +158,14 @@
             {
               "condition": "neoforge:loot_table_id",
               "loot_table_id": "minecraft:chests/trial_chambers/supply"
+            },
+            {
+              "condition": "neoforge:loot_table_id",
+              "loot_table_id": "mou_dungeons_difuculty:chests/trial_supplies_afterdark"
+            },
+            {
+              "condition": "neoforge:loot_table_id",
+              "loot_table_id": "mou_dungeons_difuculty:chests/trial_supplies_starlight"
             }
           ]
         }

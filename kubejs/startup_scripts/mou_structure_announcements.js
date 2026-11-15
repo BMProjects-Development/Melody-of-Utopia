@@ -4,6 +4,7 @@
   const WeakHashMap = Java.loadClass('java.util.WeakHashMap')
   const Component = Java.loadClass('net.minecraft.network.chat.Component')
   const Style = Java.loadClass('net.minecraft.network.chat.Style')
+  const TextColor = Java.loadClass('net.minecraft.network.chat.TextColor')
   const SubtitlePacket = Java.loadClass('net.minecraft.network.protocol.game.ClientboundSetSubtitleTextPacket')
   const Registries = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries')
   const ResourceLocation = Java.loadClass('net.minecraft.resources.ResourceLocation')
@@ -38,7 +39,8 @@
     var cue = settings.tiers[tier - 1]
     var rgb = parseInt(cue.color.substring(1), 16)
     var message = Component.translatable(cue.message)
-    message.setStyle(Style.EMPTY.withColor(rgb).withBold(tier == 5))
+    // KubeJS hides/rewrites the int overload. Select TextColor explicitly.
+    message.setStyle(Style.EMPTY['withColor(net.minecraft.network.chat.TextColor)'](TextColor.fromRgb(rgb)).withBold(tier == 5))
     // Keep DD's title (including generated names), timings and history intact.
     // Replace only the subtitle in the same server tick as the native notice.
     player.connection.send(new SubtitlePacket(message))

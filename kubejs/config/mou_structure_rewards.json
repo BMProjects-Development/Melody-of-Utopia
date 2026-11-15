@@ -726,6 +726,452 @@
         "max": 1,
         "minTier": 3
       }
+    ],
+    "vault_afterdark": [
+      {
+        "id": "everythingcopper:copper_sword",
+        "weight": 3,
+        "min": 1,
+        "max": 1,
+        "minTier": 1,
+        "maxTier": 2
+      },
+      {
+        "id": "everythingcopper:copper_axe",
+        "weight": 3,
+        "min": 1,
+        "max": 1,
+        "minTier": 1,
+        "maxTier": 2
+      },
+      {
+        "id": "everythingcopper:copper_pickaxe",
+        "weight": 3,
+        "min": 1,
+        "max": 1,
+        "minTier": 1,
+        "maxTier": 2
+      },
+      {
+        "id": "everythingcopper:copper_helmet",
+        "weight": 3,
+        "min": 1,
+        "max": 1,
+        "minTier": 1,
+        "maxTier": 2
+      },
+      {
+        "id": "everythingcopper:copper_chestplate",
+        "weight": 3,
+        "min": 1,
+        "max": 1,
+        "minTier": 1,
+        "maxTier": 2
+      },
+      {
+        "id": "everythingcopper:copper_leggings",
+        "weight": 3,
+        "min": 1,
+        "max": 1,
+        "minTier": 1,
+        "maxTier": 2
+      },
+      {
+        "id": "everythingcopper:copper_boots",
+        "weight": 3,
+        "min": 1,
+        "max": 1,
+        "minTier": 1,
+        "maxTier": 2
+      },
+      {
+        "id": "toxony:silver_scrap",
+        "weight": 9,
+        "min": 1,
+        "max": 3,
+        "minTier": 2
+      },
+      {
+        "id": "toxony:toxic_leather",
+        "weight": 7,
+        "min": 1,
+        "max": 2,
+        "minTier": 2
+      },
+      {
+        "id": "toxony:poison_sac",
+        "weight": 6,
+        "min": 1,
+        "max": 3,
+        "minTier": 2
+      },
+      {
+        "id": "toxony:venom_tooth",
+        "weight": 5,
+        "min": 1,
+        "max": 2,
+        "minTier": 3
+      },
+      {
+        "id": "roots:silver_ingot",
+        "weight": 5,
+        "min": 1,
+        "max": 2,
+        "minTier": 3
+      },
+      {
+        "id": "mou_tweaks:amethyst_dust",
+        "weight": 6,
+        "min": 1,
+        "max": 3,
+        "minTier": 2
+      },
+      {
+        "id": "mou_tweaks:sculk_dust",
+        "weight": 3,
+        "min": 1,
+        "max": 2,
+        "minTier": 3
+      },
+      {
+        "id": "simplyswords:iron_longsword",
+        "weight": 3,
+        "min": 1,
+        "max": 1,
+        "minTier": 3
+      },
+      {
+        "id": "simplyswords:iron_twinblade",
+        "weight": 3,
+        "min": 1,
+        "max": 1,
+        "minTier": 3
+      },
+      {
+        "id": "simplyswords:iron_rapier",
+        "weight": 3,
+        "min": 1,
+        "max": 1,
+        "minTier": 3
+      },
+      {
+        "id": "simplyswords:iron_spear",
+        "weight": 3,
+        "min": 1,
+        "max": 1,
+        "minTier": 3
+      },
+      {
+        "id": "simplyswords:iron_glaive",
+        "weight": 3,
+        "min": 1,
+        "max": 1,
+        "minTier": 3
+      },
+      {
+        "id": "simplyswords:iron_katana",
+        "weight": 3,
+        "min": 1,
+        "max": 1,
+        "minTier": 3
+      },
+      {
+        "id": "simplyswords:iron_sai",
+        "weight": 3,
+        "min": 1,
+        "max": 1,
+        "minTier": 3
+      },
+      {
+        "id": "simplyswords:iron_cutlass",
+        "weight": 3,
+        "min": 1,
+        "max": 1,
+        "minTier": 3
+      },
+      {
+        "id": "supplementaries:quiver",
+        "weight": 3,
+        "min": 1,
+        "max": 1,
+        "minTier": 3
+      },
+      {
+        "id": "roots:charm_of_alertness",
+        "weight": 3,
+        "min": 1,
+        "max": 1,
+        "minTier": 3
+      },
+      {
+        "id": "toxony:tox_gauge",
+        "weight": 2,
+        "min": 1,
+        "max": 1,
+        "minTier": 3
+      },
+      {
+        "id": "farm_and_charm:iron_cleaver",
+        "weight": 3,
+        "min": 1,
+        "max": 1,
+        "minTier": 3
+      }
+    ],
+    "vault_starlight": [
+      {
+        "id": "everythingcopper:copper_sword",
+        "weight": 3,
+        "min": 1,
+        "max": 1,
+        "minTier": 1,
+        "maxTier": 2
+      },
+      {
+        "id": "everythingcopper:copper_axe",
+        "weight": 3,
+        "min": 1,
+        "max": 1,
+        "minTier": 1,
+        "maxTier": 2
+      },
+      {
+        "id": "everythingcopper:copper_pickaxe",
+        "weight": 3,
+        "min": 1,
+        "max": 1,
+        "minTier": 1,
+        "maxTier": 2
+      },
+      {
+        "id": "everythingcopper:copper_helmet",
+        "weight": 3,
+        "min": 1,
+        "max": 1,
+        "minTier": 1,
+        "maxTier": 2
+      },
+      {
+        "id": "everythingcopper:copper_chestplate",
+        "weight": 3,
+        "min": 1,
+        "max": 1,
+        "minTier": 1,
+        "maxTier": 2
+      },
+      {
+        "id": "everythingcopper:copper_leggings",
+        "weight": 3,
+        "min": 1,
+        "max": 1,
+        "minTier": 1,
+        "maxTier": 2
+      },
+      {
+        "id": "everythingcopper:copper_boots",
+        "weight": 3,
+        "min": 1,
+        "max": 1,
+        "minTier": 1,
+        "maxTier": 2
+      },
+      {
+        "id": "eternal_starlight:thermal_springstone_ingot",
+        "weight": 9,
+        "min": 1,
+        "max": 3,
+        "minTier": 2
+      },
+      {
+        "id": "eternal_starlight:glacite_shard",
+        "weight": 9,
+        "min": 2,
+        "max": 4,
+        "minTier": 2
+      },
+      {
+        "id": "eternal_starlight:red_starlight_crystal_shard",
+        "weight": 6,
+        "min": 1,
+        "max": 3,
+        "minTier": 3
+      },
+      {
+        "id": "eternal_starlight:blue_starlight_crystal_shard",
+        "weight": 6,
+        "min": 1,
+        "max": 3,
+        "minTier": 3
+      },
+      {
+        "id": "mou_tweaks:amethyst_dust",
+        "weight": 6,
+        "min": 1,
+        "max": 3,
+        "minTier": 2
+      },
+      {
+        "id": "mou_tweaks:sculk_dust",
+        "weight": 3,
+        "min": 1,
+        "max": 2,
+        "minTier": 3
+      },
+      {
+        "id": "simplyswords:iron_longsword",
+        "weight": 3,
+        "min": 1,
+        "max": 1,
+        "minTier": 3
+      },
+      {
+        "id": "simplyswords:iron_twinblade",
+        "weight": 3,
+        "min": 1,
+        "max": 1,
+        "minTier": 3
+      },
+      {
+        "id": "simplyswords:iron_rapier",
+        "weight": 3,
+        "min": 1,
+        "max": 1,
+        "minTier": 3
+      },
+      {
+        "id": "simplyswords:iron_spear",
+        "weight": 3,
+        "min": 1,
+        "max": 1,
+        "minTier": 3
+      },
+      {
+        "id": "simplyswords:iron_glaive",
+        "weight": 3,
+        "min": 1,
+        "max": 1,
+        "minTier": 3
+      },
+      {
+        "id": "simplyswords:iron_katana",
+        "weight": 3,
+        "min": 1,
+        "max": 1,
+        "minTier": 3
+      },
+      {
+        "id": "simplyswords:iron_sai",
+        "weight": 3,
+        "min": 1,
+        "max": 1,
+        "minTier": 3
+      },
+      {
+        "id": "simplyswords:iron_cutlass",
+        "weight": 3,
+        "min": 1,
+        "max": 1,
+        "minTier": 3
+      },
+      {
+        "id": "supplementaries:quiver",
+        "weight": 3,
+        "min": 1,
+        "max": 1,
+        "minTier": 3
+      },
+      {
+        "id": "roots:charm_of_alertness",
+        "weight": 3,
+        "min": 1,
+        "max": 1,
+        "minTier": 3
+      },
+      {
+        "id": "eternal_starlight:glacite_shield",
+        "weight": 3,
+        "min": 1,
+        "max": 1,
+        "minTier": 3
+      },
+      {
+        "id": "eternal_starlight:glacite_helmet",
+        "weight": 3,
+        "min": 1,
+        "max": 1,
+        "minTier": 3
+      },
+      {
+        "id": "eternal_starlight:glacite_chestplate",
+        "weight": 3,
+        "min": 1,
+        "max": 1,
+        "minTier": 3
+      },
+      {
+        "id": "eternal_starlight:glacite_leggings",
+        "weight": 3,
+        "min": 1,
+        "max": 1,
+        "minTier": 3
+      },
+      {
+        "id": "eternal_starlight:glacite_boots",
+        "weight": 3,
+        "min": 1,
+        "max": 1,
+        "minTier": 3
+      },
+      {
+        "id": "eternal_starlight:thermal_springstone_helmet",
+        "weight": 3,
+        "min": 1,
+        "max": 1,
+        "minTier": 3
+      },
+      {
+        "id": "eternal_starlight:thermal_springstone_chestplate",
+        "weight": 3,
+        "min": 1,
+        "max": 1,
+        "minTier": 3
+      },
+      {
+        "id": "eternal_starlight:thermal_springstone_leggings",
+        "weight": 3,
+        "min": 1,
+        "max": 1,
+        "minTier": 3
+      },
+      {
+        "id": "eternal_starlight:thermal_springstone_boots",
+        "weight": 3,
+        "min": 1,
+        "max": 1,
+        "minTier": 3
+      }
     ]
+  },
+  "vaults": {
+    "normal": {
+      "rolls": 1,
+      "artifactChance": [
+        0,
+        0,
+        0.01,
+        0.02,
+        0.04
+      ]
+    },
+    "ominous": {
+      "rolls": 2,
+      "artifactChance": [
+        0,
+        0,
+        0.03,
+        0.06,
+        0.12
+      ]
+    }
   }
 }

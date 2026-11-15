@@ -12,7 +12,7 @@
 
   // Use Minecraft's seeded loot RNG, never Math.random or a global generator.
   function choose(pool, tier, random) {
-    var available = pool.filter(function (entry) { return entry.minTier <= tier })
+    var available = pool.filter(function (entry) { return entry.minTier <= tier && (entry.maxTier == null || entry.maxTier >= tier) })
     var total = available.reduce(function (sum, entry) { return sum + entry.weight }, 0)
     if (!total) return null
     var roll = random.nextInt(total)
@@ -57,9 +57,9 @@
           var origin = context.getParamOrNull(Params.ORIGIN)
           if (origin == null) return
           // Vault preview has no player. Bonus items belong to actual unlocks.
-          if ((table == 'minecraft:chests/trial_chambers/reward' ||
-               table == 'minecraft:chests/trial_chambers/reward_ominous') &&
-              context.getParamOrNull(Params.THIS_ENTITY) == null) return
+          var vault = table == 'minecraft:chests/trial_chambers/reward' ? 'normal' :
+            table == 'minecraft:chests/trial_chambers/reward_ominous' ? 'ominous' : null
+          if (vault != null && context.getParamOrNull(Params.THIS_ENTITY) == null) return
           var pos = BlockPos.containing(origin)
           var zone = API.zoneAt(level, pos)
           if (zone.isEmpty()) return
@@ -69,16 +69,28 @@
           if (region.structures.indexOf(structureId) < 0) return
           var structure = level.registryAccess().registryOrThrow(Registries.STRUCTURE).get(ResourceLocation.parse(structureId))
           // Check the actual piece and Y, independently of the zone API cache.
-          if (structure == null || !level.structureManager().getStructureWithPieceAt(pos, structure).isValid()) return
+          if (structure == null) return
+          var manager = level.structureManager()
+          var start = manager.getStructureAt(pos, structure)
+          if (!start.isValid() || !manager.structureHasPieceAt(pos, start)) return
           var tier = value.zoneLevel()
           if (tier < 1 || tier > 5) return
           var chances = data.tiers[tier - 1]
           var random = context.getRandom()
           var prepared = []
-          roll(prepared, 'supplies_' + region.region, chances.supplyChance, chances.supplyRolls, tier, random, level, pos, table)
-          roll(prepared, 'materials_' + region.region, chances.materialChance, 1, tier, random, level, pos, table)
-          roll(prepared, 'equipment_' + region.region, chances.equipmentChance, 1, tier, random, level, pos, table)
-          roll(prepared, 'artifacts', chances.artifactChance, 1, tier, random, level, pos, table)
+          if (vault != null) {
+            var vaultReward = data.vaults[vault]
+            // Keyed vaults always add modded rewards; low-tier copper is phased
+            // out at III. Preserve native keys/core and the single diamond roll.
+            roll(prepared, 'vault_' + region.region, 1, vaultReward.rolls, tier, random, level, pos, table)
+            roll(prepared, 'supplies_' + region.region, chances.supplyChance, chances.supplyRolls, tier, random, level, pos, table)
+            roll(prepared, 'artifacts', vaultReward.artifactChance[tier - 1], 1, tier, random, level, pos, table)
+          } else {
+            roll(prepared, 'supplies_' + region.region, chances.supplyChance, chances.supplyRolls, tier, random, level, pos, table)
+            roll(prepared, 'materials_' + region.region, chances.materialChance, 1, tier, random, level, pos, table)
+            roll(prepared, 'equipment_' + region.region, chances.equipmentChance, 1, tier, random, level, pos, table)
+            roll(prepared, 'artifacts', chances.artifactChance, 1, tier, random, level, pos, table)
+          }
           // Prepare everything before mutating the existing generated loot.
           for (var i = 0; i < prepared.length; i++) loot.addItem(prepared[i])
         } catch (error) {
