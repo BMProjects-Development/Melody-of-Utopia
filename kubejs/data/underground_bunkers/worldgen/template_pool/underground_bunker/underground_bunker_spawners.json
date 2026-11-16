@@ -1,0 +1,33 @@
+{
+  "name": "underground_bunkers:underground_bunker/underground_bunker_spawners",
+  "fallback": "underground_bunkers:underground_bunker/underground_bunker_terminators",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "location": "underground_bunkers:underground_bunker/underground_bunkers_spawner_0",
+        "processors": "mou_dungeons_difuculty:exploration/bunker",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "location": "underground_bunkers:underground_bunker/underground_bunkers_spawner_1",
+        "processors": "mou_dungeons_difuculty:exploration/bunker",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "location": "underground_bunkers:underground_bunker/underground_bunkers_spawner_2",
+        "processors": "mou_dungeons_difuculty:exploration/bunker",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    }
+  ]
+}

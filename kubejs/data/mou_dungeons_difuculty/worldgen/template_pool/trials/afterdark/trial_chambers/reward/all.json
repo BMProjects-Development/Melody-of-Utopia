@@ -4,9 +4,7 @@
       "element": {
         "element_type": "minecraft:single_pool_element",
         "location": "mou_dungeons_difuculty:trials/afterdark/trial_chambers/reward/vault",
-        "processors": {
-          "processors": []
-        },
+        "processors": "mou_dungeons_difuculty:exploration/afterdark_vault_normal",
         "projection": "rigid"
       },
       "weight": 1

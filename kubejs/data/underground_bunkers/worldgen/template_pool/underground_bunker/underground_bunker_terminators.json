@@ -1,0 +1,114 @@
+{
+  "name": "underground_bunkers:underground_bunker/underground_bunker_terminators",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "location": "underground_bunkers:underground_bunker/underground_bunkers_corridor_terminator_0",
+        "processors": "mou_dungeons_difuculty:exploration/bunker",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "location": "underground_bunkers:underground_bunker/underground_bunkers_corridor_terminator_1",
+        "processors": "mou_dungeons_difuculty:exploration/bunker",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 2,
+      "element": {
+        "location": "underground_bunkers:underground_bunker/underground_bunkers_room_0",
+        "processors": "mou_dungeons_difuculty:exploration/bunker",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 2,
+      "element": {
+        "location": "underground_bunkers:underground_bunker/underground_bunkers_room_1",
+        "processors": "mou_dungeons_difuculty:exploration/bunker",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 2,
+      "element": {
+        "location": "underground_bunkers:underground_bunker/underground_bunkers_room_2",
+        "processors": "mou_dungeons_difuculty:exploration/bunker",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 2,
+      "element": {
+        "location": "underground_bunkers:underground_bunker/underground_bunkers_room_3",
+        "processors": "mou_dungeons_difuculty:exploration/bunker",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 2,
+      "element": {
+        "location": "underground_bunkers:underground_bunker/underground_bunkers_room_4",
+        "processors": "mou_dungeons_difuculty:exploration/bunker",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 2,
+      "element": {
+        "location": "underground_bunkers:underground_bunker/underground_bunkers_room_5",
+        "processors": "mou_dungeons_difuculty:exploration/bunker",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 2,
+      "element": {
+        "location": "underground_bunkers:underground_bunker/underground_bunkers_room_7",
+        "processors": "mou_dungeons_difuculty:exploration/bunker",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 2,
+      "element": {
+        "location": "underground_bunkers:underground_bunker/underground_bunkers_room_8",
+        "processors": "mou_dungeons_difuculty:exploration/bunker",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 2,
+      "element": {
+        "location": "underground_bunkers:underground_bunker/underground_bunkers_room_9",
+        "processors": "mou_dungeons_difuculty:exploration/bunker",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "location": "underground_bunkers:underground_bunker/underground_bunkers_spawner_0",
+        "processors": "mou_dungeons_difuculty:exploration/bunker",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    }
+  ]
+}

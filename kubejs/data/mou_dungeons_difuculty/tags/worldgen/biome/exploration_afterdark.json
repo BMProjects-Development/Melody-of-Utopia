@@ -1,0 +1,9 @@
+{
+  "replace": true,
+  "values": [
+    "the_afterdark:calcite_fields",
+    "the_afterdark:copper_necropolis",
+    "the_afterdark:dying_drylands",
+    "the_afterdark:lush_gardens"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "structures": [
+    {
+      "structure": "dungeons_arise:lighthouse",
+      "weight": 1
+    },
+    {
+      "structure": "dungeons_arise:abandoned_temple",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 88,
+    "separation": 48,
+    "salt": 342415935,
+    "frequency": 0.6,
+    "exclusion_zone": {
+      "other_set": "mou_dungeons_difuculty:starlight_trial_chambers",
+      "chunk_count": 14
+    }
+  }
+}

@@ -59,8 +59,9 @@
           var origin = context.getParamOrNull(Params.ORIGIN)
           if (origin == null) return
           // Vault preview has no player. Bonus items belong to actual unlocks.
-          var vault = table == 'minecraft:chests/trial_chambers/reward' ? 'normal' :
-            table == 'minecraft:chests/trial_chambers/reward_ominous' ? 'ominous' : null
+          var vault = (data.vaultTables && data.vaultTables[table]) ||
+            (table == 'minecraft:chests/trial_chambers/reward' ? 'normal' :
+            table == 'minecraft:chests/trial_chambers/reward_ominous' ? 'ominous' : null)
           if (vault != null && context.getParamOrNull(Params.THIS_ENTITY) == null) return
           var pos = BlockPos.containing(origin)
           var zone = API.zoneAt(level, pos)

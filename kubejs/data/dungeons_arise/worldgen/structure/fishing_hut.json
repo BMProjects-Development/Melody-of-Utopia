@@ -1,0 +1,104 @@
+{
+  "type": "lithostitched:delegating",
+  "delegate": {
+    "type": "lithostitched:jigsaw",
+    "start_pool": "dungeons_arise:prairie/fishing_hut/fishing_hut_main",
+    "size": 3,
+    "biomes": "#mou_dungeons_difuculty:exploration_afterdark",
+    "spawn_overrides": {},
+    "max_distance_from_center": 32,
+    "step": "surface_structures",
+    "start_height": {
+      "type": "minecraft:uniform",
+      "min_inclusive": {
+        "absolute": 48
+      },
+      "max_inclusive": {
+        "absolute": 160
+      }
+    },
+    "use_expansion_hack": false,
+    "liquid_settings": "ignore_waterlogging",
+    "start_projection": "floor",
+    "terrain_adaptation": "none"
+  },
+  "spawn_condition": {
+    "type": "lithostitched:all_of",
+    "conditions": [
+      {
+        "type": "lithostitched:height_filter",
+        "range_type": "absolute",
+        "permitted_range": {
+          "min_inclusive": -64,
+          "max_inclusive": 150
+        }
+      },
+      {
+        "type": "lithostitched:grid",
+        "radius": 16,
+        "distance_between_points": 8,
+        "allowed_count": {
+          "min_inclusive": 25,
+          "max_inclusive": 25
+        },
+        "condition": {
+          "type": "lithostitched:offset",
+          "offset": [
+            0,
+            -2,
+            0
+          ],
+          "condition": {
+            "type": "lithostitched:sample_noise_router",
+            "target": "final_density",
+            "min_inclusive": 0.001
+          }
+        }
+      },
+      {
+        "type": "lithostitched:grid",
+        "radius": 16,
+        "distance_between_points": 8,
+        "allowed_count": {
+          "min_inclusive": 25,
+          "max_inclusive": 25
+        },
+        "condition": {
+          "type": "lithostitched:offset",
+          "offset": [
+            0,
+            4,
+            0
+          ],
+          "condition": {
+            "type": "lithostitched:sample_noise_router",
+            "target": "final_density",
+            "max_inclusive": 0
+          }
+        }
+      },
+      {
+        "type": "lithostitched:grid",
+        "radius": 16,
+        "distance_between_points": 8,
+        "allowed_count": {
+          "min_inclusive": 25,
+          "max_inclusive": 25
+        },
+        "condition": {
+          "type": "lithostitched:offset",
+          "offset": [
+            0,
+            16,
+            0
+          ],
+          "condition": {
+            "type": "lithostitched:sample_noise_router",
+            "target": "final_density",
+            "max_inclusive": 0
+          }
+        }
+      }
+    ]
+  }
+}

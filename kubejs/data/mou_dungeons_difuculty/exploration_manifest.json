@@ -1,0 +1,750 @@
+{
+  "mods": {
+    "relics-1.21.1-0.10.7.8.jar": "024f63a0706a94fbb4dff5fb6534500817f72751a0e16577fe117e510b056e5c",
+    "rarcompat-1.21-0.9.7.jar": "fcbe35d8d6c44f72dcf467deb54c5fb9e5d6be725a79413f9f45354460553149",
+    "artifacts-neoforge-13.2.5.jar": "e36a929420a0a616abdb28f5bbbdb866a426aa3bb78d1b39bc1183927c101ce6",
+    "UndergroundBunkers-1.0.4-1.21.x-neoforge.jar": "d8da6e19612fe54b8784509847deeed693b76b69f442e9327b6a7c7523c4c0b8",
+    "DungeonsArise-1.21.1-2.1.68-release.jar": "7eee1eca7e3b2c6c1bede055934f391ae2e8349ffe33e106f451176d2cfcf0e4",
+    "HellishTrials-neoforge-1.0.5.jar": "7f28724652eedd275970455e37629758f7279bd3918a4f1d852676dcf392db63",
+    "lithostitched-1.8.1-neoforge-21.1.jar": "e0da669fa5facc61a09b9b7bae21b322993de1fcd1eb05787adffb7309598cca",
+    "structurify-neoforge-2.0.43+mc1.21.1.jar": "0ba60a53952b1ab413311cd1238ce46dd5ca2fd38a49e380c7a73e14609b1536"
+  },
+  "selected": [
+    {
+      "id": "fishing_hut",
+      "region": "afterdark",
+      "radius": 16,
+      "step": 8,
+      "max": 32,
+      "depth": 3,
+      "spacing": 64,
+      "separation": 36,
+      "frequency": 0.65
+    },
+    {
+      "id": "lighthouse",
+      "region": "starlight",
+      "radius": 24,
+      "step": 12,
+      "max": 40,
+      "depth": 7,
+      "spacing": 88,
+      "separation": 48,
+      "frequency": 0.6
+    },
+    {
+      "id": "abandoned_temple",
+      "region": "starlight",
+      "radius": 64,
+      "step": 16,
+      "max": 64,
+      "depth": 7,
+      "spacing": 88,
+      "separation": 48,
+      "frequency": 0.6
+    }
+  ],
+  "hellishStats": [
+    {
+      "template": "hellish_trials:nether_trial/nether_trial_corridor_0",
+      "size": [
+        22,
+        8,
+        19
+      ],
+      "vaults": 0,
+      "spawners": 0,
+      "containers": 0
+    },
+    {
+      "template": "hellish_trials:nether_trial/nether_trial_corridor_1",
+      "size": [
+        22,
+        8,
+        31
+      ],
+      "vaults": 0,
+      "spawners": 0,
+      "containers": 0
+    },
+    {
+      "template": "hellish_trials:nether_trial/nether_trial_corridor_2",
+      "size": [
+        22,
+        9,
+        19
+      ],
+      "vaults": 0,
+      "spawners": 0,
+      "containers": 0
+    },
+    {
+      "template": "hellish_trials:nether_trial/nether_trial_corridor_2_trap",
+      "size": [
+        22,
+        9,
+        19
+      ],
+      "vaults": 0,
+      "spawners": 0,
+      "containers": 0
+    },
+    {
+      "template": "hellish_trials:nether_trial/nether_trial_corridor_3",
+      "size": [
+        22,
+        9,
+        19
+      ],
+      "vaults": 0,
+      "spawners": 0,
+      "containers": 2
+    },
+    {
+      "template": "hellish_trials:nether_trial/nether_trial_corridor_4",
+      "size": [
+        15,
+        11,
+        15
+      ],
+      "vaults": 0,
+      "spawners": 0,
+      "containers": 1
+    },
+    {
+      "template": "hellish_trials:nether_trial/nether_trial_corridor_5",
+      "size": [
+        15,
+        11,
+        15
+      ],
+      "vaults": 0,
+      "spawners": 0,
+      "containers": 0
+    },
+    {
+      "template": "hellish_trials:nether_trial/nether_trial_corridor_6",
+      "size": [
+        16,
+        23,
+        15
+      ],
+      "vaults": 0,
+      "spawners": 0,
+      "containers": 0
+    },
+    {
+      "template": "hellish_trials:nether_trial/nether_trial_corridor_center_0",
+      "size": [
+        7,
+        8,
+        7
+      ],
+      "vaults": 0,
+      "spawners": 0,
+      "containers": 0
+    },
+    {
+      "template": "hellish_trials:nether_trial/nether_trial_corridor_center_1",
+      "size": [
+        7,
+        8,
+        7
+      ],
+      "vaults": 0,
+      "spawners": 0,
+      "containers": 0
+    },
+    {
+      "template": "hellish_trials:nether_trial/nether_trial_elevator_0",
+      "size": [
+        9,
+        54,
+        9
+      ],
+      "vaults": 0,
+      "spawners": 0,
+      "containers": 0
+    },
+    {
+      "template": "hellish_trials:nether_trial/nether_trial_main_0",
+      "size": [
+        71,
+        56,
+        71
+      ],
+      "vaults": 0,
+      "spawners": 0,
+      "containers": 2
+    },
+    {
+      "template": "hellish_trials:nether_trial/nether_trial_passage_0",
+      "size": [
+        6,
+        5,
+        5
+      ],
+      "vaults": 0,
+      "spawners": 0,
+      "containers": 1
+    },
+    {
+      "template": "hellish_trials:nether_trial/nether_trial_passage_1",
+      "size": [
+        6,
+        5,
+        5
+      ],
+      "vaults": 0,
+      "spawners": 0,
+      "containers": 0
+    },
+    {
+      "template": "hellish_trials:nether_trial/nether_trial_passage_2",
+      "size": [
+        6,
+        5,
+        5
+      ],
+      "vaults": 0,
+      "spawners": 0,
+      "containers": 0
+    },
+    {
+      "template": "hellish_trials:nether_trial/nether_trial_passage_3",
+      "size": [
+        15,
+        6,
+        13
+      ],
+      "vaults": 0,
+      "spawners": 0,
+      "containers": 0
+    },
+    {
+      "template": "hellish_trials:nether_trial/nether_trial_passage_terminator_0",
+      "size": [
+        1,
+        3,
+        3
+      ],
+      "vaults": 0,
+      "spawners": 0,
+      "containers": 0
+    },
+    {
+      "template": "hellish_trials:nether_trial/nether_trial_passage_terminator_1",
+      "size": [
+        1,
+        3,
+        3
+      ],
+      "vaults": 0,
+      "spawners": 0,
+      "containers": 0
+    },
+    {
+      "template": "hellish_trials:nether_trial/nether_trial_room_0",
+      "size": [
+        29,
+        20,
+        43
+      ],
+      "vaults": 0,
+      "spawners": 0,
+      "containers": 2
+    },
+    {
+      "template": "hellish_trials:nether_trial/nether_trial_room_1",
+      "size": [
+        29,
+        20,
+        43
+      ],
+      "vaults": 0,
+      "spawners": 0,
+      "containers": 1
+    },
+    {
+      "template": "hellish_trials:nether_trial/nether_trial_room_10",
+      "size": [
+        29,
+        23,
+        29
+      ],
+      "vaults": 0,
+      "spawners": 0,
+      "containers": 11
+    },
+    {
+      "template": "hellish_trials:nether_trial/nether_trial_room_2",
+      "size": [
+        39,
+        27,
+        43
+      ],
+      "vaults": 0,
+      "spawners": 0,
+      "containers": 5
+    },
+    {
+      "template": "hellish_trials:nether_trial/nether_trial_room_3",
+      "size": [
+        29,
+        27,
+        42
+      ],
+      "vaults": 0,
+      "spawners": 0,
+      "containers": 9
+    },
+    {
+      "template": "hellish_trials:nether_trial/nether_trial_room_4",
+      "size": [
+        31,
+        13,
+        23
+      ],
+      "vaults": 0,
+      "spawners": 0,
+      "containers": 1
+    },
+    {
+      "template": "hellish_trials:nether_trial/nether_trial_room_5",
+      "size": [
+        37,
+        24,
+        27
+      ],
+      "vaults": 0,
+      "spawners": 0,
+      "containers": 1
+    },
+    {
+      "template": "hellish_trials:nether_trial/nether_trial_room_6",
+      "size": [
+        17,
+        24,
+        36
+      ],
+      "vaults": 0,
+      "spawners": 0,
+      "containers": 1
+    },
+    {
+      "template": "hellish_trials:nether_trial/nether_trial_room_7",
+      "size": [
+        17,
+        44,
+        36
+      ],
+      "vaults": 0,
+      "spawners": 0,
+      "containers": 0
+    },
+    {
+      "template": "hellish_trials:nether_trial/nether_trial_room_8",
+      "size": [
+        29,
+        27,
+        29
+      ],
+      "vaults": 0,
+      "spawners": 0,
+      "containers": 4
+    },
+    {
+      "template": "hellish_trials:nether_trial/nether_trial_room_9",
+      "size": [
+        29,
+        23,
+        29
+      ],
+      "vaults": 0,
+      "spawners": 0,
+      "containers": 5
+    },
+    {
+      "template": "hellish_trials:nether_trial/nether_trial_small_room_0",
+      "size": [
+        14,
+        12,
+        16
+      ],
+      "vaults": 0,
+      "spawners": 0,
+      "containers": 1
+    },
+    {
+      "template": "hellish_trials:nether_trial/nether_trial_small_room_1",
+      "size": [
+        15,
+        11,
+        15
+      ],
+      "vaults": 0,
+      "spawners": 0,
+      "containers": 1
+    },
+    {
+      "template": "hellish_trials:nether_trial/nether_trial_small_room_2",
+      "size": [
+        15,
+        13,
+        15
+      ],
+      "vaults": 0,
+      "spawners": 0,
+      "containers": 0
+    },
+    {
+      "template": "hellish_trials:nether_trial/nether_trial_small_room_3",
+      "size": [
+        15,
+        11,
+        15
+      ],
+      "vaults": 0,
+      "spawners": 0,
+      "containers": 1
+    },
+    {
+      "template": "hellish_trials:nether_trial/nether_trial_small_room_4",
+      "size": [
+        15,
+        11,
+        15
+      ],
+      "vaults": 0,
+      "spawners": 0,
+      "containers": 1
+    },
+    {
+      "template": "hellish_trials:nether_trial/nether_trial_small_room_5",
+      "size": [
+        15,
+        11,
+        15
+      ],
+      "vaults": 0,
+      "spawners": 0,
+      "containers": 3
+    },
+    {
+      "template": "hellish_trials:nether_trial/nether_trial_spawner_0",
+      "size": [
+        3,
+        3,
+        3
+      ],
+      "vaults": 0,
+      "spawners": 1,
+      "containers": 0
+    },
+    {
+      "template": "hellish_trials:nether_trial/nether_trial_spawner_1",
+      "size": [
+        3,
+        3,
+        3
+      ],
+      "vaults": 0,
+      "spawners": 1,
+      "containers": 0
+    },
+    {
+      "template": "hellish_trials:nether_trial/nether_trial_spawner_2",
+      "size": [
+        3,
+        3,
+        3
+      ],
+      "vaults": 0,
+      "spawners": 1,
+      "containers": 0
+    },
+    {
+      "template": "hellish_trials:nether_trial/nether_trial_spawner_3",
+      "size": [
+        3,
+        3,
+        3
+      ],
+      "vaults": 0,
+      "spawners": 1,
+      "containers": 0
+    },
+    {
+      "template": "hellish_trials:nether_trial/nether_trial_spawner_4",
+      "size": [
+        3,
+        3,
+        3
+      ],
+      "vaults": 0,
+      "spawners": 1,
+      "containers": 0
+    },
+    {
+      "template": "hellish_trials:nether_trial/nether_trial_spawner_5",
+      "size": [
+        3,
+        3,
+        3
+      ],
+      "vaults": 0,
+      "spawners": 1,
+      "containers": 0
+    },
+    {
+      "template": "hellish_trials:nether_trial/nether_trial_spawner_6",
+      "size": [
+        3,
+        3,
+        3
+      ],
+      "vaults": 0,
+      "spawners": 1,
+      "containers": 0
+    },
+    {
+      "template": "hellish_trials:nether_trial/nether_trial_spawner_7",
+      "size": [
+        3,
+        3,
+        3
+      ],
+      "vaults": 0,
+      "spawners": 1,
+      "containers": 0
+    },
+    {
+      "template": "hellish_trials:nether_trial/nether_trial_terminator_0",
+      "size": [
+        1,
+        8,
+        7
+      ],
+      "vaults": 0,
+      "spawners": 0,
+      "containers": 0
+    },
+    {
+      "template": "hellish_trials:nether_trial/nether_trial_terminator_1",
+      "size": [
+        1,
+        8,
+        7
+      ],
+      "vaults": 0,
+      "spawners": 0,
+      "containers": 0
+    },
+    {
+      "template": "hellish_trials:nether_trial/nether_trial_vault_0_normal",
+      "size": [
+        1,
+        2,
+        1
+      ],
+      "vaults": 1,
+      "spawners": 0,
+      "containers": 0
+    },
+    {
+      "template": "hellish_trials:nether_trial/nether_trial_vault_1_ominous",
+      "size": [
+        1,
+        2,
+        1
+      ],
+      "vaults": 1,
+      "spawners": 0,
+      "containers": 0
+    }
+  ],
+  "generated": [
+    "config/dungeon_difficulty/difficulty_v2.json",
+    "config/structurify.json",
+    "kubejs/assets/mou_dungeons_difuculty/lang/en_us.json",
+    "kubejs/assets/mou_dungeons_difuculty/lang/ru_ru.json",
+    "kubejs/config/mou_structure_rewards.json",
+    "kubejs/data/dungeon_difficulty/loot_modifiers/local_scaling.json",
+    "kubejs/data/dungeons_arise/loot_table/chests/abandoned_temple/abandoned_temple_entrance.json",
+    "kubejs/data/dungeons_arise/loot_table/chests/abandoned_temple/abandoned_temple_map.json",
+    "kubejs/data/dungeons_arise/loot_table/chests/abandoned_temple/abandoned_temple_top.json",
+    "kubejs/data/dungeons_arise/loot_table/chests/fishing_hut/fishing_hut_barrels.json",
+    "kubejs/data/dungeons_arise/loot_table/chests/lighthouse/lighthouse_top.json",
+    "kubejs/data/dungeons_arise/worldgen/structure/abandoned_temple.json",
+    "kubejs/data/dungeons_arise/worldgen/structure/aviary.json",
+    "kubejs/data/dungeons_arise/worldgen/structure/bandit_towers.json",
+    "kubejs/data/dungeons_arise/worldgen/structure/bandit_village.json",
+    "kubejs/data/dungeons_arise/worldgen/structure/bathhouse.json",
+    "kubejs/data/dungeons_arise/worldgen/structure/ceryneian_hind.json",
+    "kubejs/data/dungeons_arise/worldgen/structure/coliseum.json",
+    "kubejs/data/dungeons_arise/worldgen/structure/fishing_hut.json",
+    "kubejs/data/dungeons_arise/worldgen/structure/foundry.json",
+    "kubejs/data/dungeons_arise/worldgen/structure/giant_mushroom.json",
+    "kubejs/data/dungeons_arise/worldgen/structure/greenwood_pub.json",
+    "kubejs/data/dungeons_arise/worldgen/structure/heavenly_challenger.json",
+    "kubejs/data/dungeons_arise/worldgen/structure/heavenly_conqueror.json",
+    "kubejs/data/dungeons_arise/worldgen/structure/heavenly_rider.json",
+    "kubejs/data/dungeons_arise/worldgen/structure/illager_campsite.json",
+    "kubejs/data/dungeons_arise/worldgen/structure/illager_corsair.json",
+    "kubejs/data/dungeons_arise/worldgen/structure/illager_fort.json",
+    "kubejs/data/dungeons_arise/worldgen/structure/illager_galley.json",
+    "kubejs/data/dungeons_arise/worldgen/structure/illager_windmill.json",
+    "kubejs/data/dungeons_arise/worldgen/structure/infested_temple.json",
+    "kubejs/data/dungeons_arise/worldgen/structure/jungle_tree_house.json",
+    "kubejs/data/dungeons_arise/worldgen/structure/keep_kayra.json",
+    "kubejs/data/dungeons_arise/worldgen/structure/kisegi_sanctuary.json",
+    "kubejs/data/dungeons_arise/worldgen/structure/lighthouse.json",
+    "kubejs/data/dungeons_arise/worldgen/structure/mechanical_nest.json",
+    "kubejs/data/dungeons_arise/worldgen/structure/merchant_campsite.json",
+    "kubejs/data/dungeons_arise/worldgen/structure/mining_complex.json",
+    "kubejs/data/dungeons_arise/worldgen/structure/mining_system.json",
+    "kubejs/data/dungeons_arise/worldgen/structure/monastery.json",
+    "kubejs/data/dungeons_arise/worldgen/structure/mushroom_house.json",
+    "kubejs/data/dungeons_arise/worldgen/structure/mushroom_mines.json",
+    "kubejs/data/dungeons_arise/worldgen/structure/mushroom_village.json",
+    "kubejs/data/dungeons_arise/worldgen/structure/plague_asylum.json",
+    "kubejs/data/dungeons_arise/worldgen/structure/scorched_mines.json",
+    "kubejs/data/dungeons_arise/worldgen/structure/shiraz_palace.json",
+    "kubejs/data/dungeons_arise/worldgen/structure/small_blimp.json",
+    "kubejs/data/dungeons_arise/worldgen/structure/thornborn_towers.json",
+    "kubejs/data/dungeons_arise/worldgen/structure/typhon.json",
+    "kubejs/data/dungeons_arise/worldgen/structure/undead_pirate_ship.json",
+    "kubejs/data/dungeons_arise/worldgen/structure/wishing_well.json",
+    "kubejs/data/dungeons_arise/worldgen/structure_set/major_structures.json",
+    "kubejs/data/dungeons_arise/worldgen/structure_set/minor_structures.json",
+    "kubejs/data/dungeons_arise/worldgen/template_pool/enigmatic/lighthouse/lighthouse_start.json",
+    "kubejs/data/dungeons_arise/worldgen/template_pool/enigmatic/lighthouse/lighthouse_tower.json",
+    "kubejs/data/dungeons_arise/worldgen/template_pool/fortified/abandoned_temple/abandoned_temple_deco.json",
+    "kubejs/data/dungeons_arise/worldgen/template_pool/fortified/abandoned_temple/abandoned_temple_roads.json",
+    "kubejs/data/dungeons_arise/worldgen/template_pool/fortified/abandoned_temple/abandoned_temple_start.json",
+    "kubejs/data/dungeons_arise/worldgen/template_pool/fortified/abandoned_temple/enemies.json",
+    "kubejs/data/dungeons_arise/worldgen/template_pool/prairie/fishing_hut/fishing_hut_main.json",
+    "kubejs/data/dungeons_arise/worldgen/template_pool/prairie/fishing_hut/fishing_hut_spawners.json",
+    "kubejs/data/hellish_trials/worldgen/structure/nether_trial.json",
+    "kubejs/data/hellish_trials/worldgen/template_pool/nether_trial/nether_trial_chambers.json",
+    "kubejs/data/hellish_trials/worldgen/template_pool/nether_trial/nether_trial_corridors.json",
+    "kubejs/data/hellish_trials/worldgen/template_pool/nether_trial/nether_trial_spawners.json",
+    "kubejs/data/hellish_trials/worldgen/template_pool/nether_trial/nether_trial_start.json",
+    "kubejs/data/hellish_trials/worldgen/template_pool/nether_trial/nether_trial_terminators.json",
+    "kubejs/data/hellish_trials/worldgen/template_pool/nether_trial/nether_trial_vaults.json",
+    "kubejs/data/lootintegrations/loot/loot_wda_easy.json",
+    "kubejs/data/lootintegrations/loot/loot_wda_nether.json",
+    "kubejs/data/lootintegrations/loot/loot_wda_village.json",
+    "kubejs/data/lootintegrations/loot/loot_wda_water.json",
+    "kubejs/data/mou_dungeons_difuculty/loot_table/exploration/chests/hellish_starlight.json",
+    "kubejs/data/mou_dungeons_difuculty/loot_table/exploration/materials/afterdark.json",
+    "kubejs/data/mou_dungeons_difuculty/loot_table/exploration/materials/starlight.json",
+    "kubejs/data/mou_dungeons_difuculty/loot_table/exploration/professions/afterdark.json",
+    "kubejs/data/mou_dungeons_difuculty/loot_table/exploration/professions/starlight.json",
+    "kubejs/data/mou_dungeons_difuculty/loot_table/exploration/relics/afterdark_common.json",
+    "kubejs/data/mou_dungeons_difuculty/loot_table/exploration/relics/afterdark_vault.json",
+    "kubejs/data/mou_dungeons_difuculty/loot_table/exploration/relics/starlight_common.json",
+    "kubejs/data/mou_dungeons_difuculty/loot_table/exploration/relics/starlight_vault.json",
+    "kubejs/data/mou_dungeons_difuculty/loot_table/exploration/spawners/starlight_normal.json",
+    "kubejs/data/mou_dungeons_difuculty/loot_table/exploration/spawners/starlight_ominous.json",
+    "kubejs/data/mou_dungeons_difuculty/loot_table/exploration/supplies/afterdark.json",
+    "kubejs/data/mou_dungeons_difuculty/loot_table/exploration/supplies/starlight.json",
+    "kubejs/data/mou_dungeons_difuculty/loot_table/exploration/vaults/afterdark_normal.json",
+    "kubejs/data/mou_dungeons_difuculty/loot_table/exploration/vaults/afterdark_ominous.json",
+    "kubejs/data/mou_dungeons_difuculty/loot_table/exploration/vaults/starlight_normal.json",
+    "kubejs/data/mou_dungeons_difuculty/loot_table/exploration/vaults/starlight_ominous.json",
+    "kubejs/data/mou_dungeons_difuculty/structure/exploration/bunker_cap.nbt",
+    "kubejs/data/mou_dungeons_difuculty/structure/exploration/bunker_shaft.nbt",
+    "kubejs/data/mou_dungeons_difuculty/tags/worldgen/biome/exploration_afterdark.json",
+    "kubejs/data/mou_dungeons_difuculty/tags/worldgen/biome/exploration_starlight.json",
+    "kubejs/data/mou_dungeons_difuculty/worldgen/processor_list/exploration/abandoned_temple.json",
+    "kubejs/data/mou_dungeons_difuculty/worldgen/processor_list/exploration/abandoned_temple/abandoned_temple/abandoned_road_0.json",
+    "kubejs/data/mou_dungeons_difuculty/worldgen/processor_list/exploration/abandoned_temple/abandoned_temple/abandoned_road_1.json",
+    "kubejs/data/mou_dungeons_difuculty/worldgen/processor_list/exploration/abandoned_temple/abandoned_temple/abandoned_road_entrance.json",
+    "kubejs/data/mou_dungeons_difuculty/worldgen/processor_list/exploration/abandoned_temple/abandoned_temple/abandoned_temple_0.json",
+    "kubejs/data/mou_dungeons_difuculty/worldgen/processor_list/exploration/abandoned_temple/abandoned_temple/abandoned_temple_1.json",
+    "kubejs/data/mou_dungeons_difuculty/worldgen/processor_list/exploration/abandoned_temple/abandoned_temple/abandoned_temple_deco_0.json",
+    "kubejs/data/mou_dungeons_difuculty/worldgen/processor_list/exploration/abandoned_temple/abandoned_temple/abandoned_temple_deco_1.json",
+    "kubejs/data/mou_dungeons_difuculty/worldgen/processor_list/exploration/abandoned_temple/abandoned_temple/abandoned_temple_deco_2.json",
+    "kubejs/data/mou_dungeons_difuculty/worldgen/processor_list/exploration/abandoned_temple/abandoned_temple/illusioner_normal_0.json",
+    "kubejs/data/mou_dungeons_difuculty/worldgen/processor_list/exploration/abandoned_temple/abandoned_temple/skeleton_armored_0.json",
+    "kubejs/data/mou_dungeons_difuculty/worldgen/processor_list/exploration/abandoned_temple/abandoned_temple/skeleton_armored_1.json",
+    "kubejs/data/mou_dungeons_difuculty/worldgen/processor_list/exploration/afterdark_vault_normal.json",
+    "kubejs/data/mou_dungeons_difuculty/worldgen/processor_list/exploration/afterdark_vault_ominous.json",
+    "kubejs/data/mou_dungeons_difuculty/worldgen/processor_list/exploration/bunker.json",
+    "kubejs/data/mou_dungeons_difuculty/worldgen/processor_list/exploration/fishing_hut.json",
+    "kubejs/data/mou_dungeons_difuculty/worldgen/processor_list/exploration/fishing_hut/fishing_hut/fishing_hut_main.json",
+    "kubejs/data/mou_dungeons_difuculty/worldgen/processor_list/exploration/fishing_hut/fishing_hut/fishing_hut_spawner_0.json",
+    "kubejs/data/mou_dungeons_difuculty/worldgen/processor_list/exploration/hellish/nether_trial/nether_trial_corridor_0.json",
+    "kubejs/data/mou_dungeons_difuculty/worldgen/processor_list/exploration/hellish/nether_trial/nether_trial_corridor_1.json",
+    "kubejs/data/mou_dungeons_difuculty/worldgen/processor_list/exploration/hellish/nether_trial/nether_trial_corridor_2.json",
+    "kubejs/data/mou_dungeons_difuculty/worldgen/processor_list/exploration/hellish/nether_trial/nether_trial_corridor_3.json",
+    "kubejs/data/mou_dungeons_difuculty/worldgen/processor_list/exploration/hellish/nether_trial/nether_trial_corridor_4.json",
+    "kubejs/data/mou_dungeons_difuculty/worldgen/processor_list/exploration/hellish/nether_trial/nether_trial_corridor_5.json",
+    "kubejs/data/mou_dungeons_difuculty/worldgen/processor_list/exploration/hellish/nether_trial/nether_trial_corridor_6.json",
+    "kubejs/data/mou_dungeons_difuculty/worldgen/processor_list/exploration/hellish/nether_trial/nether_trial_elevator_0.json",
+    "kubejs/data/mou_dungeons_difuculty/worldgen/processor_list/exploration/hellish/nether_trial/nether_trial_main_0.json",
+    "kubejs/data/mou_dungeons_difuculty/worldgen/processor_list/exploration/hellish/nether_trial/nether_trial_passage_0.json",
+    "kubejs/data/mou_dungeons_difuculty/worldgen/processor_list/exploration/hellish/nether_trial/nether_trial_passage_1.json",
+    "kubejs/data/mou_dungeons_difuculty/worldgen/processor_list/exploration/hellish/nether_trial/nether_trial_passage_2.json",
+    "kubejs/data/mou_dungeons_difuculty/worldgen/processor_list/exploration/hellish/nether_trial/nether_trial_passage_3.json",
+    "kubejs/data/mou_dungeons_difuculty/worldgen/processor_list/exploration/hellish/nether_trial/nether_trial_passage_terminator_0.json",
+    "kubejs/data/mou_dungeons_difuculty/worldgen/processor_list/exploration/hellish/nether_trial/nether_trial_passage_terminator_1.json",
+    "kubejs/data/mou_dungeons_difuculty/worldgen/processor_list/exploration/hellish/nether_trial/nether_trial_room_0.json",
+    "kubejs/data/mou_dungeons_difuculty/worldgen/processor_list/exploration/hellish/nether_trial/nether_trial_room_1.json",
+    "kubejs/data/mou_dungeons_difuculty/worldgen/processor_list/exploration/hellish/nether_trial/nether_trial_room_10.json",
+    "kubejs/data/mou_dungeons_difuculty/worldgen/processor_list/exploration/hellish/nether_trial/nether_trial_room_2.json",
+    "kubejs/data/mou_dungeons_difuculty/worldgen/processor_list/exploration/hellish/nether_trial/nether_trial_room_3.json",
+    "kubejs/data/mou_dungeons_difuculty/worldgen/processor_list/exploration/hellish/nether_trial/nether_trial_room_4.json",
+    "kubejs/data/mou_dungeons_difuculty/worldgen/processor_list/exploration/hellish/nether_trial/nether_trial_room_5.json",
+    "kubejs/data/mou_dungeons_difuculty/worldgen/processor_list/exploration/hellish/nether_trial/nether_trial_room_6.json",
+    "kubejs/data/mou_dungeons_difuculty/worldgen/processor_list/exploration/hellish/nether_trial/nether_trial_room_7.json",
+    "kubejs/data/mou_dungeons_difuculty/worldgen/processor_list/exploration/hellish/nether_trial/nether_trial_room_8.json",
+    "kubejs/data/mou_dungeons_difuculty/worldgen/processor_list/exploration/hellish/nether_trial/nether_trial_room_9.json",
+    "kubejs/data/mou_dungeons_difuculty/worldgen/processor_list/exploration/hellish/nether_trial/nether_trial_small_room_0.json",
+    "kubejs/data/mou_dungeons_difuculty/worldgen/processor_list/exploration/hellish/nether_trial/nether_trial_small_room_1.json",
+    "kubejs/data/mou_dungeons_difuculty/worldgen/processor_list/exploration/hellish/nether_trial/nether_trial_small_room_2.json",
+    "kubejs/data/mou_dungeons_difuculty/worldgen/processor_list/exploration/hellish/nether_trial/nether_trial_small_room_3.json",
+    "kubejs/data/mou_dungeons_difuculty/worldgen/processor_list/exploration/hellish/nether_trial/nether_trial_small_room_4.json",
+    "kubejs/data/mou_dungeons_difuculty/worldgen/processor_list/exploration/hellish/nether_trial/nether_trial_small_room_5.json",
+    "kubejs/data/mou_dungeons_difuculty/worldgen/processor_list/exploration/hellish/nether_trial/nether_trial_spawner_0.json",
+    "kubejs/data/mou_dungeons_difuculty/worldgen/processor_list/exploration/hellish/nether_trial/nether_trial_spawner_1.json",
+    "kubejs/data/mou_dungeons_difuculty/worldgen/processor_list/exploration/hellish/nether_trial/nether_trial_spawner_2.json",
+    "kubejs/data/mou_dungeons_difuculty/worldgen/processor_list/exploration/hellish/nether_trial/nether_trial_spawner_3.json",
+    "kubejs/data/mou_dungeons_difuculty/worldgen/processor_list/exploration/hellish/nether_trial/nether_trial_spawner_4.json",
+    "kubejs/data/mou_dungeons_difuculty/worldgen/processor_list/exploration/hellish/nether_trial/nether_trial_spawner_5.json",
+    "kubejs/data/mou_dungeons_difuculty/worldgen/processor_list/exploration/hellish/nether_trial/nether_trial_spawner_6.json",
+    "kubejs/data/mou_dungeons_difuculty/worldgen/processor_list/exploration/hellish/nether_trial/nether_trial_spawner_7.json",
+    "kubejs/data/mou_dungeons_difuculty/worldgen/processor_list/exploration/hellish/nether_trial/nether_trial_terminator_0.json",
+    "kubejs/data/mou_dungeons_difuculty/worldgen/processor_list/exploration/hellish/nether_trial/nether_trial_terminator_1.json",
+    "kubejs/data/mou_dungeons_difuculty/worldgen/processor_list/exploration/hellish/nether_trial/nether_trial_vault_0_normal.json",
+    "kubejs/data/mou_dungeons_difuculty/worldgen/processor_list/exploration/hellish/nether_trial/nether_trial_vault_1_ominous.json",
+    "kubejs/data/mou_dungeons_difuculty/worldgen/processor_list/exploration/lighthouse.json",
+    "kubejs/data/mou_dungeons_difuculty/worldgen/processor_list/exploration/lighthouse/lighthouse/lighthouse_part_1.json",
+    "kubejs/data/mou_dungeons_difuculty/worldgen/processor_list/exploration/lighthouse/lighthouse/lighthouse_part_2.json",
+    "kubejs/data/mou_dungeons_difuculty/worldgen/structure/starlight_trial_chambers.json",
+    "kubejs/data/mou_dungeons_difuculty/worldgen/structure_set/starlight_trial_chambers.json",
+    "kubejs/data/mou_dungeons_difuculty/worldgen/template_pool/exploration/bunker_cap.json",
+    "kubejs/data/mou_dungeons_difuculty/worldgen/template_pool/exploration/bunker_shaft.json",
+    "kubejs/data/mou_dungeons_difuculty/worldgen/template_pool/trials/afterdark/trial_chambers/reward/all.json",
+    "kubejs/data/mou_dungeons_difuculty/worldgen/template_pool/trials/afterdark/trial_chambers/reward/ominous_vault.json",
+    "kubejs/data/relics/loot_modifiers/relic_loot.json",
+    "kubejs/data/underground_bunkers/loot_table/chests/underground_bunker/underground_bunker_normal.json",
+    "kubejs/data/underground_bunkers/loot_table/chests/underground_bunker/underground_bunker_supply.json",
+    "kubejs/data/underground_bunkers/loot_table/chests/underground_bunker/underground_bunker_treasure.json",
+    "kubejs/data/underground_bunkers/worldgen/structure/underground_bunker.json",
+    "kubejs/data/underground_bunkers/worldgen/structure_set/minor_structures.json",
+    "kubejs/data/underground_bunkers/worldgen/template_pool/underground_bunker/underground_bunker_corridors.json",
+    "kubejs/data/underground_bunkers/worldgen/template_pool/underground_bunker/underground_bunker_passages.json",
+    "kubejs/data/underground_bunkers/worldgen/template_pool/underground_bunker/underground_bunker_spawners.json",
+    "kubejs/data/underground_bunkers/worldgen/template_pool/underground_bunker/underground_bunker_terminators.json"
+  ],
+  "notes": {
+    "hellishStructure": "mou_dungeons_difuculty:starlight_trial_chambers",
+    "nativeHellishDormant": true,
+    "ownedTemplates": [
+      "exploration/bunker_cap",
+      "exploration/bunker_shaft"
+    ]
+  }
+}

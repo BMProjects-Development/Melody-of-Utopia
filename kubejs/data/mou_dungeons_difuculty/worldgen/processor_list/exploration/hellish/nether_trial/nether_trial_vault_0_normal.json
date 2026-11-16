@@ -1,0 +1,321 @@
+{
+  "processors": [
+    {
+      "processor_type": "minecraft:rule",
+      "rules": [
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:quartz_block",
+            "probability": 0.3
+          },
+          "output_state": {
+            "Name": "minecraft:smooth_quartz"
+          }
+        },
+        {
+          "input_predicate": {
+            "block": "minecraft:quartz_block",
+            "predicate_type": "minecraft:random_block_match",
+            "probability": 0.2
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "minecraft:calcite"
+          }
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:nether_bricks",
+            "probability": 0.3
+          },
+          "output_state": {
+            "Name": "minecraft:cracked_nether_bricks"
+          }
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:cobbled_deepslate",
+            "probability": 0.05
+          },
+          "output_state": {
+            "Name": "minecraft:blackstone"
+          }
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:deepslate_tiles",
+            "probability": 0.1
+          },
+          "output_state": {
+            "Name": "minecraft:cobbled_deepslate"
+          }
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:blackstone",
+            "probability": 0.2
+          },
+          "output_state": {
+            "Name": "minecraft:polished_blackstone"
+          }
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:deepslate_bricks",
+            "probability": 0.1
+          },
+          "output_state": {
+            "Name": "minecraft:cobbled_deepslate"
+          }
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:black_terracotta",
+            "probability": 0.1
+          },
+          "output_state": {
+            "Name": "minecraft:blackstone"
+          }
+        }
+      ]
+    },
+    {
+      "processor_type": "minecraft:rule",
+      "rules": [
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "input_predicate": {
+            "predicate_type": "minecraft:block_match",
+            "block": "minecraft:magenta_glazed_terracotta"
+          },
+          "output_state": {
+            "Name": "minecraft:tnt"
+          }
+        }
+      ]
+    },
+    {
+      "processor_type": "minecraft:rule",
+      "rules": [
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "input_predicate": {
+            "predicate_type": "minecraft:block_match",
+            "block": "minecraft:decorated_pot"
+          },
+          "output_state": {
+            "Name": "minecraft:decorated_pot"
+          },
+          "block_entity_modifier": {
+            "type": "minecraft:append_loot",
+            "loot_table": "mou_dungeons_difuculty:pots/trial_starlight"
+          }
+        }
+      ]
+    },
+    {
+      "processor_type": "lithostitched:block_swap",
+      "blocks": {
+        "minecraft:nether_bricks": "eternal_starlight:polished_abysslate_bricks",
+        "minecraft:cracked_nether_bricks": "eternal_starlight:cracked_grimstone_bricks",
+        "minecraft:red_nether_bricks": "eternal_starlight:amaramber_bricks",
+        "minecraft:blackstone": "eternal_starlight:grimstone",
+        "minecraft:polished_blackstone": "eternal_starlight:polished_grimstone",
+        "minecraft:polished_blackstone_bricks": "eternal_starlight:grimstone_bricks",
+        "minecraft:cracked_polished_blackstone_bricks": "eternal_starlight:cracked_grimstone_bricks",
+        "minecraft:gilded_blackstone": "eternal_starlight:glowing_grimstone",
+        "minecraft:netherrack": "eternal_starlight:grimstone",
+        "minecraft:polished_diorite": "eternal_starlight:polished_grimstone",
+        "minecraft:diorite": "eternal_starlight:cobbled_grimstone",
+        "minecraft:cobblestone": "eternal_starlight:cobbled_grimstone",
+        "minecraft:mossy_cobblestone": "eternal_starlight:cobbled_grimstone",
+        "minecraft:stone_bricks": "eternal_starlight:grimstone_bricks",
+        "minecraft:cracked_stone_bricks": "eternal_starlight:cracked_grimstone_bricks",
+        "minecraft:polished_deepslate": "eternal_starlight:polished_grimstone",
+        "minecraft:deepslate_bricks": "eternal_starlight:polished_abysslate_bricks",
+        "minecraft:deepslate_tiles": "eternal_starlight:grimstone_tiles",
+        "minecraft:cobbled_deepslate": "eternal_starlight:cobbled_grimstone",
+        "minecraft:tuff": "eternal_starlight:grimstone",
+        "minecraft:chiseled_polished_blackstone": "eternal_starlight:chiseled_grimstone",
+        "minecraft:chiseled_deepslate": "eternal_starlight:chiseled_polished_abysslate",
+        "minecraft:nether_brick_stairs": "eternal_starlight:polished_abysslate_brick_stairs",
+        "minecraft:nether_brick_slab": "eternal_starlight:polished_abysslate_brick_slab",
+        "minecraft:nether_brick_wall": "eternal_starlight:polished_abysslate_brick_wall",
+        "minecraft:red_nether_brick_stairs": "eternal_starlight:amaramber_brick_stairs",
+        "minecraft:red_nether_brick_slab": "eternal_starlight:amaramber_brick_slab",
+        "minecraft:red_nether_brick_wall": "eternal_starlight:amaramber_brick_wall",
+        "minecraft:polished_blackstone_brick_stairs": "eternal_starlight:grimstone_brick_stairs",
+        "minecraft:polished_blackstone_brick_slab": "eternal_starlight:grimstone_brick_slab",
+        "minecraft:polished_blackstone_brick_wall": "eternal_starlight:grimstone_brick_wall",
+        "minecraft:deepslate_brick_stairs": "eternal_starlight:polished_abysslate_brick_stairs",
+        "minecraft:deepslate_brick_slab": "eternal_starlight:polished_abysslate_brick_slab",
+        "minecraft:deepslate_brick_wall": "eternal_starlight:polished_abysslate_brick_wall",
+        "minecraft:deepslate_tile_stairs": "eternal_starlight:grimstone_tile_stairs",
+        "minecraft:deepslate_tile_slab": "eternal_starlight:grimstone_tile_slab",
+        "minecraft:deepslate_tile_wall": "eternal_starlight:grimstone_tile_wall",
+        "minecraft:stone_brick_stairs": "eternal_starlight:grimstone_brick_stairs",
+        "minecraft:stone_brick_slab": "eternal_starlight:grimstone_brick_slab",
+        "minecraft:stone_brick_wall": "eternal_starlight:grimstone_brick_wall",
+        "minecraft:cobblestone_stairs": "eternal_starlight:cobbled_grimstone_stairs",
+        "minecraft:cobblestone_slab": "eternal_starlight:cobbled_grimstone_slab",
+        "minecraft:cobblestone_wall": "eternal_starlight:cobbled_grimstone_wall",
+        "minecraft:polished_diorite_stairs": "eternal_starlight:polished_grimstone_stairs",
+        "minecraft:polished_diorite_slab": "eternal_starlight:polished_grimstone_slab",
+        "minecraft:diorite_stairs": "eternal_starlight:cobbled_grimstone_stairs",
+        "minecraft:diorite_slab": "eternal_starlight:cobbled_grimstone_slab",
+        "minecraft:diorite_wall": "eternal_starlight:cobbled_grimstone_wall",
+        "minecraft:oak_planks": "eternal_starlight:lunar_planks",
+        "minecraft:oak_stairs": "eternal_starlight:lunar_stairs",
+        "minecraft:oak_slab": "eternal_starlight:lunar_slab",
+        "minecraft:oak_fence": "eternal_starlight:lunar_fence",
+        "minecraft:oak_fence_gate": "eternal_starlight:lunar_fence_gate",
+        "minecraft:oak_door": "eternal_starlight:lunar_door",
+        "minecraft:oak_trapdoor": "eternal_starlight:lunar_trapdoor",
+        "minecraft:oak_log": "eternal_starlight:lunar_log",
+        "minecraft:oak_wood": "eternal_starlight:lunar_wood",
+        "minecraft:spruce_planks": "eternal_starlight:lunar_planks",
+        "minecraft:spruce_stairs": "eternal_starlight:lunar_stairs",
+        "minecraft:spruce_slab": "eternal_starlight:lunar_slab",
+        "minecraft:spruce_fence": "eternal_starlight:lunar_fence",
+        "minecraft:spruce_fence_gate": "eternal_starlight:lunar_fence_gate",
+        "minecraft:spruce_door": "eternal_starlight:lunar_door",
+        "minecraft:spruce_trapdoor": "eternal_starlight:lunar_trapdoor",
+        "minecraft:spruce_log": "eternal_starlight:lunar_log",
+        "minecraft:spruce_wood": "eternal_starlight:lunar_wood",
+        "minecraft:birch_planks": "eternal_starlight:lunar_planks",
+        "minecraft:birch_stairs": "eternal_starlight:lunar_stairs",
+        "minecraft:birch_slab": "eternal_starlight:lunar_slab",
+        "minecraft:birch_fence": "eternal_starlight:lunar_fence",
+        "minecraft:birch_fence_gate": "eternal_starlight:lunar_fence_gate",
+        "minecraft:birch_door": "eternal_starlight:lunar_door",
+        "minecraft:birch_trapdoor": "eternal_starlight:lunar_trapdoor",
+        "minecraft:birch_log": "eternal_starlight:lunar_log",
+        "minecraft:birch_wood": "eternal_starlight:lunar_wood",
+        "minecraft:jungle_planks": "eternal_starlight:lunar_planks",
+        "minecraft:jungle_stairs": "eternal_starlight:lunar_stairs",
+        "minecraft:jungle_slab": "eternal_starlight:lunar_slab",
+        "minecraft:jungle_fence": "eternal_starlight:lunar_fence",
+        "minecraft:jungle_fence_gate": "eternal_starlight:lunar_fence_gate",
+        "minecraft:jungle_door": "eternal_starlight:lunar_door",
+        "minecraft:jungle_trapdoor": "eternal_starlight:lunar_trapdoor",
+        "minecraft:jungle_log": "eternal_starlight:lunar_log",
+        "minecraft:jungle_wood": "eternal_starlight:lunar_wood",
+        "minecraft:dark_oak_planks": "eternal_starlight:lunar_planks",
+        "minecraft:dark_oak_stairs": "eternal_starlight:lunar_stairs",
+        "minecraft:dark_oak_slab": "eternal_starlight:lunar_slab",
+        "minecraft:dark_oak_fence": "eternal_starlight:lunar_fence",
+        "minecraft:dark_oak_fence_gate": "eternal_starlight:lunar_fence_gate",
+        "minecraft:dark_oak_door": "eternal_starlight:lunar_door",
+        "minecraft:dark_oak_trapdoor": "eternal_starlight:lunar_trapdoor",
+        "minecraft:dark_oak_log": "eternal_starlight:lunar_log",
+        "minecraft:dark_oak_wood": "eternal_starlight:lunar_wood",
+        "minecraft:acacia_planks": "eternal_starlight:lunar_planks",
+        "minecraft:acacia_stairs": "eternal_starlight:lunar_stairs",
+        "minecraft:acacia_slab": "eternal_starlight:lunar_slab",
+        "minecraft:acacia_fence": "eternal_starlight:lunar_fence",
+        "minecraft:acacia_fence_gate": "eternal_starlight:lunar_fence_gate",
+        "minecraft:acacia_door": "eternal_starlight:lunar_door",
+        "minecraft:acacia_trapdoor": "eternal_starlight:lunar_trapdoor",
+        "minecraft:acacia_log": "eternal_starlight:lunar_log",
+        "minecraft:acacia_wood": "eternal_starlight:lunar_wood",
+        "minecraft:cherry_planks": "eternal_starlight:lunar_planks",
+        "minecraft:cherry_stairs": "eternal_starlight:lunar_stairs",
+        "minecraft:cherry_slab": "eternal_starlight:lunar_slab",
+        "minecraft:cherry_fence": "eternal_starlight:lunar_fence",
+        "minecraft:cherry_fence_gate": "eternal_starlight:lunar_fence_gate",
+        "minecraft:cherry_door": "eternal_starlight:lunar_door",
+        "minecraft:cherry_trapdoor": "eternal_starlight:lunar_trapdoor",
+        "minecraft:cherry_log": "eternal_starlight:lunar_log",
+        "minecraft:cherry_wood": "eternal_starlight:lunar_wood",
+        "minecraft:crimson_planks": "eternal_starlight:lunar_planks",
+        "minecraft:crimson_stairs": "eternal_starlight:lunar_stairs",
+        "minecraft:crimson_slab": "eternal_starlight:lunar_slab",
+        "minecraft:crimson_fence": "eternal_starlight:lunar_fence",
+        "minecraft:crimson_fence_gate": "eternal_starlight:lunar_fence_gate",
+        "minecraft:crimson_door": "eternal_starlight:lunar_door",
+        "minecraft:crimson_trapdoor": "eternal_starlight:lunar_trapdoor"
+      }
+    },
+    {
+      "processor_type": "minecraft:rule",
+      "rules": [
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:blockstate_match",
+            "block_state": {
+              "Properties": {
+                "ominous": "false",
+                "facing": "north",
+                "vault_state": "inactive"
+              },
+              "Name": "minecraft:vault"
+            }
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Properties": {
+              "ominous": "false",
+              "facing": "north",
+              "vault_state": "inactive"
+            },
+            "Name": "minecraft:vault"
+          },
+          "block_entity_modifier": {
+            "type": "minecraft:append_static",
+            "data": {
+              "config": {
+                "key_item": {
+                  "id": "minecraft:trial_key",
+                  "count": 1,
+                  "components": {
+                    "minecraft:custom_data": {
+                      "mou_trial_dimension": "starlight"
+                    },
+                    "minecraft:item_name": "{\"translate\":\"item.mou_dungeons_difuculty.starlight_normal_trial_key\"}"
+                  }
+                },
+                "loot_table": "mou_dungeons_difuculty:exploration/vaults/starlight_normal"
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

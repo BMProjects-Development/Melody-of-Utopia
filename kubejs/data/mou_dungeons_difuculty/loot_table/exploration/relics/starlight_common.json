@@ -1,0 +1,40 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "relics:magic_mirror",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "relics:aqua_walker",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "relics:amphibian_boot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "relics:ice_skates",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "relics:leather_belt",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "relics:jellyfish_necklace",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

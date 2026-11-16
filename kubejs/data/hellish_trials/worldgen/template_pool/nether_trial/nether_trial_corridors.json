@@ -1,0 +1,114 @@
+{
+  "name": "hellish_trials:nether_trial/nether_trial_corridors",
+  "fallback": "hellish_trials:nether_trial/nether_trial_terminators",
+  "elements": [
+    {
+      "weight": 4,
+      "element": {
+        "location": "hellish_trials:nether_trial/nether_trial_corridor_0",
+        "processors": "mou_dungeons_difuculty:exploration/hellish/nether_trial/nether_trial_corridor_0",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 4,
+      "element": {
+        "location": "hellish_trials:nether_trial/nether_trial_corridor_1",
+        "processors": "mou_dungeons_difuculty:exploration/hellish/nether_trial/nether_trial_corridor_1",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 4,
+      "element": {
+        "location": "hellish_trials:nether_trial/nether_trial_corridor_2",
+        "processors": "mou_dungeons_difuculty:exploration/hellish/nether_trial/nether_trial_corridor_2",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "location": "hellish_trials:nether_trial/nether_trial_corridor_3",
+        "processors": "mou_dungeons_difuculty:exploration/hellish/nether_trial/nether_trial_corridor_3",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 4,
+      "element": {
+        "location": "hellish_trials:nether_trial/nether_trial_corridor_4",
+        "processors": "mou_dungeons_difuculty:exploration/hellish/nether_trial/nether_trial_corridor_4",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 4,
+      "element": {
+        "location": "hellish_trials:nether_trial/nether_trial_corridor_5",
+        "processors": "mou_dungeons_difuculty:exploration/hellish/nether_trial/nether_trial_corridor_5",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "location": "hellish_trials:nether_trial/nether_trial_corridor_6",
+        "processors": "mou_dungeons_difuculty:exploration/hellish/nether_trial/nether_trial_corridor_6",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 3,
+      "element": {
+        "location": "hellish_trials:nether_trial/nether_trial_room_7",
+        "processors": "mou_dungeons_difuculty:exploration/hellish/nether_trial/nether_trial_room_7",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 3,
+      "element": {
+        "location": "hellish_trials:nether_trial/nether_trial_room_8",
+        "processors": "mou_dungeons_difuculty:exploration/hellish/nether_trial/nether_trial_room_8",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 3,
+      "element": {
+        "location": "hellish_trials:nether_trial/nether_trial_room_9",
+        "processors": "mou_dungeons_difuculty:exploration/hellish/nether_trial/nether_trial_room_9",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 3,
+      "element": {
+        "location": "hellish_trials:nether_trial/nether_trial_room_10",
+        "processors": "mou_dungeons_difuculty:exploration/hellish/nether_trial/nether_trial_room_10",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 4,
+      "element": {
+        "location": "hellish_trials:nether_trial/nether_trial_elevator_0",
+        "processors": "mou_dungeons_difuculty:exploration/hellish/nether_trial/nether_trial_elevator_0",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    }
+  ]
+}

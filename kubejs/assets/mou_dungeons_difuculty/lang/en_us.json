@@ -21,5 +21,7 @@
   "message.mou_dungeons_difuculty.danger.2": "II · Dangerous — stay alert",
   "message.mou_dungeons_difuculty.danger.3": "III · Deadly — mistakes cost dearly",
   "message.mou_dungeons_difuculty.danger.4": "IV · Nightmare — there is still time to retreat",
-  "message.mou_dungeons_difuculty.danger.5": "V · Extreme — hope fades"
+  "message.mou_dungeons_difuculty.danger.5": "V · Extreme — hope fades",
+  "item.mou_dungeons_difuculty.starlight_normal_trial_key": "Starlight Trial Key",
+  "item.mou_dungeons_difuculty.starlight_ominous_trial_key": "Ominous Starlight Trial Key"
 }

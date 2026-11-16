@@ -1,0 +1,37 @@
+{
+  "type": "lithostitched:delegating",
+  "delegate": {
+    "type": "lithostitched:jigsaw",
+    "start_pool": "dungeons_arise:enigmatic/lighthouse/lighthouse_start",
+    "size": 7,
+    "biomes": "#mou_dungeons_difuculty:exploration_starlight",
+    "spawn_overrides": {},
+    "max_distance_from_center": 40,
+    "step": "surface_structures",
+    "start_height": {
+      "absolute": 0
+    },
+    "use_expansion_hack": false,
+    "liquid_settings": "ignore_waterlogging",
+    "start_projection": "OCEAN_FLOOR_WG",
+    "terrain_adaptation": "beard_thin"
+  },
+  "spawn_condition": {
+    "type": "lithostitched:grid",
+    "radius": 24,
+    "distance_between_points": 12,
+    "allowed_count": {
+      "min_inclusive": 25,
+      "max_inclusive": 25
+    },
+    "condition": {
+      "type": "lithostitched:height_filter",
+      "range_type": "heightmap_relative",
+      "heightmap": "OCEAN_FLOOR_WG",
+      "permitted_range": {
+        "min_inclusive": -4,
+        "max_inclusive": 4
+      }
+    }
+  }
+}

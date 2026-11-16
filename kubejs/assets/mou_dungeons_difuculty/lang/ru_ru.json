@@ -21,5 +21,7 @@
   "message.mou_dungeons_difuculty.danger.2": "II · Опасная — будьте начеку",
   "message.mou_dungeons_difuculty.danger.3": "III · Смертельная — цена ошибки растёт",
   "message.mou_dungeons_difuculty.danger.4": "IV · Кошмарная — отступить ещё не поздно",
-  "message.mou_dungeons_difuculty.danger.5": "V · Запредельная — надежда гаснет"
+  "message.mou_dungeons_difuculty.danger.5": "V · Запредельная — надежда гаснет",
+  "item.mou_dungeons_difuculty.starlight_normal_trial_key": "Ключ звёздных испытаний",
+  "item.mou_dungeons_difuculty.starlight_ominous_trial_key": "Зловещий ключ звёздных испытаний"
 }

@@ -1,0 +1,55 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "relics:enders_hand",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "relics:blazing_flask",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "relics:elytra_booster",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "relics:chorus_inhibitor",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "relics:roller_skates",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "relics:space_dissector",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "relics:phantom_boot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "relics:springy_boot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "relics:infinity_ham",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

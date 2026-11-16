@@ -1,147 +1,69 @@
 {
-  "type": "minecraft:jigsaw",
-  "biomes": "#mou_dungeons_difuculty:starlight_trials",
-  "dimension_padding": 10,
-  "liquid_settings": "ignore_waterlogging",
-  "max_distance_from_center": 116,
-  "pool_aliases": [
-    {
-      "type": "minecraft:random_group",
-      "groups": [
-        {
-          "data": [
-            {
-              "type": "minecraft:direct",
-              "alias": "mou_dungeons_difuculty:trials/starlight/trial_chambers/spawner/contents/ranged",
-              "target": "mou_dungeons_difuculty:trials/starlight/trial_chambers/spawner/ranged/skeleton"
-            },
-            {
-              "type": "minecraft:direct",
-              "alias": "mou_dungeons_difuculty:trials/starlight/trial_chambers/spawner/contents/slow_ranged",
-              "target": "mou_dungeons_difuculty:trials/starlight/trial_chambers/spawner/slow_ranged/skeleton"
-            }
-          ],
-          "weight": 1
-        },
-        {
-          "data": [
-            {
-              "type": "minecraft:direct",
-              "alias": "mou_dungeons_difuculty:trials/starlight/trial_chambers/spawner/contents/ranged",
-              "target": "mou_dungeons_difuculty:trials/starlight/trial_chambers/spawner/ranged/stray"
-            },
-            {
-              "type": "minecraft:direct",
-              "alias": "mou_dungeons_difuculty:trials/starlight/trial_chambers/spawner/contents/slow_ranged",
-              "target": "mou_dungeons_difuculty:trials/starlight/trial_chambers/spawner/slow_ranged/stray"
-            }
-          ],
-          "weight": 1
-        },
-        {
-          "data": [
-            {
-              "type": "minecraft:direct",
-              "alias": "mou_dungeons_difuculty:trials/starlight/trial_chambers/spawner/contents/ranged",
-              "target": "mou_dungeons_difuculty:trials/starlight/trial_chambers/spawner/ranged/poison_skeleton"
-            },
-            {
-              "type": "minecraft:direct",
-              "alias": "mou_dungeons_difuculty:trials/starlight/trial_chambers/spawner/contents/slow_ranged",
-              "target": "mou_dungeons_difuculty:trials/starlight/trial_chambers/spawner/slow_ranged/poison_skeleton"
-            }
-          ],
-          "weight": 1
-        }
-      ]
+  "type": "lithostitched:delegating",
+  "delegate": {
+    "type": "lithostitched:jigsaw",
+    "terrain_adaptation": "encapsulate",
+    "start_pool": "hellish_trials:nether_trial/nether_trial_start",
+    "start_jigsaw_name": "hellish_trials:start",
+    "size": 6,
+    "biomes": "#mou_dungeons_difuculty:exploration_starlight",
+    "spawn_overrides": {
+      "monster": {
+        "bounding_box": "piece",
+        "spawns": []
+      },
+      "ambient": {
+        "bounding_box": "piece",
+        "spawns": []
+      }
     },
-    {
-      "type": "minecraft:random",
-      "alias": "mou_dungeons_difuculty:trials/starlight/trial_chambers/spawner/contents/melee",
-      "targets": [
-        {
-          "data": "mou_dungeons_difuculty:trials/starlight/trial_chambers/spawner/melee/zombie",
-          "weight": 1
-        },
-        {
-          "data": "mou_dungeons_difuculty:trials/starlight/trial_chambers/spawner/melee/husk",
-          "weight": 1
-        },
-        {
-          "data": "mou_dungeons_difuculty:trials/starlight/trial_chambers/spawner/melee/spider",
-          "weight": 1
-        }
-      ]
+    "max_distance_from_center": {
+      "horizontal": 110,
+      "vertical": 64
     },
-    {
-      "type": "minecraft:random",
-      "alias": "mou_dungeons_difuculty:trials/starlight/trial_chambers/spawner/contents/small_melee",
-      "targets": [
-        {
-          "data": "mou_dungeons_difuculty:trials/starlight/trial_chambers/spawner/small_melee/slime",
-          "weight": 1
-        },
-        {
-          "data": "mou_dungeons_difuculty:trials/starlight/trial_chambers/spawner/small_melee/cave_spider",
-          "weight": 1
-        },
-        {
-          "data": "mou_dungeons_difuculty:trials/starlight/trial_chambers/spawner/small_melee/silverfish",
-          "weight": 1
-        },
-        {
-          "data": "mou_dungeons_difuculty:trials/starlight/trial_chambers/spawner/small_melee/baby_zombie",
-          "weight": 1
-        }
-      ]
-    }
-  ],
-  "size": 20,
-  "spawn_overrides": {
-    "ambient": {
-      "bounding_box": "piece",
-      "spawns": []
+    "step": "underground_structures",
+    "start_height": {
+      "type": "minecraft:uniform",
+      "min_inclusive": {
+        "absolute": -44
+      },
+      "max_inclusive": {
+        "absolute": -28
+      }
     },
-    "axolotls": {
-      "bounding_box": "piece",
-      "spawns": []
-    },
-    "creature": {
-      "bounding_box": "piece",
-      "spawns": []
-    },
-    "misc": {
-      "bounding_box": "piece",
-      "spawns": []
-    },
-    "monster": {
-      "bounding_box": "piece",
-      "spawns": []
-    },
-    "underground_water_creature": {
-      "bounding_box": "piece",
-      "spawns": []
-    },
-    "water_ambient": {
-      "bounding_box": "piece",
-      "spawns": []
-    },
-    "water_creature": {
-      "bounding_box": "piece",
-      "spawns": []
-    }
+    "use_expansion_hack": false,
+    "liquid_settings": "ignore_waterlogging",
+    "dimension_padding": 16
   },
-  "start_height": {
-    "type": "minecraft:uniform",
-    "min_inclusive": {
-      "absolute": -40
-    },
-    "max_inclusive": {
-      "absolute": -20
-    }
-  },
-  "start_pool": "mou_dungeons_difuculty:trials/starlight/trial_chambers/chamber/end",
-  "step": "underground_structures",
-  "terrain_adaptation": "encapsulate",
-  "use_expansion_hack": false
+  "spawn_condition": {
+    "type": "lithostitched:all_of",
+    "conditions": [
+      {
+        "type": "lithostitched:height_filter",
+        "range_type": "absolute",
+        "permitted_range": {
+          "min_inclusive": -48,
+          "max_inclusive": -20
+        }
+      },
+      {
+        "type": "lithostitched:grid",
+        "radius": 112,
+        "distance_between_points": 28,
+        "allowed_count": {
+          "min_inclusive": 81,
+          "max_inclusive": 81
+        },
+        "condition": {
+          "type": "lithostitched:height_filter",
+          "range_type": "heightmap_relative",
+          "heightmap": "OCEAN_FLOOR_WG",
+          "permitted_range": {
+            "min_inclusive": -180,
+            "max_inclusive": -70
+          }
+        }
+      }
+    ]
+  }
 }

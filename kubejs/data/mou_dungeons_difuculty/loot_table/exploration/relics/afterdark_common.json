@@ -1,0 +1,40 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "relics:bastion_ring",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "relics:magma_walker",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "relics:ice_breaker",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "relics:wool_mitten",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "relics:hunter_belt",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "relics:drowned_belt",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

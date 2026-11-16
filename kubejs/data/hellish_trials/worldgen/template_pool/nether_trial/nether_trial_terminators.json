@@ -1,0 +1,42 @@
+{
+  "name": "hellish_trials:nether_trial/nether_trial_terminators",
+  "fallback": "hellish_trials:nether_trial/nether_trial_terminators",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "location": "hellish_trials:nether_trial/nether_trial_terminator_0",
+        "processors": "mou_dungeons_difuculty:exploration/hellish/nether_trial/nether_trial_terminator_0",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "location": "hellish_trials:nether_trial/nether_trial_terminator_1",
+        "processors": "mou_dungeons_difuculty:exploration/hellish/nether_trial/nether_trial_terminator_1",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "location": "hellish_trials:nether_trial/nether_trial_passage_terminator_0",
+        "processors": "mou_dungeons_difuculty:exploration/hellish/nether_trial/nether_trial_passage_terminator_0",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "location": "hellish_trials:nether_trial/nether_trial_passage_terminator_1",
+        "processors": "mou_dungeons_difuculty:exploration/hellish/nether_trial/nether_trial_passage_terminator_1",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    }
+  ]
+}

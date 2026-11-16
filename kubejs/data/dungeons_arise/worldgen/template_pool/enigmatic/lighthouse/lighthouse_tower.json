@@ -1,0 +1,24 @@
+{
+  "name": "dungeons_arise:enigmatic/lighthouse/lighthouse_tower",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "location": "dungeons_arise:lighthouse/lighthouse_part_1",
+        "processors": "mou_dungeons_difuculty:exploration/lighthouse/lighthouse/lighthouse_part_1",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "location": "dungeons_arise:lighthouse/lighthouse_part_2",
+        "processors": "mou_dungeons_difuculty:exploration/lighthouse/lighthouse/lighthouse_part_2",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "hellish_trials:nether_trial/nether_trial_vaults",
+  "fallback": "hellish_trials:nether_trial/nether_trial_vaults",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "location": "hellish_trials:nether_trial/nether_trial_vault_0_normal",
+        "processors": "mou_dungeons_difuculty:exploration/hellish/nether_trial/nether_trial_vault_0_normal",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "location": "hellish_trials:nether_trial/nether_trial_vault_1_ominous",
+        "processors": "mou_dungeons_difuculty:exploration/hellish/nether_trial/nether_trial_vault_1_ominous",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    }
+  ]
+}

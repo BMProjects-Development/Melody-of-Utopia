@@ -31,7 +31,9 @@
         "minecraft:chests/trial_chambers/intersection_barrel",
         "minecraft:chests/trial_chambers/reward",
         "minecraft:chests/trial_chambers/reward_ominous",
-        "minecraft:chests/trial_chambers/supply"
+        "minecraft:chests/trial_chambers/supply",
+        "mou_dungeons_difuculty:exploration/vaults/afterdark_normal",
+        "mou_dungeons_difuculty:exploration/vaults/afterdark_ominous"
       ]
     },
     "eternal_starlight:starlight": {
@@ -62,7 +64,9 @@
         "minecraft:chests/trial_chambers/intersection_barrel",
         "minecraft:chests/trial_chambers/reward",
         "minecraft:chests/trial_chambers/reward_ominous",
-        "minecraft:chests/trial_chambers/supply"
+        "minecraft:chests/trial_chambers/supply",
+        "mou_dungeons_difuculty:exploration/vaults/starlight_normal",
+        "mou_dungeons_difuculty:exploration/vaults/starlight_ominous"
       ]
     }
   },
@@ -1173,5 +1177,141 @@
         0.12
       ]
     }
+  },
+  "relics": {
+    "description": "Generated loot tables: run node tools/exploration/build.cjs after editing. Chances are per eligible container/unlock, never per item roll.",
+    "pools": {
+      "afterdark": {
+        "common": [
+          "bastion_ring",
+          "magma_walker",
+          "ice_breaker",
+          "wool_mitten",
+          "hunter_belt",
+          "drowned_belt"
+        ],
+        "vault": [
+          "rage_glove",
+          "reflection_necklace",
+          "holy_locket",
+          "shadow_glaive",
+          "midnight_robe",
+          "spore_sack"
+        ]
+      },
+      "starlight": {
+        "common": [
+          "magic_mirror",
+          "aqua_walker",
+          "amphibian_boot",
+          "ice_skates",
+          "leather_belt",
+          "jellyfish_necklace"
+        ],
+        "vault": [
+          "enders_hand",
+          "blazing_flask",
+          "elytra_booster",
+          "chorus_inhibitor",
+          "roller_skates",
+          "space_dissector",
+          "phantom_boot",
+          "springy_boot",
+          "infinity_ham"
+        ]
+      }
+    },
+    "chances": {
+      "bunker_treasure": 0.004,
+      "fishing_barrel": 0.01,
+      "lighthouse_top": 0.04,
+      "temple_top": 0.06,
+      "vault_normal": 0.15,
+      "vault_ominous": 0.32
+    },
+    "professions": {
+      "afterdark": [
+        {
+          "id": "farm_and_charm:barley_seeds",
+          "weight": 8,
+          "min": 1,
+          "max": 3
+        },
+        {
+          "id": "farm_and_charm:oat_seeds",
+          "weight": 8,
+          "min": 1,
+          "max": 3
+        },
+        {
+          "id": "caupona:walnut",
+          "weight": 5,
+          "min": 1,
+          "max": 3
+        },
+        {
+          "id": "caupona:silphium",
+          "weight": 3,
+          "min": 1,
+          "max": 2
+        },
+        {
+          "id": "ecologics:coconut_slice",
+          "weight": 5,
+          "min": 1,
+          "max": 3
+        },
+        {
+          "id": "minecraft:string",
+          "weight": 8,
+          "min": 2,
+          "max": 5
+        }
+      ],
+      "starlight": [
+        {
+          "id": "eternal_starlight:crinoa_seeds",
+          "weight": 8,
+          "min": 1,
+          "max": 3
+        },
+        {
+          "id": "eternal_starlight:nocturnal_millet_seeds",
+          "weight": 8,
+          "min": 1,
+          "max": 3
+        },
+        {
+          "id": "eternal_starlight:pungency_fruit_seeds",
+          "weight": 5,
+          "min": 1,
+          "max": 2
+        },
+        {
+          "id": "eternal_starlight:cooked_luminofish",
+          "weight": 6,
+          "min": 1,
+          "max": 2
+        },
+        {
+          "id": "caupona:walnut",
+          "weight": 5,
+          "min": 1,
+          "max": 3
+        },
+        {
+          "id": "farm_and_charm:lettuce_seeds",
+          "weight": 6,
+          "min": 1,
+          "max": 3
+        }
+      ]
+    }
+  },
+  "vaultTables": {
+    "mou_dungeons_difuculty:exploration/vaults/afterdark_normal": "normal",
+    "mou_dungeons_difuculty:exploration/vaults/afterdark_ominous": "ominous",
+    "mou_dungeons_difuculty:exploration/vaults/starlight_normal": "normal",
+    "mou_dungeons_difuculty:exploration/vaults/starlight_ominous": "ominous"
   }
 }
