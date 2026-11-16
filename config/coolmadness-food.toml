@@ -654,3 +654,5 @@
 	"ytech:dried_salmon" = 0.6 # голод 4, сытость 4.0
 	"ytech:dried_venison" = 0.85 # голод 5, сытость 7.0
 	"ytech:venison" = 0.25 # голод 2, сытость 1.2
+
+	"relics:infinity_ham" = 0 # голод 0, сытость 0.0
