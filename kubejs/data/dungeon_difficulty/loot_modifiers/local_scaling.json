@@ -181,6 +181,42 @@
             {
               "condition": "neoforge:loot_table_id",
               "loot_table_id": "mou_dungeons_difuculty:exploration/vaults/starlight_ominous"
+            },
+            {
+              "condition": "neoforge:loot_table_id",
+              "loot_table_id": "underground_bunkers:chests/underground_bunker/underground_bunker_supply"
+            },
+            {
+              "condition": "neoforge:loot_table_id",
+              "loot_table_id": "underground_bunkers:chests/underground_bunker/underground_bunker_normal"
+            },
+            {
+              "condition": "neoforge:loot_table_id",
+              "loot_table_id": "underground_bunkers:chests/underground_bunker/underground_bunker_treasure"
+            },
+            {
+              "condition": "neoforge:loot_table_id",
+              "loot_table_id": "dungeons_arise:chests/fishing_hut/fishing_hut_barrels"
+            },
+            {
+              "condition": "neoforge:loot_table_id",
+              "loot_table_id": "dungeons_arise:chests/lighthouse/lighthouse_top"
+            },
+            {
+              "condition": "neoforge:loot_table_id",
+              "loot_table_id": "dungeons_arise:chests/abandoned_temple/abandoned_temple_entrance"
+            },
+            {
+              "condition": "neoforge:loot_table_id",
+              "loot_table_id": "dungeons_arise:chests/abandoned_temple/abandoned_temple_map"
+            },
+            {
+              "condition": "neoforge:loot_table_id",
+              "loot_table_id": "dungeons_arise:chests/abandoned_temple/abandoned_temple_top"
+            },
+            {
+              "condition": "neoforge:loot_table_id",
+              "loot_table_id": "mou_dungeons_difuculty:exploration/chests/hellish_starlight"
             }
           ]
         }

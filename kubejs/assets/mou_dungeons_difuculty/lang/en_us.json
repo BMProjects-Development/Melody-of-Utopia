@@ -23,5 +23,9 @@
   "message.mou_dungeons_difuculty.danger.4": "IV · Nightmare — there is still time to retreat",
   "message.mou_dungeons_difuculty.danger.5": "V · Extreme — hope fades",
   "item.mou_dungeons_difuculty.starlight_normal_trial_key": "Starlight Trial Key",
-  "item.mou_dungeons_difuculty.starlight_ominous_trial_key": "Ominous Starlight Trial Key"
+  "item.mou_dungeons_difuculty.starlight_ominous_trial_key": "Ominous Starlight Trial Key",
+  "structure.underground_bunkers.underground_bunker": "Abandoned Bunker",
+  "structure.dungeons_arise.fishing_hut": "Abandoned Fishing Hut",
+  "structure.dungeons_arise.lighthouse": "Ancient Lighthouse",
+  "structure.dungeons_arise.abandoned_temple": "Abandoned Temple"
 }

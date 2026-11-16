@@ -563,6 +563,21 @@
       "containers": 0
     }
   ],
+  "workbenches": {
+    "structures": 21,
+    "pools": 142,
+    "templates": 525,
+    "blacklistedIds": 76,
+    "sourceCounts": {
+      "minecraft:crafting_table": 23,
+      "minecraft:cartography_table": 1,
+      "minecraft:stonecutter": 1,
+      "minecraft:grindstone": 15,
+      "minecraft:chipped_anvil": 2,
+      "biomeswevegone:fir_crafting_table": 4
+    },
+    "sourcePositions": 46
+  },
   "generated": [
     "config/dungeon_difficulty/difficulty_v2.json",
     "config/structurify.json",
@@ -636,6 +651,8 @@
     "kubejs/data/lootintegrations/loot/loot_wda_nether.json",
     "kubejs/data/lootintegrations/loot/loot_wda_village.json",
     "kubejs/data/lootintegrations/loot/loot_wda_water.json",
+    "kubejs/data/mou_dungeons_difuculty/lang/en_us.json",
+    "kubejs/data/mou_dungeons_difuculty/lithostitched/worldgen_modifier/no_workbenches.json",
     "kubejs/data/mou_dungeons_difuculty/loot_table/exploration/chests/hellish_starlight.json",
     "kubejs/data/mou_dungeons_difuculty/loot_table/exploration/materials/afterdark.json",
     "kubejs/data/mou_dungeons_difuculty/loot_table/exploration/materials/starlight.json",
@@ -655,8 +672,12 @@
     "kubejs/data/mou_dungeons_difuculty/loot_table/exploration/vaults/starlight_ominous.json",
     "kubejs/data/mou_dungeons_difuculty/structure/exploration/bunker_cap.nbt",
     "kubejs/data/mou_dungeons_difuculty/structure/exploration/bunker_shaft.nbt",
+    "kubejs/data/mou_dungeons_difuculty/tags/block/structure_workbenches.json",
     "kubejs/data/mou_dungeons_difuculty/tags/worldgen/biome/exploration_afterdark.json",
     "kubejs/data/mou_dungeons_difuculty/tags/worldgen/biome/exploration_starlight.json",
+    "kubejs/data/mou_dungeons_difuculty/tags/worldgen/biome/workbench_filter_dimensions.json",
+    "kubejs/data/mou_dungeons_difuculty/tags/worldgen/structure/random_difficulty_afterdark.json",
+    "kubejs/data/mou_dungeons_difuculty/tags/worldgen/structure/random_difficulty_starlight.json",
     "kubejs/data/mou_dungeons_difuculty/worldgen/processor_list/exploration/abandoned_temple.json",
     "kubejs/data/mou_dungeons_difuculty/worldgen/processor_list/exploration/abandoned_temple/abandoned_temple/abandoned_road_0.json",
     "kubejs/data/mou_dungeons_difuculty/worldgen/processor_list/exploration/abandoned_temple/abandoned_temple/abandoned_road_1.json",
@@ -722,6 +743,7 @@
     "kubejs/data/mou_dungeons_difuculty/worldgen/processor_list/exploration/lighthouse.json",
     "kubejs/data/mou_dungeons_difuculty/worldgen/processor_list/exploration/lighthouse/lighthouse/lighthouse_part_1.json",
     "kubejs/data/mou_dungeons_difuculty/worldgen/processor_list/exploration/lighthouse/lighthouse/lighthouse_part_2.json",
+    "kubejs/data/mou_dungeons_difuculty/worldgen/processor_list/exploration/no_workbenches.json",
     "kubejs/data/mou_dungeons_difuculty/worldgen/structure/starlight_trial_chambers.json",
     "kubejs/data/mou_dungeons_difuculty/worldgen/structure_set/starlight_trial_chambers.json",
     "kubejs/data/mou_dungeons_difuculty/worldgen/template_pool/exploration/bunker_cap.json",
@@ -737,7 +759,8 @@
     "kubejs/data/underground_bunkers/worldgen/template_pool/underground_bunker/underground_bunker_corridors.json",
     "kubejs/data/underground_bunkers/worldgen/template_pool/underground_bunker/underground_bunker_passages.json",
     "kubejs/data/underground_bunkers/worldgen/template_pool/underground_bunker/underground_bunker_spawners.json",
-    "kubejs/data/underground_bunkers/worldgen/template_pool/underground_bunker/underground_bunker_terminators.json"
+    "kubejs/data/underground_bunkers/worldgen/template_pool/underground_bunker/underground_bunker_terminators.json",
+    "kubejs/startup_scripts/mou_structure_difficulty.js"
   ],
   "notes": {
     "hellishStructure": "mou_dungeons_difuculty:starlight_trial_chambers",

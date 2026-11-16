@@ -15,7 +15,9 @@
       "mou_dungeons_difuculty:afterdark_old_experiment_house",
       "mou_dungeons_difuculty:afterdark_old_adventure_guild",
       "mou_dungeons_difuculty:afterdark_barrow",
-      "mou_dungeons_difuculty:afterdark_trial_chambers"
+      "mou_dungeons_difuculty:afterdark_trial_chambers",
+      "underground_bunkers:underground_bunker",
+      "dungeons_arise:fishing_hut"
     ],
     "eternal_starlight:starlight": [
       "eternal_starlight:stranghoul_den",
@@ -26,7 +28,9 @@
       "mou_dungeons_difuculty:starlight_illusioner_training_grounds",
       "mou_dungeons_difuculty:starlight_aspen_manor_1",
       "mou_dungeons_difuculty:starlight_aspen_manor_2",
-      "mou_dungeons_difuculty:starlight_trial_chambers"
+      "mou_dungeons_difuculty:starlight_trial_chambers",
+      "dungeons_arise:lighthouse",
+      "dungeons_arise:abandoned_temple"
     ]
   }
   let resolutionErrorReported = false

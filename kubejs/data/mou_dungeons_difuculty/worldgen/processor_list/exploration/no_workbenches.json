@@ -1,0 +1,44 @@
+{
+  "processors": [
+    {
+      "processor_type": "lithostitched:condition",
+      "if_true": {
+        "type": "lithostitched:matching_blocks",
+        "blocks": "#mou_dungeons_difuculty:structure_workbenches",
+        "match_type": "input"
+      },
+      "then": [
+        {
+          "processor_type": "lithostitched:condition",
+          "if_true": {
+            "type": "lithostitched:matching_biomes",
+            "biomes": "#mou_dungeons_difuculty:workbench_filter_dimensions",
+            "position": "block"
+          },
+          "then": [
+            {
+              "processor_type": "minecraft:rule",
+              "rules": [
+                {
+                  "input_predicate": {
+                    "predicate_type": "minecraft:tag_match",
+                    "tag": "mou_dungeons_difuculty:structure_workbenches"
+                  },
+                  "location_predicate": {
+                    "predicate_type": "minecraft:always_true"
+                  },
+                  "output_state": {
+                    "Name": "minecraft:air"
+                  },
+                  "block_entity_modifier": {
+                    "type": "minecraft:clear"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
