@@ -578,6 +578,10 @@
     },
     "sourcePositions": 46
   },
+  "starlightMaterials": {
+    "pools": 85,
+    "materials": 570
+  },
   "generated": [
     "config/dungeon_difficulty/difficulty_v2.json",
     "config/structurify.json",
@@ -653,6 +657,7 @@
     "kubejs/data/lootintegrations/loot/loot_wda_water.json",
     "kubejs/data/mou_dungeons_difuculty/lang/en_us.json",
     "kubejs/data/mou_dungeons_difuculty/lithostitched/worldgen_modifier/no_workbenches.json",
+    "kubejs/data/mou_dungeons_difuculty/lithostitched/worldgen_modifier/starlight_materials.json",
     "kubejs/data/mou_dungeons_difuculty/loot_table/exploration/chests/hellish_starlight.json",
     "kubejs/data/mou_dungeons_difuculty/loot_table/exploration/materials/afterdark.json",
     "kubejs/data/mou_dungeons_difuculty/loot_table/exploration/materials/starlight.json",
@@ -675,6 +680,7 @@
     "kubejs/data/mou_dungeons_difuculty/tags/block/structure_workbenches.json",
     "kubejs/data/mou_dungeons_difuculty/tags/worldgen/biome/exploration_afterdark.json",
     "kubejs/data/mou_dungeons_difuculty/tags/worldgen/biome/exploration_starlight.json",
+    "kubejs/data/mou_dungeons_difuculty/tags/worldgen/biome/materials_starlight.json",
     "kubejs/data/mou_dungeons_difuculty/tags/worldgen/biome/workbench_filter_dimensions.json",
     "kubejs/data/mou_dungeons_difuculty/tags/worldgen/structure/random_difficulty_afterdark.json",
     "kubejs/data/mou_dungeons_difuculty/tags/worldgen/structure/random_difficulty_starlight.json",
@@ -744,6 +750,7 @@
     "kubejs/data/mou_dungeons_difuculty/worldgen/processor_list/exploration/lighthouse/lighthouse/lighthouse_part_1.json",
     "kubejs/data/mou_dungeons_difuculty/worldgen/processor_list/exploration/lighthouse/lighthouse/lighthouse_part_2.json",
     "kubejs/data/mou_dungeons_difuculty/worldgen/processor_list/exploration/no_workbenches.json",
+    "kubejs/data/mou_dungeons_difuculty/worldgen/processor_list/exploration/starlight_materials.json",
     "kubejs/data/mou_dungeons_difuculty/worldgen/structure/starlight_trial_chambers.json",
     "kubejs/data/mou_dungeons_difuculty/worldgen/structure_set/starlight_trial_chambers.json",
     "kubejs/data/mou_dungeons_difuculty/worldgen/template_pool/exploration/bunker_cap.json",
