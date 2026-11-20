@@ -171,6 +171,8 @@
 		"Enable Not tempted animals" = false
 		#Enhanced AI: Animals.Enable Animal scared attack. Make animals fight back or be scared by players. Use the entity type tag enhancedai:animal/scared_attack/can_be_neutral, enhancedai:animal/scared_attack/can_be_hostile, and enhancedai:animal/scared_attack/can_be_scared_by_players to add/remove animals.
 		"Enable Animal scared attack" = false
+		#Enhanced AI: Animals.Enable Bee hive navigation. Makes bees less prone to wander away from their hive and get lost.
+		"Enable Bee hive navigation" = true
 
 		[level_1.Animals."Animals panic"]
 			#Enhanced AI: Animals.Animals panic.Flee range. Range at which an animal alerts other animals to panic/attack.
@@ -227,6 +229,16 @@
 			Knockback = 0.5
 			#Enhanced AI: Animals.Animal scared attack.Knockback size based. Animals' knockback attribute will be increased/decreased based on the size of the mob.
 			"Knockback size based" = true
+
+		[level_1.Animals."Bee hive navigation"]
+			#Enhanced AI: Animals.Bee hive navigation.Wander home distance. When wandering, bees farther than this distance from their hive will wander towards it. Vanilla is 22. Lower values keep bees closer to their hive. Should be lower than 'Hive Forget Distance'.
+			# Default: 12
+			# Range: 1 ~ 64
+			"Wander home distance" = 12
+			#Enhanced AI: Animals.Bee hive navigation.Hive forget distance. Bees farther than this distance from their hive forget about it. Vanilla is 32. Bees also forget about their hive if its chunk is not loaded. Higher values might load more chunks.
+			# Default: 48
+			# Range: 16 ~ 64
+			"Hive forget distance" = 48
 
 	[level_1.Creepers]
 		#Enhanced AI: Creepers.Enable Tnt like creepers. Creepers will ignite when they take explosion damage. Only entity types in the enhancedai:creeper/tnt_like tag will be affected by this feature.
@@ -557,6 +569,10 @@
 			#Enhanced AI: Mobs.Climbing.Ladder climb chance.  Default: 1.0
 			# Range: 0.0 ~ 1.0
 			"Ladder climb chance" = 0.0
+			#Enhanced AI: Mobs.Climbing.Climbable search radius. Horizontal radius in which mobs look for a ladder or similar block to reach a target that's higher up and can't be reached.
+			# Default: 8
+			# Range: 1 ~ 16
+			"Climbable search radius" = 8
 
 		[level_1.Mobs.Spawning]
 			#Enhanced AI: Mobs.Spawning.Monsters despawning distance. How far away from any player monsters will instantly despawn? Vanilla is 128. Reducing this makes mobs more crowded around players.
@@ -1098,6 +1114,10 @@
 		"Enable Villager alert protectors" = true
 		#Enhanced AI: Villagers.Enable Villager attacking. Make villagers fight back. Use the enhancedai:villager/can_attack type tag to add more villagers, only works with entities that extend vanilla Villagers. Attack damage can't be changed via config due to limitation so use mods like Mobs Properties Randomness to change the damage. Base damage is 4.
 		"Enable Villager attacking" = true
+		#Enhanced AI: Villagers.Enable Villager eat to heal. Wounded villagers eat food from their inventory to heal when they are not in danger. Use the enhancedai:villager/eats_to_heal entity type tag to add more villagers, only works with entities that extend vanilla Villagers. Use the enhancedai:villager/healing_food item tag to change the food they can eat.
+		"Enable Villager eat to heal" = true
+		#Enhanced AI: Villagers.Enable Villager golem repair. Smiths walk to nearby damaged iron golems and repair them when no enemy is around, and badly damaged golems walk to the closest smith. Use the enhancedai:can_repair_golems villager profession tag to change which professions repair, the enhancedai:villager/can_repair_golems entity type tag to add more villagers (only works with entities that extend vanilla Villagers) and the enhancedai:villager/repairable_golems entity type tag to add more golems.
+		"Enable Villager golem repair" = true
 
 		[level_1.Villagers."Villager alert protectors"]
 			#Enhanced AI: Villagers.Villager alert protectors.Alert range.  Default: 40
@@ -1115,6 +1135,68 @@
 			# Default: 0.4
 			# Range: 0.0 ~ 4.0
 			"Speed multiplier" = 0.4
+
+		[level_1.Villagers."Villager eat to heal"]
+			#Enhanced AI: Villagers.Villager eat to heal.Health threshold. Villagers eat only when their health is below this percentage of max health
+			# Default: 0.75
+			# Range: 0.0 ~ 1.0
+			"Health threshold" = 0.75
+			#Enhanced AI: Villagers.Villager eat to heal.Heal multiplier. Health healed by a meal is the food's nutrition multiplied by this value
+			# Default: 1.0
+			# Range: 0.0 ~ 1.7976931348623157E308
+			"Heal multiplier" = 1.0
+			#Enhanced AI: Villagers.Villager eat to heal.Meal cooldown. Ticks between two meals of the same villager
+			# Default: 600
+			# Range: > 0
+			"Meal cooldown" = 600
+			#Enhanced AI: Villagers.Villager eat to heal.Min food points to keep. Villagers won't eat if that would bring the food points in their inventory below this value. Food points are what villagers use to breed (bread is worth 4, carrots, potatoes and beetroots 1).
+			# Default: 0
+			# Range: > 0
+			"Min food points to keep" = 0
+
+		[level_1.Villagers."Villager golem repair"]
+			#Enhanced AI: Villagers.Villager golem repair.Health threshold. Golems are repaired only when their health is below this percentage of max health
+			# Default: 0.75
+			# Range: 0.0 ~ 1.0
+			"Health threshold" = 0.75
+			#Enhanced AI: Villagers.Villager golem repair.Repair amount. Health restored by a repair
+			# Default: 25.0
+			# Range: 0.0 ~ 1.7976931348623157E308
+			"Repair amount" = 25.0
+			#Enhanced AI: Villagers.Villager golem repair.Repair cooldown. Ticks between two repairs of the same villager
+			# Default: 40
+			# Range: > 0
+			"Repair cooldown" = 40
+			#Enhanced AI: Villagers.Villager golem repair.Repair radius. How many blocks away villagers look for golems to repair. Can't go over 16, the range at which villagers see other entities.
+			# Default: 16
+			# Range: 1 ~ 16
+			"Repair radius" = 16
+			#Enhanced AI: Villagers.Villager golem repair.Enemy check radius. Golems are not repaired if an enemy is within this many blocks of the villager or of the golem, even if not visible. Can't go over 13, otherwise enemies near the golem would be out of the villager's sensing range when it's repairing.
+			# Default: 10
+			# Range: 0 ~ 13
+			"Enemy check radius" = 10
+			#Enhanced AI: Villagers.Villager golem repair.Repair activities. Villagers repair golems only while doing one of these activities. Adding activities like panic or rest makes them repair in situations this feature is meant to exclude.
+			"Repair activities" = ["minecraft:work", "minecraft:idle", "minecraft:meet"]
+			#Enhanced AI: Villagers.Villager golem repair.Repair player created golems. If true, golems built by players are repaired too
+			"Repair player created golems" = true
+			#Enhanced AI: Villagers.Villager golem repair.Golems seek repair. If true, badly damaged golems that aren't fighting walk to the closest villager able to repair them and wait there
+			"Golems seek repair" = true
+			#Enhanced AI: Villagers.Villager golem repair.Seek health threshold. Golems look for a villager to repair them only when their health is below this percentage of max health
+			# Default: 0.5
+			# Range: 0.0 ~ 1.0
+			"Seek health threshold" = 0.5
+			#Enhanced AI: Villagers.Villager golem repair.Seek radius. How many blocks away golems look for a villager able to repair them
+			# Default: 24
+			# Range: > 1
+			"Seek radius" = 24
+			#Enhanced AI: Villagers.Villager golem repair.Seek speed. Movement speed multiplier of golems walking to a villager
+			# Default: 0.8
+			# Range: 0.0 ~ 1.7976931348623157E308
+			"Seek speed" = 0.8
+			#Enhanced AI: Villagers.Villager golem repair.Seek retry cooldown. Ticks a golem waits before looking for a villager again after giving up
+			# Default: 600
+			# Range: > 0
+			"Seek retry cooldown" = 600
 
 	[level_1.Bugs]
 		#Enhanced AI: Bugs.Enable Silverfish merge with stone. Let them swarm. This also changes the Merge With stone goal to have 1.5 seconds cooldown before trying to merge, to prevent them from instantly getting into stone without having the chance to target someone.
@@ -1516,6 +1598,8 @@
 		"Enable Not tempted animals" = false
 		#Enhanced AI: Animals.Enable Animal scared attack. Make animals fight back or be scared by players. Use the entity type tag enhancedai:animal/scared_attack/can_be_neutral, enhancedai:animal/scared_attack/can_be_hostile, and enhancedai:animal/scared_attack/can_be_scared_by_players to add/remove animals.
 		"Enable Animal scared attack" = false
+		#Enhanced AI: Animals.Enable Bee hive navigation. Makes bees less prone to wander away from their hive and get lost.
+		"Enable Bee hive navigation" = true
 
 		[level_2.Animals."Animals panic"]
 			#Enhanced AI: Animals.Animals panic.Flee range. Range at which an animal alerts other animals to panic/attack.
@@ -1572,6 +1656,16 @@
 			Knockback = 0.5
 			#Enhanced AI: Animals.Animal scared attack.Knockback size based. Animals' knockback attribute will be increased/decreased based on the size of the mob.
 			"Knockback size based" = true
+
+		[level_2.Animals."Bee hive navigation"]
+			#Enhanced AI: Animals.Bee hive navigation.Wander home distance. When wandering, bees farther than this distance from their hive will wander towards it. Vanilla is 22. Lower values keep bees closer to their hive. Should be lower than 'Hive Forget Distance'.
+			# Default: 12
+			# Range: 1 ~ 64
+			"Wander home distance" = 12
+			#Enhanced AI: Animals.Bee hive navigation.Hive forget distance. Bees farther than this distance from their hive forget about it. Vanilla is 32. Bees also forget about their hive if its chunk is not loaded. Higher values might load more chunks.
+			# Default: 48
+			# Range: 16 ~ 64
+			"Hive forget distance" = 48
 
 	[level_2.Creepers]
 		#Enhanced AI: Creepers.Enable Tnt like creepers. Creepers will ignite when they take explosion damage. Only entity types in the enhancedai:creeper/tnt_like tag will be affected by this feature.
@@ -1902,6 +1996,10 @@
 			#Enhanced AI: Mobs.Climbing.Ladder climb chance.  Default: 1.0
 			# Range: 0.0 ~ 1.0
 			"Ladder climb chance" = 0.0
+			#Enhanced AI: Mobs.Climbing.Climbable search radius. Horizontal radius in which mobs look for a ladder or similar block to reach a target that's higher up and can't be reached.
+			# Default: 8
+			# Range: 1 ~ 16
+			"Climbable search radius" = 8
 
 		[level_2.Mobs.Spawning]
 			#Enhanced AI: Mobs.Spawning.Monsters despawning distance. How far away from any player monsters will instantly despawn? Vanilla is 128. Reducing this makes mobs more crowded around players.
@@ -2443,6 +2541,10 @@
 		"Enable Villager alert protectors" = true
 		#Enhanced AI: Villagers.Enable Villager attacking. Make villagers fight back. Use the enhancedai:villager/can_attack type tag to add more villagers, only works with entities that extend vanilla Villagers. Attack damage can't be changed via config due to limitation so use mods like Mobs Properties Randomness to change the damage. Base damage is 4.
 		"Enable Villager attacking" = true
+		#Enhanced AI: Villagers.Enable Villager eat to heal. Wounded villagers eat food from their inventory to heal when they are not in danger. Use the enhancedai:villager/eats_to_heal entity type tag to add more villagers, only works with entities that extend vanilla Villagers. Use the enhancedai:villager/healing_food item tag to change the food they can eat.
+		"Enable Villager eat to heal" = true
+		#Enhanced AI: Villagers.Enable Villager golem repair. Smiths walk to nearby damaged iron golems and repair them when no enemy is around, and badly damaged golems walk to the closest smith. Use the enhancedai:can_repair_golems villager profession tag to change which professions repair, the enhancedai:villager/can_repair_golems entity type tag to add more villagers (only works with entities that extend vanilla Villagers) and the enhancedai:villager/repairable_golems entity type tag to add more golems.
+		"Enable Villager golem repair" = true
 
 		[level_2.Villagers."Villager alert protectors"]
 			#Enhanced AI: Villagers.Villager alert protectors.Alert range.  Default: 40
@@ -2460,6 +2562,68 @@
 			# Default: 0.4
 			# Range: 0.0 ~ 4.0
 			"Speed multiplier" = 0.4
+
+		[level_2.Villagers."Villager eat to heal"]
+			#Enhanced AI: Villagers.Villager eat to heal.Health threshold. Villagers eat only when their health is below this percentage of max health
+			# Default: 0.75
+			# Range: 0.0 ~ 1.0
+			"Health threshold" = 0.75
+			#Enhanced AI: Villagers.Villager eat to heal.Heal multiplier. Health healed by a meal is the food's nutrition multiplied by this value
+			# Default: 1.0
+			# Range: 0.0 ~ 1.7976931348623157E308
+			"Heal multiplier" = 1.0
+			#Enhanced AI: Villagers.Villager eat to heal.Meal cooldown. Ticks between two meals of the same villager
+			# Default: 600
+			# Range: > 0
+			"Meal cooldown" = 600
+			#Enhanced AI: Villagers.Villager eat to heal.Min food points to keep. Villagers won't eat if that would bring the food points in their inventory below this value. Food points are what villagers use to breed (bread is worth 4, carrots, potatoes and beetroots 1).
+			# Default: 0
+			# Range: > 0
+			"Min food points to keep" = 0
+
+		[level_2.Villagers."Villager golem repair"]
+			#Enhanced AI: Villagers.Villager golem repair.Health threshold. Golems are repaired only when their health is below this percentage of max health
+			# Default: 0.75
+			# Range: 0.0 ~ 1.0
+			"Health threshold" = 0.75
+			#Enhanced AI: Villagers.Villager golem repair.Repair amount. Health restored by a repair
+			# Default: 25.0
+			# Range: 0.0 ~ 1.7976931348623157E308
+			"Repair amount" = 25.0
+			#Enhanced AI: Villagers.Villager golem repair.Repair cooldown. Ticks between two repairs of the same villager
+			# Default: 40
+			# Range: > 0
+			"Repair cooldown" = 40
+			#Enhanced AI: Villagers.Villager golem repair.Repair radius. How many blocks away villagers look for golems to repair. Can't go over 16, the range at which villagers see other entities.
+			# Default: 16
+			# Range: 1 ~ 16
+			"Repair radius" = 16
+			#Enhanced AI: Villagers.Villager golem repair.Enemy check radius. Golems are not repaired if an enemy is within this many blocks of the villager or of the golem, even if not visible. Can't go over 13, otherwise enemies near the golem would be out of the villager's sensing range when it's repairing.
+			# Default: 10
+			# Range: 0 ~ 13
+			"Enemy check radius" = 10
+			#Enhanced AI: Villagers.Villager golem repair.Repair activities. Villagers repair golems only while doing one of these activities. Adding activities like panic or rest makes them repair in situations this feature is meant to exclude.
+			"Repair activities" = ["minecraft:work", "minecraft:idle", "minecraft:meet"]
+			#Enhanced AI: Villagers.Villager golem repair.Repair player created golems. If true, golems built by players are repaired too
+			"Repair player created golems" = true
+			#Enhanced AI: Villagers.Villager golem repair.Golems seek repair. If true, badly damaged golems that aren't fighting walk to the closest villager able to repair them and wait there
+			"Golems seek repair" = true
+			#Enhanced AI: Villagers.Villager golem repair.Seek health threshold. Golems look for a villager to repair them only when their health is below this percentage of max health
+			# Default: 0.5
+			# Range: 0.0 ~ 1.0
+			"Seek health threshold" = 0.5
+			#Enhanced AI: Villagers.Villager golem repair.Seek radius. How many blocks away golems look for a villager able to repair them
+			# Default: 24
+			# Range: > 1
+			"Seek radius" = 24
+			#Enhanced AI: Villagers.Villager golem repair.Seek speed. Movement speed multiplier of golems walking to a villager
+			# Default: 0.8
+			# Range: 0.0 ~ 1.7976931348623157E308
+			"Seek speed" = 0.8
+			#Enhanced AI: Villagers.Villager golem repair.Seek retry cooldown. Ticks a golem waits before looking for a villager again after giving up
+			# Default: 600
+			# Range: > 0
+			"Seek retry cooldown" = 600
 
 	[level_2.Bugs]
 		#Enhanced AI: Bugs.Enable Silverfish merge with stone. Let them swarm. This also changes the Merge With stone goal to have 1.5 seconds cooldown before trying to merge, to prevent them from instantly getting into stone without having the chance to target someone.
@@ -2861,6 +3025,8 @@
 		"Enable Not tempted animals" = false
 		#Enhanced AI: Animals.Enable Animal scared attack. Make animals fight back or be scared by players. Use the entity type tag enhancedai:animal/scared_attack/can_be_neutral, enhancedai:animal/scared_attack/can_be_hostile, and enhancedai:animal/scared_attack/can_be_scared_by_players to add/remove animals.
 		"Enable Animal scared attack" = true
+		#Enhanced AI: Animals.Enable Bee hive navigation. Makes bees less prone to wander away from their hive and get lost.
+		"Enable Bee hive navigation" = true
 
 		[level_3.Animals."Animals panic"]
 			#Enhanced AI: Animals.Animals panic.Flee range. Range at which an animal alerts other animals to panic/attack.
@@ -2917,6 +3083,16 @@
 			Knockback = 0.5
 			#Enhanced AI: Animals.Animal scared attack.Knockback size based. Animals' knockback attribute will be increased/decreased based on the size of the mob.
 			"Knockback size based" = true
+
+		[level_3.Animals."Bee hive navigation"]
+			#Enhanced AI: Animals.Bee hive navigation.Wander home distance. When wandering, bees farther than this distance from their hive will wander towards it. Vanilla is 22. Lower values keep bees closer to their hive. Should be lower than 'Hive Forget Distance'.
+			# Default: 12
+			# Range: 1 ~ 64
+			"Wander home distance" = 12
+			#Enhanced AI: Animals.Bee hive navigation.Hive forget distance. Bees farther than this distance from their hive forget about it. Vanilla is 32. Bees also forget about their hive if its chunk is not loaded. Higher values might load more chunks.
+			# Default: 48
+			# Range: 16 ~ 64
+			"Hive forget distance" = 48
 
 	[level_3.Creepers]
 		#Enhanced AI: Creepers.Enable Tnt like creepers. Creepers will ignite when they take explosion damage. Only entity types in the enhancedai:creeper/tnt_like tag will be affected by this feature.
@@ -3247,6 +3423,10 @@
 			#Enhanced AI: Mobs.Climbing.Ladder climb chance.  Default: 1.0
 			# Range: 0.0 ~ 1.0
 			"Ladder climb chance" = 0.2
+			#Enhanced AI: Mobs.Climbing.Climbable search radius. Horizontal radius in which mobs look for a ladder or similar block to reach a target that's higher up and can't be reached.
+			# Default: 8
+			# Range: 1 ~ 16
+			"Climbable search radius" = 8
 
 		[level_3.Mobs.Spawning]
 			#Enhanced AI: Mobs.Spawning.Monsters despawning distance. How far away from any player monsters will instantly despawn? Vanilla is 128. Reducing this makes mobs more crowded around players.
@@ -3788,6 +3968,10 @@
 		"Enable Villager alert protectors" = true
 		#Enhanced AI: Villagers.Enable Villager attacking. Make villagers fight back. Use the enhancedai:villager/can_attack type tag to add more villagers, only works with entities that extend vanilla Villagers. Attack damage can't be changed via config due to limitation so use mods like Mobs Properties Randomness to change the damage. Base damage is 4.
 		"Enable Villager attacking" = true
+		#Enhanced AI: Villagers.Enable Villager eat to heal. Wounded villagers eat food from their inventory to heal when they are not in danger. Use the enhancedai:villager/eats_to_heal entity type tag to add more villagers, only works with entities that extend vanilla Villagers. Use the enhancedai:villager/healing_food item tag to change the food they can eat.
+		"Enable Villager eat to heal" = true
+		#Enhanced AI: Villagers.Enable Villager golem repair. Smiths walk to nearby damaged iron golems and repair them when no enemy is around, and badly damaged golems walk to the closest smith. Use the enhancedai:can_repair_golems villager profession tag to change which professions repair, the enhancedai:villager/can_repair_golems entity type tag to add more villagers (only works with entities that extend vanilla Villagers) and the enhancedai:villager/repairable_golems entity type tag to add more golems.
+		"Enable Villager golem repair" = true
 
 		[level_3.Villagers."Villager alert protectors"]
 			#Enhanced AI: Villagers.Villager alert protectors.Alert range.  Default: 40
@@ -3805,6 +3989,68 @@
 			# Default: 0.4
 			# Range: 0.0 ~ 4.0
 			"Speed multiplier" = 0.4
+
+		[level_3.Villagers."Villager eat to heal"]
+			#Enhanced AI: Villagers.Villager eat to heal.Health threshold. Villagers eat only when their health is below this percentage of max health
+			# Default: 0.75
+			# Range: 0.0 ~ 1.0
+			"Health threshold" = 0.75
+			#Enhanced AI: Villagers.Villager eat to heal.Heal multiplier. Health healed by a meal is the food's nutrition multiplied by this value
+			# Default: 1.0
+			# Range: 0.0 ~ 1.7976931348623157E308
+			"Heal multiplier" = 1.0
+			#Enhanced AI: Villagers.Villager eat to heal.Meal cooldown. Ticks between two meals of the same villager
+			# Default: 600
+			# Range: > 0
+			"Meal cooldown" = 600
+			#Enhanced AI: Villagers.Villager eat to heal.Min food points to keep. Villagers won't eat if that would bring the food points in their inventory below this value. Food points are what villagers use to breed (bread is worth 4, carrots, potatoes and beetroots 1).
+			# Default: 0
+			# Range: > 0
+			"Min food points to keep" = 0
+
+		[level_3.Villagers."Villager golem repair"]
+			#Enhanced AI: Villagers.Villager golem repair.Health threshold. Golems are repaired only when their health is below this percentage of max health
+			# Default: 0.75
+			# Range: 0.0 ~ 1.0
+			"Health threshold" = 0.75
+			#Enhanced AI: Villagers.Villager golem repair.Repair amount. Health restored by a repair
+			# Default: 25.0
+			# Range: 0.0 ~ 1.7976931348623157E308
+			"Repair amount" = 25.0
+			#Enhanced AI: Villagers.Villager golem repair.Repair cooldown. Ticks between two repairs of the same villager
+			# Default: 40
+			# Range: > 0
+			"Repair cooldown" = 40
+			#Enhanced AI: Villagers.Villager golem repair.Repair radius. How many blocks away villagers look for golems to repair. Can't go over 16, the range at which villagers see other entities.
+			# Default: 16
+			# Range: 1 ~ 16
+			"Repair radius" = 16
+			#Enhanced AI: Villagers.Villager golem repair.Enemy check radius. Golems are not repaired if an enemy is within this many blocks of the villager or of the golem, even if not visible. Can't go over 13, otherwise enemies near the golem would be out of the villager's sensing range when it's repairing.
+			# Default: 10
+			# Range: 0 ~ 13
+			"Enemy check radius" = 10
+			#Enhanced AI: Villagers.Villager golem repair.Repair activities. Villagers repair golems only while doing one of these activities. Adding activities like panic or rest makes them repair in situations this feature is meant to exclude.
+			"Repair activities" = ["minecraft:work", "minecraft:idle", "minecraft:meet"]
+			#Enhanced AI: Villagers.Villager golem repair.Repair player created golems. If true, golems built by players are repaired too
+			"Repair player created golems" = true
+			#Enhanced AI: Villagers.Villager golem repair.Golems seek repair. If true, badly damaged golems that aren't fighting walk to the closest villager able to repair them and wait there
+			"Golems seek repair" = true
+			#Enhanced AI: Villagers.Villager golem repair.Seek health threshold. Golems look for a villager to repair them only when their health is below this percentage of max health
+			# Default: 0.5
+			# Range: 0.0 ~ 1.0
+			"Seek health threshold" = 0.5
+			#Enhanced AI: Villagers.Villager golem repair.Seek radius. How many blocks away golems look for a villager able to repair them
+			# Default: 24
+			# Range: > 1
+			"Seek radius" = 24
+			#Enhanced AI: Villagers.Villager golem repair.Seek speed. Movement speed multiplier of golems walking to a villager
+			# Default: 0.8
+			# Range: 0.0 ~ 1.7976931348623157E308
+			"Seek speed" = 0.8
+			#Enhanced AI: Villagers.Villager golem repair.Seek retry cooldown. Ticks a golem waits before looking for a villager again after giving up
+			# Default: 600
+			# Range: > 0
+			"Seek retry cooldown" = 600
 
 	[level_3.Bugs]
 		#Enhanced AI: Bugs.Enable Silverfish merge with stone. Let them swarm. This also changes the Merge With stone goal to have 1.5 seconds cooldown before trying to merge, to prevent them from instantly getting into stone without having the chance to target someone.
@@ -4206,6 +4452,8 @@
 		"Enable Not tempted animals" = false
 		#Enhanced AI: Animals.Enable Animal scared attack. Make animals fight back or be scared by players. Use the entity type tag enhancedai:animal/scared_attack/can_be_neutral, enhancedai:animal/scared_attack/can_be_hostile, and enhancedai:animal/scared_attack/can_be_scared_by_players to add/remove animals.
 		"Enable Animal scared attack" = true
+		#Enhanced AI: Animals.Enable Bee hive navigation. Makes bees less prone to wander away from their hive and get lost.
+		"Enable Bee hive navigation" = true
 
 		[level_4.Animals."Animals panic"]
 			#Enhanced AI: Animals.Animals panic.Flee range. Range at which an animal alerts other animals to panic/attack.
@@ -4262,6 +4510,16 @@
 			Knockback = 0.5
 			#Enhanced AI: Animals.Animal scared attack.Knockback size based. Animals' knockback attribute will be increased/decreased based on the size of the mob.
 			"Knockback size based" = true
+
+		[level_4.Animals."Bee hive navigation"]
+			#Enhanced AI: Animals.Bee hive navigation.Wander home distance. When wandering, bees farther than this distance from their hive will wander towards it. Vanilla is 22. Lower values keep bees closer to their hive. Should be lower than 'Hive Forget Distance'.
+			# Default: 12
+			# Range: 1 ~ 64
+			"Wander home distance" = 12
+			#Enhanced AI: Animals.Bee hive navigation.Hive forget distance. Bees farther than this distance from their hive forget about it. Vanilla is 32. Bees also forget about their hive if its chunk is not loaded. Higher values might load more chunks.
+			# Default: 48
+			# Range: 16 ~ 64
+			"Hive forget distance" = 48
 
 	[level_4.Creepers]
 		#Enhanced AI: Creepers.Enable Tnt like creepers. Creepers will ignite when they take explosion damage. Only entity types in the enhancedai:creeper/tnt_like tag will be affected by this feature.
@@ -4592,6 +4850,10 @@
 			#Enhanced AI: Mobs.Climbing.Ladder climb chance.  Default: 1.0
 			# Range: 0.0 ~ 1.0
 			"Ladder climb chance" = 0.35
+			#Enhanced AI: Mobs.Climbing.Climbable search radius. Horizontal radius in which mobs look for a ladder or similar block to reach a target that's higher up and can't be reached.
+			# Default: 8
+			# Range: 1 ~ 16
+			"Climbable search radius" = 8
 
 		[level_4.Mobs.Spawning]
 			#Enhanced AI: Mobs.Spawning.Monsters despawning distance. How far away from any player monsters will instantly despawn? Vanilla is 128. Reducing this makes mobs more crowded around players.
@@ -5133,6 +5395,10 @@
 		"Enable Villager alert protectors" = true
 		#Enhanced AI: Villagers.Enable Villager attacking. Make villagers fight back. Use the enhancedai:villager/can_attack type tag to add more villagers, only works with entities that extend vanilla Villagers. Attack damage can't be changed via config due to limitation so use mods like Mobs Properties Randomness to change the damage. Base damage is 4.
 		"Enable Villager attacking" = true
+		#Enhanced AI: Villagers.Enable Villager eat to heal. Wounded villagers eat food from their inventory to heal when they are not in danger. Use the enhancedai:villager/eats_to_heal entity type tag to add more villagers, only works with entities that extend vanilla Villagers. Use the enhancedai:villager/healing_food item tag to change the food they can eat.
+		"Enable Villager eat to heal" = true
+		#Enhanced AI: Villagers.Enable Villager golem repair. Smiths walk to nearby damaged iron golems and repair them when no enemy is around, and badly damaged golems walk to the closest smith. Use the enhancedai:can_repair_golems villager profession tag to change which professions repair, the enhancedai:villager/can_repair_golems entity type tag to add more villagers (only works with entities that extend vanilla Villagers) and the enhancedai:villager/repairable_golems entity type tag to add more golems.
+		"Enable Villager golem repair" = true
 
 		[level_4.Villagers."Villager alert protectors"]
 			#Enhanced AI: Villagers.Villager alert protectors.Alert range.  Default: 40
@@ -5150,6 +5416,68 @@
 			# Default: 0.4
 			# Range: 0.0 ~ 4.0
 			"Speed multiplier" = 0.4
+
+		[level_4.Villagers."Villager eat to heal"]
+			#Enhanced AI: Villagers.Villager eat to heal.Health threshold. Villagers eat only when their health is below this percentage of max health
+			# Default: 0.75
+			# Range: 0.0 ~ 1.0
+			"Health threshold" = 0.75
+			#Enhanced AI: Villagers.Villager eat to heal.Heal multiplier. Health healed by a meal is the food's nutrition multiplied by this value
+			# Default: 1.0
+			# Range: 0.0 ~ 1.7976931348623157E308
+			"Heal multiplier" = 1.0
+			#Enhanced AI: Villagers.Villager eat to heal.Meal cooldown. Ticks between two meals of the same villager
+			# Default: 600
+			# Range: > 0
+			"Meal cooldown" = 600
+			#Enhanced AI: Villagers.Villager eat to heal.Min food points to keep. Villagers won't eat if that would bring the food points in their inventory below this value. Food points are what villagers use to breed (bread is worth 4, carrots, potatoes and beetroots 1).
+			# Default: 0
+			# Range: > 0
+			"Min food points to keep" = 0
+
+		[level_4.Villagers."Villager golem repair"]
+			#Enhanced AI: Villagers.Villager golem repair.Health threshold. Golems are repaired only when their health is below this percentage of max health
+			# Default: 0.75
+			# Range: 0.0 ~ 1.0
+			"Health threshold" = 0.75
+			#Enhanced AI: Villagers.Villager golem repair.Repair amount. Health restored by a repair
+			# Default: 25.0
+			# Range: 0.0 ~ 1.7976931348623157E308
+			"Repair amount" = 25.0
+			#Enhanced AI: Villagers.Villager golem repair.Repair cooldown. Ticks between two repairs of the same villager
+			# Default: 40
+			# Range: > 0
+			"Repair cooldown" = 40
+			#Enhanced AI: Villagers.Villager golem repair.Repair radius. How many blocks away villagers look for golems to repair. Can't go over 16, the range at which villagers see other entities.
+			# Default: 16
+			# Range: 1 ~ 16
+			"Repair radius" = 16
+			#Enhanced AI: Villagers.Villager golem repair.Enemy check radius. Golems are not repaired if an enemy is within this many blocks of the villager or of the golem, even if not visible. Can't go over 13, otherwise enemies near the golem would be out of the villager's sensing range when it's repairing.
+			# Default: 10
+			# Range: 0 ~ 13
+			"Enemy check radius" = 10
+			#Enhanced AI: Villagers.Villager golem repair.Repair activities. Villagers repair golems only while doing one of these activities. Adding activities like panic or rest makes them repair in situations this feature is meant to exclude.
+			"Repair activities" = ["minecraft:work", "minecraft:idle", "minecraft:meet"]
+			#Enhanced AI: Villagers.Villager golem repair.Repair player created golems. If true, golems built by players are repaired too
+			"Repair player created golems" = true
+			#Enhanced AI: Villagers.Villager golem repair.Golems seek repair. If true, badly damaged golems that aren't fighting walk to the closest villager able to repair them and wait there
+			"Golems seek repair" = true
+			#Enhanced AI: Villagers.Villager golem repair.Seek health threshold. Golems look for a villager to repair them only when their health is below this percentage of max health
+			# Default: 0.5
+			# Range: 0.0 ~ 1.0
+			"Seek health threshold" = 0.5
+			#Enhanced AI: Villagers.Villager golem repair.Seek radius. How many blocks away golems look for a villager able to repair them
+			# Default: 24
+			# Range: > 1
+			"Seek radius" = 24
+			#Enhanced AI: Villagers.Villager golem repair.Seek speed. Movement speed multiplier of golems walking to a villager
+			# Default: 0.8
+			# Range: 0.0 ~ 1.7976931348623157E308
+			"Seek speed" = 0.8
+			#Enhanced AI: Villagers.Villager golem repair.Seek retry cooldown. Ticks a golem waits before looking for a villager again after giving up
+			# Default: 600
+			# Range: > 0
+			"Seek retry cooldown" = 600
 
 	[level_4.Bugs]
 		#Enhanced AI: Bugs.Enable Silverfish merge with stone. Let them swarm. This also changes the Merge With stone goal to have 1.5 seconds cooldown before trying to merge, to prevent them from instantly getting into stone without having the chance to target someone.
@@ -5551,6 +5879,8 @@
 		"Enable Not tempted animals" = false
 		#Enhanced AI: Animals.Enable Animal scared attack. Make animals fight back or be scared by players. Use the entity type tag enhancedai:animal/scared_attack/can_be_neutral, enhancedai:animal/scared_attack/can_be_hostile, and enhancedai:animal/scared_attack/can_be_scared_by_players to add/remove animals.
 		"Enable Animal scared attack" = true
+		#Enhanced AI: Animals.Enable Bee hive navigation. Makes bees less prone to wander away from their hive and get lost.
+		"Enable Bee hive navigation" = true
 
 		[level_5.Animals."Animals panic"]
 			#Enhanced AI: Animals.Animals panic.Flee range. Range at which an animal alerts other animals to panic/attack.
@@ -5607,6 +5937,16 @@
 			Knockback = 0.5
 			#Enhanced AI: Animals.Animal scared attack.Knockback size based. Animals' knockback attribute will be increased/decreased based on the size of the mob.
 			"Knockback size based" = true
+
+		[level_5.Animals."Bee hive navigation"]
+			#Enhanced AI: Animals.Bee hive navigation.Wander home distance. When wandering, bees farther than this distance from their hive will wander towards it. Vanilla is 22. Lower values keep bees closer to their hive. Should be lower than 'Hive Forget Distance'.
+			# Default: 12
+			# Range: 1 ~ 64
+			"Wander home distance" = 12
+			#Enhanced AI: Animals.Bee hive navigation.Hive forget distance. Bees farther than this distance from their hive forget about it. Vanilla is 32. Bees also forget about their hive if its chunk is not loaded. Higher values might load more chunks.
+			# Default: 48
+			# Range: 16 ~ 64
+			"Hive forget distance" = 48
 
 	[level_5.Creepers]
 		#Enhanced AI: Creepers.Enable Tnt like creepers. Creepers will ignite when they take explosion damage. Only entity types in the enhancedai:creeper/tnt_like tag will be affected by this feature.
@@ -5937,6 +6277,10 @@
 			#Enhanced AI: Mobs.Climbing.Ladder climb chance.  Default: 1.0
 			# Range: 0.0 ~ 1.0
 			"Ladder climb chance" = 0.5
+			#Enhanced AI: Mobs.Climbing.Climbable search radius. Horizontal radius in which mobs look for a ladder or similar block to reach a target that's higher up and can't be reached.
+			# Default: 8
+			# Range: 1 ~ 16
+			"Climbable search radius" = 8
 
 		[level_5.Mobs.Spawning]
 			#Enhanced AI: Mobs.Spawning.Monsters despawning distance. How far away from any player monsters will instantly despawn? Vanilla is 128. Reducing this makes mobs more crowded around players.
@@ -6478,6 +6822,10 @@
 		"Enable Villager alert protectors" = true
 		#Enhanced AI: Villagers.Enable Villager attacking. Make villagers fight back. Use the enhancedai:villager/can_attack type tag to add more villagers, only works with entities that extend vanilla Villagers. Attack damage can't be changed via config due to limitation so use mods like Mobs Properties Randomness to change the damage. Base damage is 4.
 		"Enable Villager attacking" = true
+		#Enhanced AI: Villagers.Enable Villager eat to heal. Wounded villagers eat food from their inventory to heal when they are not in danger. Use the enhancedai:villager/eats_to_heal entity type tag to add more villagers, only works with entities that extend vanilla Villagers. Use the enhancedai:villager/healing_food item tag to change the food they can eat.
+		"Enable Villager eat to heal" = true
+		#Enhanced AI: Villagers.Enable Villager golem repair. Smiths walk to nearby damaged iron golems and repair them when no enemy is around, and badly damaged golems walk to the closest smith. Use the enhancedai:can_repair_golems villager profession tag to change which professions repair, the enhancedai:villager/can_repair_golems entity type tag to add more villagers (only works with entities that extend vanilla Villagers) and the enhancedai:villager/repairable_golems entity type tag to add more golems.
+		"Enable Villager golem repair" = true
 
 		[level_5.Villagers."Villager alert protectors"]
 			#Enhanced AI: Villagers.Villager alert protectors.Alert range.  Default: 40
@@ -6495,6 +6843,68 @@
 			# Default: 0.4
 			# Range: 0.0 ~ 4.0
 			"Speed multiplier" = 0.4
+
+		[level_5.Villagers."Villager eat to heal"]
+			#Enhanced AI: Villagers.Villager eat to heal.Health threshold. Villagers eat only when their health is below this percentage of max health
+			# Default: 0.75
+			# Range: 0.0 ~ 1.0
+			"Health threshold" = 0.75
+			#Enhanced AI: Villagers.Villager eat to heal.Heal multiplier. Health healed by a meal is the food's nutrition multiplied by this value
+			# Default: 1.0
+			# Range: 0.0 ~ 1.7976931348623157E308
+			"Heal multiplier" = 1.0
+			#Enhanced AI: Villagers.Villager eat to heal.Meal cooldown. Ticks between two meals of the same villager
+			# Default: 600
+			# Range: > 0
+			"Meal cooldown" = 600
+			#Enhanced AI: Villagers.Villager eat to heal.Min food points to keep. Villagers won't eat if that would bring the food points in their inventory below this value. Food points are what villagers use to breed (bread is worth 4, carrots, potatoes and beetroots 1).
+			# Default: 0
+			# Range: > 0
+			"Min food points to keep" = 0
+
+		[level_5.Villagers."Villager golem repair"]
+			#Enhanced AI: Villagers.Villager golem repair.Health threshold. Golems are repaired only when their health is below this percentage of max health
+			# Default: 0.75
+			# Range: 0.0 ~ 1.0
+			"Health threshold" = 0.75
+			#Enhanced AI: Villagers.Villager golem repair.Repair amount. Health restored by a repair
+			# Default: 25.0
+			# Range: 0.0 ~ 1.7976931348623157E308
+			"Repair amount" = 25.0
+			#Enhanced AI: Villagers.Villager golem repair.Repair cooldown. Ticks between two repairs of the same villager
+			# Default: 40
+			# Range: > 0
+			"Repair cooldown" = 40
+			#Enhanced AI: Villagers.Villager golem repair.Repair radius. How many blocks away villagers look for golems to repair. Can't go over 16, the range at which villagers see other entities.
+			# Default: 16
+			# Range: 1 ~ 16
+			"Repair radius" = 16
+			#Enhanced AI: Villagers.Villager golem repair.Enemy check radius. Golems are not repaired if an enemy is within this many blocks of the villager or of the golem, even if not visible. Can't go over 13, otherwise enemies near the golem would be out of the villager's sensing range when it's repairing.
+			# Default: 10
+			# Range: 0 ~ 13
+			"Enemy check radius" = 10
+			#Enhanced AI: Villagers.Villager golem repair.Repair activities. Villagers repair golems only while doing one of these activities. Adding activities like panic or rest makes them repair in situations this feature is meant to exclude.
+			"Repair activities" = ["minecraft:work", "minecraft:idle", "minecraft:meet"]
+			#Enhanced AI: Villagers.Villager golem repair.Repair player created golems. If true, golems built by players are repaired too
+			"Repair player created golems" = true
+			#Enhanced AI: Villagers.Villager golem repair.Golems seek repair. If true, badly damaged golems that aren't fighting walk to the closest villager able to repair them and wait there
+			"Golems seek repair" = true
+			#Enhanced AI: Villagers.Villager golem repair.Seek health threshold. Golems look for a villager to repair them only when their health is below this percentage of max health
+			# Default: 0.5
+			# Range: 0.0 ~ 1.0
+			"Seek health threshold" = 0.5
+			#Enhanced AI: Villagers.Villager golem repair.Seek radius. How many blocks away golems look for a villager able to repair them
+			# Default: 24
+			# Range: > 1
+			"Seek radius" = 24
+			#Enhanced AI: Villagers.Villager golem repair.Seek speed. Movement speed multiplier of golems walking to a villager
+			# Default: 0.8
+			# Range: 0.0 ~ 1.7976931348623157E308
+			"Seek speed" = 0.8
+			#Enhanced AI: Villagers.Villager golem repair.Seek retry cooldown. Ticks a golem waits before looking for a villager again after giving up
+			# Default: 600
+			# Range: > 0
+			"Seek retry cooldown" = 600
 
 	[level_5.Bugs]
 		#Enhanced AI: Bugs.Enable Silverfish merge with stone. Let them swarm. This also changes the Merge With stone goal to have 1.5 seconds cooldown before trying to merge, to prevent them from instantly getting into stone without having the chance to target someone.
@@ -6896,6 +7306,8 @@
 		"Enable Not tempted animals" = false
 		#Enhanced AI: Animals.Enable Animal scared attack. Make animals fight back or be scared by players. Use the entity type tag enhancedai:animal/scared_attack/can_be_neutral, enhancedai:animal/scared_attack/can_be_hostile, and enhancedai:animal/scared_attack/can_be_scared_by_players to add/remove animals.
 		"Enable Animal scared attack" = true
+		#Enhanced AI: Animals.Enable Bee hive navigation. Makes bees less prone to wander away from their hive and get lost.
+		"Enable Bee hive navigation" = true
 
 		[level_6.Animals."Animals panic"]
 			#Enhanced AI: Animals.Animals panic.Flee range. Range at which an animal alerts other animals to panic/attack.
@@ -6952,6 +7364,16 @@
 			Knockback = 0.5
 			#Enhanced AI: Animals.Animal scared attack.Knockback size based. Animals' knockback attribute will be increased/decreased based on the size of the mob.
 			"Knockback size based" = true
+
+		[level_6.Animals."Bee hive navigation"]
+			#Enhanced AI: Animals.Bee hive navigation.Wander home distance. When wandering, bees farther than this distance from their hive will wander towards it. Vanilla is 22. Lower values keep bees closer to their hive. Should be lower than 'Hive Forget Distance'.
+			# Default: 12
+			# Range: 1 ~ 64
+			"Wander home distance" = 12
+			#Enhanced AI: Animals.Bee hive navigation.Hive forget distance. Bees farther than this distance from their hive forget about it. Vanilla is 32. Bees also forget about their hive if its chunk is not loaded. Higher values might load more chunks.
+			# Default: 48
+			# Range: 16 ~ 64
+			"Hive forget distance" = 48
 
 	[level_6.Creepers]
 		#Enhanced AI: Creepers.Enable Tnt like creepers. Creepers will ignite when they take explosion damage. Only entity types in the enhancedai:creeper/tnt_like tag will be affected by this feature.
@@ -7282,6 +7704,10 @@
 			#Enhanced AI: Mobs.Climbing.Ladder climb chance.  Default: 1.0
 			# Range: 0.0 ~ 1.0
 			"Ladder climb chance" = 0.7
+			#Enhanced AI: Mobs.Climbing.Climbable search radius. Horizontal radius in which mobs look for a ladder or similar block to reach a target that's higher up and can't be reached.
+			# Default: 8
+			# Range: 1 ~ 16
+			"Climbable search radius" = 8
 
 		[level_6.Mobs.Spawning]
 			#Enhanced AI: Mobs.Spawning.Monsters despawning distance. How far away from any player monsters will instantly despawn? Vanilla is 128. Reducing this makes mobs more crowded around players.
@@ -7823,6 +8249,10 @@
 		"Enable Villager alert protectors" = true
 		#Enhanced AI: Villagers.Enable Villager attacking. Make villagers fight back. Use the enhancedai:villager/can_attack type tag to add more villagers, only works with entities that extend vanilla Villagers. Attack damage can't be changed via config due to limitation so use mods like Mobs Properties Randomness to change the damage. Base damage is 4.
 		"Enable Villager attacking" = true
+		#Enhanced AI: Villagers.Enable Villager eat to heal. Wounded villagers eat food from their inventory to heal when they are not in danger. Use the enhancedai:villager/eats_to_heal entity type tag to add more villagers, only works with entities that extend vanilla Villagers. Use the enhancedai:villager/healing_food item tag to change the food they can eat.
+		"Enable Villager eat to heal" = true
+		#Enhanced AI: Villagers.Enable Villager golem repair. Smiths walk to nearby damaged iron golems and repair them when no enemy is around, and badly damaged golems walk to the closest smith. Use the enhancedai:can_repair_golems villager profession tag to change which professions repair, the enhancedai:villager/can_repair_golems entity type tag to add more villagers (only works with entities that extend vanilla Villagers) and the enhancedai:villager/repairable_golems entity type tag to add more golems.
+		"Enable Villager golem repair" = true
 
 		[level_6.Villagers."Villager alert protectors"]
 			#Enhanced AI: Villagers.Villager alert protectors.Alert range.  Default: 40
@@ -7840,6 +8270,68 @@
 			# Default: 0.4
 			# Range: 0.0 ~ 4.0
 			"Speed multiplier" = 0.4
+
+		[level_6.Villagers."Villager eat to heal"]
+			#Enhanced AI: Villagers.Villager eat to heal.Health threshold. Villagers eat only when their health is below this percentage of max health
+			# Default: 0.75
+			# Range: 0.0 ~ 1.0
+			"Health threshold" = 0.75
+			#Enhanced AI: Villagers.Villager eat to heal.Heal multiplier. Health healed by a meal is the food's nutrition multiplied by this value
+			# Default: 1.0
+			# Range: 0.0 ~ 1.7976931348623157E308
+			"Heal multiplier" = 1.0
+			#Enhanced AI: Villagers.Villager eat to heal.Meal cooldown. Ticks between two meals of the same villager
+			# Default: 600
+			# Range: > 0
+			"Meal cooldown" = 600
+			#Enhanced AI: Villagers.Villager eat to heal.Min food points to keep. Villagers won't eat if that would bring the food points in their inventory below this value. Food points are what villagers use to breed (bread is worth 4, carrots, potatoes and beetroots 1).
+			# Default: 0
+			# Range: > 0
+			"Min food points to keep" = 0
+
+		[level_6.Villagers."Villager golem repair"]
+			#Enhanced AI: Villagers.Villager golem repair.Health threshold. Golems are repaired only when their health is below this percentage of max health
+			# Default: 0.75
+			# Range: 0.0 ~ 1.0
+			"Health threshold" = 0.75
+			#Enhanced AI: Villagers.Villager golem repair.Repair amount. Health restored by a repair
+			# Default: 25.0
+			# Range: 0.0 ~ 1.7976931348623157E308
+			"Repair amount" = 25.0
+			#Enhanced AI: Villagers.Villager golem repair.Repair cooldown. Ticks between two repairs of the same villager
+			# Default: 40
+			# Range: > 0
+			"Repair cooldown" = 40
+			#Enhanced AI: Villagers.Villager golem repair.Repair radius. How many blocks away villagers look for golems to repair. Can't go over 16, the range at which villagers see other entities.
+			# Default: 16
+			# Range: 1 ~ 16
+			"Repair radius" = 16
+			#Enhanced AI: Villagers.Villager golem repair.Enemy check radius. Golems are not repaired if an enemy is within this many blocks of the villager or of the golem, even if not visible. Can't go over 13, otherwise enemies near the golem would be out of the villager's sensing range when it's repairing.
+			# Default: 10
+			# Range: 0 ~ 13
+			"Enemy check radius" = 10
+			#Enhanced AI: Villagers.Villager golem repair.Repair activities. Villagers repair golems only while doing one of these activities. Adding activities like panic or rest makes them repair in situations this feature is meant to exclude.
+			"Repair activities" = ["minecraft:work", "minecraft:idle", "minecraft:meet"]
+			#Enhanced AI: Villagers.Villager golem repair.Repair player created golems. If true, golems built by players are repaired too
+			"Repair player created golems" = true
+			#Enhanced AI: Villagers.Villager golem repair.Golems seek repair. If true, badly damaged golems that aren't fighting walk to the closest villager able to repair them and wait there
+			"Golems seek repair" = true
+			#Enhanced AI: Villagers.Villager golem repair.Seek health threshold. Golems look for a villager to repair them only when their health is below this percentage of max health
+			# Default: 0.5
+			# Range: 0.0 ~ 1.0
+			"Seek health threshold" = 0.5
+			#Enhanced AI: Villagers.Villager golem repair.Seek radius. How many blocks away golems look for a villager able to repair them
+			# Default: 24
+			# Range: > 1
+			"Seek radius" = 24
+			#Enhanced AI: Villagers.Villager golem repair.Seek speed. Movement speed multiplier of golems walking to a villager
+			# Default: 0.8
+			# Range: 0.0 ~ 1.7976931348623157E308
+			"Seek speed" = 0.8
+			#Enhanced AI: Villagers.Villager golem repair.Seek retry cooldown. Ticks a golem waits before looking for a villager again after giving up
+			# Default: 600
+			# Range: > 0
+			"Seek retry cooldown" = 600
 
 	[level_6.Bugs]
 		#Enhanced AI: Bugs.Enable Silverfish merge with stone. Let them swarm. This also changes the Merge With stone goal to have 1.5 seconds cooldown before trying to merge, to prevent them from instantly getting into stone without having the chance to target someone.
@@ -8241,6 +8733,8 @@
 		"Enable Not tempted animals" = false
 		#Enhanced AI: Animals.Enable Animal scared attack. Make animals fight back or be scared by players. Use the entity type tag enhancedai:animal/scared_attack/can_be_neutral, enhancedai:animal/scared_attack/can_be_hostile, and enhancedai:animal/scared_attack/can_be_scared_by_players to add/remove animals.
 		"Enable Animal scared attack" = true
+		#Enhanced AI: Animals.Enable Bee hive navigation. Makes bees less prone to wander away from their hive and get lost.
+		"Enable Bee hive navigation" = true
 
 		[level_7.Animals."Animals panic"]
 			#Enhanced AI: Animals.Animals panic.Flee range. Range at which an animal alerts other animals to panic/attack.
@@ -8297,6 +8791,16 @@
 			Knockback = 0.5
 			#Enhanced AI: Animals.Animal scared attack.Knockback size based. Animals' knockback attribute will be increased/decreased based on the size of the mob.
 			"Knockback size based" = true
+
+		[level_7.Animals."Bee hive navigation"]
+			#Enhanced AI: Animals.Bee hive navigation.Wander home distance. When wandering, bees farther than this distance from their hive will wander towards it. Vanilla is 22. Lower values keep bees closer to their hive. Should be lower than 'Hive Forget Distance'.
+			# Default: 12
+			# Range: 1 ~ 64
+			"Wander home distance" = 12
+			#Enhanced AI: Animals.Bee hive navigation.Hive forget distance. Bees farther than this distance from their hive forget about it. Vanilla is 32. Bees also forget about their hive if its chunk is not loaded. Higher values might load more chunks.
+			# Default: 48
+			# Range: 16 ~ 64
+			"Hive forget distance" = 48
 
 	[level_7.Creepers]
 		#Enhanced AI: Creepers.Enable Tnt like creepers. Creepers will ignite when they take explosion damage. Only entity types in the enhancedai:creeper/tnt_like tag will be affected by this feature.
@@ -8627,6 +9131,10 @@
 			#Enhanced AI: Mobs.Climbing.Ladder climb chance.  Default: 1.0
 			# Range: 0.0 ~ 1.0
 			"Ladder climb chance" = 0.9
+			#Enhanced AI: Mobs.Climbing.Climbable search radius. Horizontal radius in which mobs look for a ladder or similar block to reach a target that's higher up and can't be reached.
+			# Default: 8
+			# Range: 1 ~ 16
+			"Climbable search radius" = 8
 
 		[level_7.Mobs.Spawning]
 			#Enhanced AI: Mobs.Spawning.Monsters despawning distance. How far away from any player monsters will instantly despawn? Vanilla is 128. Reducing this makes mobs more crowded around players.
@@ -9168,6 +9676,10 @@
 		"Enable Villager alert protectors" = true
 		#Enhanced AI: Villagers.Enable Villager attacking. Make villagers fight back. Use the enhancedai:villager/can_attack type tag to add more villagers, only works with entities that extend vanilla Villagers. Attack damage can't be changed via config due to limitation so use mods like Mobs Properties Randomness to change the damage. Base damage is 4.
 		"Enable Villager attacking" = true
+		#Enhanced AI: Villagers.Enable Villager eat to heal. Wounded villagers eat food from their inventory to heal when they are not in danger. Use the enhancedai:villager/eats_to_heal entity type tag to add more villagers, only works with entities that extend vanilla Villagers. Use the enhancedai:villager/healing_food item tag to change the food they can eat.
+		"Enable Villager eat to heal" = true
+		#Enhanced AI: Villagers.Enable Villager golem repair. Smiths walk to nearby damaged iron golems and repair them when no enemy is around, and badly damaged golems walk to the closest smith. Use the enhancedai:can_repair_golems villager profession tag to change which professions repair, the enhancedai:villager/can_repair_golems entity type tag to add more villagers (only works with entities that extend vanilla Villagers) and the enhancedai:villager/repairable_golems entity type tag to add more golems.
+		"Enable Villager golem repair" = true
 
 		[level_7.Villagers."Villager alert protectors"]
 			#Enhanced AI: Villagers.Villager alert protectors.Alert range.  Default: 40
@@ -9185,6 +9697,68 @@
 			# Default: 0.4
 			# Range: 0.0 ~ 4.0
 			"Speed multiplier" = 0.4
+
+		[level_7.Villagers."Villager eat to heal"]
+			#Enhanced AI: Villagers.Villager eat to heal.Health threshold. Villagers eat only when their health is below this percentage of max health
+			# Default: 0.75
+			# Range: 0.0 ~ 1.0
+			"Health threshold" = 0.75
+			#Enhanced AI: Villagers.Villager eat to heal.Heal multiplier. Health healed by a meal is the food's nutrition multiplied by this value
+			# Default: 1.0
+			# Range: 0.0 ~ 1.7976931348623157E308
+			"Heal multiplier" = 1.0
+			#Enhanced AI: Villagers.Villager eat to heal.Meal cooldown. Ticks between two meals of the same villager
+			# Default: 600
+			# Range: > 0
+			"Meal cooldown" = 600
+			#Enhanced AI: Villagers.Villager eat to heal.Min food points to keep. Villagers won't eat if that would bring the food points in their inventory below this value. Food points are what villagers use to breed (bread is worth 4, carrots, potatoes and beetroots 1).
+			# Default: 0
+			# Range: > 0
+			"Min food points to keep" = 0
+
+		[level_7.Villagers."Villager golem repair"]
+			#Enhanced AI: Villagers.Villager golem repair.Health threshold. Golems are repaired only when their health is below this percentage of max health
+			# Default: 0.75
+			# Range: 0.0 ~ 1.0
+			"Health threshold" = 0.75
+			#Enhanced AI: Villagers.Villager golem repair.Repair amount. Health restored by a repair
+			# Default: 25.0
+			# Range: 0.0 ~ 1.7976931348623157E308
+			"Repair amount" = 25.0
+			#Enhanced AI: Villagers.Villager golem repair.Repair cooldown. Ticks between two repairs of the same villager
+			# Default: 40
+			# Range: > 0
+			"Repair cooldown" = 40
+			#Enhanced AI: Villagers.Villager golem repair.Repair radius. How many blocks away villagers look for golems to repair. Can't go over 16, the range at which villagers see other entities.
+			# Default: 16
+			# Range: 1 ~ 16
+			"Repair radius" = 16
+			#Enhanced AI: Villagers.Villager golem repair.Enemy check radius. Golems are not repaired if an enemy is within this many blocks of the villager or of the golem, even if not visible. Can't go over 13, otherwise enemies near the golem would be out of the villager's sensing range when it's repairing.
+			# Default: 10
+			# Range: 0 ~ 13
+			"Enemy check radius" = 10
+			#Enhanced AI: Villagers.Villager golem repair.Repair activities. Villagers repair golems only while doing one of these activities. Adding activities like panic or rest makes them repair in situations this feature is meant to exclude.
+			"Repair activities" = ["minecraft:work", "minecraft:idle", "minecraft:meet"]
+			#Enhanced AI: Villagers.Villager golem repair.Repair player created golems. If true, golems built by players are repaired too
+			"Repair player created golems" = true
+			#Enhanced AI: Villagers.Villager golem repair.Golems seek repair. If true, badly damaged golems that aren't fighting walk to the closest villager able to repair them and wait there
+			"Golems seek repair" = true
+			#Enhanced AI: Villagers.Villager golem repair.Seek health threshold. Golems look for a villager to repair them only when their health is below this percentage of max health
+			# Default: 0.5
+			# Range: 0.0 ~ 1.0
+			"Seek health threshold" = 0.5
+			#Enhanced AI: Villagers.Villager golem repair.Seek radius. How many blocks away golems look for a villager able to repair them
+			# Default: 24
+			# Range: > 1
+			"Seek radius" = 24
+			#Enhanced AI: Villagers.Villager golem repair.Seek speed. Movement speed multiplier of golems walking to a villager
+			# Default: 0.8
+			# Range: 0.0 ~ 1.7976931348623157E308
+			"Seek speed" = 0.8
+			#Enhanced AI: Villagers.Villager golem repair.Seek retry cooldown. Ticks a golem waits before looking for a villager again after giving up
+			# Default: 600
+			# Range: > 0
+			"Seek retry cooldown" = 600
 
 	[level_7.Bugs]
 		#Enhanced AI: Bugs.Enable Silverfish merge with stone. Let them swarm. This also changes the Merge With stone goal to have 1.5 seconds cooldown before trying to merge, to prevent them from instantly getting into stone without having the chance to target someone.

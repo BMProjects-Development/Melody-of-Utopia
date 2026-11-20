@@ -57,6 +57,11 @@
 	# Default: 64
 	# Range: > 1
 	max_vein_number = 64
+	#Defines the amount in ticks between a place or break operation (block)
+	#for the auto placer and auto breaker. Default: 5 ticks (1/4 s)
+	# Default: 5
+	# Range: > 1
+	delay = 5
 
 [Rendering]
 	#The time in milliseconds the structure requirement

@@ -146,6 +146,10 @@
   "astages": {
     "block_component_provider": true
   },
+  "item_descriptions": {
+    "block_descriptions": true,
+    "entity_descriptions": true
+  },
   "modular_machinery_reborn": {
     "machine_component_provider": true,
     "hatch_component_provider": true
