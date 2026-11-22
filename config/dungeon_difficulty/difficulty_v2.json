@@ -253,6 +253,13 @@
           "min_multiplier": 0.25,
           "max_multiplier": 2.0
         }
+      },
+      "owned_mobs": {
+        "enabled": true,
+        "targets": {
+          "attitude": "ANY",
+          "type": ""
+        }
       }
     },
     "reward_curve": {
@@ -285,6 +292,8 @@
       "sapphire_min_level": 2,
       "garnet_chance": 0.01,
       "garnet_min_level": 3,
+      "amethyst_chance": 0.02,
+      "amethyst_min_level": 3,
       "key_blocks": [
         "minecraft:chest",
         "minecraft:trapped_chest",
@@ -300,6 +309,10 @@
       "enabled": true,
       "send_distance": 0,
       "quart_detail": true
+    },
+    "structure_zones": {
+      "pieces_only": true,
+      "piece_margin": 3
     }
   }
 }
