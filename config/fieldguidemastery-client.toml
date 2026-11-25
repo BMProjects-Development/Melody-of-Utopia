@@ -9,3 +9,5 @@ noticeMillis = 3600
 # Range: 1 ~ 4
 visibleNotices = 2
 introSeen = true
+tooltips = true
+indicators = true

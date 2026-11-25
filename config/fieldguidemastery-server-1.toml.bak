@@ -1,0 +1,18 @@
+# Default: 3
+# Range: 1 ~ 10000
+practiceActions = 3
+bonuses = true
+#Maximum extra damage against a researched species; 0.05 = 5%.
+# Default: 0.05
+# Range: 0.0 ~ 0.1
+damageCap = 0.05
+# Default: 0.04
+# Range: 0.0 ~ 0.1
+defenceCap = 0.04
+# Default: 0.05
+# Range: 0.0 ~ 0.1
+harvestCap = 0.05
+#Total actions for tiers II and above. Must strictly increase.
+trophyThresholds = [10, 25, 50, 100, 250, 500]
+#Canonical Field Guide entry id=action. Actions: kill, breed, tame, shear, milk, trade, repair, harvest. Unlisted peaceful species use care; monsters use kills.
+actionOverrides = []
