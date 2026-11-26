@@ -1,11 +1,11 @@
 #Если игрок погиб ближе, чем на это количество блоков от точки возрождения, сфера смерти просто возвращает все вещи по ПКМ.
 # Default: 150
 # Range: 0 ~ 1000000
-nearDistance = 150
+nearDistance = 300
 #Радиус (в блоках) области смерти вокруг точки гибели.
 # Default: 10
 # Range: 2 ~ 64
-deathAreaRadius = 10
+deathAreaRadius = 15
 #Сколько секунд нужно удерживать ПКМ в области смерти, чтобы забрать вещи.
 # Default: 5
 # Range: 1 ~ 120
@@ -19,4 +19,4 @@ teleportCostItem = "#minecraft:logs"
 #Сколько предметов платы списывается за один телепорт. 0 = бесплатно.
 # Default: 1
 # Range: 0 ~ 64
-teleportCostCount = 1
+teleportCostCount = 0
