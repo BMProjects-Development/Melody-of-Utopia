@@ -259,7 +259,8 @@
         "targets": {
           "attitude": "ANY",
           "type": ""
-        }
+        },
+        "difficulty": ""
       }
     },
     "reward_curve": {
