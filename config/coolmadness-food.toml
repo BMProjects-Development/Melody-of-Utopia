@@ -656,3 +656,10 @@
 	"ytech:venison" = 0.25 # голод 2, сытость 1.2
 
 	"relics:infinity_ham" = 0 # голод 0, сытость 0.0
+
+	"skylands:cooked_tuc_tuc_wing" = 1.1 # голод 7, сытость 8.4
+	"skylands:cooling_potion" = 0 # голод 0, сытость 0.0
+	"skylands:frost_berries" = 0.1 # голод 1, сытость 0.2
+	"skylands:hot_radish" = 0.1 # голод 1, сытость 0.2
+	"skylands:raw_tuc_tuc_wing" = 0.2 # голод 2, сытость 0.8
+	"skylands:warmth_potion" = 0 # голод 0, сытость 0.0
