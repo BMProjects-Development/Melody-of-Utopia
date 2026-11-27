@@ -273,8 +273,8 @@
 			#Enhanced AI: Creepers.Creeper swell.Blow up on death. Makes creepers blow up on death like when they were added back in 0.30
 			#Allowed Values: NO, CHARGED_ONLY, YES
 			"Blow up on death" = "NO"
-			#Enhanced AI: Creepers.Creeper swell.Insane survival overhaul integration. If Insane's Survival Overhaul is installed and Explosion Overhaul feature is enabled, Angry creeper will deal more knockback and break more blocks, breaching creepers will break more blocks
-			"Insane survival overhaul integration" = false
+			#Enhanced AI: Creepers.Creeper swell.Explosion overhaul integration. If Explosion Overhaul is installed, Angry creeper will deal more knockback and break more blocks, breaching creepers will break more blocks
+			"Explosion overhaul integration" = true
 
 			[level_1.Creepers."Creeper swell"."Walking fuse"]
 				#Enhanced AI: Creepers.Creeper swell.Walking fuse.Chance. Percentage chance for a Creeper to keep walking while exploding. This is overwritten if the creeper has the beta property.
@@ -1480,13 +1480,15 @@
 
 		[level_1.Phantoms."Grabbing phantoms"]
 			#Enhanced AI: Phantoms.Grabbing phantoms.Chance. Chance for a phantom to be able to grab targets. Rolled when the phantom spawns.
-			# Default: 1.0
+			# Default: 0.75
 			# Range: 0.0 ~ 1.0
 			Chance = 1.0
 			#Enhanced AI: Phantoms.Grabbing phantoms.Slow falling duration. Ticks of Slow Falling given to the entities hit and released by the phantom. Set to 0 to disable.
 			# Default: 200
 			# Range: 0 ~ 6000
 			"Slow falling duration" = 200
+			#Enhanced AI: Phantoms.Grabbing phantoms.Hang from below. If true, grabbed entities will hang from below the phantom instead of sitting on top
+			"Hang from below" = true
 
 [level_2]
 	#Enhanced AI: Enable Animals. 
@@ -1763,8 +1765,8 @@
 			#Enhanced AI: Creepers.Creeper swell.Blow up on death. Makes creepers blow up on death like when they were added back in 0.30
 			#Allowed Values: NO, CHARGED_ONLY, YES
 			"Blow up on death" = "NO"
-			#Enhanced AI: Creepers.Creeper swell.Insane survival overhaul integration. If Insane's Survival Overhaul is installed and Explosion Overhaul feature is enabled, Angry creeper will deal more knockback and break more blocks, breaching creepers will break more blocks
-			"Insane survival overhaul integration" = false
+			#Enhanced AI: Creepers.Creeper swell.Explosion overhaul integration. If Explosion Overhaul is installed, Angry creeper will deal more knockback and break more blocks, breaching creepers will break more blocks
+			"Explosion overhaul integration" = true
 
 			[level_2.Creepers."Creeper swell"."Walking fuse"]
 				#Enhanced AI: Creepers.Creeper swell.Walking fuse.Chance. Percentage chance for a Creeper to keep walking while exploding. This is overwritten if the creeper has the beta property.
@@ -2970,13 +2972,15 @@
 
 		[level_2.Phantoms."Grabbing phantoms"]
 			#Enhanced AI: Phantoms.Grabbing phantoms.Chance. Chance for a phantom to be able to grab targets. Rolled when the phantom spawns.
-			# Default: 1.0
+			# Default: 0.75
 			# Range: 0.0 ~ 1.0
 			Chance = 1.0
 			#Enhanced AI: Phantoms.Grabbing phantoms.Slow falling duration. Ticks of Slow Falling given to the entities hit and released by the phantom. Set to 0 to disable.
 			# Default: 200
 			# Range: 0 ~ 6000
 			"Slow falling duration" = 200
+			#Enhanced AI: Phantoms.Grabbing phantoms.Hang from below. If true, grabbed entities will hang from below the phantom instead of sitting on top
+			"Hang from below" = true
 
 [level_3]
 	#Enhanced AI: Enable Animals. 
@@ -3253,8 +3257,8 @@
 			#Enhanced AI: Creepers.Creeper swell.Blow up on death. Makes creepers blow up on death like when they were added back in 0.30
 			#Allowed Values: NO, CHARGED_ONLY, YES
 			"Blow up on death" = "NO"
-			#Enhanced AI: Creepers.Creeper swell.Insane survival overhaul integration. If Insane's Survival Overhaul is installed and Explosion Overhaul feature is enabled, Angry creeper will deal more knockback and break more blocks, breaching creepers will break more blocks
-			"Insane survival overhaul integration" = false
+			#Enhanced AI: Creepers.Creeper swell.Explosion overhaul integration. If Explosion Overhaul is installed, Angry creeper will deal more knockback and break more blocks, breaching creepers will break more blocks
+			"Explosion overhaul integration" = true
 
 			[level_3.Creepers."Creeper swell"."Walking fuse"]
 				#Enhanced AI: Creepers.Creeper swell.Walking fuse.Chance. Percentage chance for a Creeper to keep walking while exploding. This is overwritten if the creeper has the beta property.
@@ -4460,13 +4464,15 @@
 
 		[level_3.Phantoms."Grabbing phantoms"]
 			#Enhanced AI: Phantoms.Grabbing phantoms.Chance. Chance for a phantom to be able to grab targets. Rolled when the phantom spawns.
-			# Default: 1.0
+			# Default: 0.75
 			# Range: 0.0 ~ 1.0
 			Chance = 1.0
 			#Enhanced AI: Phantoms.Grabbing phantoms.Slow falling duration. Ticks of Slow Falling given to the entities hit and released by the phantom. Set to 0 to disable.
 			# Default: 200
 			# Range: 0 ~ 6000
 			"Slow falling duration" = 200
+			#Enhanced AI: Phantoms.Grabbing phantoms.Hang from below. If true, grabbed entities will hang from below the phantom instead of sitting on top
+			"Hang from below" = true
 
 [level_4]
 	#Enhanced AI: Enable Animals. 
@@ -4743,8 +4749,8 @@
 			#Enhanced AI: Creepers.Creeper swell.Blow up on death. Makes creepers blow up on death like when they were added back in 0.30
 			#Allowed Values: NO, CHARGED_ONLY, YES
 			"Blow up on death" = "NO"
-			#Enhanced AI: Creepers.Creeper swell.Insane survival overhaul integration. If Insane's Survival Overhaul is installed and Explosion Overhaul feature is enabled, Angry creeper will deal more knockback and break more blocks, breaching creepers will break more blocks
-			"Insane survival overhaul integration" = false
+			#Enhanced AI: Creepers.Creeper swell.Explosion overhaul integration. If Explosion Overhaul is installed, Angry creeper will deal more knockback and break more blocks, breaching creepers will break more blocks
+			"Explosion overhaul integration" = true
 
 			[level_4.Creepers."Creeper swell"."Walking fuse"]
 				#Enhanced AI: Creepers.Creeper swell.Walking fuse.Chance. Percentage chance for a Creeper to keep walking while exploding. This is overwritten if the creeper has the beta property.
@@ -5950,13 +5956,15 @@
 
 		[level_4.Phantoms."Grabbing phantoms"]
 			#Enhanced AI: Phantoms.Grabbing phantoms.Chance. Chance for a phantom to be able to grab targets. Rolled when the phantom spawns.
-			# Default: 1.0
+			# Default: 0.75
 			# Range: 0.0 ~ 1.0
 			Chance = 1.0
 			#Enhanced AI: Phantoms.Grabbing phantoms.Slow falling duration. Ticks of Slow Falling given to the entities hit and released by the phantom. Set to 0 to disable.
 			# Default: 200
 			# Range: 0 ~ 6000
 			"Slow falling duration" = 200
+			#Enhanced AI: Phantoms.Grabbing phantoms.Hang from below. If true, grabbed entities will hang from below the phantom instead of sitting on top
+			"Hang from below" = true
 
 [level_5]
 	#Enhanced AI: Enable Animals. 
@@ -6233,8 +6241,8 @@
 			#Enhanced AI: Creepers.Creeper swell.Blow up on death. Makes creepers blow up on death like when they were added back in 0.30
 			#Allowed Values: NO, CHARGED_ONLY, YES
 			"Blow up on death" = "NO"
-			#Enhanced AI: Creepers.Creeper swell.Insane survival overhaul integration. If Insane's Survival Overhaul is installed and Explosion Overhaul feature is enabled, Angry creeper will deal more knockback and break more blocks, breaching creepers will break more blocks
-			"Insane survival overhaul integration" = false
+			#Enhanced AI: Creepers.Creeper swell.Explosion overhaul integration. If Explosion Overhaul is installed, Angry creeper will deal more knockback and break more blocks, breaching creepers will break more blocks
+			"Explosion overhaul integration" = true
 
 			[level_5.Creepers."Creeper swell"."Walking fuse"]
 				#Enhanced AI: Creepers.Creeper swell.Walking fuse.Chance. Percentage chance for a Creeper to keep walking while exploding. This is overwritten if the creeper has the beta property.
@@ -7440,13 +7448,15 @@
 
 		[level_5.Phantoms."Grabbing phantoms"]
 			#Enhanced AI: Phantoms.Grabbing phantoms.Chance. Chance for a phantom to be able to grab targets. Rolled when the phantom spawns.
-			# Default: 1.0
+			# Default: 0.75
 			# Range: 0.0 ~ 1.0
 			Chance = 1.0
 			#Enhanced AI: Phantoms.Grabbing phantoms.Slow falling duration. Ticks of Slow Falling given to the entities hit and released by the phantom. Set to 0 to disable.
 			# Default: 200
 			# Range: 0 ~ 6000
 			"Slow falling duration" = 200
+			#Enhanced AI: Phantoms.Grabbing phantoms.Hang from below. If true, grabbed entities will hang from below the phantom instead of sitting on top
+			"Hang from below" = true
 
 [level_6]
 	#Enhanced AI: Enable Animals. 
@@ -7723,8 +7733,8 @@
 			#Enhanced AI: Creepers.Creeper swell.Blow up on death. Makes creepers blow up on death like when they were added back in 0.30
 			#Allowed Values: NO, CHARGED_ONLY, YES
 			"Blow up on death" = "NO"
-			#Enhanced AI: Creepers.Creeper swell.Insane survival overhaul integration. If Insane's Survival Overhaul is installed and Explosion Overhaul feature is enabled, Angry creeper will deal more knockback and break more blocks, breaching creepers will break more blocks
-			"Insane survival overhaul integration" = false
+			#Enhanced AI: Creepers.Creeper swell.Explosion overhaul integration. If Explosion Overhaul is installed, Angry creeper will deal more knockback and break more blocks, breaching creepers will break more blocks
+			"Explosion overhaul integration" = true
 
 			[level_6.Creepers."Creeper swell"."Walking fuse"]
 				#Enhanced AI: Creepers.Creeper swell.Walking fuse.Chance. Percentage chance for a Creeper to keep walking while exploding. This is overwritten if the creeper has the beta property.
@@ -8930,13 +8940,15 @@
 
 		[level_6.Phantoms."Grabbing phantoms"]
 			#Enhanced AI: Phantoms.Grabbing phantoms.Chance. Chance for a phantom to be able to grab targets. Rolled when the phantom spawns.
-			# Default: 1.0
+			# Default: 0.75
 			# Range: 0.0 ~ 1.0
 			Chance = 1.0
 			#Enhanced AI: Phantoms.Grabbing phantoms.Slow falling duration. Ticks of Slow Falling given to the entities hit and released by the phantom. Set to 0 to disable.
 			# Default: 200
 			# Range: 0 ~ 6000
 			"Slow falling duration" = 200
+			#Enhanced AI: Phantoms.Grabbing phantoms.Hang from below. If true, grabbed entities will hang from below the phantom instead of sitting on top
+			"Hang from below" = true
 
 [level_7]
 	#Enhanced AI: Enable Animals. 
@@ -9213,8 +9225,8 @@
 			#Enhanced AI: Creepers.Creeper swell.Blow up on death. Makes creepers blow up on death like when they were added back in 0.30
 			#Allowed Values: NO, CHARGED_ONLY, YES
 			"Blow up on death" = "NO"
-			#Enhanced AI: Creepers.Creeper swell.Insane survival overhaul integration. If Insane's Survival Overhaul is installed and Explosion Overhaul feature is enabled, Angry creeper will deal more knockback and break more blocks, breaching creepers will break more blocks
-			"Insane survival overhaul integration" = false
+			#Enhanced AI: Creepers.Creeper swell.Explosion overhaul integration. If Explosion Overhaul is installed, Angry creeper will deal more knockback and break more blocks, breaching creepers will break more blocks
+			"Explosion overhaul integration" = true
 
 			[level_7.Creepers."Creeper swell"."Walking fuse"]
 				#Enhanced AI: Creepers.Creeper swell.Walking fuse.Chance. Percentage chance for a Creeper to keep walking while exploding. This is overwritten if the creeper has the beta property.
@@ -10420,10 +10432,12 @@
 
 		[level_7.Phantoms."Grabbing phantoms"]
 			#Enhanced AI: Phantoms.Grabbing phantoms.Chance. Chance for a phantom to be able to grab targets. Rolled when the phantom spawns.
-			# Default: 1.0
+			# Default: 0.75
 			# Range: 0.0 ~ 1.0
 			Chance = 1.0
 			#Enhanced AI: Phantoms.Grabbing phantoms.Slow falling duration. Ticks of Slow Falling given to the entities hit and released by the phantom. Set to 0 to disable.
 			# Default: 200
 			# Range: 0 ~ 6000
 			"Slow falling duration" = 200
+			#Enhanced AI: Phantoms.Grabbing phantoms.Hang from below. If true, grabbed entities will hang from below the phantom instead of sitting on top
+			"Hang from below" = true
