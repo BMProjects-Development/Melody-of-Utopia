@@ -4,5 +4,8 @@
   "death.attack.sonic_boom": "A devastating resonance silenced %1$s's melody",
   "death.attack.sonic_boom.player": "%1$s was consumed by a devastating resonance while fleeing %2$s",
   "death.attack.generic": "%1$s's story ended under mysterious circumstances",
-  "death.attack.generic.player": "%1$s's story ended after an encounter with %2$s"
+  "death.attack.generic.player": "%1$s's story ended after an encounter with %2$s",
+  "selectWorld.gameMode.survival.info": "Your vacation ended in a crash. Explore the islands, gather resources, and build a rocket to get home.",
+  "selectWorld.gameMode.creative.info": "Fly over the islands and build your own Utopia with unlimited materials.",
+  "selectWorld.gameMode.hardcore.info": "One life on Hard difficulty. If you die, your melody falls silent forever."
 }
