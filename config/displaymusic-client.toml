@@ -1,0 +1,404 @@
+#Основные настройки.
+[general]
+	#Главный выключатель отображения названия музыки.
+	enabled = true
+	#Сколько секунд показывается название в контекстах с mode = POPUP (не считая анимации).
+	# Default: 6.0
+	# Range: 0.5 ~ 600.0
+	popupDurationSeconds = 6.0
+	#Если true: при переходе в контекст с mode = POPUP (например, закрыли меню паузы и вернулись в мир)
+	#название показывается заново на popupDurationSeconds, даже если трек уже давно играет.
+	replayPopupOnContextChange = false
+	#Скрывать ванильную надпись "Сейчас играет: ..." над хотбаром при запуске пластинки,
+	#чтобы она не дублировала оверлей. Работает только если showRecords = true и контекст world включён.
+	hideVanillaRecordMessage = true
+
+#Логика скрытия. Название показывается, только если выполнены ВСЕ условия:
+#  1. general.enabled = true;
+#  2. сейчас играет трек из включённого источника (см. [sources]) и его категория звука не заглушена;
+#  3. текущий контекст не скрыт правилами hiddenScreens / screenContexts;
+#  4. в секции текущего контекста (см. [contexts.*]) enabled = true;
+#  5. для контекстов в мире: не нажат F1 (hideWhenHudHidden) и не открыт F3 (hideWhenDebugScreen);
+#  6. для mode = POPUP: с момента появления трека прошло меньше popupDurationSeconds.
+#Порядок определения контекста: правила screenContexts -> hiddenScreens -> встроенные правила
+#(экран загрузки -> главное меню -> настройки -> вне мира -> смерть -> пауза -> чат -> инвентарь -> прочее).
+[visibility]
+	#Скрывать в мире, когда интерфейс спрятан клавишей F1.
+	hideWhenHudHidden = true
+	#Скрывать в мире, когда открыт экран отладки F3.
+	hideWhenDebugScreen = true
+	#Не показывать трек, если громкость "Общая" или громкость его категории равна 0
+	#(для фоновой музыки: "Музыка", для пластинок: "Музыкальные блоки").
+	#Выключенная музыка = нет названия.
+	hideWhenSoundMuted = true
+	#Экраны, на которых название не показывается никогда. Полное или короткое имя класса,
+	#можно использовать * как шаблон. Пример: ["net.minecraft.client.gui.screens.inventory.BookViewScreen", "*JeiScreen"]
+	hiddenScreens = []
+	#Привязка экранов к контекстам: "<класс или шаблон>=<контекст>".
+	#Контексты: WORLD, CHAT, INVENTORY, PAUSE, OPTIONS, DEATH, OTHER, TITLE_SCREEN, MAIN_MENU, LOADING, а также HIDDEN (скрыть).
+	#Нужно, когда мод открывает свой экран и вы хотите, чтобы он вёл себя как, например, меню паузы.
+	#Пример: ["com.example.MyMenuScreen=PAUSE", "*QuestScreen=HIDDEN"]
+	screenContexts = []
+
+#Что считается музыкой.
+[sources]
+	#Показывать фоновую музыку игры (меню, мир, Незер, Энд, творческий режим...).
+	showMusic = true
+	#Показывать пластинки в проигрывателях (автор и название берутся из самой пластинки).
+	showRecords = true
+	#Показывать треки других модов, добавленные через API, и звуки из дополнительных категорий.
+	showCustom = true
+	#Показывать треки без известного названия. Название тогда строится из имени файла
+	#(music/game/sweden -> "Sweden"). Если false, такие треки игнорируются.
+	showUnknownTracks = true
+	#Если одновременно играют пластинка и фоновая музыка, показывать пластинку.
+	recordsOverrideMusic = true
+	#Максимальное расстояние до проигрывателя в блоках. 0 = слышимость самого звука (у пластинок 64 блока).
+	# Default: 0.0
+	# Range: 0.0 ~ 1024.0
+	recordMaxDistance = 0.0
+	#Категории звуков, которые отслеживаются: MASTER, MUSIC, RECORDS, WEATHER, BLOCKS, HOSTILE, NEUTRAL,
+	#PLAYERS, AMBIENT, VOICE. Добавьте, например, AMBIENT, если какой-то мод играет музыку в этой категории.
+	trackedCategories = ["MUSIC", "RECORDS"]
+	#Звуки, которые никогда не показываются. Id события или файла, поддерживается *.
+	#Пример: ["minecraft:music.menu", "somemod:music/*"]
+	ignoredSounds = []
+	#Свои названия треков, приоритетнее всего остального. Формат: "<id>=<Автор>|<Название>" или "<id>=<Название>".
+	#id: файл звука (minecraft:music/game/sweden) или событие (minecraft:music_disc.cat).
+	#Пример: ["minecraft:music/game/sweden=C418|Sweden (любимая)"]
+	#Названия можно задавать и ресурспаком: ключи displaymusic.track.<namespace>.<путь через точки>.title / .author.
+	trackNames = []
+
+#Как мод узнаёт о музыке. Источники работают одновременно и дополняют друг друга, дубликаты отсекаются.
+#Если какой-то мод заменяет звуковой движок или менеджер музыки, отключите неработающие способы
+#или положитесь на API: такой мод может сам сообщать о треках через DisplayMusicApi.
+[detection]
+	#Слушатель SoundManager (как у субтитров). Срабатывает при каждом запуске звука.
+	useSoundListener = true
+	#События NeoForge PlayStreamingSourceEvent / PlaySoundSourceEvent от звукового движка.
+	useEngineEvents = true
+	#Каждый тик опрашивать текущий трек MusicManager и играющие проигрыватели LevelRenderer.
+	#Работает, даже если мод запускает музыку в обход событий.
+	useStatePolling = true
+	#Опрашивать обработчики музыки, зарегистрированные другими модами через API.
+	useApiProviders = true
+	#Проверять через SoundManager.isActive, что звук ещё играет. Отключите, если звуковой движок заменён
+	#модом и isActive всегда возвращает false: тогда трек считается играющим, пока его видит опрос
+	#(useStatePolling) или пока не истечёт unverifiedTrackTimeoutSeconds.
+	verifyWithSoundManager = true
+	#Только при verifyWithSoundManager = false: сколько секунд держать трек, который видели лишь события
+	#(без опроса). 0 = до появления другого трека.
+	# Default: 240
+	# Range: 0 ~ 3600
+	unverifiedTrackTimeoutSeconds = 240
+
+#Анимация появления и исчезновения. Эффекты можно комбинировать.
+[animation]
+	#Плавное изменение прозрачности.
+	fade = true
+	#Выезд со стороны (см. slideDirection).
+	slide = true
+	#Увеличение из центра. Красиво сочетается с easingIn = BACK или ELASTIC.
+	scale = false
+	#Длительность появления, мс.
+	# Default: 450
+	# Range: 1 ~ 10000
+	fadeInMs = 450
+	#Длительность исчезновения, мс. Также используется при смене трека.
+	# Default: 500
+	# Range: 1 ~ 10000
+	fadeOutMs = 500
+	#Кривая появления: LINEAR, SINE, QUAD, CUBIC, QUART, EXPO, BACK, ELASTIC, BOUNCE.
+	#Allowed Values: LINEAR, SINE, QUAD, CUBIC, QUART, EXPO, BACK, ELASTIC, BOUNCE
+	easingIn = "CUBIC"
+	#Кривая исчезновения.
+	#Allowed Values: LINEAR, SINE, QUAD, CUBIC, QUART, EXPO, BACK, ELASTIC, BOUNCE
+	easingOut = "CUBIC"
+	#Откуда выезжает: AUTO (от ближайшего края по anchor), LEFT, RIGHT, UP, DOWN.
+	#Allowed Values: AUTO, LEFT, RIGHT, UP, DOWN
+	slideDirection = "AUTO"
+	#Длина выезда, пикселей интерфейса.
+	# Default: 24
+	# Range: 0 ~ 500
+	slideDistance = 24
+
+#Компоновка плашки.
+[layout]
+	#Строки текста. Плейсхолдеры: {title} (название), {author} (автор), {source} (источник: Музыка/Пластинка).
+	#Всё остальное: обычный текст со стилем [style.plainText]. Часть в [квадратных скобках] выводится,
+	#только если все плейсхолдеры внутри не пустые; строка, где все плейсхолдеры пустые, пропускается.
+	#Символы \{ \[ \] экранируются обратной косой чертой.
+	#Примеры: ["{title}", "{author}"] или ["{title}[ - {author}]"]
+	lines = ["{title}", "[{author}]"]
+	#Выравнивание строк: AUTO (по стороне anchor), LEFT, CENTER, RIGHT.
+	#Allowed Values: AUTO, LEFT, CENTER, RIGHT
+	textAlign = "AUTO"
+	#Показывать иконку предмета слева от текста (для пластинок: сама пластинка).
+	showIcon = true
+	#Иконка фоновой музыки (id предмета).
+	musicIcon = "minecraft:note_block"
+	#Иконка пластинки, если не удалось найти сам предмет пластинки.
+	recordIcon = "minecraft:jukebox"
+	#Иконка прочих треков, если мод не задал свою.
+	customIcon = "minecraft:note_block"
+	#Внутренний отступ, px.
+	# Default: 4
+	# Range: 0 ~ 50
+	padding = 4
+	#Расстояние между строками, px.
+	# Default: 2
+	# Range: 0 ~ 50
+	lineSpacing = 2
+	#Расстояние между иконкой и текстом, px.
+	# Default: 5
+	# Range: 0 ~ 50
+	iconGap = 5
+	#Минимальная ширина плашки, px (0: по тексту).
+	# Default: 0
+	# Range: 0 ~ 1000
+	minWidth = 0
+	#Рисовать фон.
+	background = true
+	#Цвет фона #AARRGGBB или #RRGGBB.
+	backgroundColor = "#A0101018"
+	#Цвет рамки #AARRGGBB (прозрачный = без рамки).
+	borderColor = "#60FFFFFF"
+
+#Стили частей текста. effects - список эффектов, применяются по порядку: "id" или "id:параметр=значение,...".
+#Встроенные эффекты:
+#  rainbow:speed=0.5,spread=0.06,saturation=0.75,brightness=1 - переливающаяся радуга
+#  gradient:from=#FF5F6D,to=#FFC371,speed=0 - градиент (speed > 0 - бегущий)
+#  shake:intensity=1,speed=20 - дрожание
+#  wave:amplitude=1.5,speed=1,spread=0.5 - волна
+#  bounce:amplitude=2,speed=1.5,spread=0.4 - подпрыгивание
+#  pulse:speed=1,min=0.4 - пульсация прозрачности
+#  blink:speed=2,min=0 - мигание
+#  glitch:chance=0.04,intensity=2,speed=12 - глитч
+#  typewriter:speed=25,delay=0 - печатная машинка при появлении
+#  cascade:delay=0.03,duration=0.3,offset=4 - посимвольное появление
+#  color:value=#FFFFFF - сменить цвет
+#Другие моды могут добавлять свои эффекты через API.
+[style]
+
+	#Название трека.
+	[style.trackTitle]
+		#Цвет #RRGGBB (эффекты цвета его переопределяют).
+		color = "#FFFFFF"
+		#Эффекты.
+		effects = ["rainbow"]
+		shadow = true
+		bold = true
+		italic = false
+		underlined = false
+
+	#Автор.
+	[style.trackAuthor]
+		#Цвет #RRGGBB (эффекты цвета его переопределяют).
+		color = "#C8C8D2"
+		#Эффекты.
+		effects = ["shake:intensity=0.6"]
+		shadow = true
+		bold = false
+		italic = false
+		underlined = false
+
+	#Плейсхолдер {source}.
+	[style.trackSource]
+		#Цвет #RRGGBB (эффекты цвета его переопределяют).
+		color = "#9A9AA8"
+		#Эффекты.
+		effects = []
+		shadow = true
+		bold = false
+		italic = true
+		underlined = false
+
+	#Обычный текст в строках.
+	[style.plainText]
+		#Цвет #RRGGBB (эффекты цвета его переопределяют).
+		color = "#FFD86B"
+		#Эффекты.
+		effects = ["pulse:speed=0.8,min=0.6"]
+		shadow = true
+		bold = false
+		italic = false
+		underlined = false
+
+#Настройки для каждого контекста (где находится игрок). В каждом:
+#  enabled - показывать ли название в этом контексте;
+#  mode - POPUP (на popupDurationSeconds после начала трека) или ALWAYS (пока играет);
+#  anchor - угол/край экрана: TOP_LEFT, TOP_CENTER, TOP_RIGHT, CENTER_LEFT, CENTER, CENTER_RIGHT,
+#             BOTTOM_LEFT, BOTTOM_CENTER, BOTTOM_RIGHT;
+#  offsetX/offsetY - отступ от края внутрь экрана (для CENTER: сдвиг вправо/вниз);
+#  scale - масштаб плашки.
+[contexts]
+
+	#В мире, без открытых экранов.
+	[contexts.world]
+		enabled = true
+		#Allowed Values: POPUP, ALWAYS
+		mode = "POPUP"
+		#Allowed Values: TOP_LEFT, TOP_CENTER, TOP_RIGHT, CENTER_LEFT, CENTER, CENTER_RIGHT, BOTTOM_LEFT, BOTTOM_CENTER, BOTTOM_RIGHT
+		anchor = "TOP_LEFT"
+		# Default: 6
+		# Range: -10000 ~ 10000
+		offsetX = 6
+		# Default: 6
+		# Range: -10000 ~ 10000
+		offsetY = 6
+		# Default: 1.0
+		# Range: 0.25 ~ 5.0
+		scale = 1.0
+
+	#Открыт чат.
+	[contexts.chat]
+		enabled = true
+		#Allowed Values: POPUP, ALWAYS
+		mode = "POPUP"
+		#Allowed Values: TOP_LEFT, TOP_CENTER, TOP_RIGHT, CENTER_LEFT, CENTER, CENTER_RIGHT, BOTTOM_LEFT, BOTTOM_CENTER, BOTTOM_RIGHT
+		anchor = "TOP_LEFT"
+		# Default: 6
+		# Range: -10000 ~ 10000
+		offsetX = 6
+		# Default: 6
+		# Range: -10000 ~ 10000
+		offsetY = 6
+		# Default: 1.0
+		# Range: 0.25 ~ 5.0
+		scale = 1.0
+
+	#Инвентарь, сундуки, верстаки и любые экраны с контейнерами (AbstractContainerScreen).
+	[contexts.inventory]
+		enabled = true
+		#Allowed Values: POPUP, ALWAYS
+		mode = "POPUP"
+		#Allowed Values: TOP_LEFT, TOP_CENTER, TOP_RIGHT, CENTER_LEFT, CENTER, CENTER_RIGHT, BOTTOM_LEFT, BOTTOM_CENTER, BOTTOM_RIGHT
+		anchor = "TOP_LEFT"
+		# Default: 6
+		# Range: -10000 ~ 10000
+		offsetX = 6
+		# Default: 6
+		# Range: -10000 ~ 10000
+		offsetY = 6
+		# Default: 1.0
+		# Range: 0.25 ~ 5.0
+		scale = 1.0
+
+	#Меню паузы (Esc).
+	[contexts.pause]
+		enabled = true
+		#Allowed Values: POPUP, ALWAYS
+		mode = "ALWAYS"
+		#Allowed Values: TOP_LEFT, TOP_CENTER, TOP_RIGHT, CENTER_LEFT, CENTER, CENTER_RIGHT, BOTTOM_LEFT, BOTTOM_CENTER, BOTTOM_RIGHT
+		anchor = "TOP_LEFT"
+		# Default: 6
+		# Range: -10000 ~ 10000
+		offsetX = 6
+		# Default: 6
+		# Range: -10000 ~ 10000
+		offsetY = 6
+		# Default: 1.0
+		# Range: 0.25 ~ 5.0
+		scale = 1.0
+
+	#Экраны настроек (OptionsScreen и его подэкраны), и в мире, и в главном меню.
+	[contexts.options]
+		enabled = true
+		#Allowed Values: POPUP, ALWAYS
+		mode = "ALWAYS"
+		#Allowed Values: TOP_LEFT, TOP_CENTER, TOP_RIGHT, CENTER_LEFT, CENTER, CENTER_RIGHT, BOTTOM_LEFT, BOTTOM_CENTER, BOTTOM_RIGHT
+		anchor = "BOTTOM_LEFT"
+		# Default: 6
+		# Range: -10000 ~ 10000
+		offsetX = 6
+		# Default: 6
+		# Range: -10000 ~ 10000
+		offsetY = 6
+		# Default: 1.0
+		# Range: 0.25 ~ 5.0
+		scale = 1.0
+
+	#Экран смерти.
+	[contexts.death]
+		enabled = false
+		#Allowed Values: POPUP, ALWAYS
+		mode = "POPUP"
+		#Allowed Values: TOP_LEFT, TOP_CENTER, TOP_RIGHT, CENTER_LEFT, CENTER, CENTER_RIGHT, BOTTOM_LEFT, BOTTOM_CENTER, BOTTOM_RIGHT
+		anchor = "TOP_LEFT"
+		# Default: 6
+		# Range: -10000 ~ 10000
+		offsetX = 6
+		# Default: 6
+		# Range: -10000 ~ 10000
+		offsetY = 6
+		# Default: 1.0
+		# Range: 0.25 ~ 5.0
+		scale = 1.0
+
+	#Любой другой экран, открытый в мире (книги, таблички, экраны модов).
+	[contexts.other]
+		enabled = true
+		#Allowed Values: POPUP, ALWAYS
+		mode = "POPUP"
+		#Allowed Values: TOP_LEFT, TOP_CENTER, TOP_RIGHT, CENTER_LEFT, CENTER, CENTER_RIGHT, BOTTOM_LEFT, BOTTOM_CENTER, BOTTOM_RIGHT
+		anchor = "TOP_LEFT"
+		# Default: 6
+		# Range: -10000 ~ 10000
+		offsetX = 6
+		# Default: 6
+		# Range: -10000 ~ 10000
+		offsetY = 6
+		# Default: 1.0
+		# Range: 0.25 ~ 5.0
+		scale = 1.0
+
+	#Главное меню.
+	[contexts.title_screen]
+		enabled = true
+		#Allowed Values: POPUP, ALWAYS
+		mode = "ALWAYS"
+		#Allowed Values: TOP_LEFT, TOP_CENTER, TOP_RIGHT, CENTER_LEFT, CENTER, CENTER_RIGHT, BOTTOM_LEFT, BOTTOM_CENTER, BOTTOM_RIGHT
+		anchor = "TOP_LEFT"
+		# Default: 6
+		# Range: -10000 ~ 10000
+		offsetX = 6
+		# Default: 6
+		# Range: -10000 ~ 10000
+		offsetY = 6
+		# Default: 1.0
+		# Range: 0.25 ~ 5.0
+		scale = 1.0
+
+	#Прочие экраны вне мира: выбор мира, сетевая игра, моды и т.д.
+	[contexts.main_menu]
+		enabled = true
+		#Allowed Values: POPUP, ALWAYS
+		mode = "ALWAYS"
+		#Allowed Values: TOP_LEFT, TOP_CENTER, TOP_RIGHT, CENTER_LEFT, CENTER, CENTER_RIGHT, BOTTOM_LEFT, BOTTOM_CENTER, BOTTOM_RIGHT
+		anchor = "TOP_LEFT"
+		# Default: 6
+		# Range: -10000 ~ 10000
+		offsetX = 6
+		# Default: 6
+		# Range: -10000 ~ 10000
+		offsetY = 6
+		# Default: 1.0
+		# Range: 0.25 ~ 5.0
+		scale = 1.0
+
+	#Экраны загрузки и подключения, а также оверлей перезагрузки ресурсов.
+	[contexts.loading]
+		enabled = false
+		#Allowed Values: POPUP, ALWAYS
+		mode = "POPUP"
+		#Allowed Values: TOP_LEFT, TOP_CENTER, TOP_RIGHT, CENTER_LEFT, CENTER, CENTER_RIGHT, BOTTOM_LEFT, BOTTOM_CENTER, BOTTOM_RIGHT
+		anchor = "BOTTOM_RIGHT"
+		# Default: 6
+		# Range: -10000 ~ 10000
+		offsetX = 6
+		# Default: 6
+		# Range: -10000 ~ 10000
+		offsetY = 6
+		# Default: 1.0
+		# Range: 0.25 ~ 5.0
+		scale = 1.0
