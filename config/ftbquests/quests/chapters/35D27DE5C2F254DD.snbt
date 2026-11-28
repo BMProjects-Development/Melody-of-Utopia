@@ -1660,11 +1660,14 @@
 				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(ytech:drying_racks)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			x: 6.0d
+			x: 5.5d
 			y: -1.5d
 		}
 		{
-			dependencies: ["4F652787E222C6B3"]
+			dependencies: [
+				"4F652787E222C6B3"
+				"4E3B233A9ACE32A9"
+			]
 			id: "0B0062FFC98C8172"
 			tasks: [
 				{
@@ -1685,66 +1688,66 @@
 			dependencies: ["37B91D69FD3D7EA7"]
 			id: "1915C4D85DCB3052"
 			optional: true
-			size: 1.0d
+			size: 0.7d
 			tasks: [{
 				id: "3A3CE5426935D916"
 				item: { count: 1, id: "ytech:chlorite_bracelet" }
 				type: "item"
 			}]
-			x: 10.5d
-			y: 2.0d
+			x: 10.85d
+			y: 1.75d
 		}
 		{
 			dependencies: ["37B91D69FD3D7EA7"]
 			id: "11B733247392DAA8"
 			optional: true
-			size: 1.0d
+			size: 0.7d
 			tasks: [{
 				id: "2AFB5068BA8CA6DB"
 				item: { count: 1, id: "ytech:lion_man" }
 				type: "item"
 			}]
-			x: 11.0d
-			y: 3.0d
+			x: 11.2d
+			y: 2.4499999999999997d
 		}
 		{
 			dependencies: ["37B91D69FD3D7EA7"]
 			id: "04453CB11ECA63BE"
 			optional: true
-			size: 1.0d
+			size: 0.7d
 			tasks: [{
 				id: "47A1F44CCBF364B2"
 				item: { count: 1, id: "ytech:shell_beads" }
 				type: "item"
 			}]
-			x: 13.0d
-			y: 3.0d
+			x: 12.95d
+			y: 2.4499999999999997d
 		}
 		{
 			dependencies: ["37B91D69FD3D7EA7"]
 			id: "6E974C78E0D1F809"
 			optional: true
-			size: 1.0d
+			size: 0.7d
 			tasks: [{
 				id: "11A951709BFEDDB8"
 				item: { count: 1, id: "ytech:venus_of_hohle_fels" }
 				type: "item"
 			}]
-			x: 13.5d
-			y: 2.0d
+			x: 13.299999999999999d
+			y: 1.75d
 		}
 		{
 			dependencies: ["37B91D69FD3D7EA7"]
 			id: "55D82F14F4CA7697"
 			optional: true
-			size: 1.0d
+			size: 0.8d
 			tasks: [{
 				id: "2099AE9C79B9271F"
 				item: { count: 1, id: "ytech:wild_horse" }
 				type: "item"
 			}]
 			x: 12.0d
-			y: 3.5d
+			y: 2.8d
 		}
 		{
 			dependencies: ["6F7558A351C3F7D5"]
@@ -2048,6 +2051,35 @@
 			}]
 			x: 4.0d
 			y: -3.5d
+		}
+		{
+			dependencies: ["7CE6C09FF378B953"]
+			id: "6A2862C4B884D2F4"
+			tasks: [{
+				id: "009FF82FFD653B0A"
+				item: { count: 1, id: "mou_tweaks:bounty_tablet" }
+				type: "item"
+			}]
+			x: 19.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["55A8CA7B0418DE7F"]
+			id: "4E3B233A9ACE32A9"
+			tasks: [
+				{
+					id: "39BC156CA79FE066"
+					item: { count: 1, id: "minecraft:sugar_cane" }
+					type: "item"
+				}
+				{
+					id: "324B0BDB822F7AF4"
+					item: { count: 1, id: "mou_tweaks:sugar_cane_dust" }
+					type: "item"
+				}
+			]
+			x: 6.5d
+			y: -1.5d
 		}
 	]
 }
