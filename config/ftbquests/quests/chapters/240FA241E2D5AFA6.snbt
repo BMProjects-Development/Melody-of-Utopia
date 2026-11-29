@@ -19,16 +19,6 @@
 			y: -5.0d
 		}
 		{
-			click_action: "open_uri:https://boosty.to/barmaxx"
-			height: 1.5d
-			id: "7469E725DBC23E2A"
-			image: "mou:textures/boosty_mou.png"
-			rotation: 0.0d
-			width: 1.5d
-			x: -1.5d
-			y: -3.0d
-		}
-		{
 			click_action: "open_uri:https://discord.gg/9GWKBVw3Ty"
 			height: 1.5d
 			id: "6F511080FEDBF510"
@@ -56,6 +46,16 @@
 			rotation: 0.0d
 			width: 1.5d
 			x: 1.5d
+			y: -3.0d
+		}
+		{
+			click_action: "open_uri:https://boosty.to/barmaxx"
+			height: 1.5d
+			id: "560C7D1085A153EF"
+			image: "mou:textures/boosty_mou1.png"
+			rotation: 0.0d
+			width: 1.5d
+			x: -1.5d
 			y: -3.0d
 		}
 	]
