@@ -6,18 +6,21 @@
     },
     "B": {
       "tag": "c:rods"
+    },
+    "C": {
+      "tag": "toxony:plants/poisonous"
     }
   },
   "pattern": {
     "bottom": [
-      "AAA",
-      "ABA",
-      "AAA"
+      "ACA",
+      "CAC",
+      "ACA"
     ],
     "middle": [
-      "   ",
-      "   ",
-      "   "
+      "CAC",
+      "ABA",
+      "CAC"
     ],
     "top": [
       "   ",

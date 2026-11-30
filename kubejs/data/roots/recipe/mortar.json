@@ -1,15 +1,32 @@
 {
-  "type": "refurbished_furniture:workbench_constructing",
-  "materials": [
-    {
-      "count": 7,
-      "ingredient": {
-        "tag": "roots:runestone"
-      }
+  "type": "ytech:workspace_crafting",
+  "key": {
+    "A": {
+      "tag": "c:stones"
     }
-  ],
+  },
+  "pattern": {
+    "bottom": [
+      "AAA",
+      "AAA",
+      "AAA"
+    ],
+    "middle": [
+      "AAA",
+      "A A",
+      "AAA"
+    ],
+    "top": [
+      "   ",
+      "   ",
+      "   "
+    ]
+  },
   "result": {
     "count": 1,
     "id": "roots:mortar"
+  },
+  "tool": {
+    "tag": "minecraft:pickaxes"
   }
 }

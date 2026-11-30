@@ -1,0 +1,65 @@
+{
+  "type": "roots:mortar",
+  "data": {
+    "chance_outputs": [
+      {
+        "chance": 0.5,
+        "output": {
+          "count": 1,
+          "id": "ytech:crushed_galena"
+        }
+      },
+      {
+        "chance": 0.5,
+        "output": {
+          "count": 1,
+          "id": "ytech:crushed_galena"
+        }
+      },
+      {
+        "chance": 0.5,
+        "output": {
+          "count": 1,
+          "id": "ytech:crushed_galena"
+        }
+      },
+      {
+        "chance": 0.5,
+        "output": {
+          "count": 1,
+          "id": "ytech:crushed_galena"
+        }
+      },
+      {
+        "chance": 0.5,
+        "output": {
+          "count": 1,
+          "id": "ytech:crushed_galena"
+        }
+      }
+    ],
+    "ingredients": [
+      {
+        "item": "ytech:raw_galena"
+      },
+      {
+        "item": "ytech:raw_galena"
+      },
+      {
+        "item": "ytech:raw_galena"
+      },
+      {
+        "item": "ytech:raw_galena"
+      },
+      {
+        "item": "ytech:raw_galena"
+      }
+    ],
+    "priority": 0,
+    "result": {
+      "count": 5,
+      "id": "ytech:crushed_galena"
+    }
+  },
+  "times": 10
+}

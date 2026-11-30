@@ -1,0 +1,35 @@
+{
+  "type": "roots:mortar",
+  "data": {
+    "chance_outputs": [
+      {
+        "chance": 0.5,
+        "output": {
+          "count": 1,
+          "id": "mou_tweaks:sculk_dust"
+        }
+      },
+      {
+        "chance": 0.5,
+        "output": {
+          "count": 1,
+          "id": "mou_tweaks:sculk_dust"
+        }
+      }
+    ],
+    "ingredients": [
+      {
+        "item": "minecraft:echo_shard"
+      },
+      {
+        "item": "minecraft:echo_shard"
+      }
+    ],
+    "priority": 0,
+    "result": {
+      "count": 4,
+      "id": "mou_tweaks:sculk_dust"
+    }
+  },
+  "times": 10
+}

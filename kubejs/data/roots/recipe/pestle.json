@@ -1,15 +1,32 @@
 {
-  "type": "refurbished_furniture:workbench_constructing",
-  "materials": [
-    {
-      "count": 5,
-      "ingredient": {
-        "tag": "c:stones"
-      }
+  "type": "ytech:workspace_crafting",
+  "key": {
+    "A": {
+      "tag": "c:stones"
     }
-  ],
+  },
+  "pattern": {
+    "bottom": [
+      "   ",
+      " A ",
+      "   "
+    ],
+    "middle": [
+      "   ",
+      " A ",
+      "   "
+    ],
+    "top": [
+      "   ",
+      " A ",
+      "   "
+    ]
+  },
   "result": {
     "count": 1,
     "id": "roots:pestle"
+  },
+  "tool": {
+    "tag": "minecraft:pickaxes"
   }
 }

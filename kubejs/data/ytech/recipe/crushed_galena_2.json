@@ -1,0 +1,35 @@
+{
+  "type": "roots:mortar",
+  "data": {
+    "chance_outputs": [
+      {
+        "chance": 0.5,
+        "output": {
+          "count": 1,
+          "id": "ytech:crushed_cassiterite"
+        }
+      },
+      {
+        "chance": 0.5,
+        "output": {
+          "count": 1,
+          "id": "ytech:crushed_cassiterite"
+        }
+      }
+    ],
+    "ingredients": [
+      {
+        "item": "ytech:raw_cassiterite"
+      },
+      {
+        "item": "ytech:raw_cassiterite"
+      }
+    ],
+    "priority": 0,
+    "result": {
+      "count": 2,
+      "id": "ytech:crushed_cassiterite"
+    }
+  },
+  "times": 10
+}

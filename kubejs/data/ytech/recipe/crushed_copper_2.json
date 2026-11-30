@@ -1,0 +1,35 @@
+{
+  "type": "roots:mortar",
+  "data": {
+    "chance_outputs": [
+      {
+        "chance": 0.5,
+        "output": {
+          "count": 1,
+          "id": "ytech:crushed_copper"
+        }
+      },
+      {
+        "chance": 0.5,
+        "output": {
+          "count": 1,
+          "id": "ytech:crushed_copper"
+        }
+      }
+    ],
+    "ingredients": [
+      {
+        "item": "minecraft:raw_copper"
+      },
+      {
+        "item": "minecraft:raw_copper"
+      }
+    ],
+    "priority": 0,
+    "result": {
+      "count": 2,
+      "id": "ytech:crushed_copper"
+    }
+  },
+  "times": 10
+}

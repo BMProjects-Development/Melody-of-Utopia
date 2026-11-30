@@ -1,0 +1,25 @@
+{
+  "type": "roots:mortar",
+  "data": {
+    "chance_outputs": [
+      {
+        "chance": 0.5,
+        "output": {
+          "count": 1,
+          "id": "ytech:crushed_iron"
+        }
+      }
+    ],
+    "ingredients": [
+      {
+        "item": "minecraft:raw_iron"
+      }
+    ],
+    "priority": 0,
+    "result": {
+      "count": 1,
+      "id": "ytech:crushed_iron"
+    }
+  },
+  "times": 10
+}

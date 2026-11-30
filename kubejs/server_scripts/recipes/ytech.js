@@ -48,6 +48,6 @@ ServerEvents.recipes(event => {
         A: 'ytech:grass_fibers',
         B: 'ytech:thatch_slab'
     })
-
+	
 	
 })

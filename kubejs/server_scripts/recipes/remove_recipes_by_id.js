@@ -54,6 +54,11 @@ ServerEvents.recipes(event => {
 	'ytech:copper_shovel',
 	'ytech:copper_hoe',
 	
+	'roots:mortar/sugar_from_sugar_cane_1',
+	'roots:mortar/sugar_from_sugar_cane_2',
+	'roots:mortar/sugar_from_sugar_cane_3',
+	'roots:mortar/sugar_from_sugar_cane_4',
+	'roots:mortar/sugar_from_sugar_cane_5',
 	'roots:mortar/bonemeal_from_bones',
 	'roots:mortar/bonemeal_from_bones_2',
 	'roots:mortar/bonemeal_from_bones_3',
