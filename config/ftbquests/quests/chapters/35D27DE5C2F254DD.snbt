@@ -243,8 +243,8 @@
 					type: "item"
 				}
 			]
-			x: 39.0d
-			y: -1.0d
+			x: 39.5d
+			y: 0.0d
 		}
 		{
 			dependencies: [
@@ -260,30 +260,6 @@
 			}]
 			x: 38.0d
 			y: 0.0d
-		}
-		{
-			dependencies: ["2CD76A92396AFEFB"]
-			id: "182CFFC1754A58F3"
-			tasks: [
-				{
-					id: "0142DA7E04304AD6"
-					item: { count: 1, id: "roots:mortar" }
-					type: "item"
-				}
-				{
-					id: "2F096AD8B3B554F0"
-					item: { count: 1, id: "roots:pestle" }
-					type: "item"
-				}
-				{
-					count: 2L
-					id: "0FF61F590CD3520D"
-					item: { count: 1, id: "roots:runic_dust" }
-					type: "item"
-				}
-			]
-			x: 39.0d
-			y: 1.0d
 		}
 		{
 			dependencies: ["5C604A864EC4E4E5"]
@@ -302,7 +278,7 @@
 					type: "item"
 				}
 			]
-			x: 44.5d
+			x: 46.0d
 			y: 0.0d
 		}
 		{
@@ -348,7 +324,7 @@
 					type: "item"
 				}
 			]
-			x: 49.0d
+			x: 50.5d
 			y: 0.0d
 		}
 		{
@@ -360,7 +336,7 @@
 				item: { count: 1, id: "oritech:steel_ingot" }
 				type: "item"
 			}]
-			x: 50.5d
+			x: 52.0d
 			y: 0.0d
 		}
 		{
@@ -371,7 +347,7 @@
 				id: "3821374CF16D872B"
 				type: "dimension"
 			}]
-			x: 41.5d
+			x: 43.0d
 			y: -2.0d
 		}
 		{
@@ -389,7 +365,7 @@
 					type: "item"
 				}
 			]
-			x: 41.0d
+			x: 42.5d
 			y: 0.0d
 		}
 		{
@@ -401,7 +377,7 @@
 				item: { count: 1, id: "eternal_starlight:thermal_springstone_ingot" }
 				type: "item"
 			}]
-			x: 43.5d
+			x: 45.0d
 			y: -2.5d
 		}
 		{
@@ -413,7 +389,7 @@
 				item: { count: 1, id: "eternal_starlight:saltpeter_powder" }
 				type: "item"
 			}]
-			x: 42.0d
+			x: 43.5d
 			y: -1.0d
 		}
 		{
@@ -517,7 +493,7 @@
 				id: "18E556DF65329423"
 				type: "checkmark"
 			}]
-			x: 43.0d
+			x: 44.5d
 			y: 0.0d
 		}
 		{
@@ -591,7 +567,7 @@
 				item: { count: 1, id: "roots:primal_grove_stone" }
 				type: "item"
 			}]
-			x: 45.0d
+			x: 46.5d
 			y: -1.0d
 		}
 		{
@@ -610,7 +586,7 @@
 					type: "item"
 				}
 			]
-			x: 45.0d
+			x: 46.5d
 			y: 1.0d
 		}
 		{
@@ -631,7 +607,7 @@
 				id: "33CF19DEB98AAB09"
 				type: "checkmark"
 			}]
-			x: 46.0d
+			x: 47.5d
 			y: 0.0d
 		}
 		{
@@ -651,7 +627,7 @@
 					type: "item"
 				}
 			]
-			x: 47.5d
+			x: 49.0d
 			y: 0.0d
 		}
 		{
@@ -663,7 +639,7 @@
 				item: { count: 1, id: "eternal_starlight:thermal_springstone" }
 				type: "item"
 			}]
-			x: 42.0d
+			x: 43.5d
 			y: -3.0d
 		}
 		{
@@ -821,7 +797,7 @@
 				item: { count: 1, id: "mou_tweaks:starlight_world_eye" }
 				type: "item"
 			}]
-			x: 40.0d
+			x: 41.5d
 			y: -1.5d
 		}
 		{
@@ -832,7 +808,7 @@
 				item: { count: 1, id: "mou_tweaks:afterdark_world_eye" }
 				type: "item"
 			}]
-			x: 40.0d
+			x: 41.5d
 			y: 1.5d
 		}
 		{
@@ -843,7 +819,7 @@
 				id: "091F20AE9C910995"
 				type: "dimension"
 			}]
-			x: 41.5d
+			x: 43.0d
 			y: 2.0d
 		}
 		{
@@ -862,7 +838,7 @@
 					type: "item"
 				}
 			]
-			x: 42.0d
+			x: 43.5d
 			y: 1.0d
 		}
 		{
@@ -873,7 +849,7 @@
 				item: { count: 1, id: "minecraft:echo_shard" }
 				type: "item"
 			}]
-			x: 42.0d
+			x: 43.5d
 			y: 3.0d
 		}
 		{
@@ -885,7 +861,7 @@
 				item: { count: 1, id: "mou_tweaks:sculk_dust" }
 				type: "item"
 			}]
-			x: 43.5d
+			x: 45.0d
 			y: 2.5d
 		}
 		{
@@ -924,7 +900,7 @@
 				item: { count: 1, id: "mou_tweaks:transmitter" }
 				type: "item"
 			}]
-			x: 54.0d
+			x: 55.5d
 			y: 0.0d
 		}
 		{
@@ -936,7 +912,7 @@
 				id: "31A17EBFD8DCCCBD"
 				type: "checkmark"
 			}]
-			x: 55.0d
+			x: 56.5d
 			y: 1.0d
 		}
 		{
@@ -948,7 +924,7 @@
 				id: "3B9ED7E57A55ECCE"
 				type: "checkmark"
 			}]
-			x: 55.0d
+			x: 56.5d
 			y: 2.5d
 		}
 		{
@@ -960,7 +936,7 @@
 				id: "0D80251162F178F2"
 				type: "checkmark"
 			}]
-			x: 54.0d
+			x: 55.5d
 			y: 3.5d
 		}
 		{
@@ -1011,7 +987,7 @@
 				id: "65EB282461A95452"
 				type: "checkmark"
 			}]
-			x: 41.0d
+			x: 42.5d
 			y: 3.5d
 		}
 		{
@@ -1021,14 +997,11 @@
 				id: "087A1D00135DE7F8"
 				type: "checkmark"
 			}]
-			x: 41.0d
+			x: 41.5d
 			y: -3.5d
 		}
 		{
-			dependencies: [
-				"245EC0E01AAF5762"
-				"182CFFC1754A58F3"
-			]
+			dependencies: ["245EC0E01AAF5762"]
 			id: "4B4EA0031414B02F"
 			rewards: [{
 				count: 4
@@ -1043,7 +1016,7 @@
 				id: "0D59675A97BD04FA"
 				type: "checkmark"
 			}]
-			x: 39.5d
+			x: 41.0d
 			y: 0.0d
 		}
 		{
@@ -1056,7 +1029,7 @@
 				id: "52B296B5A8A3C3E1"
 				type: "checkmark"
 			}]
-			x: 53.0d
+			x: 54.5d
 			y: 1.0d
 		}
 		{
@@ -1362,11 +1335,18 @@
 		{
 			dependencies: ["614CF46B4DF63777"]
 			id: "0C93731DECDBEB07"
-			tasks: [{
-				id: "24413B7543978179"
-				item: { count: 1, id: "toxony:mortar_pestle" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "0C9A6F2A07198FEE"
+					item: { count: 1, id: "roots:pestle" }
+					type: "item"
+				}
+				{
+					id: "23045D6C3231B20C"
+					item: { count: 1, id: "roots:mortar" }
+					type: "item"
+				}
+			]
 			x: 13.5d
 			y: -0.5d
 		}

@@ -116,7 +116,9 @@ ServerEvents.recipes(event => {
 	'sophisticatedstorage:warped_barrel',
 	'sophisticatedstorage:mangrove_barrel',
 	'sophisticatedstorage:cherry_barrel',
-	'sophisticatedstorage:bamboo_barrel'
+	'sophisticatedstorage:bamboo_barrel',
+	
+	'meadow:cooking_pot/roasted_buffalo_ham'
   ]
   
   recipesToRemove.forEach(id => {
