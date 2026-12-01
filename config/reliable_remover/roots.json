@@ -1,0 +1,14 @@
+{
+    "action": "remove",
+    "items": [
+        "roots:copper_sword",
+        "roots:copper_pickaxe",
+        "roots:copper_axe",
+		"roots:copper_shovel",
+        "roots:copper_hoe",
+        "roots:copper_helmet",
+		"roots:copper_chestplate",
+        "roots:copper_leggings",
+        "roots:copper_boots"
+    ]
+}

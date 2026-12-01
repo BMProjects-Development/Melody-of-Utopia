@@ -1,0 +1,30 @@
+{
+    "action": "remove",
+    "items": [
+        "ytech:copper_sword",
+        "ytech:copper_pickaxe",
+        "ytech:copper_axe",
+		"ytech:copper_shovel",
+        "ytech:copper_hoe",
+        "ytech:copper_shears",
+		"ytech:copper_knife",
+		"ytech:copper_helmet",
+        "ytech:copper_chestplate",
+        "ytech:copper_leggings",
+		"ytech:copper_boots",
+		"ytech:copper_pickaxe_head_part",
+        "ytech:copper_axe_head_part",
+        "ytech:copper_sword_blade_part",
+		"ytech:gold_axe_head_part",
+		"ytech:gold_pickaxe_head_part",
+        "ytech:gold_sword_blade_part",
+		"ytech:axe_head_sand_mold",
+		"ytech:hammer_head_sand_mold",
+		"ytech:pickaxe_head_sand_mold",
+        "ytech:sword_blade_sand_mold",
+		"#c:mortar_and_pestles",
+		"#ytech:patterns",
+        "#ytech:unfired_molds",
+		"#ytech:clay_molds"
+    ]
+}
