@@ -15,6 +15,16 @@
 			dependencies: ["67A39D30E69F5A1B"]
 			hide_until_deps_complete: true
 			id: "3CC615CC88E197B9"
+			rewards: [{
+				count: 2
+				id: "276E0848DE4033A0"
+				item: {
+					count: 1
+					id: "wildernature:loot_bag"
+				}
+				random_bonus: 2
+				type: "item"
+			}]
 			size: 1.3d
 			tasks: [
 				{
@@ -39,6 +49,14 @@
 		{
 			dependencies: ["6F7558A351C3F7D5"]
 			id: "074E94714B8207EA"
+			rewards: [{
+				id: "0142BE69A34F97B5"
+				item: {
+					count: 1
+					id: "wildernature:loot_bag"
+				}
+				type: "item"
+			}]
 			tasks: [{
 				id: "63C6144953F71547"
 				item: { count: 1, id: "minecraft:wooden_pickaxe" }
@@ -166,13 +184,13 @@
 			id: "4A67E1707E7FECFE"
 			tasks: [
 				{
-					id: "19EDCF640BB6258C"
-					item: { count: 1, id: "mou_tweaks:copper_pickaxe_head" }
+					id: "7D0B5FE502A9DC02"
+					item: { count: 1, id: "mou_tweaks:iron_pickaxe_head" }
 					type: "item"
 				}
 				{
-					id: "63A48EF72FA7B164"
-					item: { count: 1, id: "everythingcopper:copper_pickaxe" }
+					id: "425608CEDF13CD39"
+					item: { count: 1, id: "minecraft:iron_pickaxe" }
 					type: "item"
 				}
 			]
@@ -677,7 +695,7 @@
 			y: 6.5d
 		}
 		{
-			dependencies: ["7CE6C09FF378B953"]
+			dependencies: ["673AC4FD9FD9BC30"]
 			id: "43967BA460DEFA99"
 			tasks: [
 				{
@@ -701,8 +719,8 @@
 					type: "item"
 				}
 			]
-			x: 18.0d
-			y: 3.0d
+			x: 19.5d
+			y: 5.0d
 		}
 		{
 			dependencies: ["67A39D30E69F5A1B"]
@@ -1134,6 +1152,16 @@
 				"16D4C825B39426E0"
 			]
 			id: "70F267B8A3ECCDE2"
+			rewards: [{
+				count: 3
+				id: "25CD63FB6F4A0F2C"
+				item: {
+					count: 1
+					id: "wildernature:loot_bag"
+				}
+				random_bonus: 3
+				type: "item"
+			}]
 			tasks: [{
 				id: "7543B1DA8B12D596"
 				item: { count: 1, id: "ytech:tree_stump" }
@@ -1158,6 +1186,14 @@
 		{
 			dependencies: ["0C1C387763643F0F"]
 			id: "71D8738F2FD75334"
+			rewards: [{
+				id: "7867E36CDF49F951"
+				item: {
+					count: 1
+					id: "wildernature:loot_bag"
+				}
+				type: "item"
+			}]
 			tasks: [{
 				id: "1F27B6DF49F2A86B"
 				item: { count: 1, id: "ytech:flint_axe" }
@@ -2040,8 +2076,8 @@
 				item: { count: 1, id: "mou_tweaks:bounty_tablet" }
 				type: "item"
 			}]
-			x: 19.0d
-			y: 4.0d
+			x: 18.0d
+			y: 3.0d
 		}
 		{
 			dependencies: ["55A8CA7B0418DE7F"]
@@ -2060,6 +2096,39 @@
 			]
 			x: 6.5d
 			y: -1.5d
+		}
+		{
+			dependencies: ["7CE6C09FF378B953"]
+			id: "673AC4FD9FD9BC30"
+			tasks: [{
+				id: "61AAE09717AF3BBA"
+				type: "checkmark"
+			}]
+			x: 19.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["673AC4FD9FD9BC30"]
+			id: "7FA4F9801B6FE57A"
+			tasks: [
+				{
+					id: "5D1D154A6383BC6E"
+					item: { count: 1, id: "everythingcopper:copper_sword" }
+					type: "item"
+				}
+				{
+					id: "4FB8933ABC77949B"
+					item: { count: 1, id: "everythingcopper:copper_axe" }
+					type: "item"
+				}
+				{
+					id: "6790DF199422BAB0"
+					item: { count: 1, id: "everythingcopper:copper_pickaxe" }
+					type: "item"
+				}
+			]
+			x: 18.5d
+			y: 5.0d
 		}
 	]
 }
