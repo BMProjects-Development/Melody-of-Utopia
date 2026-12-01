@@ -249,8 +249,8 @@
 		#Makes creepers blow up on death like when they were added back in 0.30
 		#Allowed Values: NO, CHARGED_ONLY, YES
 		"Blow up on death" = "NO"
-		#If Explosion Overhaul is installed, Angry creeper will deal more knockback and break more blocks, breaching creepers will break more blocks
-		"Explosion overhaul integration" = true
+		#If Explosion Tweaks is installed, Angry creeper will deal more knockback and break more blocks, breaching creepers will break more blocks
+		"Explosion tweaks integration" = true
 
 		[Creepers."Creeper swell"."Walking fuse"]
 			#Percentage chance for a Creeper to keep walking while exploding. This is overwritten if the creeper has the beta property.
@@ -1001,7 +1001,7 @@
 	#Melee mobs stop for a moment and then lunge at their target when in range. Only entity types in `enhancedai:mobs/can_lunge` tag are affected by this feature, and only while they're attacking in melee.
 	[Mobs."Lunge at target"]
 		#Chance for a mob to be able to lunge. Rolled when the mob spawns.
-		# Default: 1.0
+		# Default: 0.3
 		# Range: 0.0 ~ 1.0
 		Chance = 1.0
 		#Minimum distance from the target to lunge
@@ -1283,10 +1283,10 @@
 	[Slimes."Slime jump delay"]
 
 		[Slimes."Slime jump delay"."Jump delay"]
-			# Default: 5.0
+			# Default: 10.0
 			# Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
 			Minimum = 5.0
-			# Default: 15.0
+			# Default: 20.0
 			# Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
 			Maximum = 15.0
 

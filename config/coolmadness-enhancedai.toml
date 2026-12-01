@@ -47,10 +47,10 @@
 		"Enable Slime size" = false
 
 			[level_1.Slimes."Slime jump delay"."Jump delay"]
-				#Enhanced AI: Slimes.Slime jump delay.Jump delay.Minimum.  Default: 5.0
+				#Enhanced AI: Slimes.Slime jump delay.Jump delay.Minimum.  Default: 10.0
 				# Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
 				Minimum = 10.0
-				#Enhanced AI: Slimes.Slime jump delay.Jump delay.Maximum.  Default: 15.0
+				#Enhanced AI: Slimes.Slime jump delay.Jump delay.Maximum.  Default: 20.0
 				# Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
 				Maximum = 30.0
 
@@ -273,8 +273,8 @@
 			#Enhanced AI: Creepers.Creeper swell.Blow up on death. Makes creepers blow up on death like when they were added back in 0.30
 			#Allowed Values: NO, CHARGED_ONLY, YES
 			"Blow up on death" = "NO"
-			#Enhanced AI: Creepers.Creeper swell.Explosion overhaul integration. If Explosion Overhaul is installed, Angry creeper will deal more knockback and break more blocks, breaching creepers will break more blocks
-			"Explosion overhaul integration" = true
+			#Enhanced AI: Creepers.Creeper swell.Explosion tweaks integration. If Explosion Tweaks is installed, Angry creeper will deal more knockback and break more blocks, breaching creepers will break more blocks
+			"Explosion tweaks integration" = true
 
 			[level_1.Creepers."Creeper swell"."Walking fuse"]
 				#Enhanced AI: Creepers.Creeper swell.Walking fuse.Chance. Percentage chance for a Creeper to keep walking while exploding. This is overwritten if the creeper has the beta property.
@@ -1123,7 +1123,7 @@
 
 		[level_1.Mobs."Lunge at target"]
 			#Enhanced AI: Mobs.Lunge at target.Chance. Chance for a mob to be able to lunge. Rolled when the mob spawns.
-			# Default: 1.0
+			# Default: 0.3
 			# Range: 0.0 ~ 1.0
 			Chance = 1.0
 			#Enhanced AI: Mobs.Lunge at target.Min distance. Minimum distance from the target to lunge
@@ -1539,10 +1539,10 @@
 		"Enable Slime size" = false
 
 			[level_2.Slimes."Slime jump delay"."Jump delay"]
-				#Enhanced AI: Slimes.Slime jump delay.Jump delay.Minimum.  Default: 5.0
+				#Enhanced AI: Slimes.Slime jump delay.Jump delay.Minimum.  Default: 10.0
 				# Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
 				Minimum = 10.0
-				#Enhanced AI: Slimes.Slime jump delay.Jump delay.Maximum.  Default: 15.0
+				#Enhanced AI: Slimes.Slime jump delay.Jump delay.Maximum.  Default: 20.0
 				# Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
 				Maximum = 28.0
 
@@ -1765,8 +1765,8 @@
 			#Enhanced AI: Creepers.Creeper swell.Blow up on death. Makes creepers blow up on death like when they were added back in 0.30
 			#Allowed Values: NO, CHARGED_ONLY, YES
 			"Blow up on death" = "NO"
-			#Enhanced AI: Creepers.Creeper swell.Explosion overhaul integration. If Explosion Overhaul is installed, Angry creeper will deal more knockback and break more blocks, breaching creepers will break more blocks
-			"Explosion overhaul integration" = true
+			#Enhanced AI: Creepers.Creeper swell.Explosion tweaks integration. If Explosion Tweaks is installed, Angry creeper will deal more knockback and break more blocks, breaching creepers will break more blocks
+			"Explosion tweaks integration" = true
 
 			[level_2.Creepers."Creeper swell"."Walking fuse"]
 				#Enhanced AI: Creepers.Creeper swell.Walking fuse.Chance. Percentage chance for a Creeper to keep walking while exploding. This is overwritten if the creeper has the beta property.
@@ -2615,7 +2615,7 @@
 
 		[level_2.Mobs."Lunge at target"]
 			#Enhanced AI: Mobs.Lunge at target.Chance. Chance for a mob to be able to lunge. Rolled when the mob spawns.
-			# Default: 1.0
+			# Default: 0.3
 			# Range: 0.0 ~ 1.0
 			Chance = 1.0
 			#Enhanced AI: Mobs.Lunge at target.Min distance. Minimum distance from the target to lunge
@@ -3031,10 +3031,10 @@
 		"Enable Slime size" = false
 
 			[level_3.Slimes."Slime jump delay"."Jump delay"]
-				#Enhanced AI: Slimes.Slime jump delay.Jump delay.Minimum.  Default: 5.0
+				#Enhanced AI: Slimes.Slime jump delay.Jump delay.Minimum.  Default: 10.0
 				# Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
 				Minimum = 9.0
-				#Enhanced AI: Slimes.Slime jump delay.Jump delay.Maximum.  Default: 15.0
+				#Enhanced AI: Slimes.Slime jump delay.Jump delay.Maximum.  Default: 20.0
 				# Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
 				Maximum = 26.0
 
@@ -3257,8 +3257,8 @@
 			#Enhanced AI: Creepers.Creeper swell.Blow up on death. Makes creepers blow up on death like when they were added back in 0.30
 			#Allowed Values: NO, CHARGED_ONLY, YES
 			"Blow up on death" = "NO"
-			#Enhanced AI: Creepers.Creeper swell.Explosion overhaul integration. If Explosion Overhaul is installed, Angry creeper will deal more knockback and break more blocks, breaching creepers will break more blocks
-			"Explosion overhaul integration" = true
+			#Enhanced AI: Creepers.Creeper swell.Explosion tweaks integration. If Explosion Tweaks is installed, Angry creeper will deal more knockback and break more blocks, breaching creepers will break more blocks
+			"Explosion tweaks integration" = true
 
 			[level_3.Creepers."Creeper swell"."Walking fuse"]
 				#Enhanced AI: Creepers.Creeper swell.Walking fuse.Chance. Percentage chance for a Creeper to keep walking while exploding. This is overwritten if the creeper has the beta property.
@@ -4107,7 +4107,7 @@
 
 		[level_3.Mobs."Lunge at target"]
 			#Enhanced AI: Mobs.Lunge at target.Chance. Chance for a mob to be able to lunge. Rolled when the mob spawns.
-			# Default: 1.0
+			# Default: 0.3
 			# Range: 0.0 ~ 1.0
 			Chance = 1.0
 			#Enhanced AI: Mobs.Lunge at target.Min distance. Minimum distance from the target to lunge
@@ -4523,10 +4523,10 @@
 		"Enable Slime size" = false
 
 			[level_4.Slimes."Slime jump delay"."Jump delay"]
-				#Enhanced AI: Slimes.Slime jump delay.Jump delay.Minimum.  Default: 5.0
+				#Enhanced AI: Slimes.Slime jump delay.Jump delay.Minimum.  Default: 10.0
 				# Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
 				Minimum = 8.0
-				#Enhanced AI: Slimes.Slime jump delay.Jump delay.Maximum.  Default: 15.0
+				#Enhanced AI: Slimes.Slime jump delay.Jump delay.Maximum.  Default: 20.0
 				# Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
 				Maximum = 24.0
 
@@ -4749,8 +4749,8 @@
 			#Enhanced AI: Creepers.Creeper swell.Blow up on death. Makes creepers blow up on death like when they were added back in 0.30
 			#Allowed Values: NO, CHARGED_ONLY, YES
 			"Blow up on death" = "NO"
-			#Enhanced AI: Creepers.Creeper swell.Explosion overhaul integration. If Explosion Overhaul is installed, Angry creeper will deal more knockback and break more blocks, breaching creepers will break more blocks
-			"Explosion overhaul integration" = true
+			#Enhanced AI: Creepers.Creeper swell.Explosion tweaks integration. If Explosion Tweaks is installed, Angry creeper will deal more knockback and break more blocks, breaching creepers will break more blocks
+			"Explosion tweaks integration" = true
 
 			[level_4.Creepers."Creeper swell"."Walking fuse"]
 				#Enhanced AI: Creepers.Creeper swell.Walking fuse.Chance. Percentage chance for a Creeper to keep walking while exploding. This is overwritten if the creeper has the beta property.
@@ -5599,7 +5599,7 @@
 
 		[level_4.Mobs."Lunge at target"]
 			#Enhanced AI: Mobs.Lunge at target.Chance. Chance for a mob to be able to lunge. Rolled when the mob spawns.
-			# Default: 1.0
+			# Default: 0.3
 			# Range: 0.0 ~ 1.0
 			Chance = 1.0
 			#Enhanced AI: Mobs.Lunge at target.Min distance. Minimum distance from the target to lunge
@@ -6015,10 +6015,10 @@
 		"Enable Slime size" = false
 
 			[level_5.Slimes."Slime jump delay"."Jump delay"]
-				#Enhanced AI: Slimes.Slime jump delay.Jump delay.Minimum.  Default: 5.0
+				#Enhanced AI: Slimes.Slime jump delay.Jump delay.Minimum.  Default: 10.0
 				# Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
 				Minimum = 7.0
-				#Enhanced AI: Slimes.Slime jump delay.Jump delay.Maximum.  Default: 15.0
+				#Enhanced AI: Slimes.Slime jump delay.Jump delay.Maximum.  Default: 20.0
 				# Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
 				Maximum = 22.0
 
@@ -6241,8 +6241,8 @@
 			#Enhanced AI: Creepers.Creeper swell.Blow up on death. Makes creepers blow up on death like when they were added back in 0.30
 			#Allowed Values: NO, CHARGED_ONLY, YES
 			"Blow up on death" = "NO"
-			#Enhanced AI: Creepers.Creeper swell.Explosion overhaul integration. If Explosion Overhaul is installed, Angry creeper will deal more knockback and break more blocks, breaching creepers will break more blocks
-			"Explosion overhaul integration" = true
+			#Enhanced AI: Creepers.Creeper swell.Explosion tweaks integration. If Explosion Tweaks is installed, Angry creeper will deal more knockback and break more blocks, breaching creepers will break more blocks
+			"Explosion tweaks integration" = true
 
 			[level_5.Creepers."Creeper swell"."Walking fuse"]
 				#Enhanced AI: Creepers.Creeper swell.Walking fuse.Chance. Percentage chance for a Creeper to keep walking while exploding. This is overwritten if the creeper has the beta property.
@@ -7091,7 +7091,7 @@
 
 		[level_5.Mobs."Lunge at target"]
 			#Enhanced AI: Mobs.Lunge at target.Chance. Chance for a mob to be able to lunge. Rolled when the mob spawns.
-			# Default: 1.0
+			# Default: 0.3
 			# Range: 0.0 ~ 1.0
 			Chance = 1.0
 			#Enhanced AI: Mobs.Lunge at target.Min distance. Minimum distance from the target to lunge
@@ -7507,10 +7507,10 @@
 		"Enable Slime size" = true
 
 			[level_6.Slimes."Slime jump delay"."Jump delay"]
-				#Enhanced AI: Slimes.Slime jump delay.Jump delay.Minimum.  Default: 5.0
+				#Enhanced AI: Slimes.Slime jump delay.Jump delay.Minimum.  Default: 10.0
 				# Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
 				Minimum = 6.0
-				#Enhanced AI: Slimes.Slime jump delay.Jump delay.Maximum.  Default: 15.0
+				#Enhanced AI: Slimes.Slime jump delay.Jump delay.Maximum.  Default: 20.0
 				# Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
 				Maximum = 20.0
 
@@ -7733,8 +7733,8 @@
 			#Enhanced AI: Creepers.Creeper swell.Blow up on death. Makes creepers blow up on death like when they were added back in 0.30
 			#Allowed Values: NO, CHARGED_ONLY, YES
 			"Blow up on death" = "NO"
-			#Enhanced AI: Creepers.Creeper swell.Explosion overhaul integration. If Explosion Overhaul is installed, Angry creeper will deal more knockback and break more blocks, breaching creepers will break more blocks
-			"Explosion overhaul integration" = true
+			#Enhanced AI: Creepers.Creeper swell.Explosion tweaks integration. If Explosion Tweaks is installed, Angry creeper will deal more knockback and break more blocks, breaching creepers will break more blocks
+			"Explosion tweaks integration" = true
 
 			[level_6.Creepers."Creeper swell"."Walking fuse"]
 				#Enhanced AI: Creepers.Creeper swell.Walking fuse.Chance. Percentage chance for a Creeper to keep walking while exploding. This is overwritten if the creeper has the beta property.
@@ -8583,7 +8583,7 @@
 
 		[level_6.Mobs."Lunge at target"]
 			#Enhanced AI: Mobs.Lunge at target.Chance. Chance for a mob to be able to lunge. Rolled when the mob spawns.
-			# Default: 1.0
+			# Default: 0.3
 			# Range: 0.0 ~ 1.0
 			Chance = 1.0
 			#Enhanced AI: Mobs.Lunge at target.Min distance. Minimum distance from the target to lunge
@@ -8999,10 +8999,10 @@
 		"Enable Slime size" = true
 
 			[level_7.Slimes."Slime jump delay"."Jump delay"]
-				#Enhanced AI: Slimes.Slime jump delay.Jump delay.Minimum.  Default: 5.0
+				#Enhanced AI: Slimes.Slime jump delay.Jump delay.Minimum.  Default: 10.0
 				# Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
 				Minimum = 5.0
-				#Enhanced AI: Slimes.Slime jump delay.Jump delay.Maximum.  Default: 15.0
+				#Enhanced AI: Slimes.Slime jump delay.Jump delay.Maximum.  Default: 20.0
 				# Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
 				Maximum = 18.0
 
@@ -9225,8 +9225,8 @@
 			#Enhanced AI: Creepers.Creeper swell.Blow up on death. Makes creepers blow up on death like when they were added back in 0.30
 			#Allowed Values: NO, CHARGED_ONLY, YES
 			"Blow up on death" = "NO"
-			#Enhanced AI: Creepers.Creeper swell.Explosion overhaul integration. If Explosion Overhaul is installed, Angry creeper will deal more knockback and break more blocks, breaching creepers will break more blocks
-			"Explosion overhaul integration" = true
+			#Enhanced AI: Creepers.Creeper swell.Explosion tweaks integration. If Explosion Tweaks is installed, Angry creeper will deal more knockback and break more blocks, breaching creepers will break more blocks
+			"Explosion tweaks integration" = true
 
 			[level_7.Creepers."Creeper swell"."Walking fuse"]
 				#Enhanced AI: Creepers.Creeper swell.Walking fuse.Chance. Percentage chance for a Creeper to keep walking while exploding. This is overwritten if the creeper has the beta property.
@@ -10075,7 +10075,7 @@
 
 		[level_7.Mobs."Lunge at target"]
 			#Enhanced AI: Mobs.Lunge at target.Chance. Chance for a mob to be able to lunge. Rolled when the mob spawns.
-			# Default: 1.0
+			# Default: 0.3
 			# Range: 0.0 ~ 1.0
 			Chance = 1.0
 			#Enhanced AI: Mobs.Lunge at target.Min distance. Minimum distance from the target to lunge

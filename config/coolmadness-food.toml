@@ -663,3 +663,7 @@
 	"skylands:hot_radish" = 0.1 # голод 1, сытость 0.2
 	"skylands:raw_tuc_tuc_wing" = 0.2 # голод 2, сытость 0.8
 	"skylands:warmth_potion" = 0 # голод 0, сытость 0.0
+
+	"eternal_starlight:coniceras_tentacles" = 0.1 # голод 1, сытость 0.2
+	"eternal_starlight:grilled_coniceras_tentacles" = 0.45 # голод 3, сытость 3.6
+	"starcatcher:pure_strain" = 0.2 # голод 2, сытость 0.4

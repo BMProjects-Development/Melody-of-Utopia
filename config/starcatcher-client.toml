@@ -19,6 +19,8 @@ enable_villager_sound = true
 enable_hit_sounds = true
 #Should play the hit sound
 enable_miss_sound = true
+#Shows the caught fish, its size, weight and percentile above the hotbar after catching a fish
+show_caught_fish_overlay = true
 
 [ui_settings]
 	# Default: 0.0
