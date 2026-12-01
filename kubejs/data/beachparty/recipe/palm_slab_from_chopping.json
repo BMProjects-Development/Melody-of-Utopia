@@ -1,0 +1,14 @@
+{
+  "type": "ytech:chopping",
+  "hitCount": 2,
+  "ingredient": {
+    "item": "beachparty:palm_planks"
+  },
+  "result": {
+    "count": 2,
+    "id": "beachparty:palm_slab"
+  },
+  "tool": {
+    "tag": "minecraft:axes"
+  }
+}

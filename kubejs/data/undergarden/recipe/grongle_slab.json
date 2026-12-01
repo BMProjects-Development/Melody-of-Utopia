@@ -1,0 +1,15 @@
+{
+  "type": "ytech:remaining_shapeless_crafting",
+  "ingredients": [
+    {
+      "item": "undergarden:grongle_planks"
+    },
+    {
+      "tag": "c:saws"
+    }
+  ],
+  "result": {
+    "count": 4,
+    "id": "undergarden:grongle_slab"
+  }
+}

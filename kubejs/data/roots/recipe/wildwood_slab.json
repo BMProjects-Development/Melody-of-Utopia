@@ -1,0 +1,15 @@
+{
+  "type": "ytech:remaining_shapeless_crafting",
+  "ingredients": [
+    {
+      "item": "roots:wildwood_planks"
+    },
+    {
+      "tag": "c:saws"
+    }
+  ],
+  "result": {
+    "count": 4,
+    "id": "roots:wildwood_slab"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "type": "ytech:remaining_shapeless_crafting",
+  "ingredients": [
+    {
+      "item": "meadow:pine_planks"
+    },
+    {
+      "tag": "c:saws"
+    }
+  ],
+  "result": {
+    "count": 4,
+    "id": "meadow:pine_slab"
+  }
+}

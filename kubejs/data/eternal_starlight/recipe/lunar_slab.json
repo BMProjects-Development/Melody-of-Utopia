@@ -1,0 +1,15 @@
+{
+  "type": "ytech:remaining_shapeless_crafting",
+  "ingredients": [
+    {
+      "item": "eternal_starlight:lunar_planks"
+    },
+    {
+      "tag": "c:saws"
+    }
+  ],
+  "result": {
+    "count": 4,
+    "id": "eternal_starlight:lunar_slab"
+  }
+}

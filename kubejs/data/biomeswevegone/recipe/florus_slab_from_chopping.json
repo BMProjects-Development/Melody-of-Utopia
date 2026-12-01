@@ -1,0 +1,14 @@
+{
+  "type": "ytech:chopping",
+  "hitCount": 2,
+  "ingredient": {
+    "item": "biomeswevegone:florus_planks"
+  },
+  "result": {
+    "count": 2,
+    "id": "biomeswevegone:florus_slab"
+  },
+  "tool": {
+    "tag": "minecraft:axes"
+  }
+}

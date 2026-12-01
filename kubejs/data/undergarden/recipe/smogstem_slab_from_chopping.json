@@ -1,0 +1,14 @@
+{
+  "type": "ytech:chopping",
+  "hitCount": 2,
+  "ingredient": {
+    "item": "undergarden:smogstem_planks"
+  },
+  "result": {
+    "count": 2,
+    "id": "undergarden:smogstem_slab"
+  },
+  "tool": {
+    "tag": "minecraft:axes"
+  }
+}

@@ -1,6 +1,5 @@
 ServerEvents.recipes(event => {
 	
-	
     event.shaped('minecraft:wooden_pickaxe', [
         'BA',
         ' B'

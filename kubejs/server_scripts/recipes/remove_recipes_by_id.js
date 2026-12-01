@@ -56,6 +56,8 @@ ServerEvents.recipes(event => {
 	'quark:world/crafting/woodsets/azalea/azalea_chest_wood',
 	'quark:world/crafting/woodsets/blossom/blossom_chest_wood',
 	'quark:world/crafting/woodsets/ancient/ancient_chest_wood',
+	'quark:building/crafting/chests/mixed_chest',
+	'quark:building/crafting/chests/mixed_chest_wood',
 	
 	'biomeswevegone:birch_planks_from_palo_verde_logs',
 	

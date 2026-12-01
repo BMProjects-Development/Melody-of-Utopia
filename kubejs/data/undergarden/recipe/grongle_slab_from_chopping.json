@@ -1,0 +1,14 @@
+{
+  "type": "ytech:chopping",
+  "hitCount": 2,
+  "ingredient": {
+    "item": "undergarden:grongle_planks"
+  },
+  "result": {
+    "count": 2,
+    "id": "undergarden:grongle_slab"
+  },
+  "tool": {
+    "tag": "minecraft:axes"
+  }
+}

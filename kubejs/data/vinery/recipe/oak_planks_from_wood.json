@@ -2,7 +2,7 @@
   "type": "ytech:remaining_shapeless_crafting",
   "ingredients": [
     {
-      "item": "vinery:apple_wood"
+      "item": "vinery:apple_log"
     },
     {
       "tag": "c:saws"
