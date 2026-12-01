@@ -64,3 +64,4 @@ config/biomeswevegone/world_generation.json
 /tools
 /docs
 /difficultyplus/zones/sp__________
+.ga2/gpu-lib/lwjgl-opencl-3.3.3.jar
