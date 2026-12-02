@@ -2,7 +2,7 @@
   "type": "ytech:workspace_crafting",
   "key": {
     "A": {
-      "item": "productivemetalworks:black_fire_bricks"
+      "item": "productivemetalworks:fire_brick"
     },
     "B": {
       "tag": "c:glass_blocks"

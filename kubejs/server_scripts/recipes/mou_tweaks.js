@@ -81,7 +81,86 @@ ServerEvents.recipes(event => {
 		C: '#c:bolts',
 		D: '#c:hammers',
 		E: '#c:files'
-	  }).damageIngredient('#c:hammers').damageIngredient('#c:files');
+	  }).damageIngredient('#c:hammers', 5).damageIngredient('#c:files', 5);
+	  
+	  
+	event.recipes.kubejs.shaped(
+	  Item.of('mou_tweaks:copper_sword_head'), 
+	  [
+	    ' BA',
+		' A ',
+		'   '
+	  ], 
+	  {
+		A: '#c:plates/copper',
+		B: '#c:hammers'
+	  }).damageIngredient('#c:hammers', 3);
+	  
+	  
+	event.recipes.kubejs.shaped(
+	  Item.of('mou_tweaks:copper_pickaxe_head'), 
+	  [
+	    ' AA',
+		' BA',
+		'   '
+	  ], 
+	  {
+		A: '#c:plates/copper',
+		B: '#c:hammers'
+	  }).damageIngredient('#c:hammers', 3);
+	  
+	  
+	event.recipes.kubejs.shaped(
+	  Item.of('mou_tweaks:copper_axe_head'), 
+	  [
+	    'AA ',
+		'AB ',
+		'   '
+	  ], 
+	  {
+		A: '#c:plates/copper',
+		B: '#c:hammers'
+	  }).damageIngredient('#c:hammers', 3);
+	
+	
+	event.recipes.kubejs.shaped(
+	  Item.of('mou_tweaks:copper_shovel_head'), 
+	  [
+	    ' BA',
+		'   ',
+		'   '
+	  ], 
+	  {
+		A: '#c:plates/copper',
+		B: '#c:hammers'
+	  }).damageIngredient('#c:hammers', 3);
+	
+	
+	event.recipes.kubejs.shaped(
+	  Item.of('mou_tweaks:copper_hoe_head'), 
+	  [
+	    'AAB',
+		'   ',
+		'   '
+	  ], 
+	  {
+		A: '#c:plates/copper',
+		B: '#c:hammers'
+	  }).damageIngredient('#c:hammers', 3);
+	  
+	  
+	event.recipes.kubejs.shaped(
+	  Item.of('mou_tweaks:bounty_tablet'), 
+	  [
+	    'ABA',
+		'BCB',
+		'ABA'
+	  ], 
+	  {
+		A: '#c:plates/copper',
+		B: '#minecraft:planks',
+		C: 'minecraft:paper'
+	  })
 	
 	
 })

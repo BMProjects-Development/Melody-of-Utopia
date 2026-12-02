@@ -1,8 +1,18 @@
 ServerEvents.recipes(event => {
 	
+	
     event.shaped('minecraft:wooden_pickaxe', [
-        'BA',
-        ' B'
+        'BB',
+        'AB'
+    ], {
+        A: '#c:rods/wooden',
+        B: 'mou_tweaks:bark'
+    })
+	
+	
+    event.shaped('minecraft:wooden_pickaxe', [
+        'BB',
+        'BA'
     ], {
         A: '#c:rods/wooden',
         B: 'mou_tweaks:bark'
