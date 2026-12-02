@@ -23,12 +23,14 @@ customization {
 vanilla_button {
   element_type = vanilla_button
   instance_identifier = mojang_logo
+  stay_on_screen = true
   is_hidden = true
 }
 
 vanilla_button {
   element_type = vanilla_button
   instance_identifier = progress_bar
+  stay_on_screen = true
   is_hidden = true
 }
 
@@ -41,11 +43,13 @@ element {
   auto_sizing_base_gui_width = 342
   auto_sizing_base_gui_height = 256
   sticky_anchor = true
-  anchor_point = top-centered
+  anchor_point = element
+  anchor_point_element = progress_bar
   x = 0
-  y = 16
+  y = -250
   width = 252
   height = 69
+  stay_on_screen = false
 }
 
 element {
@@ -61,11 +65,12 @@ element {
   auto_sizing_base_gui_width = 342
   auto_sizing_base_gui_height = 256
   sticky_anchor = true
-  anchor_point = bottom-centered
+  anchor_point = mid-centered
   x = 0
-  y = -20
+  y = 140
   width = 176
   height = 5
+  stay_on_screen = false
 }
 
 element {
@@ -77,9 +82,11 @@ element {
   auto_sizing_base_gui_width = 342
   auto_sizing_base_gui_height = 256
   sticky_anchor = true
-  anchor_point = bottom-right
-  x = -10
-  y = -10
+  anchor_point = element
+  anchor_point_element = progress_bar
+  x = 420
+  y = 0
   width = 44
   height = 44
+  stay_on_screen = false
 }
