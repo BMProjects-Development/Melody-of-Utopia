@@ -19,6 +19,11 @@ ServerEvents.recipes(event => {
 	'ytech:crimson_planks',
 	'ytech:warped_planks',
 	'ytech:bamboo_planks',
+	'ytech:crushed_cassiterite',
+	'ytech:crushed_copper',
+	'ytech:crushed_galena',
+	'ytech:crushed_gold',
+	'ytech:crushed_iron',
 	
 	'roots:mortar/sugar_from_sugar_cane_1',
 	'roots:mortar/sugar_from_sugar_cane_2',
