@@ -1,0 +1,23 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "key": {
+        "A": {
+            "item": "hooked:iron_hook"
+        },
+        "B": {
+            "item": "supplementaries:rope"
+        },
+        "C": {
+            "item": "minecraft:slime_ball"
+        }
+    },
+    "pattern": [
+        " CA",
+        " BC",
+        "B  "
+    ],
+    "result": {
+        "count": 1,
+        "id": "grapplemod:grapplinghook"
+    }
+}

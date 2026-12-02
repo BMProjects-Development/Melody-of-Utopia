@@ -1120,7 +1120,7 @@
 			id: "0C1C387763643F0F"
 			tasks: [
 				{
-					count: 4L
+					count: 3L
 					id: "26C6CC2597543A5B"
 					item: { count: 1, id: "ytech:grass_fibers" }
 					type: "item"

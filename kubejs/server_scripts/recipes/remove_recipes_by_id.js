@@ -86,7 +86,10 @@ ServerEvents.recipes(event => {
 	'sophisticatedstorage:cherry_barrel',
 	'sophisticatedstorage:bamboo_barrel',
 	
-	'meadow:cooking_pot/roasted_buffalo_ham'
+	'meadow:cooking_pot/roasted_buffalo_ham',
+	
+	'grapplemod:grapplebow',
+	'grapplemod:launcher'
   ]
   
   recipesToRemove.forEach(id => {

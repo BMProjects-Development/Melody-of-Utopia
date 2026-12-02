@@ -1,9 +1,0 @@
-{
-    "type": "lychee:block_interacting",
-    "item_in": "ytech:sharp_flint",
-    "block_in": "#minecraft:logs",
-    "post": [
-        "drop mou_tweaks:bark /.8",
-        "damage_item"
-    ]
-}
