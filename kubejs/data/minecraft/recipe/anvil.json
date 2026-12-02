@@ -1,0 +1,35 @@
+{
+  "type": "ytech:workspace_crafting",
+  "key": {
+    "A": {
+      "tag": "c:storage_blocks/iron"
+    },
+    "B": {
+      "tag": "c:ingots/iron"
+    }
+  },
+  "pattern": {
+    "bottom": [
+      " B ",
+      "BBB",
+      " B "
+    ],
+    "middle": [
+      "   ",
+      " B ",
+      "   "
+    ],
+    "top": [
+      " A ",
+      "AAA",
+      " A "
+    ]
+  },
+  "result": {
+    "count": 1,
+    "id": "minecraft:anvil"
+  },
+  "tool": {
+    "tag": "c:hammers"
+  }
+}

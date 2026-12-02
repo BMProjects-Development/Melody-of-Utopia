@@ -1088,8 +1088,8 @@
 				item: { count: 1, id: "coolmadness:charm_of_melody" }
 				type: "item"
 			}]
-			x: 25.0d
-			y: 4.5d
+			x: 27.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["3CC615CC88E197B9"]
@@ -1647,7 +1647,7 @@
 				type: "item"
 			}]
 			x: 37.5d
-			y: 3.5d
+			y: 3.0d
 		}
 		{
 			dependencies: ["252AC08682C22B4F"]
@@ -1669,8 +1669,8 @@
 					type: "item"
 				}
 			]
-			x: 34.5d
-			y: 3.5d
+			x: 37.5d
+			y: 4.0d
 		}
 		{
 			dependencies: ["55A8CA7B0418DE7F"]
@@ -2143,7 +2143,7 @@
 				type: "item"
 			}]
 			x: 38.0d
-			y: 5.0d
+			y: 1.5d
 		}
 		{
 			dependencies: ["7FB227245ACAC0D2"]
@@ -2155,6 +2155,134 @@
 			}]
 			x: 36.0d
 			y: -2.0d
+		}
+		{
+			dependencies: ["1EA9221653732F88"]
+			id: "24C0DF3DF6E90696"
+			tasks: [{
+				id: "47042C066B04B7C7"
+				item: { count: 1, id: "ytech:bronze_mesh" }
+				type: "item"
+			}]
+			x: 26.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["1EA9221653732F88"]
+			id: "60994BDFF5909844"
+			tasks: [{
+				id: "297D48360FA70BAD"
+				type: "checkmark"
+			}]
+			x: 25.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["60994BDFF5909844"]
+			id: "49DEF6A328674ADF"
+			tasks: [
+				{
+					id: "51AA5E30F49D6340"
+					item: { count: 1, id: "ytech:bronze_sword" }
+					type: "item"
+				}
+				{
+					id: "5D1F3A779A112BED"
+					item: { count: 1, id: "ytech:bronze_pickaxe" }
+					type: "item"
+				}
+				{
+					id: "3AB4DAD1EF675662"
+					item: { count: 1, id: "ytech:bronze_axe" }
+					type: "item"
+				}
+			]
+			x: 24.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["60994BDFF5909844"]
+			id: "3A69C7FA34654D38"
+			tasks: [
+				{
+					id: "6DF06A59151CB22A"
+					item: { count: 1, id: "ytech:bronze_helmet" }
+					type: "item"
+				}
+				{
+					id: "04C977B0DECFB73A"
+					item: { count: 1, id: "ytech:bronze_chestplate" }
+					type: "item"
+				}
+				{
+					id: "30E82E1487CB5E0F"
+					item: { count: 1, id: "ytech:bronze_leggings" }
+					type: "item"
+				}
+				{
+					id: "44F412A1CCBCEFDA"
+					item: { count: 1, id: "ytech:bronze_boots" }
+					type: "item"
+				}
+			]
+			x: 25.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["252AC08682C22B4F"]
+			id: "46B2E601C01DEB51"
+			tasks: [{
+				id: "58FBB7C8A1275DFF"
+				type: "checkmark"
+			}]
+			x: 34.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["46B2E601C01DEB51"]
+			id: "4672B73D3297D869"
+			tasks: [
+				{
+					id: "46E1FAAB523D607F"
+					item: { count: 1, id: "minecraft:iron_sword" }
+					type: "item"
+				}
+				{
+					id: "51376B19FC19D03F"
+					item: { count: 1, id: "minecraft:iron_axe" }
+					type: "item"
+				}
+			]
+			x: 33.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["46B2E601C01DEB51"]
+			id: "778C3EB844713790"
+			tasks: [
+				{
+					id: "711CD41045A942B4"
+					item: { count: 1, id: "minecraft:iron_helmet" }
+					type: "item"
+				}
+				{
+					id: "2EF9659405ADF073"
+					item: { count: 1, id: "minecraft:iron_chestplate" }
+					type: "item"
+				}
+				{
+					id: "1C6D1093B4D518D8"
+					item: { count: 1, id: "minecraft:iron_leggings" }
+					type: "item"
+				}
+				{
+					id: "38FAA8A8025660AE"
+					item: { count: 1, id: "minecraft:iron_boots" }
+					type: "item"
+				}
+			]
+			x: 33.0d
+			y: 4.0d
 		}
 	]
 }

@@ -1,0 +1,32 @@
+{
+  "type": "ytech:workspace_crafting",
+  "key": {
+    "B": {
+      "tag": "c:ingots/bronze"
+    }
+  },
+  "pattern": {
+    "bottom": [
+      " B ",
+      "BBB",
+      " B "
+    ],
+    "middle": [
+      "   ",
+      " B ",
+      "   "
+    ],
+    "top": [
+      "BBB",
+      "BBB",
+      "BBB"
+    ]
+  },
+  "result": {
+    "count": 1,
+    "id": "ytech:bronze_anvil"
+  },
+  "tool": {
+    "tag": "c:hammers"
+  }
+}

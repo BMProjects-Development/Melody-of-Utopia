@@ -1,0 +1,35 @@
+{
+  "type": "ytech:workspace_crafting",
+  "key": {
+    "A": {
+      "tag": "c:storage_blocks/copper"
+    },
+    "B": {
+      "tag": "c:ingots/copper"
+    }
+  },
+  "pattern": {
+    "bottom": [
+      " B ",
+      "BBB",
+      " B "
+    ],
+    "middle": [
+      "   ",
+      " B ",
+      "   "
+    ],
+    "top": [
+      " A ",
+      "AAA",
+      " A "
+    ]
+  },
+  "result": {
+    "count": 1,
+    "id": "everythingcopper:copper_anvil"
+  },
+  "tool": {
+    "tag": "c:hammers"
+  }
+}
