@@ -2,6 +2,7 @@
     "action": "remove",
     "items": [
 		"ytech:flint_axe",
+		"ytech:antler_pickaxe",
         "ytech:copper_sword",
         "ytech:copper_pickaxe",
         "ytech:copper_axe",
