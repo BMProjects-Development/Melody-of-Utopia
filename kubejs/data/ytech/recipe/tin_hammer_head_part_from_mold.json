@@ -1,16 +1,15 @@
 {
-  "type": "ytech:smelting",
-  "ingredient": {
-    "tag": "c:ingots/tin"
-  },
-  "inputCount": 18,
-  "minTemp": 232,
-  "mold": {
+  "type": "productivemetalworks:item_casting",
+  "cast": {
     "item": "mou_tweaks:hammer_head_cast"
+  },
+  "consume_cast": false,
+  "fluid": {
+    "amount": 450,
+    "tag": "c:molten_tin"
   },
   "result": {
     "count": 1,
     "id": "ytech:tin_hammer_head_part"
-  },
-  "smeltingTime": 3600
+  }
 }
