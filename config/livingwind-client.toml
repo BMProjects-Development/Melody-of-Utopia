@@ -6,7 +6,7 @@
 	#more strongly than light wind so storms and gusts are visually distinct.
 	# Default: 0.12
 	# Range: 0.0 ~ 0.25
-	particleWindForce = 0.12
+	particleWindForce = 0.14
 	#Your extra particle blacklist IDs.
 	#Living Wind maintains built-in blacklist defaults separately; future updates never replace your custom entries.
 	filter = []
@@ -42,36 +42,36 @@
 	#Below this threshold no ambient wind particles are emitted.
 	# Default: 0.12
 	# Range: 0.0 ~ 1.5
-	minimumWindStrength = 0.12
+	minimumWindStrength = 0.09
 	#Multiplier for ambient-particle spawn chance without increasing terrain sample count.
 	#1.30 means roughly 30% more ambient particles for the same wind and sampling workload.
 	# Default: 1.3
 	# Range: 0.0 ~ 4.0
-	densityMultiplier = 1.3
+	densityMultiplier = 1.55
 	#User-facing scale for how strongly Living Wind's tiny ambient debris follows the wind.
 	#The 1.0 scale is calibrated to the old 3.0 setting; the new default is 2.0 for stronger wind response.
 	#Use values below/above 2.0 to reduce/increase the new default response.
 	# Default: 2.0
 	# Range: 0.0 ~ 4.0
-	windResponseScale = 2.0
+	windResponseScale = 2.15
 	#Controls the subtle upward lift of tiny ambient debris, especially in stronger wind.
 	#This is deliberately gentle; higher values make motes rise more noticeably.
 	# Default: 1.0
 	# Range: 0.0 ~ 4.0
-	liftMultiplier = 1.0
+	liftMultiplier = 1.1
 	#Controls smooth cross-wind meandering of ambient debris.
 	#This adds low-frequency turbulence without changing the main wind direction.
 	# Default: 1.0
 	# Range: 0.0 ~ 4.0
-	swayMultiplier = 1.0
+	swayMultiplier = 1.25
 	#Minimum lifetime of an ambient wind pixel in ticks. 20 ticks = 1 second.
 	# Default: 100
 	# Range: 20 ~ 600
-	minimumLifetimeTicks = 100
+	minimumLifetimeTicks = 90
 	#Maximum lifetime of an ambient wind pixel in ticks. 20 ticks = 1 second.
 	# Default: 180
 	# Range: 20 ~ 600
-	maximumLifetimeTicks = 180
+	maximumLifetimeTicks = 160
 
 #Subtle Breath-of-the-Wild-inspired visual wind lines; fully client-side.
 [windStreaks]
@@ -80,15 +80,15 @@
 	#Wind streak spawn density. 0 disables spawns without disabling other wind effects.
 	# Default: 1.0
 	# Range: 0.0 ~ 4.0
-	density = 1.0
+	density = 0.65
 	#Minimum local wind strength before wind streaks start appearing.
 	# Default: 0.4
 	# Range: 0.0 ~ 2.5
-	minimumWindStrength = 0.4
+	minimumWindStrength = 0.85
 	#Hard limit on simultaneously active native wind streaks (8 vertices each).
 	# Default: 24
 	# Range: 0 ~ 80
-	maxActive = 24
+	maxActive = 14
 
 #Canopy-born, visibly tumbling native Minecraft leaf particles.
 [windLeaves]
@@ -97,7 +97,7 @@
 	#Amount of windblown foliage and grass blades near trees, flowers and meadows; scales with wind strength and Minecraft particle settings.
 	# Default: 1.0
 	# Range: 0.0 ~ 4.0
-	density = 1.0
+	density = 1.35
 	#Derive flower/petal particle colors from loaded modded block textures.
 	#Colors are sampled only once per block state, cached, and refreshed on resource-pack reload.
 	#Disable to revert to biome tint, flower-name fallback, and map color only.
@@ -114,11 +114,11 @@
 	#Radius of the lightweight foliage/plant-source sampling area in blocks.
 	# Default: 22
 	# Range: 8 ~ 48
-	radius = 22
+	radius = 24
 	#How strongly the dedicated leaf particles follow Living Wind. Independent of generic particle wind force.
 	# Default: 1.0
 	# Range: 0.0 ~ 3.0
-	windResponse = 1.0
+	windResponse = 1.15
 
 #Optional integrations with other mods.
 [compatibility]
@@ -130,7 +130,7 @@
 		#Seasonal foliage/snow variation: 0 = unchanged, 1 = normal seasons, 2 = exaggerated seasonal particles. Native particle limits stay in effect.
 		# Default: 1.0
 		# Range: 0.0 ~ 2.0
-		seasonalParticlesIntensity = 1.0
+		seasonalParticlesIntensity = 1.35
 		#Boost blowing snow above real snow-covered ground during winter. No snow is generated just from the calendar season.
 		seasonalSnowEnabled = true
 		#Choose falling tree-leaf particles when Ecliptic Seasons is installed.
@@ -152,7 +152,7 @@
 		#This multiplier does not change rolling shrub/tumbleweed speed.
 		# Default: 0.55
 		# Range: 0.0 ~ 2.0
-		prettyRainWindMultiplier = 0.55
+		prettyRainWindMultiplier = 0.65
 
 	#Particle Rain integration.
 	[compatibility.particleRain]
@@ -165,7 +165,7 @@
 		#Adjust the tilt and drift without changing Particle Rain's particle density or gravity.
 		# Default: 0.55
 		# Range: 0.0 ~ 2.0
-		particleRainWindMultiplier = 0.55
+		particleRainWindMultiplier = 0.65
 
 	#Biome Particle Weather (Impactful Weather) integration.
 	[compatibility.biomeParticleWeather]
@@ -252,7 +252,7 @@
 		#Set to 0 to make the shader calm when Living Wind is connected.
 		# Default: 1.0
 		# Range: 0.0 ~ 3.0
-		wavingMultiplier = 1.0
+		wavingMultiplier = 1.1
 		#Drive supported Complementary cloud movement using Living Wind. Experimental; disable to restore native cloud movement.
 		cloudWind = true
 		#Cloud drift speed multiplier applied to the shared cloud phase. Matching values keep players aligned; changing this value may shift the phase. 0 freezes Living Wind-driven translation.
@@ -267,7 +267,7 @@
 		#Overall impact of Living Wind on Fancy World Animations swinging objects. 0 = original FWA motion; 6 = visibly stronger wind-driven swings. Individual chain and lantern intensities are additional multipliers.
 		# Default: 6.0
 		# Range: 0.0 ~ 12.0
-		windImpact = 6.0
+		windImpact = 6.5
 		#Strength of wind-driven chain movement; zero keeps chains mostly still while Living Wind is active.
 		# Default: 1.0
 		# Range: 0.0 ~ 3.0
@@ -275,7 +275,7 @@
 		#Strength of wind-driven lantern movement.
 		# Default: 1.0
 		# Range: 0.0 ~ 3.0
-		lanternIntensity = 1.0
+		lanternIntensity = 1.1
 
 	#Chimes 2.1.1 optional wind-driven animation and ambient chime sounds.
 	[compatibility.chimes]
@@ -284,11 +284,11 @@
 		#Multiplier for Chimes swaying in the local wind. 0 disables wind sway while retaining native interaction animations.
 		# Default: 1.0
 		# Range: 0.0 ~ 5.0
-		animationWindMultiplier = 1.0
+		animationWindMultiplier = 1.15
 		#Strength of local wind's effect on random ambient Chimes sounds. 0 preserves their original ambient sound frequency.
 		# Default: 1.0
 		# Range: 0.0 ~ 3.0
-		soundWindMultiplier = 1.0
+		soundWindMultiplier = 1.1
 
 	#Swinging Hanging Signs integration; only the ambient sway changes, preserving bump and spring reactions.
 	[compatibility.swingingSigns]
@@ -362,13 +362,13 @@
 	#1.00 is the calibrated normal Living Wind volume.
 	# Default: 1.0
 	# Range: 0.0 ~ 3.0
-	volume = 1.0
+	volume = 0.95
 	#Layer subtle, spatialized mono airflow and wind gusts over the full stereo wind soundscape. Turning toward the wind changes their direction. Stereo ambience remains unchanged.
 	directionalWind = true
 	#Strength of the quiet upwind spatial layer and its directional gust accents. Set to 0 for no directional layer (gusts stay centered only when directional wind is disabled).
 	# Default: 1.0
 	# Range: 0.0 ~ 3.0
-	directionalWindVolume = 1.0
+	directionalWindVolume = 1.15
 	#Allow occasional gust accents synchronized to server gusts.
 	gustAccents = true
 	#Allow nearby leaves, high mountains, snow and desert sound accents.

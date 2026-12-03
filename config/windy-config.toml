@@ -28,9 +28,9 @@ maximum_height_spawn_rate_multiplier = 4.0
 #Optional Living Wind integration. If enabled and Living Wind is present, Windy uses its synchronized wind direction and strength.
 #When active, Windy's own Y-level and biome density rules are bypassed because Living Wind supplies environmental strength.
 enabled = true
-minimum_strength = 0.08
-density_multiplier = 1.0
-strong_particle_threshold = 0.75
+minimum_strength = 0.12
+density_multiplier = 1.15
+strong_particle_threshold = 0.95
 
 [biome_wind]
 #Optional biome-based wind rules. These multiply the active CONSTANT or Y_LEVEL_SCALING density.

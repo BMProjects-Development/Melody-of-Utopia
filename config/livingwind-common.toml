@@ -3,11 +3,11 @@
 	#Lowest ordinary clear-weather base wind target.
 	# Default: 0.04
 	# Range: 0.0 ~ 1.5
-	minimumBaseStrength = 0.04
+	minimumBaseStrength = 0.1
 	#Highest ordinary clear-weather base wind target before events/weather.
 	# Default: 0.48
 	# Range: 0.0 ~ 1.5
-	maximumBaseStrength = 0.48
+	maximumBaseStrength = 0.55
 	#Simulation cap after weather, events and gusts are combined, before the global multiplier.
 	# Default: 1.6
 	# Range: 0.25 ~ 2.5
@@ -31,27 +31,27 @@
 	#Use separate background wind strength ranges for clear weather, rain and thunderstorms.
 	#OFF by default - the original weather bonuses and wind simulation remain unchanged.
 	#Gusts, pre-storm fronts, manual windy events and the global strength multiplier still apply separately.
-	useStrengthRanges = false
+	useStrengthRanges = true
 	#Minimum ordinary wind strength in clear weather, before global scaling and gusts.
 	# Default: 0.05
 	# Range: 0.0 ~ 2.5
-	clearMinimumStrength = 0.05
+	clearMinimumStrength = 0.1
 	#Maximum ordinary wind strength in clear weather. Set equal to the minimum for steady background wind.
 	# Default: 0.4
 	# Range: 0.0 ~ 2.5
-	clearMaximumStrength = 0.4
+	clearMaximumStrength = 0.55
 	#Minimum ordinary wind strength during rain, before global scaling and gusts.
 	# Default: 0.3
 	# Range: 0.0 ~ 2.5
-	rainMinimumStrength = 0.3
+	rainMinimumStrength = 0.4
 	#Maximum ordinary wind strength during rain. Set equal to the minimum for steady background wind.
 	# Default: 0.85
 	# Range: 0.0 ~ 2.5
-	rainMaximumStrength = 0.85
+	rainMaximumStrength = 0.9
 	#Minimum ordinary wind strength during thunderstorms, before global scaling and gusts.
 	# Default: 0.65
 	# Range: 0.0 ~ 2.5
-	thunderMinimumStrength = 0.65
+	thunderMinimumStrength = 0.8
 	#Maximum ordinary wind strength during thunderstorms. Set equal to the minimum for steady background wind.
 	# Default: 1.35
 	# Range: 0.0 ~ 2.5
@@ -65,11 +65,11 @@
 	#Chance an approaching scheduled rain transition creates a pre-storm wind front.
 	# Default: 0.58
 	# Range: 0.0 ~ 1.0
-	preStormFrontChance = 0.58
+	preStormFrontChance = 0.75
 	#How early a pre-storm front may begin. 1000 ticks is one Minecraft hour.
 	# Default: 2400
 	# Range: 200 ~ 12000
-	preStormLeadTicks = 2400
+	preStormLeadTicks = 3200
 
 #Occasional naturally windy periods independent of storms.
 [events]
@@ -77,37 +77,37 @@
 	#Calm days do not also roll a naturally windy period. Storms and commands can still bring wind.
 	# Default: 0.09
 	# Range: 0.0 ~ 1.0
-	calmDayChance = 0.09
+	calmDayChance = 0.12
 	#Chance each day of a sustained breezy atmospheric profile (after the calm-day roll).
 	#Calm and breezy shares are mutually exclusive; their total should not exceed 1.0.
 	#Natural Breezy Days cannot occur on the day after a Breezy Day. Set this chance to zero to disable natural Breezy Days.
 	# Default: 0.26
 	# Range: 0.0 ~ 1.0
-	breezyDayChance = 0.26
+	breezyDayChance = 0.3
 	#Chance per Minecraft day to schedule a naturally windy period.
 	# Default: 0.55
 	# Range: 0.0 ~ 1.0
-	windyPeriodChance = 0.55
+	windyPeriodChance = 0.65
 	#Minimum duration of a naturally windy period in ticks.
 	# Default: 3000
 	# Range: 200 ~ 24000
-	windyPeriodMinTicks = 3000
+	windyPeriodMinTicks = 3600
 	#Maximum duration of a naturally windy period in ticks.
 	# Default: 7200
 	# Range: 200 ~ 24000
-	windyPeriodMaxTicks = 7200
+	windyPeriodMaxTicks = 8400
 	#Allow occasional clusters of 2-5 back-to-back natural gusts; does not change normal gust scheduling.
 	gustClustersEnabled = true
 	#Multiplier for the chance that a natural gust starts a cluster. 0 disables new clusters, 1 is the default.
 	# Default: 1.0
 	# Range: 0.0 ~ 3.0
-	gustClusterChanceMultiplier = 1.0
+	gustClusterChanceMultiplier = 1.2
 	#Introductory grace period for worlds where Living Wind has never run before, measured in elapsed game ticks (24000 per day).
 	#Suppresses natural Breezy Days and scheduled Windy Periods; ordinary wind, gusts, weather and commands still work.
 	#Zero disables it. Fractional days are supported. Reducing this value shortens an active grace period; increasing it does not restart or extend one.
 	# Default: 3.0
 	# Range: 0.0 ~ 30.0
-	introGracePeriodDays = 3.0
+	introGracePeriodDays = 0.0
 	#Enable Breezy Days. Disabling this also ends an active Breezy Day and prevents manually forcing one.
 	breezyDaysEnabled = true
 
@@ -122,7 +122,7 @@
 	#Y level where the maximum altitude multiplier is reached. Above it the maximum multiplier is retained.
 	# Default: 192
 	# Range: -64 ~ 512
-	maximumY = 192
+	maximumY = 180
 	#Wind multiplier at/below minimumY.
 	# Default: 1.0
 	# Range: 0.0 ~ 3.0
@@ -130,7 +130,7 @@
 	#Wind multiplier at/above maximumY.
 	# Default: 1.35
 	# Range: 0.0 ~ 3.0
-	maximumMultiplier = 1.35
+	maximumMultiplier = 1.45
 
 #Dimension-specific simulation. Weather bonuses are never applied in the Nether or End.
 [dimensions]
@@ -143,7 +143,7 @@
 	#Dimension IDs with Living Wind completely disabled (e.g. modid:dimension). Overrides Nether/End settings and forced wind commands.
 	dimensionBlacklist = []
 	#Dimension modes as modid:dimension=MODE. Valid modes: NORMAL, STRONG, VERY_STRONG, REDUCED_GUSTY, VERY_WEAK, DISABLED. Entries override the legacy blacklist and vanilla mode values.
-	dimensionModes = []
+	dimensionModes = ["the_afterdark:afterdark=REDUCED_GUSTY", "eternal_starlight:starlight=VERY_WEAK", "mou_tweaks:dungeon=DISABLED"]
 	#Wind behavior of dimensions not explicitly listed (vanilla Nether and End retain their previous modes until overridden).
 	#Allowed Values: NORMAL, REDUCED_GUSTY, VERY_WEAK, DISABLED, STRONG, VERY_STRONG
 	defaultDimensionMode = "NORMAL"
@@ -155,12 +155,12 @@
 	#Scale seasonal wind differences: 0 = normal Living Wind all year, 1 = balanced seasons, 2 = exaggerated seasonal changes.
 	# Default: 1.0
 	# Range: 0.0 ~ 2.0
-	seasonalWindIntensity = 1.0
+	seasonalWindIntensity = 1.35
 
 #Optional directional wind for deployed gliders from Gliders, Reliable Gliders, Paraglider, SkyLands and Icy's Better Horses. Independent of Entity Wind; affects actively gliding players and stabilizer-equipped horses.
 [gliderWind]
 	#Let wind push actively gliding players and horses equipped with Icy's stabilizer. Handles headwinds, tailwinds and sideways drift without stacking normal Entity Wind.
-	enabled = true
+	enabled = false
 	#Strength of the glider-only wind effect. 0 disables movement, 1 is balanced; higher values are stronger. The effect is smooth and capped.
 	# Default: 1.0
 	# Range: 0.0 ~ 3.0
@@ -265,7 +265,7 @@
 #Optional Create windmill bearing compatibility. Uses real kinetic RPM and stress capacity, not visual-only animation.
 [createWindmills]
 	#Scale Create windmill bearing RPM with Living Wind. Both mods must be installed on the server; Create is optional.
-	enabled = true
+	enabled = false
 	#Minimum speed multiplier for very weak winds. At exactly zero wind, assembled bearings instead run at an absolute 0.1 RPM.
 	# Default: 0.05
 	# Range: 0.01 ~ 2.0
@@ -294,13 +294,13 @@
 #Optional Sable / Create Aeronautics vehicle wind physics. Server-authoritative; has no effect without Sable installed.
 [aeronautics]
 	#Master toggle for Living Wind forces on Sable contraptions. Wind catchers are supported by default; ordinary bodies require the separate opt-in below. Disabled automatically when Sable is absent or AeroWeather supplies physics.
-	enabled = true
+	enabled = false
 	#Wind force multiplier on eligible airships/sail-bearing contraptions. 1.0x is the balanced, playtested baseline (formerly 0.30x); 0 disables the force.
 	# Default: 1.0
 	# Range: 0.0 ~ 5.0
 	forceMultiplier = 1.0
 	#Drive Transmission & Linkage Kinetic Conversion Bearings with Living Wind. Only assembled Sable rotors with Create windmill sails generate torque. NeoForge 1.21.1 only.
-	kineticConversionBearingEnabled = true
+	kineticConversionBearingEnabled = false
 	#Transmission & Linkage windmill power multiplier. 1.0 uses the stronger v1.3.7 wind-drive balance; higher values provide more power under load. 0 disables wind drive (drag remains).
 	# Default: 1.0
 	# Range: 0.0 ~ 5.0
@@ -318,7 +318,7 @@
 [highSeas]
 	#When High Seas is installed, feed its sails, wind vane, and wind visuals from Living Wind's synchronized weather instead of High Seas' procedural wind.
 	#Turn off to restore High Seas' original wind simulation and behavior.
-	enabled = true
+	enabled = false
 
 #The Beyond 1.0.x (NeoForge 1.21.1): calm End except a local breeze in Lustrous Echoes and wind during Migration Storms.
 [theBeyond]
@@ -336,7 +336,7 @@
 #Optional Create: Atmospherics (aeronauticswinds) wind-source integration. NeoForge 1.21.1 only; weather and ship physics remain native.
 [createAtmospherics]
 	#Use Living Wind's server-authoritative direction and strength for Create: Atmospherics' wind simulation. Disable to restore its own wind system. Existing independent weather remains intact.
-	enabled = true
+	enabled = false
 	#Atmospherics wind conversion multiplier. 1.0 maps Living Wind strength 0.5 to about 6 m/s. Wind is capped at 55 m/s. Zero gives calm wind.
 	# Default: 1.0
 	# Range: 0.0 ~ 3.0
@@ -345,12 +345,12 @@
 #Optional Small Ships 2.0 wind integration. The ships retain their sailing physics and use Living Wind's direction/strength instead of independently generated wind.
 [smallShips]
 	#Use Living Wind as Small Ships' wind source when Small Ships is installed. Disable to restore its independent wind simulation.
-	enabled = true
+	enabled = false
 
 #Optional Realm RPG: Treasure Balloons flight integration (both loaders). Has no effect without the other mod.
 [treasureBalloons]
 	#Let Living Wind push intact Treasure Balloons in its direction, speeding them up downwind and slowing them upwind. Disable to restore the original cardinal-direction flight.
-	enabled = true
+	enabled = false
 	#Strength of wind-driven Treasure Balloon drift. 1.0 is balanced; 0 disables drift. Does not affect popped balloons.
 	# Default: 1.0
 	# Range: 0.0 ~ 5.0
@@ -359,7 +359,7 @@
 #Optional Delight o' Flight Phantom Membrane Balloon wind drift (Forge 1.20.1 / NeoForge 1.21.1). Has no effect without the other mod.
 [delightOfFlight]
 	#Allow Phantom Membrane Balloons to drift horizontally with Living Wind while rising. Keeps the balloon's original vertical flight and item drops.
-	enabled = true
+	enabled = false
 	#Horizontal balloon drift strength. 0 disables drift, 1.0 is balanced. Maximum drift is capped to prevent excessive movement.
 	# Default: 1.0
 	# Range: 0.0 ~ 5.0
@@ -368,7 +368,7 @@
 #Optional Superb Warfare 0.8.9.2 fixed-wing aircraft wind integration (Forge 1.20.1 / NeoForge 1.21.1). No dependency on Superb Warfare.
 [superbWarfare]
 	#Allow Living Wind to gently accelerate Superb Warfare planes and jets horizontally while airborne. Does not change engine power, pitch or lift.
-	enabled = true
+	enabled = false
 	#Horizontal wind acceleration multiplier for Superb Warfare aircraft. 0 means no wind effect; 1.0 is subtle; acceleration is capped to avoid extreme gusts.
 	# Default: 1.0
 	# Range: 0.0 ~ 5.0
@@ -384,7 +384,7 @@
 #Optional Mekanism Generators wind power. Preserves native height and obstruction rules.
 [mekanismWind]
 	#Scale Mekanism wind generation with Living Wind. OFF restores native generation.
-	enabled = true
+	enabled = false
 	#Production scale: 0 stops generation, 1 is balanced. Total wind factor is capped at 3.
 	# Default: 1.0
 	# Range: 0.0 ~ 3.0
@@ -393,13 +393,13 @@
 #Optional wind integration for Immersive Engineering windmills and the equipped collapsible glider.
 [immersiveEngineering]
 	#Scale Immersive Engineering windmill rotation and dynamo output with Living Wind. OFF preserves native behavior and power networks.
-	windmillEnabled = true
+	windmillEnabled = false
 	#Scale native windmill output according to wind strength. 0 stops rotation, 1 is balanced. Total factor is capped at 3.
 	# Default: 1.0
 	# Range: 0.0 ~ 3.0
 	windmillInfluence = 1.0
 	#Apply wind while actively flying with the collapsible glider, independent of Entity Wind.
-	enabled = true
+	enabled = false
 	#Scale glider wind acceleration. 0 disables dedicated glider wind.
 	# Default: 1.0
 	# Range: 0.0 ~ 3.0
@@ -408,7 +408,7 @@
 #Optional wind integration for Immersive Aircraft. Independent of ordinary Entity Wind.
 [immersiveAircraft]
 	#Replace native random aircraft wind with Living Wind direction and turbulence while airborne. Disable to restore the mod's original wind.
-	enabled = true
+	enabled = false
 	#Scale directional drift and turbulence. 0 restores original aircraft wind; 1 is the default.
 	# Default: 1.0
 	# Range: 0.0 ~ 3.0
