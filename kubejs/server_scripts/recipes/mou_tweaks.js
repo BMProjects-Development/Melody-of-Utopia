@@ -69,6 +69,19 @@ ServerEvents.recipes(event => {
 	  
 	  
 	event.recipes.kubejs.shaped(
+	  Item.of('mou_tweaks:stone_hammer_head'), 
+	  [
+	    'BA ',
+		'A  ',
+		'   '
+	  ], 
+	  {
+		A: '#c:stones',
+		B: '#c:hammers'
+	  }).damageIngredient('#c:hammers');
+	  
+	  
+	event.recipes.kubejs.shaped(
 	  Item.of('mou_tweaks:transmitter'), 
 	  [
 	    'CBD',

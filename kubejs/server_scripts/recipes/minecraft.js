@@ -10,7 +10,7 @@ ServerEvents.recipes(event => {
     })
 	
 	
-    event.shaped('minecraft:wooden_pickaxe', [
+    event.shaped('minecraft:wooden_axe', [
         'BB',
         'BA'
     ], {

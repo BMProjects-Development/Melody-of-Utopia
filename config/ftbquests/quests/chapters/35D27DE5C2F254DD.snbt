@@ -1630,6 +1630,15 @@
 		{
 			dependencies: ["55A8CA7B0418DE7F"]
 			id: "472CE8C4DBE8417B"
+			rewards: [{
+				id: "222D1F3882143B8A"
+				item: {
+					count: 1
+					id: "minecraft:leather"
+				}
+				random_bonus: 2
+				type: "item"
+			}]
 			tasks: [{
 				id: "1D239B7CC42C062B"
 				item: { count: 1, id: "ytech:wooden_box" }

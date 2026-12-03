@@ -47,4 +47,11 @@ ServerEvents.recipes(event => {
     })
 	
 	
+	event.remove({output: 'ytech:stone_hammer'})
+	event.shapeless('ytech:stone_hammer', [
+		'#c:rods/wooden',
+		'mou_tweaks:stone_hammer_head'
+	])
+	
+	
 })
