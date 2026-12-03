@@ -391,6 +391,8 @@
 	"Enable Web thrower" = true
 	#Melee mobs stop for a moment and then lunge at their target when in range. Only entity types in `enhancedai:mobs/can_lunge` tag are affected by this feature, and only while they're attacking in melee.
 	"Enable Lunge at target" = true
+	#Makes mobs wet the entities they hit, both in melee and with projectiles. How long entities stay wet can be changed in InsaneLib's config. Being wet does nothing on its own, but other mods and data packs can use it (e.g. Insane's Survival Overhaul). Only entity types in the enhancedai:mobs/wetting_attacks tag are affected by this feature.
+	"Enable Wetting attacks" = true
 
 	#Only entity types in the enhancedai:mobs/air_stealer tag are affected by this feature.
 	[Mobs."Air steal"]
@@ -546,8 +548,10 @@
 		#If true, mobs will try to pathfind to the standing position of the player, not the current position. Fixes mobs unable to pathfind to players that have no blocks below them (e.g. when crouching over an edge)
 		"Pathfind to standing position" = true
 		"Fix walking over open trapdoors" = true
-		#If true, mobs can freely pathfind over rails even when not already walking on one (by default only mobs already standing on a rail can walk over other rails)
+		#If true, mobs with a target can freely pathfind over rails even when not already walking on one (by default only mobs already standing on a rail can walk over other rails). Mobs without a target still avoid rails
 		"Mobs can walk on rails" = true
+		#If true, mobs no longer try to walk through pointed dripstone (and other non-pathfindable blocks that are marked as cautious), getting stuck in them. They can still jump on top of them
+		"Prevent walking through pointed dripstone" = true
 
 	#Only entity types in `enhancedai:mobs/random_stroll` tag are affected by this feature.
 	[Mobs."Random stroll"]

@@ -550,6 +550,8 @@
 		"Enable Vehicle anti cheese" = true
 		#Enhanced AI: Mobs.Enable Lunge at target. Melee mobs stop for a moment and then lunge at their target when in range. Only entity types in `enhancedai:mobs/can_lunge` tag are affected by this feature, and only while they're attacking in melee.
 		"Enable Lunge at target" = true
+		#Enhanced AI: Mobs.Enable Wetting attacks. Makes mobs wet the entities they hit, both in melee and with projectiles. How long entities stay wet can be changed in InsaneLib's config. Being wet does nothing on its own, but other mods and data packs can use it (e.g. Insane's Survival Overhaul). Only entity types in the enhancedai:mobs/wetting_attacks tag are affected by this feature.
+		"Enable Wetting attacks" = true
 
 		[level_1.Mobs."Fire immune ticks"]
 			#Enhanced AI: Mobs.Fire immune ticks.Fire immune ticks. How many ticks in fire before setting an entity on fire? Vanilla is 1 for all entities except players where it's 20
@@ -568,8 +570,10 @@
 			"Pathfind to standing position" = true
 			#Enhanced AI: Mobs.Pathfinding.Fix walking over open trapdoors. 
 			"Fix walking over open trapdoors" = true
-			#Enhanced AI: Mobs.Pathfinding.Mobs can walk on rails. If true, mobs can freely pathfind over rails even when not already walking on one (by default only mobs already standing on a rail can walk over other rails)
+			#Enhanced AI: Mobs.Pathfinding.Mobs can walk on rails. If true, mobs with a target can freely pathfind over rails even when not already walking on one (by default only mobs already standing on a rail can walk over other rails). Mobs without a target still avoid rails
 			"Mobs can walk on rails" = true
+			#Enhanced AI: Mobs.Pathfinding.Prevent walking through pointed dripstone. If true, mobs no longer try to walk through pointed dripstone (and other non-pathfindable blocks that are marked as cautious), getting stuck in them. They can still jump on top of them
+			"Prevent walking through pointed dripstone" = true
 
 		[level_1.Mobs."Air steal"]
 			#Enhanced AI: Mobs.Air steal.Stolen ticks. How many ticks of air are stolen from entities when attacked by the mob.
@@ -2042,6 +2046,8 @@
 		"Enable Vehicle anti cheese" = true
 		#Enhanced AI: Mobs.Enable Lunge at target. Melee mobs stop for a moment and then lunge at their target when in range. Only entity types in `enhancedai:mobs/can_lunge` tag are affected by this feature, and only while they're attacking in melee.
 		"Enable Lunge at target" = true
+		#Enhanced AI: Mobs.Enable Wetting attacks. Makes mobs wet the entities they hit, both in melee and with projectiles. How long entities stay wet can be changed in InsaneLib's config. Being wet does nothing on its own, but other mods and data packs can use it (e.g. Insane's Survival Overhaul). Only entity types in the enhancedai:mobs/wetting_attacks tag are affected by this feature.
+		"Enable Wetting attacks" = true
 
 		[level_2.Mobs."Fire immune ticks"]
 			#Enhanced AI: Mobs.Fire immune ticks.Fire immune ticks. How many ticks in fire before setting an entity on fire? Vanilla is 1 for all entities except players where it's 20
@@ -2060,8 +2066,10 @@
 			"Pathfind to standing position" = true
 			#Enhanced AI: Mobs.Pathfinding.Fix walking over open trapdoors. 
 			"Fix walking over open trapdoors" = true
-			#Enhanced AI: Mobs.Pathfinding.Mobs can walk on rails. If true, mobs can freely pathfind over rails even when not already walking on one (by default only mobs already standing on a rail can walk over other rails)
+			#Enhanced AI: Mobs.Pathfinding.Mobs can walk on rails. If true, mobs with a target can freely pathfind over rails even when not already walking on one (by default only mobs already standing on a rail can walk over other rails). Mobs without a target still avoid rails
 			"Mobs can walk on rails" = true
+			#Enhanced AI: Mobs.Pathfinding.Prevent walking through pointed dripstone. If true, mobs no longer try to walk through pointed dripstone (and other non-pathfindable blocks that are marked as cautious), getting stuck in them. They can still jump on top of them
+			"Prevent walking through pointed dripstone" = true
 
 		[level_2.Mobs."Air steal"]
 			#Enhanced AI: Mobs.Air steal.Stolen ticks. How many ticks of air are stolen from entities when attacked by the mob.
@@ -3534,6 +3542,8 @@
 		"Enable Vehicle anti cheese" = true
 		#Enhanced AI: Mobs.Enable Lunge at target. Melee mobs stop for a moment and then lunge at their target when in range. Only entity types in `enhancedai:mobs/can_lunge` tag are affected by this feature, and only while they're attacking in melee.
 		"Enable Lunge at target" = true
+		#Enhanced AI: Mobs.Enable Wetting attacks. Makes mobs wet the entities they hit, both in melee and with projectiles. How long entities stay wet can be changed in InsaneLib's config. Being wet does nothing on its own, but other mods and data packs can use it (e.g. Insane's Survival Overhaul). Only entity types in the enhancedai:mobs/wetting_attacks tag are affected by this feature.
+		"Enable Wetting attacks" = true
 
 		[level_3.Mobs."Fire immune ticks"]
 			#Enhanced AI: Mobs.Fire immune ticks.Fire immune ticks. How many ticks in fire before setting an entity on fire? Vanilla is 1 for all entities except players where it's 20
@@ -3552,8 +3562,10 @@
 			"Pathfind to standing position" = true
 			#Enhanced AI: Mobs.Pathfinding.Fix walking over open trapdoors. 
 			"Fix walking over open trapdoors" = true
-			#Enhanced AI: Mobs.Pathfinding.Mobs can walk on rails. If true, mobs can freely pathfind over rails even when not already walking on one (by default only mobs already standing on a rail can walk over other rails)
+			#Enhanced AI: Mobs.Pathfinding.Mobs can walk on rails. If true, mobs with a target can freely pathfind over rails even when not already walking on one (by default only mobs already standing on a rail can walk over other rails). Mobs without a target still avoid rails
 			"Mobs can walk on rails" = true
+			#Enhanced AI: Mobs.Pathfinding.Prevent walking through pointed dripstone. If true, mobs no longer try to walk through pointed dripstone (and other non-pathfindable blocks that are marked as cautious), getting stuck in them. They can still jump on top of them
+			"Prevent walking through pointed dripstone" = true
 
 		[level_3.Mobs."Air steal"]
 			#Enhanced AI: Mobs.Air steal.Stolen ticks. How many ticks of air are stolen from entities when attacked by the mob.
@@ -5026,6 +5038,8 @@
 		"Enable Vehicle anti cheese" = true
 		#Enhanced AI: Mobs.Enable Lunge at target. Melee mobs stop for a moment and then lunge at their target when in range. Only entity types in `enhancedai:mobs/can_lunge` tag are affected by this feature, and only while they're attacking in melee.
 		"Enable Lunge at target" = true
+		#Enhanced AI: Mobs.Enable Wetting attacks. Makes mobs wet the entities they hit, both in melee and with projectiles. How long entities stay wet can be changed in InsaneLib's config. Being wet does nothing on its own, but other mods and data packs can use it (e.g. Insane's Survival Overhaul). Only entity types in the enhancedai:mobs/wetting_attacks tag are affected by this feature.
+		"Enable Wetting attacks" = true
 
 		[level_4.Mobs."Fire immune ticks"]
 			#Enhanced AI: Mobs.Fire immune ticks.Fire immune ticks. How many ticks in fire before setting an entity on fire? Vanilla is 1 for all entities except players where it's 20
@@ -5044,8 +5058,10 @@
 			"Pathfind to standing position" = true
 			#Enhanced AI: Mobs.Pathfinding.Fix walking over open trapdoors. 
 			"Fix walking over open trapdoors" = true
-			#Enhanced AI: Mobs.Pathfinding.Mobs can walk on rails. If true, mobs can freely pathfind over rails even when not already walking on one (by default only mobs already standing on a rail can walk over other rails)
+			#Enhanced AI: Mobs.Pathfinding.Mobs can walk on rails. If true, mobs with a target can freely pathfind over rails even when not already walking on one (by default only mobs already standing on a rail can walk over other rails). Mobs without a target still avoid rails
 			"Mobs can walk on rails" = true
+			#Enhanced AI: Mobs.Pathfinding.Prevent walking through pointed dripstone. If true, mobs no longer try to walk through pointed dripstone (and other non-pathfindable blocks that are marked as cautious), getting stuck in them. They can still jump on top of them
+			"Prevent walking through pointed dripstone" = true
 
 		[level_4.Mobs."Air steal"]
 			#Enhanced AI: Mobs.Air steal.Stolen ticks. How many ticks of air are stolen from entities when attacked by the mob.
@@ -6518,6 +6534,8 @@
 		"Enable Vehicle anti cheese" = true
 		#Enhanced AI: Mobs.Enable Lunge at target. Melee mobs stop for a moment and then lunge at their target when in range. Only entity types in `enhancedai:mobs/can_lunge` tag are affected by this feature, and only while they're attacking in melee.
 		"Enable Lunge at target" = true
+		#Enhanced AI: Mobs.Enable Wetting attacks. Makes mobs wet the entities they hit, both in melee and with projectiles. How long entities stay wet can be changed in InsaneLib's config. Being wet does nothing on its own, but other mods and data packs can use it (e.g. Insane's Survival Overhaul). Only entity types in the enhancedai:mobs/wetting_attacks tag are affected by this feature.
+		"Enable Wetting attacks" = true
 
 		[level_5.Mobs."Fire immune ticks"]
 			#Enhanced AI: Mobs.Fire immune ticks.Fire immune ticks. How many ticks in fire before setting an entity on fire? Vanilla is 1 for all entities except players where it's 20
@@ -6536,8 +6554,10 @@
 			"Pathfind to standing position" = true
 			#Enhanced AI: Mobs.Pathfinding.Fix walking over open trapdoors. 
 			"Fix walking over open trapdoors" = true
-			#Enhanced AI: Mobs.Pathfinding.Mobs can walk on rails. If true, mobs can freely pathfind over rails even when not already walking on one (by default only mobs already standing on a rail can walk over other rails)
+			#Enhanced AI: Mobs.Pathfinding.Mobs can walk on rails. If true, mobs with a target can freely pathfind over rails even when not already walking on one (by default only mobs already standing on a rail can walk over other rails). Mobs without a target still avoid rails
 			"Mobs can walk on rails" = true
+			#Enhanced AI: Mobs.Pathfinding.Prevent walking through pointed dripstone. If true, mobs no longer try to walk through pointed dripstone (and other non-pathfindable blocks that are marked as cautious), getting stuck in them. They can still jump on top of them
+			"Prevent walking through pointed dripstone" = true
 
 		[level_5.Mobs."Air steal"]
 			#Enhanced AI: Mobs.Air steal.Stolen ticks. How many ticks of air are stolen from entities when attacked by the mob.
@@ -8010,6 +8030,8 @@
 		"Enable Vehicle anti cheese" = true
 		#Enhanced AI: Mobs.Enable Lunge at target. Melee mobs stop for a moment and then lunge at their target when in range. Only entity types in `enhancedai:mobs/can_lunge` tag are affected by this feature, and only while they're attacking in melee.
 		"Enable Lunge at target" = true
+		#Enhanced AI: Mobs.Enable Wetting attacks. Makes mobs wet the entities they hit, both in melee and with projectiles. How long entities stay wet can be changed in InsaneLib's config. Being wet does nothing on its own, but other mods and data packs can use it (e.g. Insane's Survival Overhaul). Only entity types in the enhancedai:mobs/wetting_attacks tag are affected by this feature.
+		"Enable Wetting attacks" = true
 
 		[level_6.Mobs."Fire immune ticks"]
 			#Enhanced AI: Mobs.Fire immune ticks.Fire immune ticks. How many ticks in fire before setting an entity on fire? Vanilla is 1 for all entities except players where it's 20
@@ -8028,8 +8050,10 @@
 			"Pathfind to standing position" = true
 			#Enhanced AI: Mobs.Pathfinding.Fix walking over open trapdoors. 
 			"Fix walking over open trapdoors" = true
-			#Enhanced AI: Mobs.Pathfinding.Mobs can walk on rails. If true, mobs can freely pathfind over rails even when not already walking on one (by default only mobs already standing on a rail can walk over other rails)
+			#Enhanced AI: Mobs.Pathfinding.Mobs can walk on rails. If true, mobs with a target can freely pathfind over rails even when not already walking on one (by default only mobs already standing on a rail can walk over other rails). Mobs without a target still avoid rails
 			"Mobs can walk on rails" = true
+			#Enhanced AI: Mobs.Pathfinding.Prevent walking through pointed dripstone. If true, mobs no longer try to walk through pointed dripstone (and other non-pathfindable blocks that are marked as cautious), getting stuck in them. They can still jump on top of them
+			"Prevent walking through pointed dripstone" = true
 
 		[level_6.Mobs."Air steal"]
 			#Enhanced AI: Mobs.Air steal.Stolen ticks. How many ticks of air are stolen from entities when attacked by the mob.
@@ -9502,6 +9526,8 @@
 		"Enable Vehicle anti cheese" = true
 		#Enhanced AI: Mobs.Enable Lunge at target. Melee mobs stop for a moment and then lunge at their target when in range. Only entity types in `enhancedai:mobs/can_lunge` tag are affected by this feature, and only while they're attacking in melee.
 		"Enable Lunge at target" = true
+		#Enhanced AI: Mobs.Enable Wetting attacks. Makes mobs wet the entities they hit, both in melee and with projectiles. How long entities stay wet can be changed in InsaneLib's config. Being wet does nothing on its own, but other mods and data packs can use it (e.g. Insane's Survival Overhaul). Only entity types in the enhancedai:mobs/wetting_attacks tag are affected by this feature.
+		"Enable Wetting attacks" = true
 
 		[level_7.Mobs."Fire immune ticks"]
 			#Enhanced AI: Mobs.Fire immune ticks.Fire immune ticks. How many ticks in fire before setting an entity on fire? Vanilla is 1 for all entities except players where it's 20
@@ -9520,8 +9546,10 @@
 			"Pathfind to standing position" = true
 			#Enhanced AI: Mobs.Pathfinding.Fix walking over open trapdoors. 
 			"Fix walking over open trapdoors" = true
-			#Enhanced AI: Mobs.Pathfinding.Mobs can walk on rails. If true, mobs can freely pathfind over rails even when not already walking on one (by default only mobs already standing on a rail can walk over other rails)
+			#Enhanced AI: Mobs.Pathfinding.Mobs can walk on rails. If true, mobs with a target can freely pathfind over rails even when not already walking on one (by default only mobs already standing on a rail can walk over other rails). Mobs without a target still avoid rails
 			"Mobs can walk on rails" = true
+			#Enhanced AI: Mobs.Pathfinding.Prevent walking through pointed dripstone. If true, mobs no longer try to walk through pointed dripstone (and other non-pathfindable blocks that are marked as cautious), getting stuck in them. They can still jump on top of them
+			"Prevent walking through pointed dripstone" = true
 
 		[level_7.Mobs."Air steal"]
 			#Enhanced AI: Mobs.Air steal.Stolen ticks. How many ticks of air are stolen from entities when attacked by the mob.
