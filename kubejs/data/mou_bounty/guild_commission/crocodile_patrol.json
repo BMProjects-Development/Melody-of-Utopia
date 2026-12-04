@@ -1,0 +1,16 @@
+{
+  "id": "melody_of_utopia:crocodile_patrol",
+  "enabled": true,
+  "title": "guild.melody_of_utopia.crocodile_patrol.title",
+  "description": "guild.melody_of_utopia.crocodile_patrol.desc",
+  "type": "hunt",
+  "target": "alexsmobs:crocodile",
+  "amount": 4,
+  "icon": "wildernature:guild_commission",
+  "reward": {
+    "item": "minecraft:leather",
+    "count": 6,
+    "experience": 24
+  },
+  "repeatable": true
+}

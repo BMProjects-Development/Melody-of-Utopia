@@ -1,0 +1,16 @@
+{
+  "id": "melody_of_utopia:cypress_wetlands_survey",
+  "enabled": true,
+  "title": "guild.melody_of_utopia.cypress_wetlands_survey.title",
+  "description": "guild.melody_of_utopia.cypress_wetlands_survey.desc",
+  "type": "explore",
+  "target": "biomeswevegone:cypress_wetlands",
+  "amount": 1,
+  "icon": "wildernature:guild_commission",
+  "reward": {
+    "item": "wildernature:fish_oil",
+    "count": 4,
+    "experience": 14
+  },
+  "repeatable": true
+}

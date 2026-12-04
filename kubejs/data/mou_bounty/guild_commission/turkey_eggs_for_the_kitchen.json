@@ -1,0 +1,16 @@
+{
+  "id": "melody_of_utopia:turkey_eggs_for_the_kitchen",
+  "enabled": true,
+  "title": "guild.melody_of_utopia.turkey_eggs_for_the_kitchen.title",
+  "description": "guild.melody_of_utopia.turkey_eggs_for_the_kitchen.desc",
+  "type": "gather",
+  "target": "wildernature:turkey_egg",
+  "amount": 6,
+  "icon": "wildernature:guild_commission",
+  "reward": {
+    "item": "farm_and_charm:flour",
+    "count": 6,
+    "experience": 8
+  },
+  "repeatable": true
+}

@@ -1,0 +1,16 @@
+{
+  "id": "melody_of_utopia:rotling_patrol",
+  "enabled": true,
+  "title": "guild.melody_of_utopia.rotling_patrol.title",
+  "description": "guild.melody_of_utopia.rotling_patrol.desc",
+  "type": "hunt",
+  "target": "undergarden:rotling",
+  "amount": 8,
+  "icon": "wildernature:guild_commission",
+  "reward": {
+    "item": "wildernature:cooked_bison_meat",
+    "count": 4,
+    "experience": 30
+  },
+  "repeatable": true
+}

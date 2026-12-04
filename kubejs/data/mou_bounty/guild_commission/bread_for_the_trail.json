@@ -1,0 +1,16 @@
+{
+  "id": "melody_of_utopia:bread_for_the_trail",
+  "enabled": true,
+  "title": "guild.melody_of_utopia.bread_for_the_trail.title",
+  "description": "guild.melody_of_utopia.bread_for_the_trail.desc",
+  "type": "gather",
+  "target": "bakery:crusty_bread",
+  "amount": 8,
+  "icon": "wildernature:guild_commission",
+  "reward": {
+    "item": "meadow:cheese_slice",
+    "count": 4,
+    "experience": 12
+  },
+  "repeatable": true
+}

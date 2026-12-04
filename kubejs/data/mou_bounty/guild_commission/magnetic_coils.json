@@ -1,0 +1,16 @@
+{
+  "id": "melody_of_utopia:magnetic_coils",
+  "enabled": true,
+  "title": "guild.melody_of_utopia.magnetic_coils.title",
+  "description": "guild.melody_of_utopia.magnetic_coils.desc",
+  "type": "gather",
+  "target": "oritech:magnetic_coil",
+  "amount": 4,
+  "icon": "wildernature:guild_commission",
+  "reward": {
+    "item": "oritech:steel_ingot",
+    "count": 2,
+    "experience": 28
+  },
+  "repeatable": true
+}

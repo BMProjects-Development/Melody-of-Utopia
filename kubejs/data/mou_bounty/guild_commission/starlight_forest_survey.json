@@ -1,0 +1,16 @@
+{
+  "id": "melody_of_utopia:starlight_forest_survey",
+  "enabled": true,
+  "title": "guild.melody_of_utopia.starlight_forest_survey.title",
+  "description": "guild.melody_of_utopia.starlight_forest_survey.desc",
+  "type": "explore",
+  "target": "eternal_starlight:starlight_forest",
+  "amount": 1,
+  "icon": "wildernature:guild_commission",
+  "reward": {
+    "item": "eternal_starlight:doomed_torch",
+    "count": 8,
+    "experience": 24
+  },
+  "repeatable": true
+}

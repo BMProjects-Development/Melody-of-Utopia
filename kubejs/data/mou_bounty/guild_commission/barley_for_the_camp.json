@@ -1,0 +1,16 @@
+{
+  "id": "melody_of_utopia:barley_for_the_camp",
+  "enabled": true,
+  "title": "guild.melody_of_utopia.barley_for_the_camp.title",
+  "description": "guild.melody_of_utopia.barley_for_the_camp.desc",
+  "type": "gather",
+  "target": "farm_and_charm:barley",
+  "amount": 16,
+  "icon": "wildernature:guild_commission",
+  "reward": {
+    "item": "farm_and_charm:fertilizer",
+    "count": 4,
+    "experience": 8
+  },
+  "repeatable": true
+}

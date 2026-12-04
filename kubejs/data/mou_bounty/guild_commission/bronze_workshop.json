@@ -1,0 +1,16 @@
+{
+  "id": "melody_of_utopia:bronze_workshop",
+  "enabled": true,
+  "title": "guild.melody_of_utopia.bronze_workshop.title",
+  "description": "guild.melody_of_utopia.bronze_workshop.desc",
+  "type": "gather",
+  "target": "ytech:bronze_plate",
+  "amount": 8,
+  "icon": "wildernature:guild_commission",
+  "reward": {
+    "item": "ytech:copper_plate",
+    "count": 6,
+    "experience": 16
+  },
+  "repeatable": true
+}

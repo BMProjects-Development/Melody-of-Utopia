@@ -1,0 +1,16 @@
+{
+  "id": "melody_of_utopia:roadrunner_watch",
+  "enabled": true,
+  "title": "guild.melody_of_utopia.roadrunner_watch.title",
+  "description": "guild.melody_of_utopia.roadrunner_watch.desc",
+  "type": "observe",
+  "target": "alexsmobs:roadrunner",
+  "amount": 1,
+  "icon": "wildernature:guild_commission",
+  "reward": {
+    "item": "minecraft:arrow",
+    "count": 6,
+    "experience": 12
+  },
+  "repeatable": true
+}
