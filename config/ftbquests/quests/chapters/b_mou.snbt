@@ -67,7 +67,7 @@
 			hide_dependency_lines: true
 			icon: {
 				components: {
-					"gateways:gateway": "gateways:hellish_fortress"
+					"gateways:gateway": "mou_gateway:rot_incursion"
 				}
 				id: "gateways:gate_pearl"
 			}

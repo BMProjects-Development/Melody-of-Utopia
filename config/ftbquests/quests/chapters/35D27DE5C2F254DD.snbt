@@ -917,8 +917,8 @@
 				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:foods/cooked_meats)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			x: 9.6d
-			y: -3.1499999999999995d
+			x: 9.5d
+			y: -3.5d
 		}
 		{
 			dependencies: ["4B4EA0031414B02F"]

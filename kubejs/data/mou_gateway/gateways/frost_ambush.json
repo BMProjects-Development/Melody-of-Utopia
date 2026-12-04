@@ -1,0 +1,71 @@
+{
+  "type": "gateways:normal",
+  "size": "small",
+  "color": "#8ECFE9",
+  "waves": [
+    {
+      "max_wave_time": 1000,
+      "setup_time": 120,
+      "entities": [
+        { "entity": "rottencreatures:frostbitten", "count": 2 }
+      ],
+      "rewards": [
+        { "type": "gateways:experience", "experience": 8, "orb_size": 2 }
+      ]
+    },
+    {
+      "max_wave_time": 1100,
+      "setup_time": 100,
+      "entities": [
+        { "entity": "rottencreatures:frostbitten", "count": 2 },
+        { "entity": "variantsandventures:gelid", "count": 1 }
+      ],
+      "rewards": [
+        { "type": "gateways:experience", "experience": 10, "orb_size": 2 }
+      ]
+    },
+    {
+      "max_wave_time": 1300,
+      "setup_time": 100,
+      "entities": [
+        { "entity": "rottencreatures:frostbitten", "count": 2 },
+        { "entity": "variantsandventures:gelid", "count": 2 }
+      ],
+      "rewards": [
+        { "type": "gateways:experience", "experience": 12, "orb_size": 2 }
+      ]
+    },
+    {
+      "max_wave_time": 1500,
+      "setup_time": 120,
+      "entities": [
+        { "entity": "rottencreatures:frostbitten", "count": 2 },
+        { "entity": "variantsandventures:gelid", "count": 1 },
+        { "entity": "friendsandfoes:iceologer", "count": 1 }
+      ],
+      "rewards": [
+        { "type": "gateways:experience", "experience": 15, "orb_size": 2 }
+      ]
+    }
+  ],
+  "rewards": [
+    {
+      "type": "gateways:stack",
+      "stack": {
+        "id": "minecraft:spectral_arrow",
+        "count": 12
+      }
+    },
+    {
+      "type": "gateways:stack",
+      "stack": {
+        "id": "minecraft:golden_carrot",
+        "count": 3
+      }
+    }
+  ],
+  "rules": {
+    "leash_range": 40,
+    "requires_nearby_player": true
+  }
+}

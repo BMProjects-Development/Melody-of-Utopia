@@ -1,0 +1,80 @@
+{
+  "type": "gateways:normal",
+  "size": "medium",
+  "color": "#93944C",
+  "waves": [
+    {
+      "max_wave_time": 1100,
+      "setup_time": 120,
+      "entities": [
+        { "entity": "undergarden:rotling", "count": 2 },
+        { "entity": "undergarden:rotwalker", "count": 1 }
+      ],
+      "rewards": [
+        { "type": "gateways:experience", "experience": 10, "orb_size": 2 }
+      ]
+    },
+    {
+      "max_wave_time": 1200,
+      "setup_time": 100,
+      "entities": [
+        { "entity": "undergarden:rotwalker", "count": 2 },
+        { "entity": "undergarden:rotbelcher", "count": 1 }
+      ],
+      "rewards": [
+        { "type": "gateways:experience", "experience": 12, "orb_size": 2 }
+      ]
+    },
+    {
+      "max_wave_time": 1500,
+      "setup_time": 120,
+      "entities": [
+        { "entity": "undergarden:rotling", "count": 2 },
+        { "entity": "undergarden:rotwalker", "count": 1 },
+        { "entity": "undergarden:rotbelcher", "count": 1 }
+      ],
+      "rewards": [
+        { "type": "gateways:experience", "experience": 15, "orb_size": 2 }
+      ]
+    },
+    {
+      "max_wave_time": 1700,
+      "setup_time": 140,
+      "entities": [
+        { "entity": "undergarden:rotwalker", "count": 2 },
+        { "entity": "undergarden:rotbelcher", "count": 1 },
+        { "entity": "undergarden:rotbeast", "count": 1 }
+      ],
+      "rewards": [
+        { "type": "gateways:experience", "experience": 20, "orb_size": 5 }
+      ]
+    }
+  ],
+  "rewards": [
+    {
+      "type": "gateways:stack",
+      "stack": {
+        "id": "undergarden:froststeel_nugget",
+        "count": 5
+      }
+    },
+    {
+      "type": "gateways:stack",
+      "stack": {
+        "id": "undergarden:utheric_shard",
+        "count": 2
+      }
+    },
+    {
+      "type": "gateways:stack",
+      "stack": {
+        "id": "minecraft:golden_carrot",
+        "count": 4
+      }
+    }
+  ],
+  "rules": {
+    "leash_range": 40,
+    "requires_nearby_player": true
+  }
+}

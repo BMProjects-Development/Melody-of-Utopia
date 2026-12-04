@@ -1,0 +1,89 @@
+{
+  "type": "gateways:normal",
+  "size": "medium",
+  "color": "#DE815D",
+  "waves": [
+    {
+      "max_wave_time": 1200,
+      "setup_time": 140,
+      "entities": [
+        { "entity": "cataclysm:draugr", "count": 2 }
+      ],
+      "rewards": [
+        { "type": "gateways:experience", "experience": 14, "orb_size": 2 }
+      ]
+    },
+    {
+      "max_wave_time": 1400,
+      "setup_time": 120,
+      "entities": [
+        { "entity": "cataclysm:draugr", "count": 2 },
+        { "entity": "cataclysm:elite_draugr", "count": 1 }
+      ],
+      "rewards": [
+        { "type": "gateways:experience", "experience": 16, "orb_size": 2 }
+      ]
+    },
+    {
+      "max_wave_time": 1600,
+      "setup_time": 120,
+      "entities": [
+        { "entity": "cataclysm:draugr", "count": 3 },
+        { "entity": "cataclysm:elite_draugr", "count": 1 }
+      ],
+      "rewards": [
+        { "type": "gateways:experience", "experience": 20, "orb_size": 5 }
+      ]
+    },
+    {
+      "max_wave_time": 1900,
+      "setup_time": 140,
+      "entities": [
+        { "entity": "cataclysm:draugr", "count": 2 },
+        { "entity": "cataclysm:elite_draugr", "count": 2 }
+      ],
+      "rewards": [
+        { "type": "gateways:experience", "experience": 24, "orb_size": 5 }
+      ]
+    },
+    {
+      "max_wave_time": 2300,
+      "setup_time": 160,
+      "entities": [
+        { "entity": "cataclysm:draugr", "count": 1 },
+        { "entity": "cataclysm:elite_draugr", "count": 2 },
+        { "entity": "cataclysm:royal_draugr", "count": 1 }
+      ],
+      "rewards": [
+        { "type": "gateways:experience", "experience": 32, "orb_size": 5 }
+      ]
+    }
+  ],
+  "rewards": [
+    {
+      "type": "gateways:stack",
+      "stack": {
+        "id": "cataclysm:black_steel_nugget",
+        "count": 6
+      }
+    },
+    {
+      "type": "gateways:stack",
+      "stack": {
+        "id": "minecraft:diamond",
+        "count": 1
+      }
+    },
+    {
+      "type": "gateways:stack",
+      "stack": {
+        "id": "minecraft:golden_apple",
+        "count": 1
+      }
+    }
+  ],
+  "rules": {
+    "leash_range": 40,
+    "requires_nearby_player": true
+  }
+}

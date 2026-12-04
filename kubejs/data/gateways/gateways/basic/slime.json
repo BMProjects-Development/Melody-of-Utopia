@@ -1,0 +1,51 @@
+{
+  "type": "gateways:normal",
+  "size": "small",
+  "color": "#77B966",
+  "waves": [
+    {
+      "max_wave_time": 900,
+      "setup_time": 100,
+      "entities": [
+        { "entity": "minecraft:slime", "count": 3, "nbt": { "Size": 0 } }
+      ],
+      "rewards": [
+        { "type": "gateways:experience", "experience": 4, "orb_size": 2 }
+      ]
+    },
+    {
+      "max_wave_time": 900,
+      "setup_time": 80,
+      "entities": [
+        { "entity": "minecraft:slime", "count": 4, "nbt": { "Size": 0 } }
+      ],
+      "rewards": [
+        { "type": "gateways:experience", "experience": 5, "orb_size": 2 }
+      ]
+    },
+    {
+      "max_wave_time": 1100,
+      "setup_time": 100,
+      "entities": [
+        { "entity": "minecraft:slime", "count": 3, "nbt": { "Size": 0 } },
+        { "entity": "minecraft:slime", "count": 1, "nbt": { "Size": 1 } }
+      ],
+      "rewards": [
+        { "type": "gateways:experience", "experience": 7, "orb_size": 2 }
+      ]
+    }
+  ],
+  "rewards": [
+    {
+      "type": "gateways:stack",
+      "stack": {
+        "id": "minecraft:slime_ball",
+        "count": 3
+      }
+    }
+  ],
+  "rules": {
+    "leash_range": 40,
+    "requires_nearby_player": true
+  }
+}

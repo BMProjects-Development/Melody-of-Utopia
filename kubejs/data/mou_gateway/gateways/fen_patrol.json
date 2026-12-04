@@ -1,0 +1,67 @@
+{
+  "type": "gateways:normal",
+  "size": "small",
+  "color": "#8DB05A",
+  "waves": [
+    {
+      "max_wave_time": 900,
+      "setup_time": 120,
+      "entities": [
+        { "entity": "rottencreatures:swampy", "count": 2 }
+      ],
+      "rewards": [
+        { "type": "gateways:experience", "experience": 5, "orb_size": 2 }
+      ]
+    },
+    {
+      "max_wave_time": 1000,
+      "setup_time": 100,
+      "entities": [
+        { "entity": "rottencreatures:swampy", "count": 2 },
+        { "entity": "spider_overhaul:swamp_spider", "count": 1 }
+      ],
+      "rewards": [
+        { "type": "gateways:experience", "experience": 7, "orb_size": 2 }
+      ]
+    },
+    {
+      "max_wave_time": 1200,
+      "setup_time": 100,
+      "entities": [
+        { "entity": "rottencreatures:swampy", "count": 2 },
+        { "entity": "spider_overhaul:swamp_spider", "count": 1 },
+        { "entity": "variantsandventures:thicket", "count": 1 }
+      ],
+      "rewards": [
+        { "type": "gateways:experience", "experience": 10, "orb_size": 2 }
+      ]
+    }
+  ],
+  "rewards": [
+    {
+      "type": "gateways:stack",
+      "stack": {
+        "id": "minecraft:flint",
+        "count": 4
+      }
+    },
+    {
+      "type": "gateways:stack",
+      "stack": {
+        "id": "minecraft:arrow",
+        "count": 8
+      }
+    },
+    {
+      "type": "gateways:stack",
+      "stack": {
+        "id": "minecraft:cooked_rabbit",
+        "count": 3
+      }
+    }
+  ],
+  "rules": {
+    "leash_range": 40,
+    "requires_nearby_player": true
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "type": "gateways:normal",
+  "size": "medium",
+  "color": "#B18BF4",
+  "waves": [
+    {
+      "max_wave_time": 1100,
+      "setup_time": 120,
+      "entities": [
+        { "entity": "eternal_starlight:nightfall_spider", "count": 2 },
+        { "entity": "eternal_starlight:lonestar_skeleton", "count": 1 }
+      ],
+      "rewards": [
+        { "type": "gateways:experience", "experience": 12, "orb_size": 2 }
+      ]
+    },
+    {
+      "max_wave_time": 1300,
+      "setup_time": 110,
+      "entities": [
+        { "entity": "eternal_starlight:nightfall_spider", "count": 2 },
+        { "entity": "eternal_starlight:lonestar_skeleton", "count": 2 }
+      ],
+      "rewards": [
+        { "type": "gateways:experience", "experience": 15, "orb_size": 2 }
+      ]
+    },
+    {
+      "max_wave_time": 1500,
+      "setup_time": 120,
+      "entities": [
+        { "entity": "eternal_starlight:nightfall_spider", "count": 2 },
+        { "entity": "eternal_starlight:lonestar_skeleton", "count": 1 },
+        { "entity": "eternal_starlight:stranghoul", "count": 1 }
+      ],
+      "rewards": [
+        { "type": "gateways:experience", "experience": 18, "orb_size": 2 }
+      ]
+    },
+    {
+      "max_wave_time": 1800,
+      "setup_time": 140,
+      "entities": [
+        { "entity": "eternal_starlight:nightfall_spider", "count": 2 },
+        { "entity": "eternal_starlight:lonestar_skeleton", "count": 2 },
+        { "entity": "eternal_starlight:stranghoul", "count": 1 }
+      ],
+      "rewards": [
+        { "type": "gateways:experience", "experience": 24, "orb_size": 5 }
+      ]
+    }
+  ],
+  "rewards": [
+    {
+      "type": "gateways:stack",
+      "stack": {
+        "id": "eternal_starlight:saltpeter_powder",
+        "count": 2
+      }
+    },
+    {
+      "type": "gateways:stack",
+      "stack": {
+        "id": "eternal_starlight:glacite_shard",
+        "count": 3
+      }
+    },
+    {
+      "type": "gateways:stack",
+      "stack": {
+        "id": "eternal_starlight:dusted_shard",
+        "count": 3
+      }
+    }
+  ],
+  "rules": {
+    "leash_range": 40,
+    "requires_nearby_player": true
+  }
+}
