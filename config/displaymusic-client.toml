@@ -1,239 +1,239 @@
-#Основные настройки.
+#General settings.
 [general]
-	#Главный выключатель отображения названия музыки.
+	#Master switch for displaying track titles.
 	enabled = true
-	#Сколько секунд показывается название в контекстах с mode = POPUP (не считая анимации).
+	#How long to show the title in POPUP contexts, in seconds, excluding animations.
 	# Default: 6.0
 	# Range: 0.5 ~ 600.0
 	popupDurationSeconds = 6.0
-	#Если true: при переходе в контекст с mode = POPUP (например, закрыли меню паузы и вернулись в мир)
-	#название показывается заново на popupDurationSeconds, даже если трек уже давно играет.
+	#If true, entering a POPUP context (for example, returning to the world from the pause menu)
+	#shows the title again for popupDurationSeconds, even if the track has already been playing.
 	replayPopupOnContextChange = false
-	#Скрывать ванильную надпись "Сейчас играет: ..." над хотбаром при запуске пластинки,
-	#чтобы она не дублировала оверлей. Работает только если showRecords = true и контекст world включён.
+	#Hide the vanilla "Now playing: ..." message above the hotbar when a music disc starts
+	#to avoid duplicating the overlay. Requires showRecords = true and an enabled world context.
 	hideVanillaRecordMessage = true
 
-#Логика скрытия. Название показывается, только если выполнены ВСЕ условия:
+#The title is shown only when ALL of these conditions are met:
 #  1. general.enabled = true;
-#  2. сейчас играет трек из включённого источника (см. [sources]) и его категория звука не заглушена;
-#  3. текущий контекст не скрыт правилами hiddenScreens / screenContexts;
-#  4. в секции текущего контекста (см. [contexts.*]) enabled = true;
-#  5. для контекстов в мире: не нажат F1 (hideWhenHudHidden) и не открыт F3 (hideWhenDebugScreen);
-#  6. для mode = POPUP: с момента появления трека прошло меньше popupDurationSeconds.
-#Порядок определения контекста: правила screenContexts -> hiddenScreens -> встроенные правила
-#(экран загрузки -> главное меню -> настройки -> вне мира -> смерть -> пауза -> чат -> инвентарь -> прочее).
+#  2. a track from an enabled source (see [sources]) is playing and its sound category is not muted;
+#  3. the current context is not hidden by hiddenScreens or screenContexts;
+#  4. enabled = true in the current context's section (see [contexts.*]);
+#  5. in world contexts, the HUD is visible (hideWhenHudHidden) and the F3 debug screen is closed (hideWhenDebugScreen);
+#  6. in POPUP mode, fewer than popupDurationSeconds have elapsed since the track appeared.
+#Context resolution order: screenContexts -> hiddenScreens -> built-in rules
+#(loading screen -> main menu -> settings -> out of world -> death -> pause -> chat -> inventory -> other).
 [visibility]
-	#Скрывать в мире, когда интерфейс спрятан клавишей F1.
+	#Hide the overlay in the world when the HUD is hidden with F1.
 	hideWhenHudHidden = true
-	#Скрывать в мире, когда открыт экран отладки F3.
+	#Hide the overlay in the world when the F3 debug screen is open.
 	hideWhenDebugScreen = true
-	#Не показывать трек, если громкость "Общая" или громкость его категории равна 0
-	#(для фоновой музыки: "Музыка", для пластинок: "Музыкальные блоки").
-	#Выключенная музыка = нет названия.
+	#Hide the title when Master Volume or the track's sound category volume is 0
+	#(Music for background music, Jukebox/Note Blocks for music discs).
+	#Muted music has no title overlay.
 	hideWhenSoundMuted = true
-	#Экраны, на которых название не показывается никогда. Полное или короткое имя класса,
-	#можно использовать * как шаблон. Пример: ["net.minecraft.client.gui.screens.inventory.BookViewScreen", "*JeiScreen"]
+	#Screens where the title is never shown. Use a fully qualified or simple class name.
+	#Use * as a wildcard. Example: ["net.minecraft.client.gui.screens.inventory.BookViewScreen", "*JeiScreen"]
 	hiddenScreens = []
-	#Привязка экранов к контекстам: "<класс или шаблон>=<контекст>".
-	#Контексты: WORLD, CHAT, INVENTORY, PAUSE, OPTIONS, DEATH, OTHER, TITLE_SCREEN, MAIN_MENU, LOADING, а также HIDDEN (скрыть).
-	#Нужно, когда мод открывает свой экран и вы хотите, чтобы он вёл себя как, например, меню паузы.
-	#Пример: ["com.example.MyMenuScreen=PAUSE", "*QuestScreen=HIDDEN"]
+	#Map screens to contexts using "<class or pattern>=<context>".
+	#Contexts: WORLD, CHAT, INVENTORY, PAUSE, OPTIONS, DEATH, OTHER, TITLE_SCREEN, MAIN_MENU, LOADING, plus HIDDEN to hide the overlay.
+	#Use this to make a modded screen behave like another context, such as the pause menu.
+	#Example: ["com.example.MyMenuScreen=PAUSE", "*QuestScreen=HIDDEN"]
 	screenContexts = []
 
-#Что считается музыкой.
+#Which sounds count as music.
 [sources]
-	#Показывать фоновую музыку игры (меню, мир, Незер, Энд, творческий режим...).
+	#Show the game's background music (menus, the world, the Nether, the End, Creative mode, and so on).
 	showMusic = true
-	#Показывать пластинки в проигрывателях (автор и название берутся из самой пластинки).
+	#Show music discs playing in jukeboxes. The title and artist come from the disc.
 	showRecords = true
-	#Показывать треки других модов, добавленные через API, и звуки из дополнительных категорий.
+	#Show tracks other mods add through the API and sounds from additional categories.
 	showCustom = true
-	#Показывать треки без известного названия. Название тогда строится из имени файла
-	#(music/game/sweden -> "Sweden"). Если false, такие треки игнорируются.
+	#Show tracks with unknown titles by deriving the title from the file name
+	#(music/game/sweden -> "Sweden"). If false, those tracks are ignored.
 	showUnknownTracks = true
-	#Если одновременно играют пластинка и фоновая музыка, показывать пластинку.
+	#Show the music disc when a disc and background music are playing at the same time.
 	recordsOverrideMusic = true
-	#Максимальное расстояние до проигрывателя в блоках. 0 = слышимость самого звука (у пластинок 64 блока).
+	#Maximum distance from a jukebox in blocks. 0 uses the sound's audible range (64 blocks for music discs).
 	# Default: 0.0
 	# Range: 0.0 ~ 1024.0
 	recordMaxDistance = 0.0
-	#Категории звуков, которые отслеживаются: MASTER, MUSIC, RECORDS, WEATHER, BLOCKS, HOSTILE, NEUTRAL,
-	#PLAYERS, AMBIENT, VOICE. Добавьте, например, AMBIENT, если какой-то мод играет музыку в этой категории.
+	#Sound categories to track: MASTER, MUSIC, RECORDS, WEATHER, BLOCKS, HOSTILE, NEUTRAL,
+	#PLAYERS, AMBIENT, VOICE. For example, add AMBIENT if a mod plays music in that category.
 	trackedCategories = ["MUSIC", "RECORDS"]
-	#Звуки, которые никогда не показываются. Id события или файла, поддерживается *.
-	#Пример: ["minecraft:music.menu", "somemod:music/*"]
+	#Sounds whose titles should never be shown. Use a sound event or file ID. * is supported.
+	#Example: ["minecraft:music.menu", "somemod:music/*"]
 	ignoredSounds = []
-	#Свои названия треков, приоритетнее всего остального. Формат: "<id>=<Автор>|<Название>" или "<id>=<Название>".
-	#id: файл звука (minecraft:music/game/sweden) или событие (minecraft:music_disc.cat).
-	#Пример: ["minecraft:music/game/sweden=C418|Sweden (любимая)"]
-	#Названия можно задавать и ресурспаком: ключи displaymusic.track.<namespace>.<путь через точки>.title / .author.
+	#Custom track titles take precedence over other titles. Format: "<id>=<Artist>|<Title>" or "<id>=<Title>".
+	#The ID can be a sound file (minecraft:music/game/sweden) or a sound event (minecraft:music_disc.cat).
+	#Example: ["minecraft:music/game/sweden=C418|Sweden (favorite)"]
+	#Resource packs can also use displaymusic.track.<namespace>.<dot-separated path>.title and .author keys.
 	trackNames = []
 
-#Как мод узнаёт о музыке. Источники работают одновременно и дополняют друг друга, дубликаты отсекаются.
-#Если какой-то мод заменяет звуковой движок или менеджер музыки, отключите неработающие способы
-#или положитесь на API: такой мод может сам сообщать о треках через DisplayMusicApi.
+#How the mod detects music. Detection methods work together and duplicate reports are discarded.
+#If another mod replaces the sound engine or music manager, disable any detection methods that stop working
+#or use the API. The other mod can report tracks directly through DisplayMusicApi.
 [detection]
-	#Слушатель SoundManager (как у субтитров). Срабатывает при каждом запуске звука.
+	#Listen for sounds through SoundManager, as subtitles do. The listener fires whenever a sound starts.
 	useSoundListener = true
-	#События NeoForge PlayStreamingSourceEvent / PlaySoundSourceEvent от звукового движка.
+	#Listen for the NeoForge sound engine events PlayStreamingSourceEvent and PlaySoundSourceEvent.
 	useEngineEvents = true
-	#Каждый тик опрашивать текущий трек MusicManager и играющие проигрыватели LevelRenderer.
-	#Работает, даже если мод запускает музыку в обход событий.
+	#Poll MusicManager for the current track and LevelRenderer for active jukeboxes every tick.
+	#This works even when another mod starts music without firing events.
 	useStatePolling = true
-	#Опрашивать обработчики музыки, зарегистрированные другими модами через API.
+	#Poll music providers registered by other mods through the API.
 	useApiProviders = true
-	#Проверять через SoundManager.isActive, что звук ещё играет. Отключите, если звуковой движок заменён
-	#модом и isActive всегда возвращает false: тогда трек считается играющим, пока его видит опрос
-	#(useStatePolling) или пока не истечёт unverifiedTrackTimeoutSeconds.
+	#Use SoundManager.isActive to verify that a sound is still playing. Disable this if another mod replaces the sound engine
+	#and isActive always returns false. A track then counts as playing while it is detected by polling
+	#(useStatePolling) or until unverifiedTrackTimeoutSeconds elapses.
 	verifyWithSoundManager = true
-	#Только при verifyWithSoundManager = false: сколько секунд держать трек, который видели лишь события
-	#(без опроса). 0 = до появления другого трека.
+	#Applies only when verifyWithSoundManager = false. How many seconds to keep a track detected only through events
+	#(without polling). 0 keeps it until another track appears.
 	# Default: 240
 	# Range: 0 ~ 3600
 	unverifiedTrackTimeoutSeconds = 240
 
-#Анимация появления и исчезновения. Эффекты можно комбинировать.
+#Entrance and exit animations. Effects can be combined.
 [animation]
-	#Плавное изменение прозрачности.
+	#Smoothly change opacity.
 	fade = true
-	#Выезд со стороны (см. slideDirection).
+	#Slide in from an edge (see slideDirection).
 	slide = true
-	#Увеличение из центра. Красиво сочетается с easingIn = BACK или ELASTIC.
+	#Scale up from the center. Pairs well with easingIn = BACK or ELASTIC.
 	scale = false
-	#Длительность появления, мс.
+	#Entrance duration in milliseconds.
 	# Default: 450
 	# Range: 1 ~ 10000
 	fadeInMs = 450
-	#Длительность исчезновения, мс. Также используется при смене трека.
+	#Exit duration in milliseconds. Also used when the track changes.
 	# Default: 500
 	# Range: 1 ~ 10000
 	fadeOutMs = 500
-	#Кривая появления: LINEAR, SINE, QUAD, CUBIC, QUART, EXPO, BACK, ELASTIC, BOUNCE.
+	#Entrance easing: LINEAR, SINE, QUAD, CUBIC, QUART, EXPO, BACK, ELASTIC, BOUNCE.
 	#Allowed Values: LINEAR, SINE, QUAD, CUBIC, QUART, EXPO, BACK, ELASTIC, BOUNCE
 	easingIn = "CUBIC"
-	#Кривая исчезновения.
+	#Exit easing.
 	#Allowed Values: LINEAR, SINE, QUAD, CUBIC, QUART, EXPO, BACK, ELASTIC, BOUNCE
 	easingOut = "CUBIC"
-	#Откуда выезжает: AUTO (от ближайшего края по anchor), LEFT, RIGHT, UP, DOWN.
+	#Slide-in direction: AUTO (from the nearest edge based on anchor), LEFT, RIGHT, UP, DOWN.
 	#Allowed Values: AUTO, LEFT, RIGHT, UP, DOWN
 	slideDirection = "AUTO"
-	#Длина выезда, пикселей интерфейса.
+	#Slide distance in GUI pixels.
 	# Default: 24
 	# Range: 0 ~ 500
 	slideDistance = 24
 
-#Компоновка плашки.
+#Overlay layout.
 [layout]
-	#Строки текста. Плейсхолдеры: {title} (название), {author} (автор), {source} (источник: Музыка/Пластинка).
-	#Всё остальное: обычный текст со стилем [style.plainText]. Часть в [квадратных скобках] выводится,
-	#только если все плейсхолдеры внутри не пустые; строка, где все плейсхолдеры пустые, пропускается.
-	#Символы \{ \[ \] экранируются обратной косой чертой.
-	#Примеры: ["{title}", "{author}"] или ["{title}[ - {author}]"]
+	#Text lines. Placeholders: {title} (track title), {author} (artist), {source} (source: Music/Music Disc).
+	#Other text uses [style.plainText]. A group in [square brackets] is shown
+	#only when all its placeholders are non-empty. A line with all placeholders empty is skipped.
+	#Use a backslash to escape literal braces and brackets: \{ \[ \].
+	#Examples: ["{title}", "{author}"] or ["{title}[ - {author}]"]
 	lines = ["{title}", "[{author}]"]
-	#Выравнивание строк: AUTO (по стороне anchor), LEFT, CENTER, RIGHT.
+	#Line alignment: AUTO (based on anchor), LEFT, CENTER, RIGHT.
 	#Allowed Values: AUTO, LEFT, CENTER, RIGHT
 	textAlign = "AUTO"
-	#Показывать иконку предмета слева от текста (для пластинок: сама пластинка).
+	#Show an item icon to the left of the text. Music discs use the disc item itself.
 	showIcon = true
-	#Иконка фоновой музыки (id предмета).
+	#Background music icon (item ID).
 	musicIcon = "minecraft:note_block"
-	#Иконка пластинки, если не удалось найти сам предмет пластинки.
+	#Fallback icon when the music disc item cannot be found.
 	recordIcon = "minecraft:jukebox"
-	#Иконка прочих треков, если мод не задал свою.
+	#Icon for other tracks when the mod does not supply one.
 	customIcon = "minecraft:note_block"
-	#Внутренний отступ, px.
+	#Inner padding in pixels.
 	# Default: 4
 	# Range: 0 ~ 50
 	padding = 4
-	#Расстояние между строками, px.
+	#Space between lines in pixels.
 	# Default: 2
 	# Range: 0 ~ 50
 	lineSpacing = 2
-	#Расстояние между иконкой и текстом, px.
+	#Space between the icon and the text in pixels.
 	# Default: 5
 	# Range: 0 ~ 50
 	iconGap = 5
-	#Минимальная ширина плашки, px (0: по тексту).
+	#Minimum overlay width in pixels (0 sizes it to the text).
 	# Default: 0
 	# Range: 0 ~ 1000
 	minWidth = 0
-	#Рисовать фон.
+	#Draw a background.
 	background = true
-	#Цвет фона #AARRGGBB или #RRGGBB.
+	#Background color in #AARRGGBB or #RRGGBB format.
 	backgroundColor = "#A0101018"
-	#Цвет рамки #AARRGGBB (прозрачный = без рамки).
+	#Border color in #AARRGGBB format. A fully transparent color hides the border.
 	borderColor = "#60FFFFFF"
 
-#Стили частей текста. effects - список эффектов, применяются по порядку: "id" или "id:параметр=значение,...".
-#Встроенные эффекты:
-#  rainbow:speed=0.5,spread=0.06,saturation=0.75,brightness=1 - переливающаяся радуга
-#  gradient:from=#FF5F6D,to=#FFC371,speed=0 - градиент (speed > 0 - бегущий)
-#  shake:intensity=1,speed=20 - дрожание
-#  wave:amplitude=1.5,speed=1,spread=0.5 - волна
-#  bounce:amplitude=2,speed=1.5,spread=0.4 - подпрыгивание
-#  pulse:speed=1,min=0.4 - пульсация прозрачности
-#  blink:speed=2,min=0 - мигание
-#  glitch:chance=0.04,intensity=2,speed=12 - глитч
-#  typewriter:speed=25,delay=0 - печатная машинка при появлении
-#  cascade:delay=0.03,duration=0.3,offset=4 - посимвольное появление
-#  color:value=#FFFFFF - сменить цвет
-#Другие моды могут добавлять свои эффекты через API.
+#Styles for each part of the text. Effects run in list order. Use "id" or "id:parameter=value,...".
+#Built-in effects:
+#  rainbow:speed=0.5,spread=0.06,saturation=0.75,brightness=1 - animated rainbow
+#  gradient:from=#FF5F6D,to=#FFC371,speed=0 - gradient (moves when speed > 0)
+#  shake:intensity=1,speed=20 - shake
+#  wave:amplitude=1.5,speed=1,spread=0.5 - wave
+#  bounce:amplitude=2,speed=1.5,spread=0.4 - bounce
+#  pulse:speed=1,min=0.4 - pulsing opacity
+#  blink:speed=2,min=0 - blinking
+#  glitch:chance=0.04,intensity=2,speed=12 - glitch
+#  typewriter:speed=25,delay=0 - typewriter entrance
+#  cascade:delay=0.03,duration=0.3,offset=4 - staggered character entrance
+#  color:value=#FFFFFF - set the text color
+#Other mods can add effects through the API.
 [style]
 
-	#Название трека.
+	#Track title.
 	[style.trackTitle]
-		#Цвет #RRGGBB (эффекты цвета его переопределяют).
+		#Text color in #RRGGBB format. Color effects override it.
 		color = "#FFFFFF"
-		#Эффекты.
+		#Text effects.
 		effects = ["rainbow"]
 		shadow = true
 		bold = true
 		italic = false
 		underlined = false
 
-	#Автор.
+	#Artist.
 	[style.trackAuthor]
-		#Цвет #RRGGBB (эффекты цвета его переопределяют).
+		#Text color in #RRGGBB format. Color effects override it.
 		color = "#C8C8D2"
-		#Эффекты.
+		#Text effects.
 		effects = ["shake:intensity=0.6"]
 		shadow = true
 		bold = false
 		italic = false
 		underlined = false
 
-	#Плейсхолдер {source}.
+	#The {source} placeholder.
 	[style.trackSource]
-		#Цвет #RRGGBB (эффекты цвета его переопределяют).
+		#Text color in #RRGGBB format. Color effects override it.
 		color = "#9A9AA8"
-		#Эффекты.
+		#Text effects.
 		effects = []
 		shadow = true
 		bold = false
 		italic = true
 		underlined = false
 
-	#Обычный текст в строках.
+	#Plain text in layout lines.
 	[style.plainText]
-		#Цвет #RRGGBB (эффекты цвета его переопределяют).
+		#Text color in #RRGGBB format. Color effects override it.
 		color = "#FFD86B"
-		#Эффекты.
+		#Text effects.
 		effects = ["pulse:speed=0.8,min=0.6"]
 		shadow = true
 		bold = false
 		italic = false
 		underlined = false
 
-#Настройки для каждого контекста (где находится игрок). В каждом:
-#  enabled - показывать ли название в этом контексте;
-#  mode - POPUP (на popupDurationSeconds после начала трека) или ALWAYS (пока играет);
-#  anchor - угол/край экрана: TOP_LEFT, TOP_CENTER, TOP_RIGHT, CENTER_LEFT, CENTER, CENTER_RIGHT,
+#Settings for each player context:
+#  enabled - whether to show the title in this context;
+#  mode - POPUP (for popupDurationSeconds after the track starts) or ALWAYS (while it plays);
+#  anchor - screen corner or edge: TOP_LEFT, TOP_CENTER, TOP_RIGHT, CENTER_LEFT, CENTER, CENTER_RIGHT,
 #             BOTTOM_LEFT, BOTTOM_CENTER, BOTTOM_RIGHT;
-#  offsetX/offsetY - отступ от края внутрь экрана (для CENTER: сдвиг вправо/вниз);
-#  scale - масштаб плашки.
+#  offsetX/offsetY - inward offset from the screen edge (for CENTER, moves right and down);
+#  scale - overlay scale.
 [contexts]
 
-	#В мире, без открытых экранов.
+	#In the world with no screen open.
 	[contexts.world]
 		enabled = true
 		#Allowed Values: POPUP, ALWAYS
@@ -250,7 +250,7 @@
 		# Range: 0.25 ~ 5.0
 		scale = 1.0
 
-	#Открыт чат.
+	#Chat is open.
 	[contexts.chat]
 		enabled = true
 		#Allowed Values: POPUP, ALWAYS
@@ -267,7 +267,7 @@
 		# Range: 0.25 ~ 5.0
 		scale = 1.0
 
-	#Инвентарь, сундуки, верстаки и любые экраны с контейнерами (AbstractContainerScreen).
+	#Inventory, chests, crafting tables, and other container screens (AbstractContainerScreen).
 	[contexts.inventory]
 		enabled = true
 		#Allowed Values: POPUP, ALWAYS
@@ -284,7 +284,7 @@
 		# Range: 0.25 ~ 5.0
 		scale = 1.0
 
-	#Меню паузы (Esc).
+	#Pause menu (Esc).
 	[contexts.pause]
 		enabled = true
 		#Allowed Values: POPUP, ALWAYS
@@ -301,7 +301,7 @@
 		# Range: 0.25 ~ 5.0
 		scale = 1.0
 
-	#Экраны настроек (OptionsScreen и его подэкраны), и в мире, и в главном меню.
+	#OptionsScreen and its subscreens, both in the world and from the main menu.
 	[contexts.options]
 		enabled = true
 		#Allowed Values: POPUP, ALWAYS
@@ -318,7 +318,7 @@
 		# Range: 0.25 ~ 5.0
 		scale = 1.0
 
-	#Экран смерти.
+	#Death screen.
 	[contexts.death]
 		enabled = false
 		#Allowed Values: POPUP, ALWAYS
@@ -335,7 +335,7 @@
 		# Range: 0.25 ~ 5.0
 		scale = 1.0
 
-	#Любой другой экран, открытый в мире (книги, таблички, экраны модов).
+	#Any other screen open in the world (books, signs, or modded screens).
 	[contexts.other]
 		enabled = true
 		#Allowed Values: POPUP, ALWAYS
@@ -352,7 +352,7 @@
 		# Range: 0.25 ~ 5.0
 		scale = 1.0
 
-	#Главное меню.
+	#Title screen.
 	[contexts.title_screen]
 		enabled = true
 		#Allowed Values: POPUP, ALWAYS
@@ -369,7 +369,7 @@
 		# Range: 0.25 ~ 5.0
 		scale = 1.0
 
-	#Прочие экраны вне мира: выбор мира, сетевая игра, моды и т.д.
+	#Other screens outside the world, such as world selection, multiplayer, and mods.
 	[contexts.main_menu]
 		enabled = true
 		#Allowed Values: POPUP, ALWAYS
@@ -386,7 +386,7 @@
 		# Range: 0.25 ~ 5.0
 		scale = 1.0
 
-	#Экраны загрузки и подключения, а также оверлей перезагрузки ресурсов.
+	#Loading and connection screens, and the resource reload overlay.
 	[contexts.loading]
 		enabled = false
 		#Allowed Values: POPUP, ALWAYS

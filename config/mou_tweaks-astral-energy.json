@@ -1,0 +1,51 @@
+{
+  "defaults": {
+    "enabled": true,
+    "initialSeconds": 600,
+    "drainAmount": 1,
+    "drainIntervalTicks": 20,
+    "emptyDamage": 4.0,
+    "walking": {
+      "enabled": true,
+      "count": 100,
+      "seconds": 15,
+      "ids": []
+    },
+    "kills": {
+      "enabled": false,
+      "count": 10,
+      "seconds": 15,
+      "ids": [
+        "minecraft:zombie"
+      ]
+    },
+    "mining": {
+      "enabled": false,
+      "count": 10,
+      "seconds": 15,
+      "ids": [
+        "minecraft:iron_ore"
+      ]
+    }
+  },
+  "dimensions": {
+    "minecraft:overworld": {
+      "enabled": false
+    },
+    "mou_tweaks:dungeon": {
+      "enabled": false
+    },
+    "minecraft:the_nether": {
+      "drainAmount": 3,
+      "drainIntervalTicks": 40
+    },
+    "minecraft:the_end": {
+      "drainIntervalTicks": 10
+    },
+    "undergarden:undergarden": {
+      "drainIntervalTicks": 16
+    },
+    "eternal_starlight:starlight": {},
+    "the_afterdark:afterdark": {}
+  }
+}
