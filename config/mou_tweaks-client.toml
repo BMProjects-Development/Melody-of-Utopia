@@ -18,3 +18,18 @@
 	#Приветствие в главном меню после запуска игры: PIXEL, SOFT, LITE, OFF
 	#Allowed Values: PIXEL, SOFT, LITE, OFF
 	menuClouds = "PIXEL"
+
+#Небесный свод и облака в пустых пространствах между островами
+[sky]
+	#Дополнительный слой неба (высотные сияния, дальние острова, мегаструктура): STANDARD, PIXEL, LITE, OFF
+	#Allowed Values: STANDARD, PIXEL, LITE, OFF
+	skybox = "STANDARD"
+	#Объёмные облака в пустых пространствах между островами: STANDARD, CUBIC, LITE, OFF
+	#Allowed Values: STANDARD, CUBIC, LITE, OFF
+	islandClouds = "STANDARD"
+	#Показывать высотные занавесы сияния и искры в верхней части неба
+	aurora = true
+	#Показывать силуэты дальних парящих островов на горизонте
+	distantIslands = true
+	#Показывать древнюю мегаструктуру на горизонте
+	megastructure = true
