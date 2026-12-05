@@ -274,7 +274,7 @@
 			#Allowed Values: NO, CHARGED_ONLY, YES
 			"Blow up on death" = "NO"
 			#Enhanced AI: Creepers.Creeper swell.Explosion tweaks integration. If Explosion Tweaks is installed, Angry creeper will deal more knockback and break more blocks, breaching creepers will break more blocks
-			"Explosion tweaks integration" = true
+			"Explosion tweaks integration" = false
 
 			[level_1.Creepers."Creeper swell"."Walking fuse"]
 				#Enhanced AI: Creepers.Creeper swell.Walking fuse.Chance. Percentage chance for a Creeper to keep walking while exploding. This is overwritten if the creeper has the beta property.
@@ -547,9 +547,9 @@
 		#Enhanced AI: Mobs.Enable Healed by snowballs. Mobs are healed when hit by snowballs. Only entity types in enhancedai:mobs/healed_by_snowballs tag are affected by this feature.
 		"Enable Healed by snowballs" = true
 		#Enhanced AI: Mobs.Enable Vehicle anti cheese. Allows mobs to break vehicles to escape.
-		"Enable Vehicle anti cheese" = true
+		"Enable Vehicle anti cheese" = false
 		#Enhanced AI: Mobs.Enable Lunge at target. Melee mobs stop for a moment and then lunge at their target when in range. Only entity types in `enhancedai:mobs/can_lunge` tag are affected by this feature, and only while they're attacking in melee.
-		"Enable Lunge at target" = true
+		"Enable Lunge at target" = false
 		#Enhanced AI: Mobs.Enable Wetting attacks. Makes mobs wet the entities they hit, both in melee and with projectiles. How long entities stay wet can be changed in InsaneLib's config. Being wet does nothing on its own, but other mods and data packs can use it (e.g. Insane's Survival Overhaul). Only entity types in the enhancedai:mobs/wetting_attacks tag are affected by this feature.
 		"Enable Wetting attacks" = true
 
@@ -588,7 +588,7 @@
 			#Enhanced AI: Mobs.Climbing.Climbable search radius. Horizontal radius in which mobs look for a ladder or similar block to reach a target that's higher up and can't be reached.
 			# Default: 8
 			# Range: 1 ~ 16
-			"Climbable search radius" = 8
+			"Climbable search radius" = 4
 
 		[level_1.Mobs.Spawning]
 			#Enhanced AI: Mobs.Spawning.Monsters despawning distance. How far away from any player monsters will instantly despawn? Vanilla is 128. Reducing this makes mobs more crowded around players.
@@ -722,7 +722,7 @@
 				#Enhanced AI: Mobs.Targeting.Better nearby targeting.Target chance. 1 in x chance every other tick for a mob to target a nearby entity. Vanilla is 10. Setting to 0 will make the mob instantly target entities. The higher the more time will take mobs to target entities.
 				# Default: 7
 				# Range: > -2147483648
-				"Target chance" = 7
+				"Target chance" = 10
 
 				[level_1.Mobs.Targeting."Better nearby targeting"."Neutral chances"]
 					#Enhanced AI: Mobs.Targeting.Better nearby targeting.Neutral chances.Easy/Peaceful.  Default: 0.15
@@ -1123,13 +1123,13 @@
 			#Enhanced AI: Mobs.Vehicle anti cheese.Prevent riding vehicles. If true, entity types in the enhancedai:mobs/vehicle_anti_cheese/prevent_riding tag will not be able to mount vehicles in `enhancedai:mobs/vehicle_anti_cheese/valid_vehicles`.
 			"Prevent riding vehicles" = false
 			#Enhanced AI: Mobs.Vehicle anti cheese.Break vehicles. If true, entity types in the enhancedai:mobs/vehicle_anti_cheese/break_vehicle tag will get an AI to break vehicles in `enhancedai:mobs/vehicle_anti_cheese/valid_vehicles` tag.
-			"Break vehicles" = true
+			"Break vehicles" = false
 
 		[level_1.Mobs."Lunge at target"]
 			#Enhanced AI: Mobs.Lunge at target.Chance. Chance for a mob to be able to lunge. Rolled when the mob spawns.
 			# Default: 0.3
 			# Range: 0.0 ~ 1.0
-			Chance = 1.0
+			Chance = 0.0
 			#Enhanced AI: Mobs.Lunge at target.Min distance. Minimum distance from the target to lunge
 			# Default: 3.0
 			# Range: 0.0 ~ 32.0
@@ -1141,7 +1141,7 @@
 			#Enhanced AI: Mobs.Lunge at target.Wind up ticks. Ticks the mob stands still before lunging. Set to 0 to lunge immediately.
 			# Default: 6
 			# Range: 0 ~ 100
-			"Wind up ticks" = 8
+			"Wind up ticks" = 12
 			#Enhanced AI: Mobs.Lunge at target.Horizontal strength multiplier. Horizontal strength is calculated so that the mob lands in front of the target, then multiplied by this value.
 			# Default: 2.0
 			# Range: 0.0 ~ 10.0
@@ -1154,13 +1154,13 @@
 			[level_1.Mobs."Lunge at target".Cooldown]
 				#Enhanced AI: Mobs.Lunge at target.Cooldown.Easy/Peaceful.  Default: 160.0
 				# Range: 0.0 ~ 6000.0
-				"Easy/Peaceful" = 160.0
+				"Easy/Peaceful" = 200.0
 				#Enhanced AI: Mobs.Lunge at target.Cooldown.Normal.  Default: 100.0
 				# Range: 0.0 ~ 6000.0
-				Normal = 100.0
+				Normal = 150.0
 				#Enhanced AI: Mobs.Lunge at target.Cooldown.Hard.  Default: 80.0
 				# Range: 0.0 ~ 6000.0
-				Hard = 80.0
+				Hard = 120.0
 
 	[level_1.Villagers]
 		#Enhanced AI: Villagers.Enable Villager alert protectors. Villagers will alert Iron Golems and Village Guards when panicking
@@ -1193,55 +1193,55 @@
 			#Enhanced AI: Villagers.Villager eat to heal.Health threshold. Villagers eat only when their health is below this percentage of max health
 			# Default: 0.75
 			# Range: 0.0 ~ 1.0
-			"Health threshold" = 0.75
+			"Health threshold" = 0.6
 			#Enhanced AI: Villagers.Villager eat to heal.Heal multiplier. Health healed by a meal is the food's nutrition multiplied by this value
 			# Default: 1.0
 			# Range: 0.0 ~ 1.7976931348623157E308
-			"Heal multiplier" = 1.0
+			"Heal multiplier" = 0.5
 			#Enhanced AI: Villagers.Villager eat to heal.Meal cooldown. Ticks between two meals of the same villager
 			# Default: 600
 			# Range: > 0
-			"Meal cooldown" = 600
+			"Meal cooldown" = 900
 			#Enhanced AI: Villagers.Villager eat to heal.Min food points to keep. Villagers won't eat if that would bring the food points in their inventory below this value. Food points are what villagers use to breed (bread is worth 4, carrots, potatoes and beetroots 1).
 			# Default: 0
 			# Range: > 0
-			"Min food points to keep" = 0
+			"Min food points to keep" = 12
 
 		[level_1.Villagers."Villager golem repair"]
 			#Enhanced AI: Villagers.Villager golem repair.Health threshold. Golems are repaired only when their health is below this percentage of max health
 			# Default: 0.75
 			# Range: 0.0 ~ 1.0
-			"Health threshold" = 0.75
+			"Health threshold" = 0.55
 			#Enhanced AI: Villagers.Villager golem repair.Repair amount. Health restored by a repair
 			# Default: 25.0
 			# Range: 0.0 ~ 1.7976931348623157E308
-			"Repair amount" = 25.0
+			"Repair amount" = 8.0
 			#Enhanced AI: Villagers.Villager golem repair.Repair cooldown. Ticks between two repairs of the same villager
 			# Default: 40
 			# Range: > 0
-			"Repair cooldown" = 40
+			"Repair cooldown" = 300
 			#Enhanced AI: Villagers.Villager golem repair.Repair radius. How many blocks away villagers look for golems to repair. Can't go over 16, the range at which villagers see other entities.
 			# Default: 16
 			# Range: 1 ~ 16
-			"Repair radius" = 16
+			"Repair radius" = 12
 			#Enhanced AI: Villagers.Villager golem repair.Enemy check radius. Golems are not repaired if an enemy is within this many blocks of the villager or of the golem, even if not visible. Can't go over 13, otherwise enemies near the golem would be out of the villager's sensing range when it's repairing.
 			# Default: 10
 			# Range: 0 ~ 13
-			"Enemy check radius" = 10
+			"Enemy check radius" = 13
 			#Enhanced AI: Villagers.Villager golem repair.Repair activities. Villagers repair golems only while doing one of these activities. Adding activities like panic or rest makes them repair in situations this feature is meant to exclude.
 			"Repair activities" = ["minecraft:work", "minecraft:idle", "minecraft:meet"]
 			#Enhanced AI: Villagers.Villager golem repair.Repair player created golems. If true, golems built by players are repaired too
-			"Repair player created golems" = true
+			"Repair player created golems" = false
 			#Enhanced AI: Villagers.Villager golem repair.Golems seek repair. If true, badly damaged golems that aren't fighting walk to the closest villager able to repair them and wait there
 			"Golems seek repair" = true
 			#Enhanced AI: Villagers.Villager golem repair.Seek health threshold. Golems look for a villager to repair them only when their health is below this percentage of max health
 			# Default: 0.5
 			# Range: 0.0 ~ 1.0
-			"Seek health threshold" = 0.5
+			"Seek health threshold" = 0.35
 			#Enhanced AI: Villagers.Villager golem repair.Seek radius. How many blocks away golems look for a villager able to repair them
 			# Default: 24
 			# Range: > 1
-			"Seek radius" = 24
+			"Seek radius" = 16
 			#Enhanced AI: Villagers.Villager golem repair.Seek speed. Movement speed multiplier of golems walking to a villager
 			# Default: 0.8
 			# Range: 0.0 ~ 1.7976931348623157E308
@@ -1480,13 +1480,13 @@
 
 	[level_1.Phantoms]
 		#Enhanced AI: Phantoms.Enable Grabbing phantoms. Phantoms grab the entities they hit and carry them in the air until the grabbed entity hits them back. Only phantoms in the enhancedai:phantom/grab_targets entity type tag are affected by this feature.
-		"Enable Grabbing phantoms" = true
+		"Enable Grabbing phantoms" = false
 
 		[level_1.Phantoms."Grabbing phantoms"]
 			#Enhanced AI: Phantoms.Grabbing phantoms.Chance. Chance for a phantom to be able to grab targets. Rolled when the phantom spawns.
 			# Default: 0.75
 			# Range: 0.0 ~ 1.0
-			Chance = 1.0
+			Chance = 0.0
 			#Enhanced AI: Phantoms.Grabbing phantoms.Slow falling duration. Ticks of Slow Falling given to the entities hit and released by the phantom. Set to 0 to disable.
 			# Default: 200
 			# Range: 0 ~ 6000
@@ -1770,7 +1770,7 @@
 			#Allowed Values: NO, CHARGED_ONLY, YES
 			"Blow up on death" = "NO"
 			#Enhanced AI: Creepers.Creeper swell.Explosion tweaks integration. If Explosion Tweaks is installed, Angry creeper will deal more knockback and break more blocks, breaching creepers will break more blocks
-			"Explosion tweaks integration" = true
+			"Explosion tweaks integration" = false
 
 			[level_2.Creepers."Creeper swell"."Walking fuse"]
 				#Enhanced AI: Creepers.Creeper swell.Walking fuse.Chance. Percentage chance for a Creeper to keep walking while exploding. This is overwritten if the creeper has the beta property.
@@ -2043,9 +2043,9 @@
 		#Enhanced AI: Mobs.Enable Healed by snowballs. Mobs are healed when hit by snowballs. Only entity types in enhancedai:mobs/healed_by_snowballs tag are affected by this feature.
 		"Enable Healed by snowballs" = true
 		#Enhanced AI: Mobs.Enable Vehicle anti cheese. Allows mobs to break vehicles to escape.
-		"Enable Vehicle anti cheese" = true
+		"Enable Vehicle anti cheese" = false
 		#Enhanced AI: Mobs.Enable Lunge at target. Melee mobs stop for a moment and then lunge at their target when in range. Only entity types in `enhancedai:mobs/can_lunge` tag are affected by this feature, and only while they're attacking in melee.
-		"Enable Lunge at target" = true
+		"Enable Lunge at target" = false
 		#Enhanced AI: Mobs.Enable Wetting attacks. Makes mobs wet the entities they hit, both in melee and with projectiles. How long entities stay wet can be changed in InsaneLib's config. Being wet does nothing on its own, but other mods and data packs can use it (e.g. Insane's Survival Overhaul). Only entity types in the enhancedai:mobs/wetting_attacks tag are affected by this feature.
 		"Enable Wetting attacks" = true
 
@@ -2084,7 +2084,7 @@
 			#Enhanced AI: Mobs.Climbing.Climbable search radius. Horizontal radius in which mobs look for a ladder or similar block to reach a target that's higher up and can't be reached.
 			# Default: 8
 			# Range: 1 ~ 16
-			"Climbable search radius" = 8
+			"Climbable search radius" = 4
 
 		[level_2.Mobs.Spawning]
 			#Enhanced AI: Mobs.Spawning.Monsters despawning distance. How far away from any player monsters will instantly despawn? Vanilla is 128. Reducing this makes mobs more crowded around players.
@@ -2218,7 +2218,7 @@
 				#Enhanced AI: Mobs.Targeting.Better nearby targeting.Target chance. 1 in x chance every other tick for a mob to target a nearby entity. Vanilla is 10. Setting to 0 will make the mob instantly target entities. The higher the more time will take mobs to target entities.
 				# Default: 7
 				# Range: > -2147483648
-				"Target chance" = 7
+				"Target chance" = 10
 
 				[level_2.Mobs.Targeting."Better nearby targeting"."Neutral chances"]
 					#Enhanced AI: Mobs.Targeting.Better nearby targeting.Neutral chances.Easy/Peaceful.  Default: 0.15
@@ -2619,13 +2619,13 @@
 			#Enhanced AI: Mobs.Vehicle anti cheese.Prevent riding vehicles. If true, entity types in the enhancedai:mobs/vehicle_anti_cheese/prevent_riding tag will not be able to mount vehicles in `enhancedai:mobs/vehicle_anti_cheese/valid_vehicles`.
 			"Prevent riding vehicles" = false
 			#Enhanced AI: Mobs.Vehicle anti cheese.Break vehicles. If true, entity types in the enhancedai:mobs/vehicle_anti_cheese/break_vehicle tag will get an AI to break vehicles in `enhancedai:mobs/vehicle_anti_cheese/valid_vehicles` tag.
-			"Break vehicles" = true
+			"Break vehicles" = false
 
 		[level_2.Mobs."Lunge at target"]
 			#Enhanced AI: Mobs.Lunge at target.Chance. Chance for a mob to be able to lunge. Rolled when the mob spawns.
 			# Default: 0.3
 			# Range: 0.0 ~ 1.0
-			Chance = 1.0
+			Chance = 0.0
 			#Enhanced AI: Mobs.Lunge at target.Min distance. Minimum distance from the target to lunge
 			# Default: 3.0
 			# Range: 0.0 ~ 32.0
@@ -2637,7 +2637,7 @@
 			#Enhanced AI: Mobs.Lunge at target.Wind up ticks. Ticks the mob stands still before lunging. Set to 0 to lunge immediately.
 			# Default: 6
 			# Range: 0 ~ 100
-			"Wind up ticks" = 8
+			"Wind up ticks" = 12
 			#Enhanced AI: Mobs.Lunge at target.Horizontal strength multiplier. Horizontal strength is calculated so that the mob lands in front of the target, then multiplied by this value.
 			# Default: 2.0
 			# Range: 0.0 ~ 10.0
@@ -2650,13 +2650,13 @@
 			[level_2.Mobs."Lunge at target".Cooldown]
 				#Enhanced AI: Mobs.Lunge at target.Cooldown.Easy/Peaceful.  Default: 160.0
 				# Range: 0.0 ~ 6000.0
-				"Easy/Peaceful" = 160.0
+				"Easy/Peaceful" = 200.0
 				#Enhanced AI: Mobs.Lunge at target.Cooldown.Normal.  Default: 100.0
 				# Range: 0.0 ~ 6000.0
-				Normal = 100.0
+				Normal = 150.0
 				#Enhanced AI: Mobs.Lunge at target.Cooldown.Hard.  Default: 80.0
 				# Range: 0.0 ~ 6000.0
-				Hard = 80.0
+				Hard = 120.0
 
 	[level_2.Villagers]
 		#Enhanced AI: Villagers.Enable Villager alert protectors. Villagers will alert Iron Golems and Village Guards when panicking
@@ -2689,55 +2689,55 @@
 			#Enhanced AI: Villagers.Villager eat to heal.Health threshold. Villagers eat only when their health is below this percentage of max health
 			# Default: 0.75
 			# Range: 0.0 ~ 1.0
-			"Health threshold" = 0.75
+			"Health threshold" = 0.6
 			#Enhanced AI: Villagers.Villager eat to heal.Heal multiplier. Health healed by a meal is the food's nutrition multiplied by this value
 			# Default: 1.0
 			# Range: 0.0 ~ 1.7976931348623157E308
-			"Heal multiplier" = 1.0
+			"Heal multiplier" = 0.5
 			#Enhanced AI: Villagers.Villager eat to heal.Meal cooldown. Ticks between two meals of the same villager
 			# Default: 600
 			# Range: > 0
-			"Meal cooldown" = 600
+			"Meal cooldown" = 900
 			#Enhanced AI: Villagers.Villager eat to heal.Min food points to keep. Villagers won't eat if that would bring the food points in their inventory below this value. Food points are what villagers use to breed (bread is worth 4, carrots, potatoes and beetroots 1).
 			# Default: 0
 			# Range: > 0
-			"Min food points to keep" = 0
+			"Min food points to keep" = 12
 
 		[level_2.Villagers."Villager golem repair"]
 			#Enhanced AI: Villagers.Villager golem repair.Health threshold. Golems are repaired only when their health is below this percentage of max health
 			# Default: 0.75
 			# Range: 0.0 ~ 1.0
-			"Health threshold" = 0.75
+			"Health threshold" = 0.55
 			#Enhanced AI: Villagers.Villager golem repair.Repair amount. Health restored by a repair
 			# Default: 25.0
 			# Range: 0.0 ~ 1.7976931348623157E308
-			"Repair amount" = 25.0
+			"Repair amount" = 8.0
 			#Enhanced AI: Villagers.Villager golem repair.Repair cooldown. Ticks between two repairs of the same villager
 			# Default: 40
 			# Range: > 0
-			"Repair cooldown" = 40
+			"Repair cooldown" = 300
 			#Enhanced AI: Villagers.Villager golem repair.Repair radius. How many blocks away villagers look for golems to repair. Can't go over 16, the range at which villagers see other entities.
 			# Default: 16
 			# Range: 1 ~ 16
-			"Repair radius" = 16
+			"Repair radius" = 12
 			#Enhanced AI: Villagers.Villager golem repair.Enemy check radius. Golems are not repaired if an enemy is within this many blocks of the villager or of the golem, even if not visible. Can't go over 13, otherwise enemies near the golem would be out of the villager's sensing range when it's repairing.
 			# Default: 10
 			# Range: 0 ~ 13
-			"Enemy check radius" = 10
+			"Enemy check radius" = 13
 			#Enhanced AI: Villagers.Villager golem repair.Repair activities. Villagers repair golems only while doing one of these activities. Adding activities like panic or rest makes them repair in situations this feature is meant to exclude.
 			"Repair activities" = ["minecraft:work", "minecraft:idle", "minecraft:meet"]
 			#Enhanced AI: Villagers.Villager golem repair.Repair player created golems. If true, golems built by players are repaired too
-			"Repair player created golems" = true
+			"Repair player created golems" = false
 			#Enhanced AI: Villagers.Villager golem repair.Golems seek repair. If true, badly damaged golems that aren't fighting walk to the closest villager able to repair them and wait there
 			"Golems seek repair" = true
 			#Enhanced AI: Villagers.Villager golem repair.Seek health threshold. Golems look for a villager to repair them only when their health is below this percentage of max health
 			# Default: 0.5
 			# Range: 0.0 ~ 1.0
-			"Seek health threshold" = 0.5
+			"Seek health threshold" = 0.35
 			#Enhanced AI: Villagers.Villager golem repair.Seek radius. How many blocks away golems look for a villager able to repair them
 			# Default: 24
 			# Range: > 1
-			"Seek radius" = 24
+			"Seek radius" = 16
 			#Enhanced AI: Villagers.Villager golem repair.Seek speed. Movement speed multiplier of golems walking to a villager
 			# Default: 0.8
 			# Range: 0.0 ~ 1.7976931348623157E308
@@ -2976,13 +2976,13 @@
 
 	[level_2.Phantoms]
 		#Enhanced AI: Phantoms.Enable Grabbing phantoms. Phantoms grab the entities they hit and carry them in the air until the grabbed entity hits them back. Only phantoms in the enhancedai:phantom/grab_targets entity type tag are affected by this feature.
-		"Enable Grabbing phantoms" = true
+		"Enable Grabbing phantoms" = false
 
 		[level_2.Phantoms."Grabbing phantoms"]
 			#Enhanced AI: Phantoms.Grabbing phantoms.Chance. Chance for a phantom to be able to grab targets. Rolled when the phantom spawns.
 			# Default: 0.75
 			# Range: 0.0 ~ 1.0
-			Chance = 1.0
+			Chance = 0.0
 			#Enhanced AI: Phantoms.Grabbing phantoms.Slow falling duration. Ticks of Slow Falling given to the entities hit and released by the phantom. Set to 0 to disable.
 			# Default: 200
 			# Range: 0 ~ 6000
@@ -3266,7 +3266,7 @@
 			#Allowed Values: NO, CHARGED_ONLY, YES
 			"Blow up on death" = "NO"
 			#Enhanced AI: Creepers.Creeper swell.Explosion tweaks integration. If Explosion Tweaks is installed, Angry creeper will deal more knockback and break more blocks, breaching creepers will break more blocks
-			"Explosion tweaks integration" = true
+			"Explosion tweaks integration" = false
 
 			[level_3.Creepers."Creeper swell"."Walking fuse"]
 				#Enhanced AI: Creepers.Creeper swell.Walking fuse.Chance. Percentage chance for a Creeper to keep walking while exploding. This is overwritten if the creeper has the beta property.
@@ -3539,7 +3539,7 @@
 		#Enhanced AI: Mobs.Enable Healed by snowballs. Mobs are healed when hit by snowballs. Only entity types in enhancedai:mobs/healed_by_snowballs tag are affected by this feature.
 		"Enable Healed by snowballs" = true
 		#Enhanced AI: Mobs.Enable Vehicle anti cheese. Allows mobs to break vehicles to escape.
-		"Enable Vehicle anti cheese" = true
+		"Enable Vehicle anti cheese" = false
 		#Enhanced AI: Mobs.Enable Lunge at target. Melee mobs stop for a moment and then lunge at their target when in range. Only entity types in `enhancedai:mobs/can_lunge` tag are affected by this feature, and only while they're attacking in melee.
 		"Enable Lunge at target" = true
 		#Enhanced AI: Mobs.Enable Wetting attacks. Makes mobs wet the entities they hit, both in melee and with projectiles. How long entities stay wet can be changed in InsaneLib's config. Being wet does nothing on its own, but other mods and data packs can use it (e.g. Insane's Survival Overhaul). Only entity types in the enhancedai:mobs/wetting_attacks tag are affected by this feature.
@@ -3580,7 +3580,7 @@
 			#Enhanced AI: Mobs.Climbing.Climbable search radius. Horizontal radius in which mobs look for a ladder or similar block to reach a target that's higher up and can't be reached.
 			# Default: 8
 			# Range: 1 ~ 16
-			"Climbable search radius" = 8
+			"Climbable search radius" = 4
 
 		[level_3.Mobs.Spawning]
 			#Enhanced AI: Mobs.Spawning.Monsters despawning distance. How far away from any player monsters will instantly despawn? Vanilla is 128. Reducing this makes mobs more crowded around players.
@@ -3714,7 +3714,7 @@
 				#Enhanced AI: Mobs.Targeting.Better nearby targeting.Target chance. 1 in x chance every other tick for a mob to target a nearby entity. Vanilla is 10. Setting to 0 will make the mob instantly target entities. The higher the more time will take mobs to target entities.
 				# Default: 7
 				# Range: > -2147483648
-				"Target chance" = 7
+				"Target chance" = 9
 
 				[level_3.Mobs.Targeting."Better nearby targeting"."Neutral chances"]
 					#Enhanced AI: Mobs.Targeting.Better nearby targeting.Neutral chances.Easy/Peaceful.  Default: 0.15
@@ -4115,13 +4115,13 @@
 			#Enhanced AI: Mobs.Vehicle anti cheese.Prevent riding vehicles. If true, entity types in the enhancedai:mobs/vehicle_anti_cheese/prevent_riding tag will not be able to mount vehicles in `enhancedai:mobs/vehicle_anti_cheese/valid_vehicles`.
 			"Prevent riding vehicles" = false
 			#Enhanced AI: Mobs.Vehicle anti cheese.Break vehicles. If true, entity types in the enhancedai:mobs/vehicle_anti_cheese/break_vehicle tag will get an AI to break vehicles in `enhancedai:mobs/vehicle_anti_cheese/valid_vehicles` tag.
-			"Break vehicles" = true
+			"Break vehicles" = false
 
 		[level_3.Mobs."Lunge at target"]
 			#Enhanced AI: Mobs.Lunge at target.Chance. Chance for a mob to be able to lunge. Rolled when the mob spawns.
 			# Default: 0.3
 			# Range: 0.0 ~ 1.0
-			Chance = 1.0
+			Chance = 0.08
 			#Enhanced AI: Mobs.Lunge at target.Min distance. Minimum distance from the target to lunge
 			# Default: 3.0
 			# Range: 0.0 ~ 32.0
@@ -4133,7 +4133,7 @@
 			#Enhanced AI: Mobs.Lunge at target.Wind up ticks. Ticks the mob stands still before lunging. Set to 0 to lunge immediately.
 			# Default: 6
 			# Range: 0 ~ 100
-			"Wind up ticks" = 8
+			"Wind up ticks" = 12
 			#Enhanced AI: Mobs.Lunge at target.Horizontal strength multiplier. Horizontal strength is calculated so that the mob lands in front of the target, then multiplied by this value.
 			# Default: 2.0
 			# Range: 0.0 ~ 10.0
@@ -4146,13 +4146,13 @@
 			[level_3.Mobs."Lunge at target".Cooldown]
 				#Enhanced AI: Mobs.Lunge at target.Cooldown.Easy/Peaceful.  Default: 160.0
 				# Range: 0.0 ~ 6000.0
-				"Easy/Peaceful" = 160.0
+				"Easy/Peaceful" = 200.0
 				#Enhanced AI: Mobs.Lunge at target.Cooldown.Normal.  Default: 100.0
 				# Range: 0.0 ~ 6000.0
-				Normal = 100.0
+				Normal = 150.0
 				#Enhanced AI: Mobs.Lunge at target.Cooldown.Hard.  Default: 80.0
 				# Range: 0.0 ~ 6000.0
-				Hard = 80.0
+				Hard = 120.0
 
 	[level_3.Villagers]
 		#Enhanced AI: Villagers.Enable Villager alert protectors. Villagers will alert Iron Golems and Village Guards when panicking
@@ -4185,55 +4185,55 @@
 			#Enhanced AI: Villagers.Villager eat to heal.Health threshold. Villagers eat only when their health is below this percentage of max health
 			# Default: 0.75
 			# Range: 0.0 ~ 1.0
-			"Health threshold" = 0.75
+			"Health threshold" = 0.6
 			#Enhanced AI: Villagers.Villager eat to heal.Heal multiplier. Health healed by a meal is the food's nutrition multiplied by this value
 			# Default: 1.0
 			# Range: 0.0 ~ 1.7976931348623157E308
-			"Heal multiplier" = 1.0
+			"Heal multiplier" = 0.5
 			#Enhanced AI: Villagers.Villager eat to heal.Meal cooldown. Ticks between two meals of the same villager
 			# Default: 600
 			# Range: > 0
-			"Meal cooldown" = 600
+			"Meal cooldown" = 900
 			#Enhanced AI: Villagers.Villager eat to heal.Min food points to keep. Villagers won't eat if that would bring the food points in their inventory below this value. Food points are what villagers use to breed (bread is worth 4, carrots, potatoes and beetroots 1).
 			# Default: 0
 			# Range: > 0
-			"Min food points to keep" = 0
+			"Min food points to keep" = 12
 
 		[level_3.Villagers."Villager golem repair"]
 			#Enhanced AI: Villagers.Villager golem repair.Health threshold. Golems are repaired only when their health is below this percentage of max health
 			# Default: 0.75
 			# Range: 0.0 ~ 1.0
-			"Health threshold" = 0.75
+			"Health threshold" = 0.55
 			#Enhanced AI: Villagers.Villager golem repair.Repair amount. Health restored by a repair
 			# Default: 25.0
 			# Range: 0.0 ~ 1.7976931348623157E308
-			"Repair amount" = 25.0
+			"Repair amount" = 8.0
 			#Enhanced AI: Villagers.Villager golem repair.Repair cooldown. Ticks between two repairs of the same villager
 			# Default: 40
 			# Range: > 0
-			"Repair cooldown" = 40
+			"Repair cooldown" = 300
 			#Enhanced AI: Villagers.Villager golem repair.Repair radius. How many blocks away villagers look for golems to repair. Can't go over 16, the range at which villagers see other entities.
 			# Default: 16
 			# Range: 1 ~ 16
-			"Repair radius" = 16
+			"Repair radius" = 12
 			#Enhanced AI: Villagers.Villager golem repair.Enemy check radius. Golems are not repaired if an enemy is within this many blocks of the villager or of the golem, even if not visible. Can't go over 13, otherwise enemies near the golem would be out of the villager's sensing range when it's repairing.
 			# Default: 10
 			# Range: 0 ~ 13
-			"Enemy check radius" = 10
+			"Enemy check radius" = 13
 			#Enhanced AI: Villagers.Villager golem repair.Repair activities. Villagers repair golems only while doing one of these activities. Adding activities like panic or rest makes them repair in situations this feature is meant to exclude.
 			"Repair activities" = ["minecraft:work", "minecraft:idle", "minecraft:meet"]
 			#Enhanced AI: Villagers.Villager golem repair.Repair player created golems. If true, golems built by players are repaired too
-			"Repair player created golems" = true
+			"Repair player created golems" = false
 			#Enhanced AI: Villagers.Villager golem repair.Golems seek repair. If true, badly damaged golems that aren't fighting walk to the closest villager able to repair them and wait there
 			"Golems seek repair" = true
 			#Enhanced AI: Villagers.Villager golem repair.Seek health threshold. Golems look for a villager to repair them only when their health is below this percentage of max health
 			# Default: 0.5
 			# Range: 0.0 ~ 1.0
-			"Seek health threshold" = 0.5
+			"Seek health threshold" = 0.35
 			#Enhanced AI: Villagers.Villager golem repair.Seek radius. How many blocks away golems look for a villager able to repair them
 			# Default: 24
 			# Range: > 1
-			"Seek radius" = 24
+			"Seek radius" = 16
 			#Enhanced AI: Villagers.Villager golem repair.Seek speed. Movement speed multiplier of golems walking to a villager
 			# Default: 0.8
 			# Range: 0.0 ~ 1.7976931348623157E308
@@ -4472,13 +4472,13 @@
 
 	[level_3.Phantoms]
 		#Enhanced AI: Phantoms.Enable Grabbing phantoms. Phantoms grab the entities they hit and carry them in the air until the grabbed entity hits them back. Only phantoms in the enhancedai:phantom/grab_targets entity type tag are affected by this feature.
-		"Enable Grabbing phantoms" = true
+		"Enable Grabbing phantoms" = false
 
 		[level_3.Phantoms."Grabbing phantoms"]
 			#Enhanced AI: Phantoms.Grabbing phantoms.Chance. Chance for a phantom to be able to grab targets. Rolled when the phantom spawns.
 			# Default: 0.75
 			# Range: 0.0 ~ 1.0
-			Chance = 1.0
+			Chance = 0.0
 			#Enhanced AI: Phantoms.Grabbing phantoms.Slow falling duration. Ticks of Slow Falling given to the entities hit and released by the phantom. Set to 0 to disable.
 			# Default: 200
 			# Range: 0 ~ 6000
@@ -4762,7 +4762,7 @@
 			#Allowed Values: NO, CHARGED_ONLY, YES
 			"Blow up on death" = "NO"
 			#Enhanced AI: Creepers.Creeper swell.Explosion tweaks integration. If Explosion Tweaks is installed, Angry creeper will deal more knockback and break more blocks, breaching creepers will break more blocks
-			"Explosion tweaks integration" = true
+			"Explosion tweaks integration" = false
 
 			[level_4.Creepers."Creeper swell"."Walking fuse"]
 				#Enhanced AI: Creepers.Creeper swell.Walking fuse.Chance. Percentage chance for a Creeper to keep walking while exploding. This is overwritten if the creeper has the beta property.
@@ -5035,7 +5035,7 @@
 		#Enhanced AI: Mobs.Enable Healed by snowballs. Mobs are healed when hit by snowballs. Only entity types in enhancedai:mobs/healed_by_snowballs tag are affected by this feature.
 		"Enable Healed by snowballs" = true
 		#Enhanced AI: Mobs.Enable Vehicle anti cheese. Allows mobs to break vehicles to escape.
-		"Enable Vehicle anti cheese" = true
+		"Enable Vehicle anti cheese" = false
 		#Enhanced AI: Mobs.Enable Lunge at target. Melee mobs stop for a moment and then lunge at their target when in range. Only entity types in `enhancedai:mobs/can_lunge` tag are affected by this feature, and only while they're attacking in melee.
 		"Enable Lunge at target" = true
 		#Enhanced AI: Mobs.Enable Wetting attacks. Makes mobs wet the entities they hit, both in melee and with projectiles. How long entities stay wet can be changed in InsaneLib's config. Being wet does nothing on its own, but other mods and data packs can use it (e.g. Insane's Survival Overhaul). Only entity types in the enhancedai:mobs/wetting_attacks tag are affected by this feature.
@@ -5076,7 +5076,7 @@
 			#Enhanced AI: Mobs.Climbing.Climbable search radius. Horizontal radius in which mobs look for a ladder or similar block to reach a target that's higher up and can't be reached.
 			# Default: 8
 			# Range: 1 ~ 16
-			"Climbable search radius" = 8
+			"Climbable search radius" = 5
 
 		[level_4.Mobs.Spawning]
 			#Enhanced AI: Mobs.Spawning.Monsters despawning distance. How far away from any player monsters will instantly despawn? Vanilla is 128. Reducing this makes mobs more crowded around players.
@@ -5210,7 +5210,7 @@
 				#Enhanced AI: Mobs.Targeting.Better nearby targeting.Target chance. 1 in x chance every other tick for a mob to target a nearby entity. Vanilla is 10. Setting to 0 will make the mob instantly target entities. The higher the more time will take mobs to target entities.
 				# Default: 7
 				# Range: > -2147483648
-				"Target chance" = 7
+				"Target chance" = 8
 
 				[level_4.Mobs.Targeting."Better nearby targeting"."Neutral chances"]
 					#Enhanced AI: Mobs.Targeting.Better nearby targeting.Neutral chances.Easy/Peaceful.  Default: 0.15
@@ -5611,13 +5611,13 @@
 			#Enhanced AI: Mobs.Vehicle anti cheese.Prevent riding vehicles. If true, entity types in the enhancedai:mobs/vehicle_anti_cheese/prevent_riding tag will not be able to mount vehicles in `enhancedai:mobs/vehicle_anti_cheese/valid_vehicles`.
 			"Prevent riding vehicles" = false
 			#Enhanced AI: Mobs.Vehicle anti cheese.Break vehicles. If true, entity types in the enhancedai:mobs/vehicle_anti_cheese/break_vehicle tag will get an AI to break vehicles in `enhancedai:mobs/vehicle_anti_cheese/valid_vehicles` tag.
-			"Break vehicles" = true
+			"Break vehicles" = false
 
 		[level_4.Mobs."Lunge at target"]
 			#Enhanced AI: Mobs.Lunge at target.Chance. Chance for a mob to be able to lunge. Rolled when the mob spawns.
 			# Default: 0.3
 			# Range: 0.0 ~ 1.0
-			Chance = 1.0
+			Chance = 0.12
 			#Enhanced AI: Mobs.Lunge at target.Min distance. Minimum distance from the target to lunge
 			# Default: 3.0
 			# Range: 0.0 ~ 32.0
@@ -5629,7 +5629,7 @@
 			#Enhanced AI: Mobs.Lunge at target.Wind up ticks. Ticks the mob stands still before lunging. Set to 0 to lunge immediately.
 			# Default: 6
 			# Range: 0 ~ 100
-			"Wind up ticks" = 8
+			"Wind up ticks" = 11
 			#Enhanced AI: Mobs.Lunge at target.Horizontal strength multiplier. Horizontal strength is calculated so that the mob lands in front of the target, then multiplied by this value.
 			# Default: 2.0
 			# Range: 0.0 ~ 10.0
@@ -5642,13 +5642,13 @@
 			[level_4.Mobs."Lunge at target".Cooldown]
 				#Enhanced AI: Mobs.Lunge at target.Cooldown.Easy/Peaceful.  Default: 160.0
 				# Range: 0.0 ~ 6000.0
-				"Easy/Peaceful" = 160.0
+				"Easy/Peaceful" = 190.0
 				#Enhanced AI: Mobs.Lunge at target.Cooldown.Normal.  Default: 100.0
 				# Range: 0.0 ~ 6000.0
-				Normal = 100.0
+				Normal = 140.0
 				#Enhanced AI: Mobs.Lunge at target.Cooldown.Hard.  Default: 80.0
 				# Range: 0.0 ~ 6000.0
-				Hard = 80.0
+				Hard = 110.0
 
 	[level_4.Villagers]
 		#Enhanced AI: Villagers.Enable Villager alert protectors. Villagers will alert Iron Golems and Village Guards when panicking
@@ -5681,55 +5681,55 @@
 			#Enhanced AI: Villagers.Villager eat to heal.Health threshold. Villagers eat only when their health is below this percentage of max health
 			# Default: 0.75
 			# Range: 0.0 ~ 1.0
-			"Health threshold" = 0.75
+			"Health threshold" = 0.6
 			#Enhanced AI: Villagers.Villager eat to heal.Heal multiplier. Health healed by a meal is the food's nutrition multiplied by this value
 			# Default: 1.0
 			# Range: 0.0 ~ 1.7976931348623157E308
-			"Heal multiplier" = 1.0
+			"Heal multiplier" = 0.5
 			#Enhanced AI: Villagers.Villager eat to heal.Meal cooldown. Ticks between two meals of the same villager
 			# Default: 600
 			# Range: > 0
-			"Meal cooldown" = 600
+			"Meal cooldown" = 900
 			#Enhanced AI: Villagers.Villager eat to heal.Min food points to keep. Villagers won't eat if that would bring the food points in their inventory below this value. Food points are what villagers use to breed (bread is worth 4, carrots, potatoes and beetroots 1).
 			# Default: 0
 			# Range: > 0
-			"Min food points to keep" = 0
+			"Min food points to keep" = 12
 
 		[level_4.Villagers."Villager golem repair"]
 			#Enhanced AI: Villagers.Villager golem repair.Health threshold. Golems are repaired only when their health is below this percentage of max health
 			# Default: 0.75
 			# Range: 0.0 ~ 1.0
-			"Health threshold" = 0.75
+			"Health threshold" = 0.55
 			#Enhanced AI: Villagers.Villager golem repair.Repair amount. Health restored by a repair
 			# Default: 25.0
 			# Range: 0.0 ~ 1.7976931348623157E308
-			"Repair amount" = 25.0
+			"Repair amount" = 8.0
 			#Enhanced AI: Villagers.Villager golem repair.Repair cooldown. Ticks between two repairs of the same villager
 			# Default: 40
 			# Range: > 0
-			"Repair cooldown" = 40
+			"Repair cooldown" = 300
 			#Enhanced AI: Villagers.Villager golem repair.Repair radius. How many blocks away villagers look for golems to repair. Can't go over 16, the range at which villagers see other entities.
 			# Default: 16
 			# Range: 1 ~ 16
-			"Repair radius" = 16
+			"Repair radius" = 12
 			#Enhanced AI: Villagers.Villager golem repair.Enemy check radius. Golems are not repaired if an enemy is within this many blocks of the villager or of the golem, even if not visible. Can't go over 13, otherwise enemies near the golem would be out of the villager's sensing range when it's repairing.
 			# Default: 10
 			# Range: 0 ~ 13
-			"Enemy check radius" = 10
+			"Enemy check radius" = 13
 			#Enhanced AI: Villagers.Villager golem repair.Repair activities. Villagers repair golems only while doing one of these activities. Adding activities like panic or rest makes them repair in situations this feature is meant to exclude.
 			"Repair activities" = ["minecraft:work", "minecraft:idle", "minecraft:meet"]
 			#Enhanced AI: Villagers.Villager golem repair.Repair player created golems. If true, golems built by players are repaired too
-			"Repair player created golems" = true
+			"Repair player created golems" = false
 			#Enhanced AI: Villagers.Villager golem repair.Golems seek repair. If true, badly damaged golems that aren't fighting walk to the closest villager able to repair them and wait there
 			"Golems seek repair" = true
 			#Enhanced AI: Villagers.Villager golem repair.Seek health threshold. Golems look for a villager to repair them only when their health is below this percentage of max health
 			# Default: 0.5
 			# Range: 0.0 ~ 1.0
-			"Seek health threshold" = 0.5
+			"Seek health threshold" = 0.35
 			#Enhanced AI: Villagers.Villager golem repair.Seek radius. How many blocks away golems look for a villager able to repair them
 			# Default: 24
 			# Range: > 1
-			"Seek radius" = 24
+			"Seek radius" = 16
 			#Enhanced AI: Villagers.Villager golem repair.Seek speed. Movement speed multiplier of golems walking to a villager
 			# Default: 0.8
 			# Range: 0.0 ~ 1.7976931348623157E308
@@ -5968,13 +5968,13 @@
 
 	[level_4.Phantoms]
 		#Enhanced AI: Phantoms.Enable Grabbing phantoms. Phantoms grab the entities they hit and carry them in the air until the grabbed entity hits them back. Only phantoms in the enhancedai:phantom/grab_targets entity type tag are affected by this feature.
-		"Enable Grabbing phantoms" = true
+		"Enable Grabbing phantoms" = false
 
 		[level_4.Phantoms."Grabbing phantoms"]
 			#Enhanced AI: Phantoms.Grabbing phantoms.Chance. Chance for a phantom to be able to grab targets. Rolled when the phantom spawns.
 			# Default: 0.75
 			# Range: 0.0 ~ 1.0
-			Chance = 1.0
+			Chance = 0.0
 			#Enhanced AI: Phantoms.Grabbing phantoms.Slow falling duration. Ticks of Slow Falling given to the entities hit and released by the phantom. Set to 0 to disable.
 			# Default: 200
 			# Range: 0 ~ 6000
@@ -6258,7 +6258,7 @@
 			#Allowed Values: NO, CHARGED_ONLY, YES
 			"Blow up on death" = "NO"
 			#Enhanced AI: Creepers.Creeper swell.Explosion tweaks integration. If Explosion Tweaks is installed, Angry creeper will deal more knockback and break more blocks, breaching creepers will break more blocks
-			"Explosion tweaks integration" = true
+			"Explosion tweaks integration" = false
 
 			[level_5.Creepers."Creeper swell"."Walking fuse"]
 				#Enhanced AI: Creepers.Creeper swell.Walking fuse.Chance. Percentage chance for a Creeper to keep walking while exploding. This is overwritten if the creeper has the beta property.
@@ -6572,7 +6572,7 @@
 			#Enhanced AI: Mobs.Climbing.Climbable search radius. Horizontal radius in which mobs look for a ladder or similar block to reach a target that's higher up and can't be reached.
 			# Default: 8
 			# Range: 1 ~ 16
-			"Climbable search radius" = 8
+			"Climbable search radius" = 6
 
 		[level_5.Mobs.Spawning]
 			#Enhanced AI: Mobs.Spawning.Monsters despawning distance. How far away from any player monsters will instantly despawn? Vanilla is 128. Reducing this makes mobs more crowded around players.
@@ -7113,7 +7113,7 @@
 			#Enhanced AI: Mobs.Lunge at target.Chance. Chance for a mob to be able to lunge. Rolled when the mob spawns.
 			# Default: 0.3
 			# Range: 0.0 ~ 1.0
-			Chance = 1.0
+			Chance = 0.18
 			#Enhanced AI: Mobs.Lunge at target.Min distance. Minimum distance from the target to lunge
 			# Default: 3.0
 			# Range: 0.0 ~ 32.0
@@ -7125,7 +7125,7 @@
 			#Enhanced AI: Mobs.Lunge at target.Wind up ticks. Ticks the mob stands still before lunging. Set to 0 to lunge immediately.
 			# Default: 6
 			# Range: 0 ~ 100
-			"Wind up ticks" = 8
+			"Wind up ticks" = 10
 			#Enhanced AI: Mobs.Lunge at target.Horizontal strength multiplier. Horizontal strength is calculated so that the mob lands in front of the target, then multiplied by this value.
 			# Default: 2.0
 			# Range: 0.0 ~ 10.0
@@ -7138,13 +7138,13 @@
 			[level_5.Mobs."Lunge at target".Cooldown]
 				#Enhanced AI: Mobs.Lunge at target.Cooldown.Easy/Peaceful.  Default: 160.0
 				# Range: 0.0 ~ 6000.0
-				"Easy/Peaceful" = 160.0
+				"Easy/Peaceful" = 180.0
 				#Enhanced AI: Mobs.Lunge at target.Cooldown.Normal.  Default: 100.0
 				# Range: 0.0 ~ 6000.0
-				Normal = 100.0
+				Normal = 125.0
 				#Enhanced AI: Mobs.Lunge at target.Cooldown.Hard.  Default: 80.0
 				# Range: 0.0 ~ 6000.0
-				Hard = 80.0
+				Hard = 100.0
 
 	[level_5.Villagers]
 		#Enhanced AI: Villagers.Enable Villager alert protectors. Villagers will alert Iron Golems and Village Guards when panicking
@@ -7177,55 +7177,55 @@
 			#Enhanced AI: Villagers.Villager eat to heal.Health threshold. Villagers eat only when their health is below this percentage of max health
 			# Default: 0.75
 			# Range: 0.0 ~ 1.0
-			"Health threshold" = 0.75
+			"Health threshold" = 0.6
 			#Enhanced AI: Villagers.Villager eat to heal.Heal multiplier. Health healed by a meal is the food's nutrition multiplied by this value
 			# Default: 1.0
 			# Range: 0.0 ~ 1.7976931348623157E308
-			"Heal multiplier" = 1.0
+			"Heal multiplier" = 0.5
 			#Enhanced AI: Villagers.Villager eat to heal.Meal cooldown. Ticks between two meals of the same villager
 			# Default: 600
 			# Range: > 0
-			"Meal cooldown" = 600
+			"Meal cooldown" = 900
 			#Enhanced AI: Villagers.Villager eat to heal.Min food points to keep. Villagers won't eat if that would bring the food points in their inventory below this value. Food points are what villagers use to breed (bread is worth 4, carrots, potatoes and beetroots 1).
 			# Default: 0
 			# Range: > 0
-			"Min food points to keep" = 0
+			"Min food points to keep" = 12
 
 		[level_5.Villagers."Villager golem repair"]
 			#Enhanced AI: Villagers.Villager golem repair.Health threshold. Golems are repaired only when their health is below this percentage of max health
 			# Default: 0.75
 			# Range: 0.0 ~ 1.0
-			"Health threshold" = 0.75
+			"Health threshold" = 0.55
 			#Enhanced AI: Villagers.Villager golem repair.Repair amount. Health restored by a repair
 			# Default: 25.0
 			# Range: 0.0 ~ 1.7976931348623157E308
-			"Repair amount" = 25.0
+			"Repair amount" = 8.0
 			#Enhanced AI: Villagers.Villager golem repair.Repair cooldown. Ticks between two repairs of the same villager
 			# Default: 40
 			# Range: > 0
-			"Repair cooldown" = 40
+			"Repair cooldown" = 300
 			#Enhanced AI: Villagers.Villager golem repair.Repair radius. How many blocks away villagers look for golems to repair. Can't go over 16, the range at which villagers see other entities.
 			# Default: 16
 			# Range: 1 ~ 16
-			"Repair radius" = 16
+			"Repair radius" = 12
 			#Enhanced AI: Villagers.Villager golem repair.Enemy check radius. Golems are not repaired if an enemy is within this many blocks of the villager or of the golem, even if not visible. Can't go over 13, otherwise enemies near the golem would be out of the villager's sensing range when it's repairing.
 			# Default: 10
 			# Range: 0 ~ 13
-			"Enemy check radius" = 10
+			"Enemy check radius" = 13
 			#Enhanced AI: Villagers.Villager golem repair.Repair activities. Villagers repair golems only while doing one of these activities. Adding activities like panic or rest makes them repair in situations this feature is meant to exclude.
 			"Repair activities" = ["minecraft:work", "minecraft:idle", "minecraft:meet"]
 			#Enhanced AI: Villagers.Villager golem repair.Repair player created golems. If true, golems built by players are repaired too
-			"Repair player created golems" = true
+			"Repair player created golems" = false
 			#Enhanced AI: Villagers.Villager golem repair.Golems seek repair. If true, badly damaged golems that aren't fighting walk to the closest villager able to repair them and wait there
 			"Golems seek repair" = true
 			#Enhanced AI: Villagers.Villager golem repair.Seek health threshold. Golems look for a villager to repair them only when their health is below this percentage of max health
 			# Default: 0.5
 			# Range: 0.0 ~ 1.0
-			"Seek health threshold" = 0.5
+			"Seek health threshold" = 0.35
 			#Enhanced AI: Villagers.Villager golem repair.Seek radius. How many blocks away golems look for a villager able to repair them
 			# Default: 24
 			# Range: > 1
-			"Seek radius" = 24
+			"Seek radius" = 16
 			#Enhanced AI: Villagers.Villager golem repair.Seek speed. Movement speed multiplier of golems walking to a villager
 			# Default: 0.8
 			# Range: 0.0 ~ 1.7976931348623157E308
@@ -7470,7 +7470,7 @@
 			#Enhanced AI: Phantoms.Grabbing phantoms.Chance. Chance for a phantom to be able to grab targets. Rolled when the phantom spawns.
 			# Default: 0.75
 			# Range: 0.0 ~ 1.0
-			Chance = 1.0
+			Chance = 0.10
 			#Enhanced AI: Phantoms.Grabbing phantoms.Slow falling duration. Ticks of Slow Falling given to the entities hit and released by the phantom. Set to 0 to disable.
 			# Default: 200
 			# Range: 0 ~ 6000
@@ -7754,7 +7754,7 @@
 			#Allowed Values: NO, CHARGED_ONLY, YES
 			"Blow up on death" = "NO"
 			#Enhanced AI: Creepers.Creeper swell.Explosion tweaks integration. If Explosion Tweaks is installed, Angry creeper will deal more knockback and break more blocks, breaching creepers will break more blocks
-			"Explosion tweaks integration" = true
+			"Explosion tweaks integration" = false
 
 			[level_6.Creepers."Creeper swell"."Walking fuse"]
 				#Enhanced AI: Creepers.Creeper swell.Walking fuse.Chance. Percentage chance for a Creeper to keep walking while exploding. This is overwritten if the creeper has the beta property.
@@ -8068,7 +8068,7 @@
 			#Enhanced AI: Mobs.Climbing.Climbable search radius. Horizontal radius in which mobs look for a ladder or similar block to reach a target that's higher up and can't be reached.
 			# Default: 8
 			# Range: 1 ~ 16
-			"Climbable search radius" = 8
+			"Climbable search radius" = 7
 
 		[level_6.Mobs.Spawning]
 			#Enhanced AI: Mobs.Spawning.Monsters despawning distance. How far away from any player monsters will instantly despawn? Vanilla is 128. Reducing this makes mobs more crowded around players.
@@ -8202,7 +8202,7 @@
 				#Enhanced AI: Mobs.Targeting.Better nearby targeting.Target chance. 1 in x chance every other tick for a mob to target a nearby entity. Vanilla is 10. Setting to 0 will make the mob instantly target entities. The higher the more time will take mobs to target entities.
 				# Default: 7
 				# Range: > -2147483648
-				"Target chance" = 7
+				"Target chance" = 6
 
 				[level_6.Mobs.Targeting."Better nearby targeting"."Neutral chances"]
 					#Enhanced AI: Mobs.Targeting.Better nearby targeting.Neutral chances.Easy/Peaceful.  Default: 0.15
@@ -8609,7 +8609,7 @@
 			#Enhanced AI: Mobs.Lunge at target.Chance. Chance for a mob to be able to lunge. Rolled when the mob spawns.
 			# Default: 0.3
 			# Range: 0.0 ~ 1.0
-			Chance = 1.0
+			Chance = 0.24
 			#Enhanced AI: Mobs.Lunge at target.Min distance. Minimum distance from the target to lunge
 			# Default: 3.0
 			# Range: 0.0 ~ 32.0
@@ -8621,7 +8621,7 @@
 			#Enhanced AI: Mobs.Lunge at target.Wind up ticks. Ticks the mob stands still before lunging. Set to 0 to lunge immediately.
 			# Default: 6
 			# Range: 0 ~ 100
-			"Wind up ticks" = 8
+			"Wind up ticks" = 9
 			#Enhanced AI: Mobs.Lunge at target.Horizontal strength multiplier. Horizontal strength is calculated so that the mob lands in front of the target, then multiplied by this value.
 			# Default: 2.0
 			# Range: 0.0 ~ 10.0
@@ -8634,13 +8634,13 @@
 			[level_6.Mobs."Lunge at target".Cooldown]
 				#Enhanced AI: Mobs.Lunge at target.Cooldown.Easy/Peaceful.  Default: 160.0
 				# Range: 0.0 ~ 6000.0
-				"Easy/Peaceful" = 160.0
+				"Easy/Peaceful" = 170.0
 				#Enhanced AI: Mobs.Lunge at target.Cooldown.Normal.  Default: 100.0
 				# Range: 0.0 ~ 6000.0
-				Normal = 100.0
+				Normal = 110.0
 				#Enhanced AI: Mobs.Lunge at target.Cooldown.Hard.  Default: 80.0
 				# Range: 0.0 ~ 6000.0
-				Hard = 80.0
+				Hard = 90.0
 
 	[level_6.Villagers]
 		#Enhanced AI: Villagers.Enable Villager alert protectors. Villagers will alert Iron Golems and Village Guards when panicking
@@ -8673,55 +8673,55 @@
 			#Enhanced AI: Villagers.Villager eat to heal.Health threshold. Villagers eat only when their health is below this percentage of max health
 			# Default: 0.75
 			# Range: 0.0 ~ 1.0
-			"Health threshold" = 0.75
+			"Health threshold" = 0.6
 			#Enhanced AI: Villagers.Villager eat to heal.Heal multiplier. Health healed by a meal is the food's nutrition multiplied by this value
 			# Default: 1.0
 			# Range: 0.0 ~ 1.7976931348623157E308
-			"Heal multiplier" = 1.0
+			"Heal multiplier" = 0.5
 			#Enhanced AI: Villagers.Villager eat to heal.Meal cooldown. Ticks between two meals of the same villager
 			# Default: 600
 			# Range: > 0
-			"Meal cooldown" = 600
+			"Meal cooldown" = 900
 			#Enhanced AI: Villagers.Villager eat to heal.Min food points to keep. Villagers won't eat if that would bring the food points in their inventory below this value. Food points are what villagers use to breed (bread is worth 4, carrots, potatoes and beetroots 1).
 			# Default: 0
 			# Range: > 0
-			"Min food points to keep" = 0
+			"Min food points to keep" = 12
 
 		[level_6.Villagers."Villager golem repair"]
 			#Enhanced AI: Villagers.Villager golem repair.Health threshold. Golems are repaired only when their health is below this percentage of max health
 			# Default: 0.75
 			# Range: 0.0 ~ 1.0
-			"Health threshold" = 0.75
+			"Health threshold" = 0.55
 			#Enhanced AI: Villagers.Villager golem repair.Repair amount. Health restored by a repair
 			# Default: 25.0
 			# Range: 0.0 ~ 1.7976931348623157E308
-			"Repair amount" = 25.0
+			"Repair amount" = 8.0
 			#Enhanced AI: Villagers.Villager golem repair.Repair cooldown. Ticks between two repairs of the same villager
 			# Default: 40
 			# Range: > 0
-			"Repair cooldown" = 40
+			"Repair cooldown" = 300
 			#Enhanced AI: Villagers.Villager golem repair.Repair radius. How many blocks away villagers look for golems to repair. Can't go over 16, the range at which villagers see other entities.
 			# Default: 16
 			# Range: 1 ~ 16
-			"Repair radius" = 16
+			"Repair radius" = 12
 			#Enhanced AI: Villagers.Villager golem repair.Enemy check radius. Golems are not repaired if an enemy is within this many blocks of the villager or of the golem, even if not visible. Can't go over 13, otherwise enemies near the golem would be out of the villager's sensing range when it's repairing.
 			# Default: 10
 			# Range: 0 ~ 13
-			"Enemy check radius" = 10
+			"Enemy check radius" = 13
 			#Enhanced AI: Villagers.Villager golem repair.Repair activities. Villagers repair golems only while doing one of these activities. Adding activities like panic or rest makes them repair in situations this feature is meant to exclude.
 			"Repair activities" = ["minecraft:work", "minecraft:idle", "minecraft:meet"]
 			#Enhanced AI: Villagers.Villager golem repair.Repair player created golems. If true, golems built by players are repaired too
-			"Repair player created golems" = true
+			"Repair player created golems" = false
 			#Enhanced AI: Villagers.Villager golem repair.Golems seek repair. If true, badly damaged golems that aren't fighting walk to the closest villager able to repair them and wait there
 			"Golems seek repair" = true
 			#Enhanced AI: Villagers.Villager golem repair.Seek health threshold. Golems look for a villager to repair them only when their health is below this percentage of max health
 			# Default: 0.5
 			# Range: 0.0 ~ 1.0
-			"Seek health threshold" = 0.5
+			"Seek health threshold" = 0.35
 			#Enhanced AI: Villagers.Villager golem repair.Seek radius. How many blocks away golems look for a villager able to repair them
 			# Default: 24
 			# Range: > 1
-			"Seek radius" = 24
+			"Seek radius" = 16
 			#Enhanced AI: Villagers.Villager golem repair.Seek speed. Movement speed multiplier of golems walking to a villager
 			# Default: 0.8
 			# Range: 0.0 ~ 1.7976931348623157E308
@@ -8966,7 +8966,7 @@
 			#Enhanced AI: Phantoms.Grabbing phantoms.Chance. Chance for a phantom to be able to grab targets. Rolled when the phantom spawns.
 			# Default: 0.75
 			# Range: 0.0 ~ 1.0
-			Chance = 1.0
+			Chance = 0.20
 			#Enhanced AI: Phantoms.Grabbing phantoms.Slow falling duration. Ticks of Slow Falling given to the entities hit and released by the phantom. Set to 0 to disable.
 			# Default: 200
 			# Range: 0 ~ 6000
@@ -9250,7 +9250,7 @@
 			#Allowed Values: NO, CHARGED_ONLY, YES
 			"Blow up on death" = "NO"
 			#Enhanced AI: Creepers.Creeper swell.Explosion tweaks integration. If Explosion Tweaks is installed, Angry creeper will deal more knockback and break more blocks, breaching creepers will break more blocks
-			"Explosion tweaks integration" = true
+			"Explosion tweaks integration" = false
 
 			[level_7.Creepers."Creeper swell"."Walking fuse"]
 				#Enhanced AI: Creepers.Creeper swell.Walking fuse.Chance. Percentage chance for a Creeper to keep walking while exploding. This is overwritten if the creeper has the beta property.
@@ -9698,7 +9698,7 @@
 				#Enhanced AI: Mobs.Targeting.Better nearby targeting.Target chance. 1 in x chance every other tick for a mob to target a nearby entity. Vanilla is 10. Setting to 0 will make the mob instantly target entities. The higher the more time will take mobs to target entities.
 				# Default: 7
 				# Range: > -2147483648
-				"Target chance" = 7
+				"Target chance" = 5
 
 				[level_7.Mobs.Targeting."Better nearby targeting"."Neutral chances"]
 					#Enhanced AI: Mobs.Targeting.Better nearby targeting.Neutral chances.Easy/Peaceful.  Default: 0.15
@@ -10105,7 +10105,7 @@
 			#Enhanced AI: Mobs.Lunge at target.Chance. Chance for a mob to be able to lunge. Rolled when the mob spawns.
 			# Default: 0.3
 			# Range: 0.0 ~ 1.0
-			Chance = 1.0
+			Chance = 0.30
 			#Enhanced AI: Mobs.Lunge at target.Min distance. Minimum distance from the target to lunge
 			# Default: 3.0
 			# Range: 0.0 ~ 32.0
@@ -10169,55 +10169,55 @@
 			#Enhanced AI: Villagers.Villager eat to heal.Health threshold. Villagers eat only when their health is below this percentage of max health
 			# Default: 0.75
 			# Range: 0.0 ~ 1.0
-			"Health threshold" = 0.75
+			"Health threshold" = 0.6
 			#Enhanced AI: Villagers.Villager eat to heal.Heal multiplier. Health healed by a meal is the food's nutrition multiplied by this value
 			# Default: 1.0
 			# Range: 0.0 ~ 1.7976931348623157E308
-			"Heal multiplier" = 1.0
+			"Heal multiplier" = 0.5
 			#Enhanced AI: Villagers.Villager eat to heal.Meal cooldown. Ticks between two meals of the same villager
 			# Default: 600
 			# Range: > 0
-			"Meal cooldown" = 600
+			"Meal cooldown" = 900
 			#Enhanced AI: Villagers.Villager eat to heal.Min food points to keep. Villagers won't eat if that would bring the food points in their inventory below this value. Food points are what villagers use to breed (bread is worth 4, carrots, potatoes and beetroots 1).
 			# Default: 0
 			# Range: > 0
-			"Min food points to keep" = 0
+			"Min food points to keep" = 12
 
 		[level_7.Villagers."Villager golem repair"]
 			#Enhanced AI: Villagers.Villager golem repair.Health threshold. Golems are repaired only when their health is below this percentage of max health
 			# Default: 0.75
 			# Range: 0.0 ~ 1.0
-			"Health threshold" = 0.75
+			"Health threshold" = 0.55
 			#Enhanced AI: Villagers.Villager golem repair.Repair amount. Health restored by a repair
 			# Default: 25.0
 			# Range: 0.0 ~ 1.7976931348623157E308
-			"Repair amount" = 25.0
+			"Repair amount" = 8.0
 			#Enhanced AI: Villagers.Villager golem repair.Repair cooldown. Ticks between two repairs of the same villager
 			# Default: 40
 			# Range: > 0
-			"Repair cooldown" = 40
+			"Repair cooldown" = 300
 			#Enhanced AI: Villagers.Villager golem repair.Repair radius. How many blocks away villagers look for golems to repair. Can't go over 16, the range at which villagers see other entities.
 			# Default: 16
 			# Range: 1 ~ 16
-			"Repair radius" = 16
+			"Repair radius" = 12
 			#Enhanced AI: Villagers.Villager golem repair.Enemy check radius. Golems are not repaired if an enemy is within this many blocks of the villager or of the golem, even if not visible. Can't go over 13, otherwise enemies near the golem would be out of the villager's sensing range when it's repairing.
 			# Default: 10
 			# Range: 0 ~ 13
-			"Enemy check radius" = 10
+			"Enemy check radius" = 13
 			#Enhanced AI: Villagers.Villager golem repair.Repair activities. Villagers repair golems only while doing one of these activities. Adding activities like panic or rest makes them repair in situations this feature is meant to exclude.
 			"Repair activities" = ["minecraft:work", "minecraft:idle", "minecraft:meet"]
 			#Enhanced AI: Villagers.Villager golem repair.Repair player created golems. If true, golems built by players are repaired too
-			"Repair player created golems" = true
+			"Repair player created golems" = false
 			#Enhanced AI: Villagers.Villager golem repair.Golems seek repair. If true, badly damaged golems that aren't fighting walk to the closest villager able to repair them and wait there
 			"Golems seek repair" = true
 			#Enhanced AI: Villagers.Villager golem repair.Seek health threshold. Golems look for a villager to repair them only when their health is below this percentage of max health
 			# Default: 0.5
 			# Range: 0.0 ~ 1.0
-			"Seek health threshold" = 0.5
+			"Seek health threshold" = 0.35
 			#Enhanced AI: Villagers.Villager golem repair.Seek radius. How many blocks away golems look for a villager able to repair them
 			# Default: 24
 			# Range: > 1
-			"Seek radius" = 24
+			"Seek radius" = 16
 			#Enhanced AI: Villagers.Villager golem repair.Seek speed. Movement speed multiplier of golems walking to a villager
 			# Default: 0.8
 			# Range: 0.0 ~ 1.7976931348623157E308
@@ -10462,7 +10462,7 @@
 			#Enhanced AI: Phantoms.Grabbing phantoms.Chance. Chance for a phantom to be able to grab targets. Rolled when the phantom spawns.
 			# Default: 0.75
 			# Range: 0.0 ~ 1.0
-			Chance = 1.0
+			Chance = 0.30
 			#Enhanced AI: Phantoms.Grabbing phantoms.Slow falling duration. Ticks of Slow Falling given to the entities hit and released by the phantom. Set to 0 to disable.
 			# Default: 200
 			# Range: 0 ~ 6000
