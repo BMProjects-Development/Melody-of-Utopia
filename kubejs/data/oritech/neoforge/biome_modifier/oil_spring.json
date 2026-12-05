@@ -1,0 +1,6 @@
+{
+    "type": "neoforge:add_features",
+    "biomes": "#the_afterdark:afterdark_biomes",
+    "features": "oritech:oil_spring",
+    "step": "underground_ores"
+}
