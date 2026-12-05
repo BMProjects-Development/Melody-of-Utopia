@@ -4,11 +4,11 @@
     "initialSeconds": 600,
     "drainAmount": 1,
     "drainIntervalTicks": 20,
-    "emptyDamage": 4.0,
+    "emptyDamage": 2.0,
     "walking": {
       "enabled": true,
-      "count": 100,
-      "seconds": 15,
+      "count": 120,
+      "seconds": 10,
       "ids": []
     },
     "kills": {
@@ -36,16 +36,153 @@
       "enabled": false
     },
     "minecraft:the_nether": {
+      "initialSeconds": 540,
       "drainAmount": 3,
-      "drainIntervalTicks": 40
+      "drainIntervalTicks": 40,
+      "kills": {
+        "enabled": true,
+        "count": 5,
+        "seconds": 25,
+        "ids": [
+          "alexsmobs:crimson_mosquito",
+          "alexsmobs:straddler",
+          "endermanoverhaul:nether_wastes_enderman",
+          "minecraft:blaze"
+        ]
+      },
+      "mining": {
+        "enabled": true,
+        "count": 12,
+        "seconds": 24,
+        "ids": [
+          "minecraft:nether_quartz_ore",
+          "minecraft:nether_gold_ore"
+        ]
+      }
     },
     "minecraft:the_end": {
-      "drainIntervalTicks": 10
+      "drainIntervalTicks": 15,
+      "kills": {
+        "enabled": true,
+        "count": 4,
+        "seconds": 30,
+        "ids": [
+          "minecraft:enderman",
+          "endermanoverhaul:end_islands_enderman",
+          "alexsmobs:mimicube",
+          "minecraft:shulker"
+        ]
+      },
+      "mining": {
+        "enabled": true,
+        "count": 16,
+        "seconds": 20,
+        "ids": [
+          "oritech:endstone_platinum_ore"
+        ]
+      }
     },
     "undergarden:undergarden": {
-      "drainIntervalTicks": 16
+      "initialSeconds": 540,
+      "drainIntervalTicks": 16,
+      "kills": {
+        "enabled": true,
+        "count": 5,
+        "seconds": 30,
+        "ids": [
+          "undergarden:rotling",
+          "undergarden:rotwalker",
+          "undergarden:rotbelcher",
+          "undergarden:rotbeast"
+        ]
+      },
+      "mining": {
+        "enabled": true,
+        "count": 8,
+        "seconds": 24,
+        "ids": [
+          "undergarden:depthrock_cloggrum_ore",
+          "undergarden:shiverstone_cloggrum_ore",
+          "undergarden:shiverstone_froststeel_ore"
+        ]
+      }
     },
-    "eternal_starlight:starlight": {},
-    "the_afterdark:afterdark": {}
+    "eternal_starlight:starlight": {
+      "kills": {
+        "enabled": true,
+        "count": 5,
+        "seconds": 25,
+        "ids": [
+          "eternal_starlight:nightfall_spider",
+          "eternal_starlight:lonestar_skeleton",
+          "eternal_starlight:seeker",
+          "eternal_starlight:ectostone"
+        ]
+      },
+      "mining": {
+        "enabled": true,
+        "count": 10,
+        "seconds": 20,
+        "ids": [
+          "eternal_starlight:grimstone_deepsilver_ore",
+          "eternal_starlight:voidstone_deepsilver_ore",
+          "eternal_starlight:eternal_ice_deepsilver_ore",
+          "eternal_starlight:haze_ice_deepsilver_ore",
+          "eternal_starlight:nightfall_mud_deepsilver_ore",
+          "eternal_starlight:packed_nightfall_mud_deepsilver_ore",
+		  "eternal_starlight:voidstone_saltpeter_ore",
+		  "eternal_starlight:grimstone_saltpeter_ore",
+		  "eternal_starlight:grimstone_starlit_diamond_ore",
+		  "eternal_starlight:voidstone_starlit_diamond_ore",
+		  "eternal_starlight:thermal_springstone"
+        ]
+      }
+    },
+    "the_afterdark:afterdark": {
+      "initialSeconds": 480,
+      "walking": {
+        "count": 100,
+        "seconds": 15
+      },
+      "kills": {
+        "enabled": true,
+        "count": 6,
+        "seconds": 24,
+        "ids": [
+          "variantsandventures:thicket",
+          "variantsandventures:murk",
+          "variantsandventures:verdant",
+          "rottencreatures:burned",
+          "minecraft:zombie",
+          "minecraft:skeleton"
+        ]
+      },
+      "mining": {
+        "enabled": true,
+        "count": 12,
+        "seconds": 24,
+        "ids": [
+          "toxony:ancient_silver",
+          "minecraft:redstone_ore",
+          "minecraft:deepslate_redstone_ore",
+          "minecraft:lapis_ore",
+          "minecraft:deepslate_lapis_ore",
+          "geore:coal_cluster",
+          "geore:copper_cluster",
+          "geore:diamond_cluster",
+          "geore:emerald_cluster",
+          "geore:gold_cluster",
+          "geore:iron_cluster",
+          "geore:lapis_cluster",
+          "geore:lead_cluster",
+          "geore:nickel_cluster",
+          "geore:osmium_cluster",
+          "geore:quartz_cluster",
+          "geore:redstone_cluster",
+          "geore:silver_cluster",
+          "geore:tin_cluster"
+        ]
+      }
+    }
   }
 }
