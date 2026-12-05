@@ -494,18 +494,11 @@
 		{
 			dependencies: ["4B4EA0031414B02F"]
 			id: "299D7F9988EEAB1A"
-			tasks: [
-				{
-					id: "02576BE0C147F766"
-					item: { count: 1, id: "mou_tweaks:vessel" }
-					type: "item"
-				}
-				{
-					id: "6B222435FE5AAE9D"
-					item: { count: 1, id: "mou_tweaks:dimension_bar" }
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "6B222435FE5AAE9D"
+				item: { count: 1, id: "mou_tweaks:dimension_bar" }
+				type: "item"
+			}]
 			x: 43.5d
 			y: 0.0d
 		}
