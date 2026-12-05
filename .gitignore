@@ -61,7 +61,9 @@ hollowengine/.cache/
 config/biomeswevegone/world_generation.json
 config/biomeswevegone/world_generation.json
 /particular_cache
-/tools
+/tools/
+!/tools/structure-export/
 /docs
 /difficultyplus/zones/sp__________
 .ga2/gpu-lib/lwjgl-opencl-3.3.3.jar
+difficultyplus/zones/sp____________1_/eternal_starlight_starlight.bin
