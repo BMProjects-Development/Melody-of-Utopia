@@ -1,19 +1,19 @@
 ---
 navigation:
-  title: Усиление мобов
+  title: Stronger Mobs
   icon: "minecraft:zombie_head"
   parent: index.md
   position: 10
 ---
 
-# Усиление мобов
+# Stronger Mobs
 
-Мод <Color id="gold">**EnhancedAI**</Color> меняет поведение мобов. Среди тех, кто может звать подкрепление, иногда попадаются **главари**. Их можно узнать по знамени.
+<Color id="gold">**EnhancedAI**</Color> changes mob behavior. Some mobs that can call for reinforcements spawn as **leaders**. Look for their banners.
 
 ***
 
-## <Color id="green">Чем опасны главари</Color>
+## <Color id="green">Mob Leaders</Color>
 
-Главарь имеет **в четыре раза больше здоровья** и **10 дополнительных единиц брони**. Будьте готовы к подкреплению: главарь может вызвать его прямо во время боя.
+A leader has **four times as much health** and **10 extra armor points**. Be ready for reinforcements, which the leader can call in during the fight.
 
-В обычном мире на силу мобов также влияют [безумие](madness.md) и [случайные события](world_events.md).
+In the Overworld, [Madness](madness.md) and [random events](world_events.md) also affect how tough mobs are.

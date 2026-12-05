@@ -645,7 +645,7 @@
 			size: 1.0d
 			tasks: [{
 				id: "6AF09A200331B6BA"
-				item: { components: { "ftbfiltersystem:filter": "only_one(item(geore:coal_spyglass)item(geore:copper_spyglass)item(geore:diamond_spyglass)item(geore:emerald_spyglass)item(geore:gold_spyglass)item(geore:iron_spyglass)item(geore:lapis_spyglass)item(geore:quartz_spyglass)item(geore:redstone_spyglass)item(geore:ancient_debris_spyglass)item(geore:uraninite_spyglass)item(geore:lead_spyglass)item(geore:nickel_spyglass)item(geore:osmium_spyglass)item(geore:platinum_spyglass)item(geore:silver_spyglass)item(geore:tin_spyglass)item(geore:uranium_spyglass))", "minecraft:custom_name": "\"Подзорная труба\"" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				item: { components: { "ftbfiltersystem:filter": "only_one(item(geore:coal_spyglass)item(geore:copper_spyglass)item(geore:diamond_spyglass)item(geore:emerald_spyglass)item(geore:gold_spyglass)item(geore:iron_spyglass)item(geore:lapis_spyglass)item(geore:quartz_spyglass)item(geore:redstone_spyglass)item(geore:ancient_debris_spyglass)item(geore:uraninite_spyglass)item(geore:lead_spyglass)item(geore:nickel_spyglass)item(geore:osmium_spyglass)item(geore:platinum_spyglass)item(geore:silver_spyglass)item(geore:tin_spyglass)item(geore:uranium_spyglass))", "minecraft:custom_name": "{\"translate\":\"item.minecraft.spyglass\"}" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
 			x: 2.5d
@@ -676,7 +676,7 @@
 			id: "724BE515DC41BE32"
 			tasks: [{
 				id: "33637218DF9C3D1C"
-				item: { components: { "ftbfiltersystem:filter": "only_one(item(geore:redstone_tinted_glass)item(geore:aluminum_tinted_glass)item(geore:coal_tinted_glass)item(geore:lead_tinted_glass)item(geore:copper_tinted_glass)item(geore:nickel_tinted_glass)item(geore:diamond_tinted_glass)item(geore:osmium_tinted_glass)item(geore:emerald_tinted_glass)item(geore:platinum_tinted_glass)item(geore:gold_tinted_glass)item(geore:silver_tinted_glass)item(geore:iron_tinted_glass)item(geore:uraninite_tinted_glass)item(geore:tin_tinted_glass)item(geore:lapis_tinted_glass)item(geore:quartz_tinted_glass)item(geore:uranium_tinted_glass))", "minecraft:custom_name": "\"Тонированное стекло\"" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				item: { components: { "ftbfiltersystem:filter": "only_one(item(geore:redstone_tinted_glass)item(geore:aluminum_tinted_glass)item(geore:coal_tinted_glass)item(geore:lead_tinted_glass)item(geore:copper_tinted_glass)item(geore:nickel_tinted_glass)item(geore:diamond_tinted_glass)item(geore:osmium_tinted_glass)item(geore:emerald_tinted_glass)item(geore:platinum_tinted_glass)item(geore:gold_tinted_glass)item(geore:silver_tinted_glass)item(geore:iron_tinted_glass)item(geore:uraninite_tinted_glass)item(geore:tin_tinted_glass)item(geore:lapis_tinted_glass)item(geore:quartz_tinted_glass)item(geore:uranium_tinted_glass))", "minecraft:custom_name": "{\"translate\":\"block.minecraft.tinted_glass\"}" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
 			x: -3.0d

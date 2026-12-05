@@ -1,23 +1,23 @@
 ---
 navigation:
-  title: Внутриигровые гайды
+  title: In-Game Guides
   icon: "guideme:guide"
   parent: index.md
   position: 17
 ---
 
-# Внутриигровые гайды
+# In-Game Guides
 
-Если в подсказке предмета указано, что для него есть страница GuideMe, наведите на предмет и удерживайте <KeyBind id="key.guideme.guide" />. Откроется руководство с описанием механики.
+If an item's tooltip says it has a GuideME page, hover over the item and hold <KeyBind id="key.guideme.guide" /> to open the page and learn how the item works.
 
 ***
 
-## <Color id="green">Навигация по МоУ</Color>
+## <Color id="green">MoU Guide</Color>
 
-Оглавление [этого гайда](index.md) можно открыть командой `/guidemec open mou_guide:guide mou_guide:index.md`.
+To open the contents of [this guide](index.md), run `/guidemec open mou_guide:guide mou_guide:index.md`.
 
 ***
 
 ## <Color id="green">YTech</Color>
 
-Гайд YTech рассказывает про первые инструменты, способы крафта и примитивные печи. Чтобы открыть его оглавление, введите `/guidemec open ytech:guide ytech:index.md`.
+The YTech guide covers your first tools, crafting methods, and primitive smelters. To open its contents, run `/guidemec open ytech:guide ytech:index.md`.

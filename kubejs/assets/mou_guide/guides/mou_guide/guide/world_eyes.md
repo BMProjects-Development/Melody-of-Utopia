@@ -1,6 +1,6 @@
 ---
 navigation:
-  title: Мировые ока
+  title: World Eyes
   icon: "mou_tweaks:undergarden_world_eye"
   parent: index.md
   position: 5
@@ -17,9 +17,9 @@ item_ids:
   - mou_tweaks:infinite_end_world_eye
 ---
 
-# Мировые ока
+# World Eyes
 
-Мировые ока заменяют порталы для перехода между мирами. У каждого ока своё измерение.
+World Eyes take the place of portals for travel between worlds. Each eye leads to a specific dimension.
 
 <ItemGrid>
   <ItemIcon id="mou_tweaks:starlight_world_eye" />
@@ -31,15 +31,15 @@ item_ids:
 
 ***
 
-## <Color id="green">Как перейти и вернуться</Color>
+## <Color id="green">Traveling and Returning</Color>
 
-1. Используйте открытое око в любой точке обычного мира. Оно перенесёт вас в начальную зону нужного измерения и запомнит точку отправления.
-2. Для обратного перехода вернитесь к лагерю в радиус **50 блоков** и используйте то же око.
+1. Use an open World Eye anywhere in the Overworld. It takes you to the destination's starting area and remembers where you left from.
+2. To return, get within **50 blocks** of the camp and use the same eye.
 
-Если око закрыто, переход из текущей точки недоступен. Обычное око теряет **1 единицу прочности при возвращении**, а бесконечное можно использовать сколько угодно раз.
+If the eye is closed, you can't travel from your current location. A regular World Eye loses **1 durability when you return**. An Infinite World Eye can be used as often as you like.
 
 ***
 
-## <Color id="green">Как найти лагерь</Color>
+## <Color id="green">Finding the Camp</Color>
 
-Если вы заблудились в целевом мире, нажмите **Shift + ПКМ** с оком в руке. От сферы в лагере к вам пройдёт линия. Это стоит **15 секунд** [астральной энергии](astral_energy.md).
+If you get lost in the destination dimension, hold the eye and **Shift + right-click**. A line will lead from the sphere at camp to your location. This costs **15 seconds** of [Astral Energy](astral_energy.md).

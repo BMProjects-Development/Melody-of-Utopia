@@ -1,6 +1,6 @@
 ---
 navigation:
-  title: Безумие
+  title: Madness
   icon: "coolmadness:charm_of_melody"
   parent: index.md
   position: 9
@@ -8,20 +8,20 @@ item_ids:
   - coolmadness:charm_of_melody
 ---
 
-# Безумие
+# Madness
 
-Безумие меняет сложность в зависимости от ваших действий в обычном мире. Наденьте <ItemLink id="coolmadness:charm_of_melody" />, чтобы видеть текущий уровень.
+Madness changes the difficulty based on what you do in the Overworld. Equip the <ItemLink id="coolmadness:charm_of_melody" /> to see your current level.
 
 <ItemImage id="coolmadness:charm_of_melody" scale="2" />
 
 ***
 
-## <Color id="green">Что меняется с ростом безумия</Color>
+## <Color id="green">Effects of Madness</Color>
 
-У безумия **семь уровней**. По мере их роста мобы становятся сильнее, максимальное здоровье уменьшается, могут появляться отрицательные эффекты, а [случайные события](world_events.md) становятся вероятнее. В других измерениях безумие не действует.
+Madness has **seven levels**. At higher levels, mobs grow stronger, your maximum health drops, negative effects may appear, and [random events](world_events.md) become more likely. Madness only affects the Overworld.
 
 ***
 
-## <Color id="green">Как следить за уровнем</Color>
+## <Color id="green">Managing Madness</Color>
 
-На показатель влияют сражения, пропуски сна и питание. Хорошая еда помогает снизить безумие, но если постоянно есть одно и то же, блюдо постепенно теряет эффективность.
+Fighting, skipping sleep, and what you eat all affect Madness. Good food can lower it, but a dish gradually loses its effectiveness if you keep eating it.

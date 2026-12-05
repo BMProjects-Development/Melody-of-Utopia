@@ -1,6 +1,6 @@
 ---
 navigation:
-  title: Прокачка персонажа
+  title: Character Progression
   icon: "coolskills:skill_book"
   parent: index.md
   position: 3
@@ -9,20 +9,20 @@ item_ids:
   - coolskills:skill_orb
 ---
 
-# Прокачка персонажа
+# Character Progression
 
-За некоторые квесты вы получите <ItemLink id="coolskills:skill_orb" />. Используйте сферы, чтобы получить очки, и откройте <ItemLink id="coolskills:skill_book" />, чтобы потратить их на навыки.
-
-***
-
-## <Color id="green">Что открывает прокачка</Color>
-
-1. Сначала можно открыть доступ к [данжам Нотных печатей](dungeons.md).
-2. Затем становятся доступны навыки для путешествий в Eternal Starlight и The Afterdark. Для самого перехода понадобятся [мировые ока](world_eyes.md).
-3. После открытия обоих миров можно изучить навык добычи никелевой руды.
+Some quests reward you with a <ItemLink id="coolskills:skill_orb" />. Use the orbs to gain points, then open the <ItemLink id="coolskills:skill_book" /> to spend them on skills.
 
 ***
 
-## <Color id="green">Рецепт книги навыков</Color>
+## <Color id="green">What Skills Unlock</Color>
+
+1. First, you can unlock access to [Note Seal dungeons](dungeons.md).
+2. Next, you can learn the skills for traveling to Eternal Starlight and The Afterdark. You'll need the corresponding [World Eyes](world_eyes.md) to make the trip.
+3. Once both worlds are unlocked, you can learn to mine Nickel Ore.
+
+***
+
+## <Color id="green">Skill Book Recipe</Color>
 
 <RecipeFor id="coolskills:skill_book" />

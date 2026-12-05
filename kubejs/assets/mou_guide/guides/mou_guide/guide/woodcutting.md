@@ -1,6 +1,6 @@
 ---
 navigation:
-  title: Добыча дерева
+  title: Woodcutting
   icon: "minecraft:oak_log"
   parent: index.md
   position: 1
@@ -9,18 +9,18 @@ item_ids:
   - minecraft:stone_axe
 ---
 
-# Добыча дерева
+# Woodcutting
 
-Чтобы срубить дерево в <Color id="gold">**MoU**</Color>, нужен топор. Рукой сломать бревно не получится.
+You need an axe to chop down trees in <Color id="gold">**MoU**</Color>. Logs can't be broken by hand.
 
 ***
 
-## <Color id="green">Первый топор</Color>
+## <Color id="green">Your First Axe</Color>
 
-Для начала подойдёт <ItemLink id="minecraft:wooden_axe" />. Для него нужны **три куска коры и палка**. Раскладку можно посмотреть в JEI.
+Start with a <ItemLink id="minecraft:wooden_axe" />. You need **three pieces of bark and a stick**. See JEI for the recipe layout.
 
 <ItemImage id="minecraft:wooden_axe" scale="2" />
 
-Позже соедините каменную головку топора с палкой, чтобы получить <ItemLink id="minecraft:stone_axe" />.
+Later, attach a stone axe head to a stick to craft a <ItemLink id="minecraft:stone_axe" />.
 
-Когда запасётесь древесиной, загляните в раздел про [пенёк](stump.md).
+Once you have some wood, read the [Stump](stump.md) guide.

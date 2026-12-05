@@ -1,6 +1,6 @@
 ---
 navigation:
-  title: Пень
+  title: Tree Stump
   icon: "ytech:tree_stump"
   parent: index.md
   position: 3
@@ -14,27 +14,27 @@ item_ids:
   - ytech:bronze_saw
 ---
 
-# Пень
+# Tree Stump
 
-В данном руководстве расписана основная информация про <ItemLink id="ytech:tree_stump" /> из мода [YTech](index.md).
+This page covers the <ItemLink id="ytech:tree_stump" /> from [YTech](index.md).
 
 ***
 
-Пень необходим для создания досок, используя топор.
+Use an axe on the Tree Stump to turn logs into planks.
 
 <BlockImage id="ytech:tree_stump" scale="5" />
 
 ***
 
 <Column alignItems="center" fullWidth={true}>
-## <Color id="green">Создание досок</Color>
+## <Color id="green">Making Planks</Color>
   <ItemImage id="ytech:copper_saw" scale="2" />
 </Column>
 
-Доски можно получить **двумя способами**:
+There are **two ways** to make planks.
 
-1. Использовать пень и любой топор для получения 2-ух досок.
-2. Использовать любую пилу для получения 3 досок.
+1. Use a stump and any axe to make two planks.
+2. Use any saw to make three planks.
 
 <ItemGrid>
   <ItemIcon id="ytech:copper_saw" />

@@ -1,13 +1,13 @@
 ---
 navigation:
-  title: Навигация по МоУ
+  title: MoU Guide
   position: 0
   icon: "minecraft:recovery_compass"
 ---
 
-# Навигация по МоУ
+# MoU Guide
 
-<Color id="gold">**Melody of Utopia**</Color> начинается на островах, а дальше вас ждут путешествия по мирам, испытания Нотных печатей и большие машины. Открывайте разделы по мере прохождения, если хотите сохранить сюрпризы.
+Your adventure in <Color id="gold">**Melody of Utopia**</Color> starts on the islands and takes you to other worlds, through Note Seal trials, and on to multiblock machines. Read each section as you reach it if you'd like to avoid spoilers.
 
 ***
 
@@ -15,36 +15,36 @@ navigation:
 
 ***
 
-## <Color id="green">Начало развития</Color>
+## <Color id="green">Getting Started</Color>
 
-1. [Добыча дерева](woodcutting.md)
-2. [Пенёк](stump.md)
-3. [Прокачка персонажа](skills.md)
+1. [Woodcutting](woodcutting.md)
+2. [Stump](stump.md)
+3. [Character Progression](skills.md)
 
-## <Color id="green">Мир и путешествия</Color>
+## <Color id="green">World and Travel</Color>
 
-1. [Острова и структуры](world_generation.md)
-2. [Мировые ока](world_eyes.md)
-3. [Астральные путешествия](astral_energy.md)
-4. [Жеоды GeOre](geore.md)
+1. [Islands and Structures](world_generation.md)
+2. [World Eyes](world_eyes.md)
+3. [Astral Travel](astral_energy.md)
+4. [GeOre Geodes](geore.md)
 
-## <Color id="green">Испытания</Color>
+## <Color id="green">Challenges</Color>
 
-1. [Нотные печати и данжи](dungeons.md)
-2. [Безумие](madness.md)
-3. [Усиление мобов](mobs.md)
-4. [Случайные события](world_events.md)
+1. [Note Seals and Dungeons](dungeons.md)
+2. [Madness](madness.md)
+3. [Stronger Mobs](mobs.md)
+4. [Random Events](world_events.md)
 
-## <Color id="green">Ресурсы и награды</Color>
+## <Color id="green">Resources and Rewards</Color>
 
-1. [Метеорит](meteorite.md)
-2. [Мультиблочные механизмы](machines.md)
-3. [Планшет поручений](bounties.md)
-4. [Коллекции](collections.md)
+1. [Meteorite](meteorite.md)
+2. [Multiblock Machines](machines.md)
+3. [Bounty Tablet](bounties.md)
+4. [Collections](collections.md)
 
-## <Color id="green">Сюжет и интерфейс</Color>
+## <Color id="green">Story and Interface</Color>
 
-1. [Сюжет и подсказки](story.md)
-2. [Внутриигровые гайды](guides.md)
-3. [Шейдеры в квестах](quest_shaders.md)
-4. [Сапёр](minesweeper.md)
+1. [Story and Hints](story.md)
+2. [In-Game Guides](guides.md)
+3. [Quest Screen Shaders](quest_shaders.md)
+4. [Minesweeper](minesweeper.md)

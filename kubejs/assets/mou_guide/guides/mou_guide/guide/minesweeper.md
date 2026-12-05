@@ -1,21 +1,21 @@
 ---
 navigation:
-  title: Сапёр
+  title: Minesweeper
   icon: "minecraft:tnt"
   parent: index.md
   position: 19
 ---
 
-# Сапёр
+# Minesweeper
 
-Нажмите **Esc** и выберите кнопку с динамитом в меню паузы, чтобы сыграть в «Сапёра».
+Press **Esc** and select the TNT button in the pause menu to play Minesweeper.
 
 ***
 
-## <Color id="green">Управление</Color>
+## <Color id="green">Controls</Color>
 
-- **ЛКМ** открывает клетку. Число показывает, сколько мин в соседних клетках.
-- **ПКМ** ставит или снимает флаг.
-- **Колесо мыши** меняет масштаб, а перетаскивание средней кнопкой двигает поле.
+- **Left-click** to reveal a tile. The number tells you how many adjacent tiles contain mines.
+- **Right-click** to place or remove a flag.
+- **Scroll** to zoom. Hold the middle mouse button and drag to move the board.
 
-В настройках мини-игры можно задать размер поля и количество мин.
+In the minigame settings, you can change the board size and the number of mines.

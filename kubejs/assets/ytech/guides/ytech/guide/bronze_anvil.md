@@ -1,6 +1,6 @@
 ---
 navigation:
-  title: Бронзовая наковальня
+  title: Bronze Anvil
   icon: "ytech:bronze_anvil"
   parent: index.md
   position: 7
@@ -15,43 +15,43 @@ item_ids:
   - mou_tweaks:dirty_iron_ingot
 ---
 
-# Бронзовая наковальня
+# Bronze Anvil
 
-В данном руководстве расписана основная информация про <ItemLink id="ytech:bronze_anvil" /> из мода [YTech](index.md).
+This page covers the <ItemLink id="ytech:bronze_anvil" /> from [YTech](index.md).
 
 ***
 
-Для создания пластин на <ItemLink id="ytech:bronze_anvil" /> необходимо положить слиток на наковальню и затем несколько раз нажать ПКМ, используя любой молот.
+To make a plate, place an ingot on the <ItemLink id="ytech:bronze_anvil" /> and right-click it several times with any hammer.
 
 <BlockImage id="ytech:bronze_anvil" scale="5" />
 
 ***
 
-## <Color id="green">Грязный железный слиток</Color>
+## <Color id="green">Dirty Iron Ingot</Color>
 
-Основная задача <ItemLink id="ytech:bronze_anvil" /> в создании <ItemLink id="mou_tweaks:dirty_iron_ingot" />.
+Use the <ItemLink id="ytech:bronze_anvil" /> to make a <ItemLink id="mou_tweaks:dirty_iron_ingot" />.
 
 ![Image](assets/image/dirty_iron_ingot_recipe_example.png)
 
 ***
 
-## <Color id="green">Удвоение пластин</Color>
+## <Color id="green">Doubling Your Plate Yield</Color>
 
-Вторичная, но не менее важная, задача <ItemLink id="ytech:bronze_anvil" /> - удвоение всех пластин. 
+A <ItemLink id="ytech:bronze_anvil" /> also doubles the number of plates you can make from your ingots.
 
-С помощью молотов вы создаете 1 пластину из 2 слитков, когда как на наковальне 1 пластина из 1 слитка. Выгодно!
+Crafting with a hammer alone takes two ingots per plate. With the anvil, each ingot yields a plate.
 
 ***
 
 <Column alignItems="center" fullWidth={true}>
-  ## <Color id="green">Создание пластин</Color>
+  ## <Color id="green">Making Plates</Color>
   <ItemImage id="ytech:stone_hammer" scale="2" />
 </Column>
 
-Пластины можно создать **двумя способами**:
+There are **two ways** to make plates.
 
-1. С помощью любого молота и 2-ух слитков.
-2. С помощью бронзовой наковальни, любого молота и 1 слитка.
+1. Craft one plate with any hammer and two ingots.
+2. Use a Bronze Anvil, any hammer, and one ingot to make one plate.
 
 <ItemGrid>
   <ItemIcon id="ytech:copper_plate" />

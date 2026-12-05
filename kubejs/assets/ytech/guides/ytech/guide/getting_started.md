@@ -1,6 +1,6 @@
 ---
 navigation:
-  title: Начало развития
+  title: Getting Started
   icon: "ytech:sharp_flint"
   parent: index.md
   position: 1
@@ -8,19 +8,19 @@ item_ids:
   - ytech:sharp_flint
 ---
 
-# Начало развития
+# Getting Started
 
-В данном руководстве расписаны основные начальные элементы мода [YTech](index.md).
+This page covers the first steps in [YTech](index.md).
 
 ***
 
-## <Color id="green">Первый инструмент</Color>
+## <Color id="green">Your First Tool</Color>
 
-Для начала вам необходимо создать <ItemLink id="ytech:sharp_flint" />.
+Start by making a <ItemLink id="ytech:sharp_flint" />.
 
 <ItemImage id="ytech:sharp_flint" scale="2" />
 
-Необходимо всего-то кликнуть по любому камню, держа в руке <ItemLink id="minecraft:flint" />.
+Right-click a stone block while holding <ItemLink id="minecraft:flint" />.
 
 
 

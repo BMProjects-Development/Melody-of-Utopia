@@ -1,6 +1,6 @@
 ---
 navigation:
-  title: Метеорит
+  title: Meteorite
   icon: "mou_tweaks:modularium_ore"
   parent: index.md
   position: 12
@@ -10,15 +10,15 @@ item_ids:
   - mou_tweaks:meteorite_preview
 ---
 
-# Метеорит
+# Meteorite
 
-Чтобы добыть <ItemLink id="mou_tweaks:raw_modularium" /> для [мультиблочных механизмов](machines.md), призовите метеорит ритуалом из <Color id="gold">**Roots**</Color>.
+To obtain <ItemLink id="mou_tweaks:raw_modularium" /> for [multiblock machines](machines.md), summon a meteorite using a ritual from <Color id="gold">**Roots**</Color>.
 
 ***
 
-## <Color id="green">Ритуал вызова</Color>
+## <Color id="green">Summoning the Meteorite</Color>
 
-Подготовьте ингредиенты и откройте рецепт «Вызов метеорита» в JEI. Проводите ритуал на открытом месте подальше от базы. Если заметите красный круг в месте падения, выйдите за его границу.
+Gather the ingredients and look up the **Meteorite Call** ritual in JEI. Perform the ritual in an open area away from your base. If a red circle appears at the impact site, step outside it.
 
 <ItemGrid>
   <ItemIcon id="eternal_starlight:thermal_springstone_ingot" />
@@ -30,8 +30,8 @@ item_ids:
 
 ***
 
-## <Color id="green">После падения</Color>
+## <Color id="green">After Impact</Color>
 
-Размер и скорость метеорита меняются от вызова к вызову. Даже при неудачном ритуале может упасть осколок. Когда метеорит упадёт, осмотрите место удара и добудьте <ItemLink id="mou_tweaks:modularium_ore" />.
+The meteorite's size and speed vary with each summoning. A fragment may fall even if the ritual fails. After impact, search the site and mine the <ItemLink id="mou_tweaks:modularium_ore" />.
 
 <BlockImage id="mou_tweaks:modularium_ore" scale="4" />

@@ -1,6 +1,6 @@
 ---
 navigation:
-  title: Астральные путешествия
+  title: Astral Travel
   icon: "mou_tweaks:dimension_bar"
   parent: index.md
   position: 6
@@ -8,30 +8,30 @@ item_ids:
   - mou_tweaks:dimension_bar
 ---
 
-# Астральные путешествия
+# Astral Travel
 
-При переходе через [мировое око](world_eyes.md) запас астральной энергии пополняется. Энергия расходуется за пределами начальной зоны измерения. Когда запас иссякает, вы начинаете получать урон.
+Traveling through a [World Eye](world_eyes.md) refills your Astral Energy. You spend energy outside the dimension's starting area. When you run out, you start taking damage.
 
 ***
 
-## <Color id="green">Начальный запас и расход</Color>
+## <Color id="green">Starting Energy and Drain Rates</Color>
 
-| Измерение | Запас при входе, с | Скорость расхода |
+| Dimension | Energy on Arrival (s) | Drain Rate |
 | --- | --- | --- |
 | Eternal Starlight | 600 | ×1 |
 | The Afterdark | 480 | ×1 |
-| The Undergarden | 540 | ×1,25 |
-| Ад | 540 | ×1,5 |
-| Край | 600 | ×1,33 |
+| The Undergarden | 540 | ×1.25 |
+| The Nether | 540 | ×1.5 |
+| The End | 600 | ×1.33 |
 
-В обычном мире и в [данжах Нотных печатей](dungeons.md) астральная энергия не расходуется.
+Astral Energy does not drain in the Overworld or in [Note Seal dungeons](dungeons.md).
 
 ***
 
-## <Color id="green">Как восстановить запас</Color>
+## <Color id="green">Restoring Energy</Color>
 
-- Выпейте <ItemLink id="mou_tweaks:dimension_bar" />, чтобы вернуть **60 секунд** энергии. Сосуд можно найти в данжах и различных структурах.
-- В большинстве миров за каждые **120 пройденных блоков** восстанавливается **10 секунд**. В The Afterdark за **100 блоков** возвращается **15 секунд**.
-- Во время вылазки запас также пополняют добыча определённых местных руд и победы над определёнными мобами. Список целей и награды зависят от измерения.
+- Drink from an <ItemLink id="mou_tweaks:dimension_bar" /> to restore **60 seconds** of energy. You can find Astral Vessels in dungeons and other structures.
+- In most worlds, traveling **120 blocks** restores **10 seconds**. In The Afterdark, traveling **100 blocks** restores **15 seconds**.
+- Mining certain local ores and defeating certain mobs also restore energy during an expedition. The targets and rewards vary by dimension.
 
 <ItemImage id="mou_tweaks:dimension_bar" scale="2" />

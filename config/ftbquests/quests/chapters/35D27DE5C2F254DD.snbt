@@ -2015,7 +2015,7 @@
 				item: { count: 1, id: "ytech:twine_mesh" }
 				type: "item"
 			}]
-			x: 5.0d
+			x: 5.5d
 			y: 3.0d
 		}
 		{
@@ -2169,7 +2169,7 @@
 				item: { count: 1, id: "minecraft:clay" }
 				type: "item"
 			}]
-			x: 6.0d
+			x: 5.5d
 			y: 4.5d
 		}
 		{

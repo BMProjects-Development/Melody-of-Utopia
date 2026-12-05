@@ -7,7 +7,7 @@ navigation:
 
 # YTech
 
-<Color id="gold">**YTech**</Color> - мод про примитивное развитие, поэтому в начале игры вы будете часто сталкиваться с его интересными механиками.
+<Color id="gold">**YTech**</Color> adds primitive technology you'll use throughout the early game.
 
 ***
 
@@ -15,12 +15,12 @@ navigation:
 
 ***
 
-## <Color id="green">Основные механики</Color>
+## <Color id="green">Core Mechanics</Color>
 
-1. [Начало развития](getting_started.md)
-2. [Новый способ создания](crafting_workspace.md)
-3. [Пень](tree_stump.md)
-4. [Примитивная печь](primitive_smelter.md)
-5. [Гончарный круг](potters_wheel.md)
-6. [Примитивная плавильня](primitive_alloy_smelter.md)
-7. [Бронзовая наковальня](bronze_anvil.md)
+1. [Getting Started](getting_started.md)
+2. [Crafting Workspace](crafting_workspace.md)
+3. [Tree Stump](tree_stump.md)
+4. [Primitive Smelter](primitive_smelter.md)
+5. [Potter's Wheel](potters_wheel.md)
+6. [Primitive Alloy Smelter](primitive_alloy_smelter.md)
+7. [Bronze Anvil](bronze_anvil.md)

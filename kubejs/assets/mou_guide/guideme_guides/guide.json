@@ -1,8 +1,8 @@
 {
-  "default_language": "ru_ru",
+  "default_language": "en_us",
   "item_settings": {
     "display_name": {
-      "text": "Навигация по МоУ"
+      "translate": "guide.mou.mou_guide"
     }
   }
 }

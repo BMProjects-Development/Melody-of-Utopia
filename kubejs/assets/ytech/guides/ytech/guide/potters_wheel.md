@@ -1,6 +1,6 @@
 ---
 navigation:
-  title: Гончарный круг
+  title: Potter's Wheel
   icon: "ytech:potters_wheel"
   parent: index.md
   position: 5
@@ -12,19 +12,19 @@ item_ids:
   - ytech:unfired_flower_pot
 ---
 
-# Гончарный круг
+# Potter's Wheel
 
-В данном руководстве расписана основная информация про <ItemLink id="ytech:potters_wheel" /> из мода [YTech](index.md).
+This page covers the <ItemLink id="ytech:potters_wheel" /> from [YTech](index.md).
 
 ***
 
-Гончарный круг необходим для создания нескольких предметов из глины.
+Use the Potter's Wheel to shape clay into different items.
 
 <BlockImage id="ytech:potters_wheel" scale="5" />
 
 ***
 
-## <Color id="green">Предметы, создаваемые на гончарном круге</Color>
+## <Color id="green">Items Made on the Potter's Wheel</Color>
 
 <ItemGrid>
   <ItemIcon id="ytech:unfired_clay_bucket" />
@@ -33,4 +33,4 @@ item_ids:
   <ItemIcon id="ytech:unfired_flower_pot" />
 </ItemGrid>
 
-Для переплавки необходимо использовать [Примитивную плавильню](primitive_smelter.md).
+Fire the clay items in a [Primitive Smelter](primitive_smelter.md).

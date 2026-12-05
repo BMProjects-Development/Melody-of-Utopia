@@ -1,17 +1,17 @@
 ---
 navigation:
-  title: Сюжет и подсказки
+  title: Story and Hints
   icon: "chipped:alchemy_book"
   parent: index.md
   position: 16
 ---
 
-# Сюжет и подсказки
+# Story and Hints
 
-История <Color id="gold">**MoU**</Color> раскрывается в описаниях квестов. Читайте записи персонажей по мере прохождения: в них встречаются подсказки о мире и о следующих шагах.
+The story of <Color id="gold">**MoU**</Color> unfolds in the quest descriptions. Read the characters' journal entries as you progress to find clues about the world and what to do next.
 
 ***
 
-## <Color id="green">Советы от персонажей</Color>
+## <Color id="green">Tips from Characters</Color>
 
-Всплывающие подсказки могут появляться в разных ситуациях и измерениях. Смотрите на подпись, чтобы узнать, кто даёт совет. Среди подсказок спрятаны пасхалки.
+Tips can pop up in different situations and dimensions. Check the signature to see who's giving the advice. Keep an eye out for Easter eggs in the tips.

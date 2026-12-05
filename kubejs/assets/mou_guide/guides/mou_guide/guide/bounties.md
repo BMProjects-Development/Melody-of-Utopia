@@ -1,6 +1,6 @@
 ---
 navigation:
-  title: Планшет поручений
+  title: Bounty Tablet
   icon: "mou_tweaks:bounty_tablet"
   parent: index.md
   position: 14
@@ -8,22 +8,22 @@ item_ids:
   - mou_tweaks:bounty_tablet
 ---
 
-# Планшет поручений
+# Bounty Tablet
 
-Откройте <ItemLink id="mou_tweaks:bounty_tablet" /> и выберите поручение. В задании указаны цель и награда.
-
-***
-
-## <Color id="green">Виды поручений</Color>
-
-- **Сбор ресурсов**. Например, для бронзовой мастерской нужно собрать восемь бронзовых пластин.
-- **Охота**. Для одного из поручений нужно победить четырёх крокодилов.
-- **Исследование**. Можно взять задание на посещение прерии.
-
-Когда выполните условие, снова откройте планшет за наградой.
+Open the <ItemLink id="mou_tweaks:bounty_tablet" /> and choose a bounty. Each bounty shows its objective and reward.
 
 ***
 
-## <Color id="green">Рецепт</Color>
+## <Color id="green">Types of Bounties</Color>
+
+- **Gathering**. For example, the bronze workshop bounty asks you to collect eight Bronze Plates.
+- **Hunting**. One bounty asks you to defeat four crocodiles.
+- **Exploration**. One bounty sends you to a prairie.
+
+Once you complete the objective, reopen the tablet to claim your reward.
+
+***
+
+## <Color id="green">Recipe</Color>
 
 <RecipeFor id="mou_tweaks:bounty_tablet" />

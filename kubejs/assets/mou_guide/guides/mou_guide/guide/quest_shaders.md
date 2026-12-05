@@ -1,11 +1,11 @@
 ---
 navigation:
-  title: Шейдеры в квестах
+  title: Quest Screen Shaders
   icon: "ftbquests:book"
   parent: index.md
   position: 18
 ---
 
-# Шейдеры в квестах
+# Quest Screen Shaders
 
-У экрана квестов есть анимированный фон. Чтобы его включить, откройте настройки командой `/certain-questing-additions config` и включите параметр **«Шейдер для фона экрана квестов»**.
+The quest screen has an animated background. To enable it, run `/certain-questing-additions config` and turn on **“Shader background for quest screen”**.

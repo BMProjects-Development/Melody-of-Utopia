@@ -1,6 +1,6 @@
 ---
 navigation:
-  title: Мультиблочные механизмы
+  title: Multiblock Machines
   icon: "modular_machinery_reborn:controller"
   parent: index.md
   position: 13
@@ -9,15 +9,15 @@ item_ids:
   - modular_machinery_reborn:modularium
 ---
 
-# Мультиблочные механизмы
+# Multiblock Machines
 
-Мультиблочные механизмы собираются из корпусов, контроллера и портов. Для контроллера плавильни нужен <ItemLink id="modular_machinery_reborn:modularium" />. Сырьё для него добывается из [метеорита](meteorite.md).
+Multiblock machines are built from casings, a controller, and ports. The Smelter Controller requires <ItemLink id="modular_machinery_reborn:modularium" />. Its raw material comes from a [meteorite](meteorite.md).
 
 ***
 
-## <Color id="green">Плавильня</Color>
+## <Color id="green">Smelter</Color>
 
-В плавильне железо и уголь превращаются в сталь с помощью лавы. Железо и уголь кладутся во входной порт, лава подаётся через жидкостный вход, а сталь забирается из выходного порта.
+The Smelter uses lava to turn iron and coal into steel. Put the iron and coal into the Item Input Bus, feed lava into the Fluid Input Hatch, and collect the steel from the Item Output Bus.
 
 <ItemGrid>
   <ItemIcon id="minecraft:iron_ingot" />
@@ -28,9 +28,9 @@ item_ids:
 
 ***
 
-## <Color id="green">Структура плавильни</Color>
+## <Color id="green">Smelter Structure</Color>
 
-Понадобятся **9 обычных корпусов**, **4 корпуса топки**, малые входной и выходной порты для предметов, жидкостный вход и контроллер **Smelter**.
+You need **9 Machine Casings**, **4 Firebox Casings**, a Small Item Input Bus, a Small Item Output Bus, a Fluid Input Hatch, and a **Smelter Controller**.
 
 <GameScene zoom="3" interactive={true}>
   <Block id="modular_machinery_reborn:casing_plain" x="0" y="0" z="0" />

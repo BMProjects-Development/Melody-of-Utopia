@@ -1,6 +1,6 @@
 ---
 navigation:
-  title: Примитивная печь
+  title: Primitive Smelter
   icon: "ytech:primitive_smelter"
   parent: index.md
   position: 4
@@ -19,30 +19,30 @@ item_ids:
   - ytech:hammer_head_clay_mold
 ---
 
-# Примитивная печь
+# Primitive Smelter
 
-В данном руководстве расписана основная информация про <ItemLink id="ytech:primitive_smelter" /> из мода [YTech](index.md).
+This page covers the <ItemLink id="ytech:primitive_smelter" /> from [YTech](index.md).
 
 ***
 
-Примитивная печь необходима для выплавки некоторых предметов в начале игры. 
+Use the Primitive Smelter for early-game smelting recipes.
 
 <BlockImage id="ytech:primitive_smelter" scale="5" />
 
 ***
 
-## <Color id="green">Кирпичный дымоход</Color>
+## <Color id="green">Brick Chimney</Color>
 
-Примитивная печь имеет механику температуры. Изначальная максимальная температура печи - 900 градусов, но её можно увеличить. 
+The Primitive Smelter starts with a maximum temperature of 900°C. You can raise it by adding chimneys.
 
-Каждый <ItemLink id="ytech:brick_chimney" />, поставленный сверху печи, добавляет +50 градусов к максимальной температуре печи. Максимальное число дымоходов - 4 штуки. 
+Each <ItemLink id="ytech:brick_chimney" /> stacked on top raises the maximum temperature by 50°C. You can use up to four chimneys.
 
 <BlockImage id="ytech:brick_chimney" scale="5" />
 
 ***
 
 <Column alignItems="center" fullWidth={true}>
-## <Color id="green">Структура примитивной печи</Color>
+## <Color id="green">Primitive Smelter Structure</Color>
 
 <GameScene zoom="3" interactive={true}>
     <ImportStructure src="assets/nbt/primitive_smelter.nbt" />
@@ -51,13 +51,13 @@ item_ids:
 
 ***
 
-## <Color id="green">Шаблоны для литья</Color>
+## <Color id="green">Casting Molds</Color>
 
-Для части рецептов в примитивной печи необходимы специальные шаблоны, которые нужно положить в специальный нижний слот печи. 
+Some Primitive Smelter recipes require a mold. Put it in the bottom slot.
 
-Существует 2 вида шаблонов:
+There are two types of molds.
 
-1. **Шаблоны из песка**
+1. **Sand Molds**
 
 <ItemGrid>
   <ItemIcon id="ytech:ingot_sand_mold" />
@@ -67,7 +67,7 @@ item_ids:
   <ItemIcon id="ytech:hammer_head_sand_mold" />
 </ItemGrid>
 
-2. **Шаблоны из глины**
+2. **Clay Molds**
 
 <ItemGrid>
   <ItemIcon id="ytech:ingot_clay_mold" />
@@ -77,4 +77,4 @@ item_ids:
   <ItemIcon id="ytech:hammer_head_clay_mold" />
 </ItemGrid>
 
-*P.S. В данной сборке отключены все шаблоны, кроме шаблона слитка из песка. По мере игры вам будут открыты формы для литья из мода <Color id="gold">**Prodictive Metalworks**</Color>!*
+*The Ingot Sand Mold is the only one of these molds enabled in this modpack. You'll unlock casting molds from <Color id="gold">**Productive Metalworks**</Color> as you progress.*

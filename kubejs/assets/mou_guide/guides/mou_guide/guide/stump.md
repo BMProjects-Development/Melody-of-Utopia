@@ -1,6 +1,6 @@
 ---
 navigation:
-  title: Пенёк
+  title: Stump
   icon: "coolworktables:stump"
   parent: index.md
   position: 2
@@ -9,30 +9,30 @@ item_ids:
   - coolworktables:primitive_hammer
 ---
 
-# Пенёк
+# Stump
 
-На <ItemLink id="coolworktables:stump" /> можно создавать предметы по рецептам примитивного верстака.
+Use the <ItemLink id="coolworktables:stump" /> to craft primitive worktable recipes.
 
 <BlockImage id="coolworktables:stump" scale="5" />
 
 ***
 
-## <Color id="green">Как создавать предметы</Color>
+## <Color id="green">Crafting on a Stump</Color>
 
-1. Откройте нужный рецепт в JEI.
-2. Разложите ингредиенты по схеме прямо на пеньке.
-3. Возьмите <ItemLink id="coolworktables:primitive_hammer" /> и несколько раз нажмите ПКМ по пеньку.
+1. Look up the recipe in JEI.
+2. Arrange the ingredients directly on the stump as shown in the recipe.
+3. Equip a <ItemLink id="coolworktables:primitive_hammer" /> and right-click the stump several times.
 
-В пеньке также можно хранить **один стак** предметов.
-
-***
-
-## <Color id="green">Как сделать пенёк</Color>
-
-Соберите рецепт пенька из брёвен и досок в **пространстве для крафта YTech**. В JEI можно посмотреть раскладку по слоям. Когда всё будет на месте, нажмите ПКМ топором по заготовке.
+The stump can also store **one stack** of items.
 
 ***
 
-## <Color id="green">Рецепт примитивного молота</Color>
+## <Color id="green">Making a Stump</Color>
+
+Arrange the logs and planks for the Stump recipe in the **YTech Crafting Workspace**. JEI shows the layout one layer at a time. When everything is in place, right-click the assembly with an axe.
+
+***
+
+## <Color id="green">Primitive Hammer Recipe</Color>
 
 <RecipeFor id="coolworktables:primitive_hammer" />
