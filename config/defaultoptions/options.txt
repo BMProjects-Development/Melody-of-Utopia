@@ -48,7 +48,7 @@ mouseSensitivity:0.5
 damageTiltStrength:1.0
 highContrast:false
 narratorHotkey:true
-resourcePacks:["vanilla","fabric","mod_resources","moonlight:merged_pack","file/BMP_Translations_1.21.1.zip","file/Melody of Utopia Textures.zip"]
+resourcePacks:["vanilla","fabric","mod_resources","moonlight:merged_pack","file/BMP_Translations_1.21.1_v1.2.4.zip","file/Melody of Utopia Textures.zip"]
 incompatibleResourcePacks:[]
 lastServer:
 lang:ru_ru
