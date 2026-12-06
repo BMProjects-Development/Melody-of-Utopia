@@ -75,15 +75,13 @@
 		{
 			dependencies: ["67A39D30E69F5A1B"]
 			id: "7D911ED39C4CE0E2"
-			rewards: [
-				{
-					auto: "invisible"
-					command: "/tellraw @a {\"translate\":\"quest.mou.credits\",\"color\":\"white\",\"with\":[{\"text\":\"BMProjects\",\"color\":\"green\",\"underlined\":true,\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://t.me/BMProjects\"}},{\"text\":\"Saudade Studio\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://t.me/saudade_studio\"}}]}"
-					id: "2E6AE7FDF7B28580"
-					permission_level: 4
-					type: "command"
-				}
-			]
+			rewards: [{
+				auto: "invisible"
+				command: "/tellraw @a {\"translate\":\"quest.mou.credits\",\"color\":\"white\",\"with\":[{\"text\":\"BMProjects\",\"color\":\"green\",\"underlined\":true,\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://t.me/BMProjects\"}},{\"text\":\"Saudade Studio\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://t.me/saudade_studio\"}}]}"
+				id: "2E6AE7FDF7B28580"
+				permission_level: 4
+				type: "command"
+			}]
 			tasks: [{
 				id: "56D57D114A91CACA"
 				type: "checkmark"
