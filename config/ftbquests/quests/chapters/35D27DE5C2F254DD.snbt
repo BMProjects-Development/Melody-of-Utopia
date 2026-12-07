@@ -1652,13 +1652,6 @@
 		{
 			dependencies: ["0A40F39FA68CB9C5"]
 			id: "7FB227245ACAC0D2"
-			rewards: [{
-				auto: "invisible"
-				command: "/astages add @p iron_unlocked"
-				id: "48EBACD795151259"
-				permission_level: 4
-				type: "command"
-			}]
 			tasks: [
 				{
 					id: "18E00029DA20BF49"

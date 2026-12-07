@@ -10,19 +10,19 @@
   },
   "pattern": {
     "bottom": [
+      " A ",
       "AAA",
-      "AAA",
-      "AAA"
+      " A "
     ],
     "middle": [
-      "AAA",
+      " A ",
       "A A",
-      "A A"
+      "   "
     ],
     "top": [
+      " B ",
       "BBB",
-      "BBB",
-      "BBB"
+      " B "
     ]
   },
   "result": {

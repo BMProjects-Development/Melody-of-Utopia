@@ -5,7 +5,7 @@ enableFallbackMeleeAnimations = true
 #Ticks between a fallback melee attack starting and dealing damage. This applies to empty hands and held items without Better Combat attack attributes, such as shovels, hoes, and pickaxes. Set to 0 for vanilla instant damage.
 # Default: 6
 # Range: 0 ~ 40
-emptyHandedAttackDelayTicks = 6
+emptyHandedAttackDelayTicks = 8
 #Require line of sight for every target caught in an attack arc.
 requireLineOfSight = true
 #Allow a mob's attack arc to hit entities on its side: teammates, other hostile monsters when the attacker is hostile, and mobs of the same type. The mob's actual target is always hit.
@@ -13,7 +13,7 @@ allowFriendlyFire = false
 #Maximum number of living entities one mob swing may hit.
 # Default: 8
 # Range: 1 ~ 64
-maxTargets = 8
+maxTargets = 4
 #How much of the selected Better Combat attack range is used by the AI reach check. The original 1.20.1 mod used 1.0; the separate start delay lets the mob close distance before the visible swing begins.
 # Default: 1.0
 # Range: 0.25 ~ 1.0
@@ -35,15 +35,15 @@ trackTargetDuringWindup = false
 #Fastest allowed attack interval, in ticks. Prevents extreme attack-speed values from creating hit spam.
 # Default: 5
 # Range: 1 ~ 40
-minimumAttackIntervalTicks = 5
+minimumAttackIntervalTicks = 8
 #Ticks without starting another attack before the mob returns to the first combo animation.
 # Default: 30
 # Range: 1 ~ 400
-comboResetTicks = 30
+comboResetTicks = 40
 #Amount added to Better Combat's own upswing multiplier for mob attacks. This matches the original 1.20.1 Better Mob Combat behavior: 0.0 uses Better Combat's normal timing, while positive values make the telegraphed upswing longer.
 # Default: 0.15
 # Range: 0.0 ~ 0.8
-additionalUpswingMultiplier = 0.15
+additionalUpswingMultiplier = 0.2
 #Entity types that keep vanilla combat and vanilla animations entirely.
 #Accepts entity type ids, entity type tags (tags are prefixed with '#'), and namespace wildcards.
 #A bare id is assumed to be in the 'minecraft' namespace, so "warden" and

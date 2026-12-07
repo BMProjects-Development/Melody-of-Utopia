@@ -7,14 +7,14 @@
   },
   "pattern": {
     "bottom": [
+      " A ",
       "AAA",
-      "AAA",
-      "AAA"
+      " A "
     ],
     "middle": [
-      "AAA",
+      " A ",
       "A A",
-      "AAA"
+      " A "
     ],
     "top": [
       "   ",

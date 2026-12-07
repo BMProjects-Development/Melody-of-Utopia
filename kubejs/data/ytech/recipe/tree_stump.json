@@ -1,0 +1,35 @@
+{
+  "type": "ytech:workspace_crafting",
+  "key": {
+    "C": {
+      "tag": "minecraft:logs"
+    },
+    "S": {
+      "tag": "c:cobblestones/normal"
+    }
+  },
+  "pattern": {
+    "bottom": [
+      "SSS",
+      "SSS",
+      "SSS"
+    ],
+    "middle": [
+      " C ",
+      "CCC",
+      " C "
+    ],
+    "top": [
+      " C ",
+      "CCC",
+      " C "
+    ]
+  },
+  "result": {
+    "count": 1,
+    "id": "ytech:tree_stump"
+  },
+  "tool": {
+    "tag": "minecraft:axes"
+  }
+}

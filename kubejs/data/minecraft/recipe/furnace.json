@@ -15,14 +15,14 @@
       "AAA"
     ],
     "middle": [
-      "AAA",
+      " A ",
       "ABA",
-      "AAA"
+      " A "
     ],
     "top": [
-      "AAA",
-      "AAA",
-      "AAA"
+      " A ",
+      "A A",
+      " A "
     ]
   },
   "result": {
