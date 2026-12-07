@@ -1,0 +1,20 @@
+{
+  "type": "ytech:remaining_shapeless_crafting",
+  "ingredients": [
+    [
+      {
+        "item": "beachparty:stripped_palm_log"
+      },
+      {
+        "item": "beachparty:stripped_palm_wood"
+      }
+    ],
+    {
+      "tag": "c:saws"
+    }
+  ],
+  "result": {
+    "count": 3,
+    "id": "beachparty:palm_planks"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "ytech:chopping",
+  "hitCount": 3,
+  "ingredient": [
+    {
+      "item": "arts_and_crafts:stripped_cork_log"
+    },
+    {
+      "item": "arts_and_crafts:stripped_cork_wood"
+    }
+  ],
+  "result": {
+    "count": 2,
+    "id": "arts_and_crafts:cork_planks"
+  },
+  "tool": {
+    "tag": "minecraft:axes"
+  }
+}

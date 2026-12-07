@@ -1,0 +1,25 @@
+{
+  "type": "ytech:remaining_shapeless_crafting",
+  "category": "building",
+  "group": "birch_planks",
+  "ingredients": [
+    [
+      {
+        "item": "minecraft:birch_log"
+      },
+      {
+        "item": "minecraft:stripped_birch_log"
+      },
+      {
+        "item": "minecraft:stripped_birch_wood"
+      }
+    ],
+    {
+      "tag": "c:saws"
+    }
+  ],
+  "result": {
+    "count": 3,
+    "id": "minecraft:birch_planks"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "ytech:remaining_shapeless_crafting",
+  "ingredients": [
+    [
+      {
+        "item": "biomeswevegone:stripped_palo_verde_log"
+      },
+      {
+        "item": "biomeswevegone:stripped_palo_verde_wood"
+      }
+    ],
+    {
+      "tag": "c:saws"
+    }
+  ],
+  "result": {
+    "count": 3,
+    "id": "minecraft:birch_planks"
+  }
+}

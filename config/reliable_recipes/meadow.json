@@ -1,0 +1,7 @@
+[
+  {
+    "action": "remove_recipe",
+    "mod": "meadow",
+    "type": "meadow:woodcutting"
+  }  
+]

@@ -1,0 +1,19 @@
+{
+  "type": "ytech:chopping",
+  "hitCount": 3,
+  "ingredient": [
+    {
+      "item": "meadow:stripped_pine_log"
+    },
+    {
+      "item": "meadow:stripped_pine_wood"
+    }
+  ],
+  "result": {
+    "count": 2,
+    "id": "meadow:pine_planks"
+  },
+  "tool": {
+    "tag": "minecraft:axes"
+  }
+}
