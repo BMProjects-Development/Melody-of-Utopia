@@ -94,7 +94,10 @@ ServerEvents.recipes(event => {
 	'meadow:cooking_pot/roasted_buffalo_ham',
 	
 	'grapplemod:grapplebow',
-	'grapplemod:launcher'
+	'grapplemod:launcher',
+	
+	'eternal_starlight:drying/leather_from_rotten_flesh',
+	'eternal_starlight:drying/dried_kelp'
   ]
   
   recipesToRemove.forEach(id => {

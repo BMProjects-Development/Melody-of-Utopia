@@ -1,0 +1,35 @@
+{
+  "type": "ytech:workspace_crafting",
+  "key": {
+    "A": {
+      "tag": "eternal_starlight:lunar_logs"
+    },
+    "B": {
+      "item": "minecraft:string"
+    }
+  },
+  "pattern": {
+    "bottom": [
+      "   ",
+      "A A",
+      "   "
+    ],
+    "middle": [
+      "   ",
+      "A A",
+      "   "
+    ],
+    "top": [
+      "   ",
+      "ABA",
+      "   "
+    ]
+  },
+  "result": {
+    "count": 1,
+    "id": "eternal_starlight:drying_rack"
+  },
+  "tool": {
+    "tag": "minecraft:axes"
+  }
+}

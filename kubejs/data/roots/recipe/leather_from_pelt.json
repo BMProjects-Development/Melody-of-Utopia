@@ -1,0 +1,14 @@
+{
+  "type": "ytech:tanning",
+  "hitCount": 5,
+  "ingredient": {
+    "tag": "roots:pelt"
+  },
+  "result": {
+    "count": 1,
+    "id": "minecraft:leather"
+  },
+  "tool": {
+    "tag": "ytech:sharp_flints"
+  }
+}

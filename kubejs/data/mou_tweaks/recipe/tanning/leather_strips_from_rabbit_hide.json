@@ -1,0 +1,14 @@
+{
+  "type": "ytech:tanning",
+  "hitCount": 5,
+  "ingredient": {
+    "item": "minecraft:rabbit_hide"
+  },
+  "result": {
+    "count": 2,
+    "id": "ytech:leather_strips"
+  },
+  "tool": {
+    "tag": "ytech:sharp_flints"
+  }
+}

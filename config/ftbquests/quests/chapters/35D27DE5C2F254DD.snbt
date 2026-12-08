@@ -1780,10 +1780,7 @@
 			y: -1.5d
 		}
 		{
-			dependencies: [
-				"4F652787E222C6B3"
-				"4E3B233A9ACE32A9"
-			]
+			dependencies: ["4E3B233A9ACE32A9"]
 			id: "0B0062FFC98C8172"
 			tasks: [
 				{
@@ -1797,7 +1794,7 @@
 					type: "item"
 				}
 			]
-			x: 7.5d
+			x: 7.0d
 			y: -3.5d
 		}
 		{
@@ -1885,7 +1882,10 @@
 			y: 1.5d
 		}
 		{
-			dependencies: ["0B0062FFC98C8172"]
+			dependencies: [
+				"0B0062FFC98C8172"
+				"30B70139F59DB837"
+			]
 			id: "29723E2F30543F99"
 			tasks: [
 				{
@@ -2188,7 +2188,7 @@
 			y: 3.0d
 		}
 		{
-			dependencies: ["55A8CA7B0418DE7F"]
+			dependencies: ["4F652787E222C6B3"]
 			id: "4E3B233A9ACE32A9"
 			tasks: [
 				{
@@ -2202,8 +2202,8 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
-			y: -1.5d
+			x: 6.5d
+			y: -2.5d
 		}
 		{
 			dependencies: ["7CE6C09FF378B953"]
@@ -2367,6 +2367,40 @@
 			]
 			x: 33.0d
 			y: 4.0d
+		}
+		{
+			dependencies: ["55A8CA7B0418DE7F"]
+			id: "7403CA1898CA0F81"
+			tasks: [{
+				id: "2123313BC6629CAF"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(ytech:tanning_racks)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["7403CA1898CA0F81"]
+			id: "73439533DD21CDEA"
+			tasks: [{
+				id: "08BFCF96BB0BD162"
+				item: { count: 1, id: "minecraft:leather" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["73439533DD21CDEA"]
+			id: "30B70139F59DB837"
+			tasks: [{
+				count: 4L
+				id: "6D06FD203217ACCB"
+				item: { count: 1, id: "ytech:leather_strips" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -3.5d
 		}
 	]
 }

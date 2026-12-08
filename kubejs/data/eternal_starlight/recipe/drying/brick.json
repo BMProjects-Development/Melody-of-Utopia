@@ -1,0 +1,12 @@
+{
+  "type": "eternal_starlight:drying",
+  "duration_ticks": 800,
+  "fire_below": true,
+  "input": {
+    "item": "ytech:unfired_brick"
+  },
+  "output": {
+    "count": 1,
+    "id": "minecraft:brick"
+  }
+}
