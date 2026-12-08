@@ -1,0 +1,9 @@
+{
+  "craftingTools": [
+    {
+      "item": "coolworktables:primitive_hammer",
+      "durabilityPerHit": 1
+    }
+  ],
+  "showItemTooltips": true
+}
