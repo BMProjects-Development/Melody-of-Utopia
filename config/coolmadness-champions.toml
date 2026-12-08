@@ -32,15 +32,15 @@
 
 	[level_1.loot]
 		#Champions: loot.lootDrops. Loot drop entries: tier;modid:item;amount;enchanted;weight
-		lootDrops = ["1;minecraft:iron_ingot;1;false;10", "2;minecraft:gold_ingot;1;false;8", "3;minecraft:diamond;1;false;5", "3;minecraft:emerald;1;false;4", "4;minecraft:diamond;2;true;4", "5;minecraft:netherite_scrap;1;false;2", "5;minecraft:diamond;3;true;3"]
+		lootDrops = []
 		#Champions: loot.lootScaling. Scale number of loot draws to tier level
-		lootScaling = true
+		lootScaling = false
 		#Champions: loot.lootSource. Which loot sources are rolled on champion death:
 		#CONFIG - only the lootDrops config entries above
 		#LOOT_TABLE - only the champions:champion_loot datapack loot table
 		#CONFIG_AND_LOOT_TABLE - roll both sources
 		#Allowed Values: CONFIG, LOOT_TABLE, CONFIG_AND_LOOT_TABLE
-		lootSource = "CONFIG_AND_LOOT_TABLE"
+		lootSource = "CONFIG"
 
 	[level_1.mobSplit]
 		#Champions: mobSplit.mobInherit. Allow slime-like mobs to inherit champion status when splitting
@@ -244,15 +244,20 @@
 
 	[level_2.loot]
 		#Champions: loot.lootDrops. Loot drop entries: tier;modid:item;amount;enchanted;weight
-		lootDrops = ["1;minecraft:iron_ingot;1;false;10", "2;minecraft:gold_ingot;1;false;8", "3;minecraft:diamond;1;false;5", "3;minecraft:emerald;1;false;4", "4;minecraft:diamond;2;true;4", "5;minecraft:netherite_scrap;1;false;2", "5;minecraft:diamond;3;true;3"]
+		lootDrops = [
+			"1;minecraft:copper_ingot;1;false;40",
+			"1;ytech:bronze_ingot;1;false;15",
+			"1;ytech:tin_ingot;1;false;25",
+			"1;ytech:lead_ingot;1;false;20"
+		]
 		#Champions: loot.lootScaling. Scale number of loot draws to tier level
-		lootScaling = true
+		lootScaling = false
 		#Champions: loot.lootSource. Which loot sources are rolled on champion death:
 		#CONFIG - only the lootDrops config entries above
 		#LOOT_TABLE - only the champions:champion_loot datapack loot table
 		#CONFIG_AND_LOOT_TABLE - roll both sources
 		#Allowed Values: CONFIG, LOOT_TABLE, CONFIG_AND_LOOT_TABLE
-		lootSource = "CONFIG_AND_LOOT_TABLE"
+		lootSource = "CONFIG"
 
 	[level_2.mobSplit]
 		#Champions: mobSplit.mobInherit. Allow slime-like mobs to inherit champion status when splitting
@@ -456,15 +461,21 @@
 
 	[level_3.loot]
 		#Champions: loot.lootDrops. Loot drop entries: tier;modid:item;amount;enchanted;weight
-		lootDrops = ["1;minecraft:iron_ingot;1;false;10", "2;minecraft:gold_ingot;1;false;8", "3;minecraft:diamond;1;false;5", "3;minecraft:emerald;1;false;4", "4;minecraft:diamond;2;true;4", "5;minecraft:netherite_scrap;1;false;2", "5;minecraft:diamond;3;true;3"]
+		lootDrops = [
+			"1;minecraft:copper_ingot;1;false;32",
+			"1;ytech:bronze_ingot;1;false;12",
+			"1;ytech:tin_ingot;1;false;20",
+			"1;ytech:lead_ingot;1;false;16",
+			"1;minecraft:iron_ingot;1;false;20"
+		]
 		#Champions: loot.lootScaling. Scale number of loot draws to tier level
-		lootScaling = true
+		lootScaling = false
 		#Champions: loot.lootSource. Which loot sources are rolled on champion death:
 		#CONFIG - only the lootDrops config entries above
 		#LOOT_TABLE - only the champions:champion_loot datapack loot table
 		#CONFIG_AND_LOOT_TABLE - roll both sources
 		#Allowed Values: CONFIG, LOOT_TABLE, CONFIG_AND_LOOT_TABLE
-		lootSource = "CONFIG_AND_LOOT_TABLE"
+		lootSource = "CONFIG"
 
 	[level_3.mobSplit]
 		#Champions: mobSplit.mobInherit. Allow slime-like mobs to inherit champion status when splitting
@@ -668,15 +679,22 @@
 
 	[level_4.loot]
 		#Champions: loot.lootDrops. Loot drop entries: tier;modid:item;amount;enchanted;weight
-		lootDrops = ["1;minecraft:iron_ingot;1;false;10", "2;minecraft:gold_ingot;1;false;8", "3;minecraft:diamond;1;false;5", "3;minecraft:emerald;1;false;4", "4;minecraft:diamond;2;true;4", "5;minecraft:netherite_scrap;1;false;2", "5;minecraft:diamond;3;true;3"]
+		lootDrops = [
+			"1;minecraft:copper_ingot;1;false;28",
+			"1;ytech:bronze_ingot;1;false;11",
+			"1;ytech:tin_ingot;1;false;17",
+			"1;ytech:lead_ingot;1;false;14",
+			"1;minecraft:iron_ingot;1;false;20",
+			"1;minecraft:gold_ingot;1;false;10"
+		]
 		#Champions: loot.lootScaling. Scale number of loot draws to tier level
-		lootScaling = true
+		lootScaling = false
 		#Champions: loot.lootSource. Which loot sources are rolled on champion death:
 		#CONFIG - only the lootDrops config entries above
 		#LOOT_TABLE - only the champions:champion_loot datapack loot table
 		#CONFIG_AND_LOOT_TABLE - roll both sources
 		#Allowed Values: CONFIG, LOOT_TABLE, CONFIG_AND_LOOT_TABLE
-		lootSource = "CONFIG_AND_LOOT_TABLE"
+		lootSource = "CONFIG"
 
 	[level_4.mobSplit]
 		#Champions: mobSplit.mobInherit. Allow slime-like mobs to inherit champion status when splitting
@@ -880,15 +898,24 @@
 
 	[level_5.loot]
 		#Champions: loot.lootDrops. Loot drop entries: tier;modid:item;amount;enchanted;weight
-		lootDrops = ["1;minecraft:iron_ingot;1;false;10", "2;minecraft:gold_ingot;1;false;8", "3;minecraft:diamond;1;false;5", "3;minecraft:emerald;1;false;4", "4;minecraft:diamond;2;true;4", "5;minecraft:netherite_scrap;1;false;2", "5;minecraft:diamond;3;true;3"]
+		lootDrops = [
+			"1;minecraft:copper_ingot;1;false;24",
+			"1;ytech:bronze_ingot;1;false;10",
+			"1;ytech:tin_ingot;1;false;15",
+			"1;ytech:lead_ingot;1;false;13",
+			"1;minecraft:iron_ingot;1;false;19",
+			"1;minecraft:gold_ingot;1;false;11",
+			"1;minecraft:diamond;1;false;3",
+			"1;minecraft:emerald;1;false;5"
+		]
 		#Champions: loot.lootScaling. Scale number of loot draws to tier level
-		lootScaling = true
+		lootScaling = false
 		#Champions: loot.lootSource. Which loot sources are rolled on champion death:
 		#CONFIG - only the lootDrops config entries above
 		#LOOT_TABLE - only the champions:champion_loot datapack loot table
 		#CONFIG_AND_LOOT_TABLE - roll both sources
 		#Allowed Values: CONFIG, LOOT_TABLE, CONFIG_AND_LOOT_TABLE
-		lootSource = "CONFIG_AND_LOOT_TABLE"
+		lootSource = "CONFIG"
 
 	[level_5.mobSplit]
 		#Champions: mobSplit.mobInherit. Allow slime-like mobs to inherit champion status when splitting
@@ -1092,15 +1119,24 @@
 
 	[level_6.loot]
 		#Champions: loot.lootDrops. Loot drop entries: tier;modid:item;amount;enchanted;weight
-		lootDrops = ["1;minecraft:iron_ingot;1;false;10", "2;minecraft:gold_ingot;1;false;8", "3;minecraft:diamond;1;false;5", "3;minecraft:emerald;1;false;4", "4;minecraft:diamond;2;true;4", "5;minecraft:netherite_scrap;1;false;2", "5;minecraft:diamond;3;true;3"]
+		lootDrops = [
+			"1;minecraft:copper_ingot;1;false;22",
+			"1;ytech:bronze_ingot;1;false;9",
+			"1;ytech:tin_ingot;1;false;14",
+			"1;ytech:lead_ingot;1;false;12",
+			"1;minecraft:iron_ingot;1;false;18",
+			"1;minecraft:gold_ingot;1;false;11",
+			"1;minecraft:diamond;1;false;6",
+			"1;minecraft:emerald;1;false;8"
+		]
 		#Champions: loot.lootScaling. Scale number of loot draws to tier level
-		lootScaling = true
+		lootScaling = false
 		#Champions: loot.lootSource. Which loot sources are rolled on champion death:
 		#CONFIG - only the lootDrops config entries above
 		#LOOT_TABLE - only the champions:champion_loot datapack loot table
 		#CONFIG_AND_LOOT_TABLE - roll both sources
 		#Allowed Values: CONFIG, LOOT_TABLE, CONFIG_AND_LOOT_TABLE
-		lootSource = "CONFIG_AND_LOOT_TABLE"
+		lootSource = "CONFIG"
 
 	[level_6.mobSplit]
 		#Champions: mobSplit.mobInherit. Allow slime-like mobs to inherit champion status when splitting
@@ -1304,15 +1340,24 @@
 
 	[level_7.loot]
 		#Champions: loot.lootDrops. Loot drop entries: tier;modid:item;amount;enchanted;weight
-		lootDrops = ["1;minecraft:iron_ingot;1;false;10", "2;minecraft:gold_ingot;1;false;8", "3;minecraft:diamond;1;false;5", "3;minecraft:emerald;1;false;4", "4;minecraft:diamond;2;true;4", "5;minecraft:netherite_scrap;1;false;2", "5;minecraft:diamond;3;true;3"]
+		lootDrops = [
+			"1;minecraft:copper_ingot;1;false;19",
+			"1;ytech:bronze_ingot;1;false;8",
+			"1;ytech:tin_ingot;1;false;13",
+			"1;ytech:lead_ingot;1;false;11",
+			"1;minecraft:iron_ingot;1;false;16",
+			"1;minecraft:gold_ingot;1;false;11",
+			"1;minecraft:diamond;1;false;10",
+			"1;minecraft:emerald;1;false;12"
+		]
 		#Champions: loot.lootScaling. Scale number of loot draws to tier level
-		lootScaling = true
+		lootScaling = false
 		#Champions: loot.lootSource. Which loot sources are rolled on champion death:
 		#CONFIG - only the lootDrops config entries above
 		#LOOT_TABLE - only the champions:champion_loot datapack loot table
 		#CONFIG_AND_LOOT_TABLE - roll both sources
 		#Allowed Values: CONFIG, LOOT_TABLE, CONFIG_AND_LOOT_TABLE
-		lootSource = "CONFIG_AND_LOOT_TABLE"
+		lootSource = "CONFIG"
 
 	[level_7.mobSplit]
 		#Champions: mobSplit.mobInherit. Allow slime-like mobs to inherit champion status when splitting
