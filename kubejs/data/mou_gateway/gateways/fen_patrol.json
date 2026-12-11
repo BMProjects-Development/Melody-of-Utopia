@@ -2,63 +2,84 @@
   "type": "gateways:normal",
   "size": "small",
   "color": "#8DB05A",
+  "boss_event": {
+    "mode": "name_plate"
+  },
   "waves": [
     {
-      "max_wave_time": 900,
-      "setup_time": 120,
+      "max_wave_time": 600,
+      "setup_time": 100,
       "entities": [
-        { "entity": "rottencreatures:swampy", "count": 2 }
+        {
+          "finalize_spawn": false,
+          "entity": "rottencreatures:swampy",
+          "count": 2,
+          "modifiers": [
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.max_health", "operation": "add_multiplied_total", "value": -0.2}
+          ]
+        }
       ],
       "rewards": [
-        { "type": "gateways:experience", "experience": 5, "orb_size": 2 }
+        {"type": "gateways:experience", "experience": 5, "orb_size": 4}
       ]
     },
     {
-      "max_wave_time": 1000,
-      "setup_time": 100,
+      "max_wave_time": 760,
+      "setup_time": 80,
       "entities": [
-        { "entity": "rottencreatures:swampy", "count": 2 },
-        { "entity": "spider_overhaul:swamp_spider", "count": 1 }
+        {
+          "finalize_spawn": false,
+          "entity": "spider_overhaul:swamp_spider",
+          "count": 1,
+          "modifiers": [
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.movement_speed", "operation": "add_multiplied_total", "value": 0.3},
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.max_health", "operation": "add_multiplied_total", "value": -0.3}
+          ]
+        },
+        {
+          "finalize_spawn": false,
+          "entity": "minecraft:zombie",
+          "count": 2,
+          "modifiers": [
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.movement_speed", "operation": "add_multiplied_total", "value": -0.25}
+          ]
+        }
       ],
       "rewards": [
-        { "type": "gateways:experience", "experience": 7, "orb_size": 2 }
+        {"type": "gateways:experience", "experience": 7, "orb_size": 4}
       ]
     },
     {
-      "max_wave_time": 1200,
+      "max_wave_time": 1040,
       "setup_time": 100,
       "entities": [
-        { "entity": "rottencreatures:swampy", "count": 2 },
-        { "entity": "spider_overhaul:swamp_spider", "count": 1 },
-        { "entity": "variantsandventures:thicket", "count": 1 }
+        {
+          "finalize_spawn": false,
+          "entity": "rottencreatures:swampy",
+          "count": 2,
+          "modifiers": [
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.movement_speed", "operation": "add_multiplied_total", "value": -0.3},
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.max_health", "operation": "add_multiplied_total", "value": 0.25}
+          ]
+        },
+        {
+          "finalize_spawn": false,
+          "entity": "variantsandventures:thicket",
+          "count": 1,
+          "modifiers": [
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.max_health", "operation": "add_multiplied_total", "value": -0.2}
+          ]
+        }
       ],
       "rewards": [
-        { "type": "gateways:experience", "experience": 10, "orb_size": 2 }
+        {"type": "gateways:experience", "experience": 10, "orb_size": 4}
       ]
     }
   ],
   "rewards": [
-    {
-      "type": "gateways:stack",
-      "stack": {
-        "id": "minecraft:flint",
-        "count": 4
-      }
-    },
-    {
-      "type": "gateways:stack",
-      "stack": {
-        "id": "minecraft:arrow",
-        "count": 8
-      }
-    },
-    {
-      "type": "gateways:stack",
-      "stack": {
-        "id": "minecraft:cooked_rabbit",
-        "count": 3
-      }
-    }
+    {"type": "gateways:stack", "stack": {"id": "minecraft:flint", "count": 4}},
+    {"type": "gateways:stack", "stack": {"id": "minecraft:arrow", "count": 8}},
+    {"type": "gateways:stack", "stack": {"id": "minecraft:cooked_rabbit", "count": 3}}
   ],
   "rules": {
     "leash_range": 40,

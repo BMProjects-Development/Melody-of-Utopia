@@ -1,0 +1,359 @@
+{
+  "type": "gateways:normal",
+  "size": "small",
+  "color": "#5D6289",
+  "boss_event": {
+    "fog": false
+  },
+  "waves": [
+    {
+      "max_wave_time": 240,
+      "setup_time": 40,
+      "entities": [
+        {
+          "finalize_spawn": false,
+          "entity": "minecraft:husk",
+          "count": 1,
+          "modifiers": [
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.max_health", "operation": "add_multiplied_total", "value": -0.45},
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.attack_damage", "operation": "add_multiplied_total", "value": -0.3},
+            {"type": "gateways:loot_table", "loot_table": "minecraft:empty"}
+          ]
+        }
+      ]
+    },
+    {
+      "max_wave_time": 280,
+      "setup_time": 40,
+      "entities": [
+        {
+          "finalize_spawn": false,
+          "entity": "minecraft:zombie",
+          "count": 2,
+          "modifiers": [
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.max_health", "operation": "add_multiplied_total", "value": -0.5},
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.attack_damage", "operation": "add_multiplied_total", "value": -0.27},
+            {"type": "gateways:loot_table", "loot_table": "minecraft:empty"}
+          ]
+        }
+      ]
+    },
+    {
+      "max_wave_time": 340,
+      "setup_time": 40,
+      "entities": [
+        {
+          "finalize_spawn": false,
+          "entity": "spider_overhaul:birch_spider",
+          "count": 2,
+          "modifiers": [
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.max_health", "operation": "add_multiplied_total", "value": -0.45},
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.attack_damage", "operation": "add_multiplied_total", "value": -0.26},
+            {"type": "gateways:loot_table", "loot_table": "minecraft:empty"}
+          ]
+        }
+      ],
+      "rewards": [
+        {"type": "gateways:experience", "experience": 3, "orb_size": 4}
+      ]
+    },
+    {
+      "max_wave_time": 300,
+      "setup_time": 80,
+      "entities": [
+        {
+          "finalize_spawn": false,
+          "entity": "minecraft:husk",
+          "count": 1,
+          "modifiers": [
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.max_health", "operation": "add_multiplied_total", "value": -0.45},
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.movement_speed", "operation": "add_multiplied_total", "value": -0.2},
+            {"type": "gateways:loot_table", "loot_table": "minecraft:empty"}
+          ]
+        }
+      ],
+      "rewards": [
+        {"type": "gateways:stack", "stack": {"id": "minecraft:baked_potato", "count": 2}}
+      ]
+    },
+    {
+      "max_wave_time": 400,
+      "setup_time": 40,
+      "entities": [
+        {
+          "entity": "quark:wraith",
+          "count": 2,
+          "modifiers": [
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.max_health", "operation": "add_multiplied_total", "value": -0.55},
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.movement_speed", "operation": "add_multiplied_total", "value": 0.22},
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.attack_damage", "operation": "add_multiplied_total", "value": -0.25},
+            {"type": "gateways:loot_table", "loot_table": "minecraft:empty"}
+          ]
+        }
+      ]
+    },
+    {
+      "max_wave_time": 440,
+      "setup_time": 40,
+      "entities": [
+        {
+          "finalize_spawn": false,
+          "entity": "minecraft:skeleton",
+          "count": 1,
+          "modifiers": [
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.max_health", "operation": "add_multiplied_total", "value": -0.45},
+            {"type": "gateways:gear_set", "gear_set": "mou_gateway:patrol_bow"},
+            {"type": "gateways:loot_table", "loot_table": "minecraft:empty"}
+          ]
+        },
+        {
+          "finalize_spawn": false,
+          "entity": "minecraft:husk",
+          "count": 1,
+          "modifiers": [
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.max_health", "operation": "add_multiplied_total", "value": -0.45},
+            {"type": "gateways:loot_table", "loot_table": "minecraft:empty"}
+          ]
+        }
+      ],
+      "rewards": [
+        {"type": "gateways:experience", "experience": 4, "orb_size": 4}
+      ]
+    },
+    {
+      "max_wave_time": 360,
+      "setup_time": 40,
+      "entities": [
+        {
+          "finalize_spawn": false,
+          "entity": "spider_overhaul:birch_spider",
+          "count": 3,
+          "modifiers": [
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.max_health", "operation": "add_multiplied_total", "value": -0.48},
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.attack_damage", "operation": "add_multiplied_total", "value": -0.33},
+            {"type": "gateways:loot_table", "loot_table": "minecraft:empty"}
+          ]
+        }
+      ]
+    },
+    {
+      "max_wave_time": 300,
+      "setup_time": 80,
+      "entities": [
+        {
+          "finalize_spawn": false,
+          "entity": "minecraft:zombie",
+          "count": 1,
+          "modifiers": [
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.max_health", "operation": "add_multiplied_total", "value": -0.48},
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.movement_speed", "operation": "add_multiplied_total", "value": -0.35},
+            {"type": "gateways:loot_table", "loot_table": "minecraft:empty"}
+          ]
+        }
+      ],
+      "rewards": [
+        {"type": "gateways:stack", "stack": {"id": "minecraft:arrow", "count": 7}}
+      ]
+    },
+    {
+      "max_wave_time": 440,
+      "setup_time": 40,
+      "entities": [
+        {
+          "finalize_spawn": false,
+          "entity": "variantsandventures:thicket",
+          "count": 1,
+          "modifiers": [
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.max_health", "operation": "add_multiplied_total", "value": -0.42},
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.movement_speed", "operation": "add_multiplied_total", "value": -0.17},
+            {"type": "gateways:loot_table", "loot_table": "minecraft:empty"}
+          ]
+        },
+        {
+          "finalize_spawn": false,
+          "entity": "minecraft:husk",
+          "count": 1,
+          "modifiers": [
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.max_health", "operation": "add_multiplied_total", "value": -0.42},
+            {"type": "gateways:loot_table", "loot_table": "minecraft:empty"}
+          ]
+        }
+      ],
+      "rewards": [
+        {"type": "gateways:experience", "experience": 4, "orb_size": 4}
+      ]
+    },
+    {
+      "max_wave_time": 500,
+      "setup_time": 40,
+      "entities": [
+        {
+          "entity": "quark:wraith",
+          "count": 3,
+          "modifiers": [
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.max_health", "operation": "add_multiplied_total", "value": -0.64},
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.movement_speed", "operation": "add_multiplied_total", "value": 0.2},
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.attack_damage", "operation": "add_multiplied_total", "value": -0.29},
+            {"type": "gateways:loot_table", "loot_table": "minecraft:empty"}
+          ]
+        }
+      ]
+    },
+    {
+      "max_wave_time": 440,
+      "setup_time": 40,
+      "entities": [
+        {
+          "finalize_spawn": false,
+          "entity": "minecraft:husk",
+          "count": 1,
+          "modifiers": [
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.max_health", "operation": "add_multiplied_total", "value": 0},
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.movement_speed", "operation": "add_multiplied_total", "value": -0.41},
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.attack_damage", "operation": "add_multiplied_total", "value": -0.29},
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.armor", "operation": "add_value", "value": 2},
+            {"type": "gateways:loot_table", "loot_table": "minecraft:empty"}
+          ]
+        },
+        {
+          "finalize_spawn": false,
+          "entity": "minecraft:zombie",
+          "count": 1,
+          "modifiers": [
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.max_health", "operation": "add_multiplied_total", "value": -0.5},
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.attack_damage", "operation": "add_multiplied_total", "value": -0.25},
+            {"type": "gateways:loot_table", "loot_table": "minecraft:empty"}
+          ]
+        }
+      ],
+      "rewards": [
+        {"type": "gateways:experience", "experience": 5, "orb_size": 4}
+      ]
+    },
+    {
+      "max_wave_time": 320,
+      "setup_time": 80,
+      "entities": [
+        {
+          "finalize_spawn": false,
+          "entity": "spider_overhaul:birch_spider",
+          "count": 1,
+          "modifiers": [
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.max_health", "operation": "add_multiplied_total", "value": -0.44},
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.movement_speed", "operation": "add_multiplied_total", "value": -0.2},
+            {"type": "gateways:loot_table", "loot_table": "minecraft:empty"}
+          ]
+        }
+      ],
+      "rewards": [
+        {"type": "gateways:stack", "stack": {"id": "minecraft:bread", "count": 2}}
+      ]
+    },
+    {
+      "max_wave_time": 500,
+      "setup_time": 40,
+      "entities": [
+        {
+          "finalize_spawn": false,
+          "entity": "minecraft:skeleton",
+          "count": 1,
+          "modifiers": [
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.max_health", "operation": "add_multiplied_total", "value": -0.38},
+            {"type": "gateways:gear_set", "gear_set": "mou_gateway:patrol_bow"},
+            {"type": "gateways:loot_table", "loot_table": "minecraft:empty"}
+          ]
+        },
+        {
+          "finalize_spawn": false,
+          "entity": "spider_overhaul:birch_spider",
+          "count": 2,
+          "modifiers": [
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.max_health", "operation": "add_multiplied_total", "value": -0.46},
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.attack_damage", "operation": "add_multiplied_total", "value": -0.3},
+            {"type": "gateways:loot_table", "loot_table": "minecraft:empty"}
+          ]
+        }
+      ]
+    },
+    {
+      "max_wave_time": 540,
+      "setup_time": 60,
+      "entities": [
+        {
+          "entity": "quark:wraith",
+          "count": 2,
+          "modifiers": [
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.max_health", "operation": "add_multiplied_total", "value": -0.48},
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.attack_damage", "operation": "add_multiplied_total", "value": -0.27},
+            {"type": "gateways:loot_table", "loot_table": "minecraft:empty"}
+          ]
+        },
+        {
+          "finalize_spawn": false,
+          "entity": "minecraft:husk",
+          "count": 1,
+          "modifiers": [
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.max_health", "operation": "add_multiplied_total", "value": -0.37},
+            {"type": "gateways:loot_table", "loot_table": "minecraft:empty"}
+          ]
+        }
+      ],
+      "rewards": [
+        {"type": "gateways:experience", "experience": 6, "orb_size": 4}
+      ]
+    },
+    {
+      "max_wave_time": 680,
+      "setup_time": 80,
+      "entities": [
+        {
+          "finalize_spawn": false,
+          "entity": "minecraft:husk",
+          "count": 1,
+          "modifiers": [
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.max_health", "operation": "add_multiplied_total", "value": 0.18},
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.movement_speed", "operation": "add_multiplied_total", "value": -0.34},
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.attack_damage", "operation": "add_multiplied_total", "value": -0.2},
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.armor", "operation": "add_value", "value": 4},
+            {"type": "gateways:mob_effect", "effect": {"effect": "minecraft:glowing", "amplifier": 0}},
+            {"type": "gateways:loot_table", "loot_table": "minecraft:empty"}
+          ]
+        },
+        {
+          "finalize_spawn": false,
+          "entity": "minecraft:zombie",
+          "count": 2,
+          "modifiers": [
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.max_health", "operation": "add_multiplied_total", "value": -0.43},
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.attack_damage", "operation": "add_multiplied_total", "value": -0.28},
+            {"type": "gateways:loot_table", "loot_table": "minecraft:empty"}
+          ]
+        },
+        {
+          "finalize_spawn": false,
+          "entity": "minecraft:skeleton",
+          "count": 1,
+          "modifiers": [
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.max_health", "operation": "add_multiplied_total", "value": -0.38},
+            {"type": "gateways:gear_set", "gear_set": "mou_gateway:patrol_bow"},
+            {"type": "gateways:loot_table", "loot_table": "minecraft:empty"}
+          ]
+        }
+      ],
+      "rewards": [
+        {"type": "gateways:experience", "experience": 10, "orb_size": 4}
+      ]
+    }
+  ],
+  "rewards": [
+    {"type": "gateways:stack", "stack": {"id": "minecraft:cooked_beef", "count": 4}},
+    {"type": "gateways:stack", "stack": {"id": "minecraft:iron_ingot", "count": 3}},
+    {"type": "gateways:stack", "stack": {"id": "minecraft:golden_apple", "count": 1}},
+    {"type": "gateways:loot_table", "loot_table": "mou_gateway:rewards/field_supplies", "desc": "reward.mou_gateway.field_supplies"}
+  ],
+  "rules": {
+    "leash_range": 40,
+    "requires_nearby_player": true,
+    "follow_range_boost": 10
+  }
+}

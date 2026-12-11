@@ -2,79 +2,118 @@
   "type": "gateways:normal",
   "size": "medium",
   "color": "#93944C",
+  "boss_event": {
+    "fog": false
+  },
   "waves": [
     {
-      "max_wave_time": 1100,
-      "setup_time": 120,
-      "entities": [
-        { "entity": "undergarden:rotling", "count": 2 },
-        { "entity": "undergarden:rotwalker", "count": 1 }
-      ],
-      "rewards": [
-        { "type": "gateways:experience", "experience": 10, "orb_size": 2 }
-      ]
-    },
-    {
-      "max_wave_time": 1200,
+      "max_wave_time": 900,
       "setup_time": 100,
       "entities": [
-        { "entity": "undergarden:rotwalker", "count": 2 },
-        { "entity": "undergarden:rotbelcher", "count": 1 }
+        {
+          "entity": "undergarden:rotling",
+          "count": 3,
+          "modifiers": [
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.movement_speed", "operation": "add_multiplied_total", "value": 0.2},
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.max_health", "operation": "add_multiplied_total", "value": -0.35},
+            {"type": "gateways:loot_table", "loot_table": "minecraft:empty"}
+          ]
+        }
       ],
       "rewards": [
-        { "type": "gateways:experience", "experience": 12, "orb_size": 2 }
+        {"type": "gateways:experience", "experience": 7, "orb_size": 4}
       ]
     },
     {
-      "max_wave_time": 1500,
+      "max_wave_time": 1080,
+      "setup_time": 80,
+      "entities": [
+        {
+          "entity": "undergarden:rotwalker",
+          "count": 1,
+          "modifiers": [
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.movement_speed", "operation": "add_multiplied_total", "value": -0.3},
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.max_health", "operation": "add_multiplied_total", "value": -0.2},
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.armor", "operation": "add_value", "value": 4},
+            {"type": "gateways:loot_table", "loot_table": "minecraft:empty"}
+          ]
+        },
+        {
+          "entity": "undergarden:rotbelcher",
+          "count": 1,
+          "modifiers": [
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.max_health", "operation": "add_multiplied_total", "value": -0.2},
+            {"type": "gateways:loot_table", "loot_table": "minecraft:empty"}
+          ]
+        }
+      ],
+      "rewards": [
+        {"type": "gateways:experience", "experience": 9, "orb_size": 4}
+      ]
+    },
+    {
+      "max_wave_time": 960,
+      "setup_time": 80,
+      "entities": [
+        {
+          "entity": "undergarden:rotling",
+          "count": 2,
+          "modifiers": [
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.max_health", "operation": "add_multiplied_total", "value": -0.3},
+            {"type": "gateways:loot_table", "loot_table": "minecraft:empty"}
+          ]
+        },
+        {
+          "entity": "undergarden:rotbelcher",
+          "count": 1,
+          "modifiers": [
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.max_health", "operation": "add_multiplied_total", "value": -0.15},
+            {"type": "gateways:loot_table", "loot_table": "minecraft:empty"}
+          ]
+        }
+      ],
+      "rewards": [
+        {"type": "gateways:experience", "experience": 10, "orb_size": 4}
+      ]
+    },
+    {
+      "max_wave_time": 1420,
       "setup_time": 120,
       "entities": [
-        { "entity": "undergarden:rotling", "count": 2 },
-        { "entity": "undergarden:rotwalker", "count": 1 },
-        { "entity": "undergarden:rotbelcher", "count": 1 }
+        {
+          "entity": "undergarden:rotbeast",
+          "count": 1,
+          "modifiers": [
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.max_health", "operation": "add_multiplied_total", "value": -0.38},
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.attack_damage", "operation": "add_multiplied_total", "value": -0.28},
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.movement_speed", "operation": "add_multiplied_total", "value": -0.17},
+            {"type": "gateways:mob_effect", "effect": {"effect": "minecraft:glowing", "amplifier": 0}},
+            {"type": "gateways:loot_table", "loot_table": "minecraft:empty"}
+          ]
+        },
+        {
+          "entity": "undergarden:rotling",
+          "count": 2,
+          "modifiers": [
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.max_health", "operation": "add_multiplied_total", "value": -0.4},
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.attack_damage", "operation": "add_multiplied_total", "value": -0.25},
+            {"type": "gateways:loot_table", "loot_table": "minecraft:empty"}
+          ]
+        }
       ],
       "rewards": [
-        { "type": "gateways:experience", "experience": 15, "orb_size": 2 }
-      ]
-    },
-    {
-      "max_wave_time": 1700,
-      "setup_time": 140,
-      "entities": [
-        { "entity": "undergarden:rotwalker", "count": 2 },
-        { "entity": "undergarden:rotbelcher", "count": 1 },
-        { "entity": "undergarden:rotbeast", "count": 1 }
-      ],
-      "rewards": [
-        { "type": "gateways:experience", "experience": 20, "orb_size": 5 }
+        {"type": "gateways:experience", "experience": 14, "orb_size": 4}
       ]
     }
   ],
   "rewards": [
-    {
-      "type": "gateways:stack",
-      "stack": {
-        "id": "undergarden:froststeel_nugget",
-        "count": 5
-      }
-    },
-    {
-      "type": "gateways:stack",
-      "stack": {
-        "id": "undergarden:utheric_shard",
-        "count": 2
-      }
-    },
-    {
-      "type": "gateways:stack",
-      "stack": {
-        "id": "minecraft:golden_carrot",
-        "count": 4
-      }
-    }
+    {"type": "gateways:stack", "stack": {"id": "minecraft:golden_carrot", "count": 4}},
+    {"type": "gateways:stack", "stack": {"id": "minecraft:iron_nugget", "count": 6}},
+    {"type": "gateways:chanced", "chance": 0.35, "reward": {"type": "gateways:stack", "stack": {"id": "minecraft:iron_ingot", "count": 1}}}
   ],
   "rules": {
     "leash_range": 40,
-    "requires_nearby_player": true
+    "requires_nearby_player": true,
+    "follow_range_boost": 12
   }
 }

@@ -1,0 +1,90 @@
+{
+  "type": "gateways:normal",
+  "size": "medium",
+  "color": "#697888",
+  "boss_event": {
+    "fog": false
+  },
+  "waves": [
+    {
+      "max_wave_time": 640,
+      "setup_time": 80,
+      "entities": [
+        {
+          "entity": "quark:wraith",
+          "count": 2,
+          "modifiers": [
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.movement_speed", "operation": "add_multiplied_total", "value": 0.3},
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.max_health", "operation": "add_multiplied_total", "value": -0.45},
+            {"type": "gateways:loot_table", "loot_table": "mou_gateway:entities/bones"}
+          ]
+        }
+      ],
+      "rewards": [
+        {"type": "gateways:experience", "experience": 6, "orb_size": 4}
+      ]
+    },
+    {
+      "max_wave_time": 1080,
+      "setup_time": 100,
+      "entities": [
+        {
+          "finalize_spawn": false,
+          "entity": "quark:forgotten",
+          "count": 1,
+          "modifiers": [
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.max_health", "operation": "add_multiplied_total", "value": -0.44},
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.movement_speed", "operation": "add_multiplied_total", "value": -0.18},
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.armor", "operation": "add_value", "value": 4},
+            {"type": "gateways:mob_effect", "effect": {"effect": "minecraft:glowing", "amplifier": 0}},
+            {"type": "gateways:loot_table", "loot_table": "mou_gateway:entities/bones"},
+            {"type": "gateways:gear_set", "gear_set": "mou_gateway:patrol_bow"}
+          ]
+        }
+      ],
+      "rewards": [
+        {"type": "gateways:experience", "experience": 10, "orb_size": 4}
+      ]
+    },
+    {
+      "max_wave_time": 1280,
+      "setup_time": 120,
+      "entities": [
+        {
+          "finalize_spawn": false,
+          "entity": "quark:forgotten",
+          "count": 1,
+          "modifiers": [
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.max_health", "operation": "add_multiplied_total", "value": -0.35},
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.movement_speed", "operation": "add_multiplied_total", "value": -0.15},
+            {"type": "gateways:loot_table", "loot_table": "mou_gateway:entities/bones"},
+            {"type": "gateways:gear_set", "gear_set": "mou_gateway:patrol_bow"}
+          ]
+        },
+        {
+          "entity": "quark:wraith",
+          "count": 2,
+          "modifiers": [
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.movement_speed", "operation": "add_multiplied_total", "value": 0.22},
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.max_health", "operation": "add_multiplied_total", "value": -0.43},
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.attack_damage", "operation": "add_multiplied_total", "value": -0.2},
+            {"type": "gateways:loot_table", "loot_table": "mou_gateway:entities/bones"}
+          ]
+        }
+      ],
+      "rewards": [
+        {"type": "gateways:experience", "experience": 14, "orb_size": 4}
+      ]
+    }
+  ],
+  "rewards": [
+    {"type": "gateways:stack", "stack": {"id": "minecraft:arrow", "count": 12}},
+    {"type": "gateways:stack", "stack": {"id": "minecraft:iron_nugget", "count": 7}},
+    {"type": "gateways:loot_table", "loot_table": "mou_gateway:rewards/field_supplies", "desc": "reward.mou_gateway.field_supplies"}
+  ],
+  "rules": {
+    "leash_range": 40,
+    "requires_nearby_player": true,
+    "follow_range_boost": 10
+  }
+}

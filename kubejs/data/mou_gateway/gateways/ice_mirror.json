@@ -1,0 +1,82 @@
+{
+  "neoforge:conditions": [
+    {"type": "neoforge:false"}
+  ],
+  "type": "gateways:normal",
+  "size": "medium",
+  "color": "#B0BFEE",
+  "boss_event": {
+    "fog": false
+  },
+  "waves": [
+    {
+      "max_wave_time": 980,
+      "setup_time": 100,
+      "entities": [
+        {
+          "entity": "endermanoverhaul:snowy_enderman",
+          "count": 1,
+          "modifiers": [
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.max_health", "operation": "add_multiplied_total", "value": -0.18},
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.attack_damage", "operation": "add_multiplied_total", "value": -0.22},
+            {"type": "gateways:loot_table", "loot_table": "minecraft:empty"}
+          ]
+        }
+      ],
+      "rewards": [
+        {"type": "gateways:experience", "experience": 7, "orb_size": 4}
+      ]
+    },
+    {
+      "max_wave_time": 1140,
+      "setup_time": 100,
+      "entities": [
+        {
+          "entity": "endermanoverhaul:snowy_enderman",
+          "count": 2,
+          "modifiers": [
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.movement_speed", "operation": "add_multiplied_total", "value": 0.48},
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.max_health", "operation": "add_multiplied_total", "value": -0.5},
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.attack_damage", "operation": "add_multiplied_total", "value": -0.35},
+            {"type": "gateways:loot_table", "loot_table": "minecraft:empty"}
+          ]
+        }
+      ],
+      "rewards": [
+        {"type": "gateways:experience", "experience": 11, "orb_size": 4}
+      ]
+    },
+    {
+      "max_wave_time": 1460,
+      "setup_time": 140,
+      "entities": [
+        {
+          "entity": "endermanoverhaul:ice_spikes_enderman",
+          "count": 1,
+          "modifiers": [
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.movement_speed", "operation": "add_multiplied_total", "value": -0.32},
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.max_health", "operation": "add_multiplied_total", "value": -0.25},
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.attack_damage", "operation": "add_multiplied_total", "value": -0.24},
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.armor", "operation": "add_value", "value": 4},
+            {"type": "gateways:mob_effect", "effect": {"effect": "minecraft:glowing", "amplifier": 0}},
+            {"type": "gateways:loot_table", "loot_table": "minecraft:empty"}
+          ]
+        }
+      ],
+      "rewards": [
+        {"type": "gateways:experience", "experience": 15, "orb_size": 4}
+      ]
+    }
+  ],
+  "rewards": [
+    {"type": "gateways:stack", "stack": {"id": "minecraft:snow_block", "count": 6}},
+    {"type": "gateways:stack", "stack": {"id": "minecraft:spectral_arrow", "count": 10}},
+    {"type": "gateways:stack", "stack": {"id": "minecraft:golden_carrot", "count": 2}}
+  ],
+  "rules": {
+    "leash_range": 40,
+    "requires_nearby_player": true,
+    "follow_range_boost": 8,
+    "fail_on_out_of_bounds": true
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "weight": 0,
+  "quality": 0,
+  "mainhands": [
+    {
+      "weight": 1,
+      "stack": {
+        "id": "minecraft:bow"
+      },
+      "drop_chance": 0
+    }
+  ],
+  "boots": [
+    {
+      "weight": 1,
+      "stack": {
+        "id": "minecraft:leather_boots"
+      },
+      "drop_chance": 0
+    }
+  ],
+  "tags": []
+}

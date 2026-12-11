@@ -1,0 +1,85 @@
+{
+  "type": "gateways:normal",
+  "size": "small",
+  "color": "#93939E",
+  "boss_event": {
+    "fog": false
+  },
+  "waves": [
+    {
+      "max_wave_time": 680,
+      "setup_time": 100,
+      "entities": [
+        {
+          "entity": "alexsmobs:mimicube",
+          "count": 1,
+          "modifiers": [
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.max_health", "operation": "add_multiplied_total", "value": -0.28},
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.movement_speed", "operation": "add_multiplied_total", "value": -0.36},
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.armor", "operation": "add_value", "value": 6},
+            {"type": "gateways:loot_table", "loot_table": "minecraft:empty"}
+          ]
+        }
+      ],
+      "rewards": [
+        {"type": "gateways:experience", "experience": 6, "orb_size": 4}
+      ]
+    },
+    {
+      "max_wave_time": 920,
+      "setup_time": 100,
+      "entities": [
+        {
+          "entity": "cataclysm:endermaptera",
+          "count": 2,
+          "modifiers": [
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.max_health", "operation": "add_multiplied_total", "value": -0.27},
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.attack_damage", "operation": "add_multiplied_total", "value": -0.17},
+            {"type": "gateways:loot_table", "loot_table": "minecraft:empty"}
+          ]
+        }
+      ],
+      "rewards": [
+        {"type": "gateways:experience", "experience": 8, "orb_size": 4}
+      ]
+    },
+    {
+      "max_wave_time": 1180,
+      "setup_time": 120,
+      "entities": [
+        {
+          "entity": "alexsmobs:mimicube",
+          "count": 1,
+          "modifiers": [
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.max_health", "operation": "add_multiplied_total", "value": -0.18},
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.movement_speed", "operation": "add_multiplied_total", "value": -0.24},
+            {"type": "gateways:mob_effect", "effect": {"effect": "minecraft:glowing", "amplifier": 0}},
+            {"type": "gateways:loot_table", "loot_table": "minecraft:empty"}
+          ]
+        },
+        {
+          "entity": "cataclysm:endermaptera",
+          "count": 1,
+          "modifiers": [
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.max_health", "operation": "add_multiplied_total", "value": -0.38},
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.attack_damage", "operation": "add_multiplied_total", "value": -0.2},
+            {"type": "gateways:loot_table", "loot_table": "minecraft:empty"}
+          ]
+        }
+      ],
+      "rewards": [
+        {"type": "gateways:experience", "experience": 12, "orb_size": 4}
+      ]
+    }
+  ],
+  "rewards": [
+    {"type": "gateways:stack", "stack": {"id": "minecraft:iron_nugget", "count": 9}},
+    {"type": "gateways:stack", "stack": {"id": "minecraft:flint", "count": 4}},
+    {"type": "gateways:stack", "stack": {"id": "minecraft:bread", "count": 2}}
+  ],
+  "rules": {
+    "leash_range": 40,
+    "requires_nearby_player": true,
+    "follow_range_boost": 12
+  }
+}

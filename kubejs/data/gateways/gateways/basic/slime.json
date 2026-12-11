@@ -2,50 +2,100 @@
   "type": "gateways:normal",
   "size": "small",
   "color": "#77B966",
+  "spawn_algorithm": "gateways:inward_spiral",
+  "boss_event": {
+    "mode": "name_plate"
+  },
   "waves": [
     {
-      "max_wave_time": 900,
-      "setup_time": 100,
-      "entities": [
-        { "entity": "minecraft:slime", "count": 3, "nbt": { "Size": 0 } }
-      ],
-      "rewards": [
-        { "type": "gateways:experience", "experience": 4, "orb_size": 2 }
-      ]
-    },
-    {
-      "max_wave_time": 900,
+      "max_wave_time": 480,
       "setup_time": 80,
       "entities": [
-        { "entity": "minecraft:slime", "count": 4, "nbt": { "Size": 0 } }
+        {
+          "nbt": {
+            "Size": 0
+          },
+          "finalize_spawn": false,
+          "entity": "minecraft:slime",
+          "count": 3,
+          "modifiers": [
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.scale", "operation": "add_multiplied_total", "value": -0.45},
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.movement_speed", "operation": "add_multiplied_total", "value": 0.35},
+            {"type": "gateways:loot_table", "loot_table": "minecraft:empty"}
+          ]
+        }
       ],
       "rewards": [
-        { "type": "gateways:experience", "experience": 5, "orb_size": 2 }
+        {"type": "gateways:experience", "experience": 4, "orb_size": 4}
       ]
     },
     {
-      "max_wave_time": 1100,
-      "setup_time": 100,
+      "max_wave_time": 740,
+      "setup_time": 80,
       "entities": [
-        { "entity": "minecraft:slime", "count": 3, "nbt": { "Size": 0 } },
-        { "entity": "minecraft:slime", "count": 1, "nbt": { "Size": 1 } }
+        {
+          "nbt": {
+            "Size": 1
+          },
+          "finalize_spawn": false,
+          "entity": "minecraft:slime",
+          "count": 1,
+          "modifiers": [
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.movement_speed", "operation": "add_multiplied_total", "value": -0.2},
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.max_health", "operation": "add_multiplied_total", "value": -0.1},
+            {"type": "gateways:loot_table", "loot_table": "minecraft:empty"}
+          ]
+        }
       ],
       "rewards": [
-        { "type": "gateways:experience", "experience": 7, "orb_size": 2 }
+        {"type": "gateways:experience", "experience": 5, "orb_size": 4}
+      ]
+    },
+    {
+      "max_wave_time": 700,
+      "setup_time": 80,
+      "entities": [
+        {
+          "nbt": {
+            "Size": 0
+          },
+          "finalize_spawn": false,
+          "entity": "minecraft:slime",
+          "count": 4,
+          "modifiers": [
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.movement_speed", "operation": "add_multiplied_total", "value": 0.55},
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.max_health", "operation": "add_multiplied_total", "value": 0.25},
+            {"type": "gateways:loot_table", "loot_table": "minecraft:empty"}
+          ]
+        },
+        {
+          "nbt": {
+            "Size": 0
+          },
+          "finalize_spawn": false,
+          "entity": "minecraft:slime",
+          "count": 1,
+          "modifiers": [
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.scale", "operation": "add_multiplied_total", "value": 0.8},
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.movement_speed", "operation": "add_multiplied_total", "value": -0.45},
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.max_health", "operation": "add_multiplied_total", "value": 1},
+            {"type": "gateways:mob_effect", "effect": {"effect": "minecraft:glowing", "amplifier": 0}},
+            {"type": "gateways:loot_table", "loot_table": "minecraft:empty"}
+          ]
+        }
+      ],
+      "rewards": [
+        {"type": "gateways:experience", "experience": 7, "orb_size": 4}
       ]
     }
   ],
   "rewards": [
-    {
-      "type": "gateways:stack",
-      "stack": {
-        "id": "minecraft:slime_ball",
-        "count": 3
-      }
-    }
+    {"type": "gateways:stack", "stack": {"id": "minecraft:slime_ball", "count": 3}}
   ],
   "rules": {
     "leash_range": 40,
-    "requires_nearby_player": true
+    "requires_nearby_player": true,
+    "spawn_range": 5,
+    "follow_range_boost": 8
   }
 }

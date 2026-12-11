@@ -1,0 +1,85 @@
+{
+  "type": "gateways:normal",
+  "size": "small",
+  "color": "#E7C189",
+  "spawn_algorithm": "gateways:inward_spiral",
+  "boss_event": {
+    "mode": "name_plate"
+  },
+  "waves": [
+    {
+      "max_wave_time": 680,
+      "setup_time": 80,
+      "entities": [
+        {
+          "finalize_spawn": false,
+          "nbt": {
+            "IsBaby": false
+          },
+          "entity": "minecraft:zombie",
+          "count": 6,
+          "modifiers": [
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.scale", "operation": "add_multiplied_total", "value": -0.6},
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.movement_speed", "operation": "add_multiplied_total", "value": 0.88},
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.max_health", "operation": "add_multiplied_total", "value": -0.74},
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.attack_damage", "operation": "add_multiplied_total", "value": -0.79},
+            {"type": "gateways:loot_table", "loot_table": "minecraft:empty"}
+          ]
+        }
+      ],
+      "rewards": [
+        {"type": "gateways:experience", "experience": 7, "orb_size": 4}
+      ]
+    },
+    {
+      "max_wave_time": 1200,
+      "setup_time": 120,
+      "entities": [
+        {
+          "finalize_spawn": false,
+          "nbt": {
+            "IsBaby": false
+          },
+          "entity": "minecraft:zombie",
+          "count": 1,
+          "modifiers": [
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.scale", "operation": "add_multiplied_total", "value": 0.9},
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.movement_speed", "operation": "add_multiplied_total", "value": -0.51},
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.max_health", "operation": "add_multiplied_total", "value": 0.85},
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.attack_damage", "operation": "add_multiplied_total", "value": -0.25},
+            {"type": "gateways:mob_effect", "effect": {"effect": "minecraft:glowing", "amplifier": 0}},
+            {"type": "gateways:loot_table", "loot_table": "minecraft:empty"}
+          ]
+        },
+        {
+          "finalize_spawn": false,
+          "nbt": {
+            "IsBaby": false
+          },
+          "entity": "minecraft:zombie",
+          "count": 4,
+          "modifiers": [
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.scale", "operation": "add_multiplied_total", "value": -0.55},
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.movement_speed", "operation": "add_multiplied_total", "value": 0.65},
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.max_health", "operation": "add_multiplied_total", "value": -0.72},
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.attack_damage", "operation": "add_multiplied_total", "value": -0.77},
+            {"type": "gateways:loot_table", "loot_table": "minecraft:empty"}
+          ]
+        }
+      ],
+      "rewards": [
+        {"type": "gateways:experience", "experience": 12, "orb_size": 4}
+      ]
+    }
+  ],
+  "rewards": [
+    {"type": "gateways:stack", "stack": {"id": "minecraft:cookie", "count": 8}},
+    {"type": "gateways:stack", "stack": {"id": "minecraft:carved_pumpkin", "count": 1}}
+  ],
+  "rules": {
+    "leash_range": 40,
+    "requires_nearby_player": true,
+    "spawn_range": 5,
+    "follow_range_boost": 9
+  }
+}

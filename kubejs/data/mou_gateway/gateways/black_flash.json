@@ -1,0 +1,94 @@
+{
+  "neoforge:conditions": [
+    {"type": "neoforge:false"}
+  ],
+  "type": "gateways:normal",
+  "size": "small",
+  "color": "#54465B",
+  "boss_event": {
+    "fog": false
+  },
+  "waves": [
+    {
+      "max_wave_time": 880,
+      "setup_time": 100,
+      "entities": [
+        {
+          "entity": "creeperoverhaul:cave_creeper",
+          "count": 1,
+          "modifiers": [
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.max_health", "operation": "add_multiplied_total", "value": -0.14},
+            {"type": "gateways:loot_table", "loot_table": "minecraft:empty"}
+          ]
+        }
+      ],
+      "rewards": [
+        {"type": "gateways:experience", "experience": 5, "orb_size": 4}
+      ]
+    },
+    {
+      "max_wave_time": 1100,
+      "setup_time": 100,
+      "entities": [
+        {
+          "entity": "creeperoverhaul:dark_oak_creeper",
+          "count": 1,
+          "modifiers": [
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.max_health", "operation": "add_multiplied_total", "value": -0.3},
+            {"type": "gateways:loot_table", "loot_table": "minecraft:empty"}
+          ]
+        },
+        {
+          "entity": "creeperoverhaul:birch_creeper",
+          "count": 1,
+          "modifiers": [
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.movement_speed", "operation": "add_multiplied_total", "value": 0.2},
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.max_health", "operation": "add_multiplied_total", "value": -0.28},
+            {"type": "gateways:loot_table", "loot_table": "minecraft:empty"}
+          ]
+        }
+      ],
+      "rewards": [
+        {"type": "gateways:experience", "experience": 8, "orb_size": 4}
+      ]
+    },
+    {
+      "max_wave_time": 1380,
+      "setup_time": 140,
+      "entities": [
+        {
+          "entity": "creeperoverhaul:mushroom_creeper",
+          "count": 1,
+          "modifiers": [
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.movement_speed", "operation": "add_multiplied_total", "value": -0.3},
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.max_health", "operation": "add_multiplied_total", "value": -0.15},
+            {"type": "gateways:mob_effect", "effect": {"effect": "minecraft:glowing", "amplifier": 0}},
+            {"type": "gateways:loot_table", "loot_table": "minecraft:empty"}
+          ]
+        },
+        {
+          "entity": "creeperoverhaul:dark_oak_creeper",
+          "count": 1,
+          "modifiers": [
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.max_health", "operation": "add_multiplied_total", "value": -0.3},
+            {"type": "gateways:loot_table", "loot_table": "minecraft:empty"}
+          ]
+        }
+      ],
+      "rewards": [
+        {"type": "gateways:experience", "experience": 12, "orb_size": 4}
+      ]
+    }
+  ],
+  "rewards": [
+    {"type": "gateways:stack", "stack": {"id": "minecraft:gunpowder", "count": 4}},
+    {"type": "gateways:stack", "stack": {"id": "minecraft:brown_mushroom", "count": 3}},
+    {"type": "gateways:stack", "stack": {"id": "minecraft:mushroom_stew", "count": 1}}
+  ],
+  "rules": {
+    "leash_range": 40,
+    "requires_nearby_player": true,
+    "allow_discarding": true,
+    "follow_range_boost": 10
+  }
+}

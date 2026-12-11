@@ -1,0 +1,84 @@
+{
+  "neoforge:conditions": [
+    {"type": "neoforge:false"}
+  ],
+  "type": "gateways:normal",
+  "size": "small",
+  "color": "#A9C549",
+  "boss_event": {
+    "fog": false
+  },
+  "waves": [
+    {
+      "max_wave_time": 700,
+      "setup_time": 100,
+      "entities": [
+        {
+          "entity": "creeperoverhaul:birch_creeper",
+          "count": 2,
+          "modifiers": [
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.max_health", "operation": "add_multiplied_total", "value": -0.3},
+            {"type": "gateways:loot_table", "loot_table": "minecraft:empty"}
+          ]
+        }
+      ],
+      "rewards": [
+        {"type": "gateways:experience", "experience": 6, "orb_size": 4}
+      ]
+    },
+    {
+      "max_wave_time": 1000,
+      "setup_time": 100,
+      "entities": [
+        {
+          "entity": "creeperoverhaul:jungle_creeper",
+          "count": 3,
+          "modifiers": [
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.max_health", "operation": "add_multiplied_total", "value": -0.4},
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.movement_speed", "operation": "add_multiplied_total", "value": 0.45},
+            {"type": "gateways:loot_table", "loot_table": "minecraft:empty"}
+          ]
+        }
+      ],
+      "rewards": [
+        {"type": "gateways:experience", "experience": 8, "orb_size": 4}
+      ]
+    },
+    {
+      "max_wave_time": 1280,
+      "setup_time": 140,
+      "entities": [
+        {
+          "entity": "creeperoverhaul:hills_creeper",
+          "count": 1,
+          "modifiers": [
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.movement_speed", "operation": "add_multiplied_total", "value": -0.25},
+            {"type": "gateways:mob_effect", "effect": {"effect": "minecraft:glowing", "amplifier": 0}},
+            {"type": "gateways:loot_table", "loot_table": "minecraft:empty"}
+          ]
+        },
+        {
+          "entity": "creeperoverhaul:birch_creeper",
+          "count": 1,
+          "modifiers": [
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.max_health", "operation": "add_multiplied_total", "value": -0.4},
+            {"type": "gateways:loot_table", "loot_table": "minecraft:empty"}
+          ]
+        }
+      ],
+      "rewards": [
+        {"type": "gateways:experience", "experience": 12, "orb_size": 4}
+      ]
+    }
+  ],
+  "rewards": [
+    {"type": "gateways:stack", "stack": {"id": "minecraft:gunpowder", "count": 3}},
+    {"type": "gateways:stack", "stack": {"id": "minecraft:arrow", "count": 8}}
+  ],
+  "rules": {
+    "leash_range": 40,
+    "requires_nearby_player": true,
+    "allow_discarding": true,
+    "follow_range_boost": 10
+  }
+}

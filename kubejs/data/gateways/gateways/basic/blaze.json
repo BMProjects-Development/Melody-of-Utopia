@@ -2,49 +2,72 @@
   "type": "gateways:normal",
   "size": "small",
   "color": "#EB9A50",
+  "boss_event": {
+    "fog": false
+  },
   "waves": [
     {
-      "max_wave_time": 1000,
+      "max_wave_time": 860,
       "setup_time": 100,
       "entities": [
-        { "entity": "minecraft:blaze", "count": 2 }
+        {
+          "entity": "minecraft:blaze",
+          "count": 1,
+          "modifiers": [
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.max_health", "operation": "add_multiplied_total", "value": -0.2},
+            {"type": "gateways:loot_table", "loot_table": "minecraft:empty"}
+          ]
+        }
       ],
       "rewards": [
-        { "type": "gateways:experience", "experience": 6, "orb_size": 2 }
+        {"type": "gateways:experience", "experience": 6, "orb_size": 4}
       ]
     },
     {
       "max_wave_time": 1100,
       "setup_time": 100,
       "entities": [
-        { "entity": "minecraft:blaze", "count": 3 }
+        {
+          "entity": "minecraft:blaze",
+          "count": 2,
+          "modifiers": [
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.max_health", "operation": "add_multiplied_total", "value": -0.45},
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.follow_range", "operation": "add_multiplied_total", "value": -0.4},
+            {"type": "gateways:loot_table", "loot_table": "minecraft:empty"}
+          ]
+        }
       ],
       "rewards": [
-        { "type": "gateways:experience", "experience": 8, "orb_size": 2 }
+        {"type": "gateways:experience", "experience": 9, "orb_size": 4}
       ]
     },
     {
-      "max_wave_time": 1300,
-      "setup_time": 120,
+      "max_wave_time": 1200,
+      "setup_time": 140,
       "entities": [
-        { "entity": "minecraft:blaze", "count": 4 }
+        {
+          "entity": "minecraft:blaze",
+          "count": 1,
+          "modifiers": [
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.max_health", "operation": "add_multiplied_total", "value": 0.23},
+            {"type": "gateways:mob_effect", "effect": {"effect": "minecraft:glowing", "amplifier": 0}},
+            {"type": "gateways:loot_table", "loot_table": "minecraft:empty"}
+          ]
+        }
       ],
       "rewards": [
-        { "type": "gateways:experience", "experience": 10, "orb_size": 2 }
+        {"type": "gateways:experience", "experience": 13, "orb_size": 4}
       ]
     }
   ],
   "rewards": [
-    {
-      "type": "gateways:stack",
-      "stack": {
-        "id": "minecraft:blaze_rod",
-        "count": 1
-      }
-    }
+    {"type": "gateways:stack", "stack": {"id": "minecraft:charcoal", "count": 4}},
+    {"type": "gateways:stack", "stack": {"id": "minecraft:arrow", "count": 8}},
+    {"type": "gateways:stack", "stack": {"id": "minecraft:cooked_chicken", "count": 2}}
   ],
   "rules": {
     "leash_range": 40,
-    "requires_nearby_player": true
+    "requires_nearby_player": true,
+    "follow_range_boost": 8
   }
 }

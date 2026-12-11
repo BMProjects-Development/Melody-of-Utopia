@@ -2,49 +2,76 @@
   "type": "gateways:normal",
   "size": "small",
   "color": "#9870BA",
+  "boss_event": {
+    "fog": false
+  },
   "waves": [
     {
       "max_wave_time": 1000,
       "setup_time": 100,
       "entities": [
-        { "entity": "minecraft:enderman", "count": 2 }
+        {
+          "entity": "minecraft:enderman",
+          "count": 1,
+          "modifiers": [
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.attack_damage", "operation": "add_multiplied_total", "value": -0.18},
+            {"type": "gateways:loot_table", "loot_table": "minecraft:empty"}
+          ]
+        }
       ],
       "rewards": [
-        { "type": "gateways:experience", "experience": 5, "orb_size": 2 }
+        {"type": "gateways:experience", "experience": 6, "orb_size": 4}
       ]
     },
     {
       "max_wave_time": 1100,
       "setup_time": 100,
       "entities": [
-        { "entity": "minecraft:enderman", "count": 2 }
+        {
+          "entity": "minecraft:enderman",
+          "count": 2,
+          "modifiers": [
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.max_health", "operation": "add_multiplied_total", "value": -0.52},
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.attack_damage", "operation": "add_multiplied_total", "value": -0.28},
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.movement_speed", "operation": "add_multiplied_total", "value": 0.07},
+            {"type": "gateways:loot_table", "loot_table": "minecraft:empty"}
+          ]
+        }
       ],
       "rewards": [
-        { "type": "gateways:experience", "experience": 7, "orb_size": 2 }
+        {"type": "gateways:experience", "experience": 9, "orb_size": 4}
       ]
     },
     {
-      "max_wave_time": 1200,
-      "setup_time": 120,
+      "max_wave_time": 1300,
+      "setup_time": 140,
       "entities": [
-        { "entity": "minecraft:enderman", "count": 3 }
+        {
+          "entity": "minecraft:enderman",
+          "count": 1,
+          "modifiers": [
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.movement_speed", "operation": "add_multiplied_total", "value": -0.26},
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.attack_damage", "operation": "add_multiplied_total", "value": -0.18},
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.max_health", "operation": "add_multiplied_total", "value": 0.18},
+            {"type": "gateways:attribute", "attribute": "minecraft:generic.knockback_resistance", "operation": "add_value", "value": 0.22},
+            {"type": "gateways:mob_effect", "effect": {"effect": "minecraft:glowing", "amplifier": 0}},
+            {"type": "gateways:loot_table", "loot_table": "minecraft:empty"}
+          ]
+        }
       ],
       "rewards": [
-        { "type": "gateways:experience", "experience": 10, "orb_size": 2 }
+        {"type": "gateways:experience", "experience": 13, "orb_size": 4}
       ]
     }
   ],
   "rewards": [
-    {
-      "type": "gateways:stack",
-      "stack": {
-        "id": "minecraft:ender_pearl",
-        "count": 1
-      }
-    }
+    {"type": "gateways:stack", "stack": {"id": "minecraft:obsidian", "count": 1}},
+    {"type": "gateways:stack", "stack": {"id": "minecraft:arrow", "count": 5}},
+    {"type": "gateways:stack", "stack": {"id": "minecraft:cooked_beef", "count": 2}}
   ],
   "rules": {
     "leash_range": 40,
-    "requires_nearby_player": true
+    "requires_nearby_player": true,
+    "follow_range_boost": 8
   }
 }
