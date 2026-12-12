@@ -15,7 +15,9 @@ BlockEvents.rightClicked(event => {
 
   if ((!id.endsWith('_log') && !id.endsWith('_wood') && !id.endsWith('_stem') && !id.endsWith('_hyphae')) || id.includes('stripped_')) return
 
-  const strippedId = id.replace(':', ':stripped_')
+  const strippedId = id == 'vinery:apple_log' && item.id == 'ytech:sharp_flint'
+    ? 'minecraft:stripped_oak_log'
+    : id.replace(':', ':stripped_')
   if (!Block.getBlock(strippedId)) return
 
   const isAxe = item.hasTag('minecraft:axes')
