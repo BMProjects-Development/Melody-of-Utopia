@@ -29,7 +29,7 @@
 		"soundEvent": "minecraft:entity.creeper.hurt"
 	},
 	"swordSwooshSoundEffect": {
-		"shouldPlay": true,
+		"shouldPlay": false,
 		"pitch": 1.3,
 		"volume": 0.3,
 		"id": "swordSwoosh",
@@ -50,7 +50,7 @@
 		"soundEvent": "minecraft:entity.leash_knot.break"
 	},
 	"bowPullSoundEffect": {
-		"shouldPlay": true,
+		"shouldPlay": false,
 		"pitch": 1.0,
 		"volume": 0.25,
 		"id": "bowPull",

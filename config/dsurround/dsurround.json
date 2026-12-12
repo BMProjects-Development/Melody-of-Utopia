@@ -106,7 +106,7 @@
     "bubbleColumnEnabled": true,
     // The style of water ripple to render when a drop hits a fluid
     // Values: NONE, PIXELATED_CIRCLE, default: "PIXELATED_CIRCLE"
-    "waterRippleStyle": "PIXELATED_CIRCLE"
+    "waterRippleStyle": "NONE"
   },
   // Configuration options for waterfalls
   "waterfallOptions": {
@@ -118,7 +118,7 @@
     "enableSounds": true,
     // Enable/disable particles from waterfalls: their splashes, and the mist and foam where they land
     // Default: true
-    "enableParticles": true,
+    "enableParticles": false,
     // Enable/disable waterfall mist: many small puffs of mist thrown up where a waterfall lands
     // Default: true
     "enableMist": true,
@@ -139,7 +139,7 @@
   "fireflyOptions": {
     // Enable/disable fireflies
     // Default: true
-    "enableFireflies": true,
+    "enableFireflies": false,
     // Enable/disable a soft glow around fireflies
     // Default: true
     "enableGlow": true,
@@ -163,7 +163,7 @@
     "enableAnimalBreath": false,
     // Enable/disable player toolbar sound effects
     // Default: true
-    "enablePlayerToolbarEffect": true,
+    "enablePlayerToolbarEffect": false,
     // Enable/disable item swing sound effects from players and mobs
     // Default: true
     "enableSwingEffect": true,
