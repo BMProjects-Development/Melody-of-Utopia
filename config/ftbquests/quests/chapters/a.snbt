@@ -25,6 +25,9 @@
 			dependencies: ["67A39D30E69F5A1B"]
 			hide_dependent_lines: true
 			hide_until_deps_complete: true
+			icon: {
+				id: "starcatcher:starcatcher_guide"
+			}
 			id: "35698E5C14E9AE1A"
 			rewards: [{
 				exclude_from_claim_all: true

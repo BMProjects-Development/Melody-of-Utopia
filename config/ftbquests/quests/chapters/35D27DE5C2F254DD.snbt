@@ -136,6 +136,9 @@
 		{
 			dependencies: ["67A39D30E69F5A1B"]
 			hide_until_deps_complete: true
+			icon: {
+				id: "rocks:cobblestone_splitter"
+			}
 			id: "3CC615CC88E197B9"
 			rewards: [{
 				count: 2
@@ -211,6 +214,9 @@
 		}
 		{
 			dependencies: ["417463D48E12DACB"]
+			icon: {
+				id: "productivemetalworks:fire_brick"
+			}
 			id: "571BE4C9A9816D89"
 			tasks: [
 				{
@@ -247,6 +253,9 @@
 				"4F362418A327B953"
 				"07608567D3861BC4"
 			]
+			icon: {
+				id: "productivemetalworks:black_foundry_controller"
+			}
 			id: "0A40F39FA68CB9C5"
 			tasks: [
 				{
@@ -304,6 +313,9 @@
 		{
 			dependencies: ["7FB227245ACAC0D2"]
 			hide_until_deps_complete: true
+			icon: {
+				id: "minecraft:iron_pickaxe"
+			}
 			id: "4A67E1707E7FECFE"
 			tasks: [
 				{
@@ -322,6 +334,9 @@
 		}
 		{
 			dependencies: ["4A67E1707E7FECFE"]
+			icon: {
+				id: "minecraft:redstone"
+			}
 			id: "18AEA608E40CC1C9"
 			tasks: [
 				{
@@ -353,6 +368,9 @@
 		}
 		{
 			dependencies: ["18AEA608E40CC1C9"]
+			icon: {
+				id: "refurbished_furniture:light_electricity_generator"
+			}
 			id: "1BF8E5F91F7D6C2D"
 			tasks: [
 				{
@@ -371,6 +389,9 @@
 		}
 		{
 			dependencies: ["2CD76A92396AFEFB"]
+			icon: {
+				id: "roots:pyre"
+			}
 			id: "245EC0E01AAF5762"
 			tasks: [
 				{
@@ -404,6 +425,9 @@
 		}
 		{
 			dependencies: ["5C604A864EC4E4E5"]
+			icon: {
+				id: "modular_machinery_reborn:modularium"
+			}
 			id: "3A1E72B503BE9789"
 			tasks: [
 				{
@@ -528,6 +552,9 @@
 		}
 		{
 			dependencies: ["614CF46B4DF63777"]
+			icon: {
+				id: "minecraft:stone_pickaxe"
+			}
 			id: "2CFDCE14A89CF8E6"
 			tasks: [
 				{
@@ -546,6 +573,9 @@
 		}
 		{
 			dependencies: ["1EAB3424A123D282"]
+			icon: {
+				id: "mou_tweaks:dirty_iron_ingot"
+			}
 			id: "417463D48E12DACB"
 			rewards: [{
 				id: "6818C772F59D952A"
@@ -575,6 +605,9 @@
 				"2CFDCE14A89CF8E6"
 				"0C93731DECDBEB07"
 			]
+			icon: {
+				id: "minecraft:raw_copper"
+			}
 			id: "1A49380B89A3F5F7"
 			tasks: [
 				{
@@ -632,6 +665,9 @@
 		}
 		{
 			dependencies: ["614CF46B4DF63777"]
+			icon: {
+				id: "minecraft:stone_axe"
+			}
 			id: "59B98AE2A04E4900"
 			tasks: [
 				{
@@ -650,6 +686,9 @@
 		}
 		{
 			dependencies: ["252AC08682C22B4F"]
+			icon: {
+				id: "quark:oak_chest"
+			}
 			id: "639F99061490A756"
 			tasks: [{
 				id: "1D8F0D3DD5A01EE9"
@@ -672,6 +711,9 @@
 		}
 		{
 			dependencies: ["639F99061490A756"]
+			icon: {
+				id: "functionalstorage:oak_1"
+			}
 			id: "2F4602062454F25B"
 			tasks: [
 				{
@@ -706,6 +748,9 @@
 		}
 		{
 			dependencies: ["3A1E72B503BE9789"]
+			icon: {
+				id: "roots:grove_crafter"
+			}
 			id: "0562D3BB7BD3944A"
 			tasks: [
 				{
@@ -746,6 +791,9 @@
 		}
 		{
 			dependencies: ["46D40484ADE7403A"]
+			icon: {
+				id: "oritech:nickel_ingot"
+			}
 			id: "61DBA42A6871FC33"
 			tasks: [
 				{
@@ -802,6 +850,9 @@
 		}
 		{
 			dependencies: ["673AC4FD9FD9BC30"]
+			icon: {
+				id: "everythingcopper:copper_chestplate"
+			}
 			id: "43967BA460DEFA99"
 			tasks: [
 				{
@@ -866,6 +917,9 @@
 		}
 		{
 			dependencies: ["55A8CA7B0418DE7F"]
+			icon: {
+				id: "coolworktables:stump"
+			}
 			id: "7711F8332BECF092"
 			rewards: [{
 				exclude_from_claim_all: true
@@ -903,6 +957,9 @@
 		}
 		{
 			dependencies: ["0CEC9DBAD16BC8F1"]
+			icon: {
+				id: "minecraft:cooked_beef"
+			}
 			id: "765E5BC8B3E0A785"
 			tasks: [{
 				count: 4L
@@ -948,6 +1005,9 @@
 		}
 		{
 			dependencies: ["3D90551CA2E1D8BF"]
+			icon: {
+				id: "mou_tweaks:amethyst_dust"
+			}
 			id: "742AE7EBA3B37517"
 			tasks: [
 				{
@@ -1088,6 +1148,9 @@
 		}
 		{
 			dependencies: ["614CF46B4DF63777"]
+			icon: {
+				id: "minecraft:stone_sword"
+			}
 			id: "37B91D69FD3D7EA7"
 			tasks: [
 				{
@@ -1220,6 +1283,9 @@
 		}
 		{
 			dependencies: ["2F431ECF179E0760"]
+			icon: {
+				id: "ytech:grass_fibers"
+			}
 			id: "0C1C387763643F0F"
 			tasks: [
 				{
@@ -1271,6 +1337,9 @@
 		{
 			dependencies: ["70F267B8A3ECCDE2"]
 			hide_until_deps_complete: true
+			icon: {
+				id: "minecraft:oak_planks"
+			}
 			id: "55A8CA7B0418DE7F"
 			tasks: [{
 				count: 4L
@@ -1302,6 +1371,9 @@
 		}
 		{
 			dependencies: ["71D8738F2FD75334"]
+			icon: {
+				id: "minecraft:oak_log"
+			}
 			id: "51063B299B535611"
 			tasks: [{
 				count: 4L
@@ -1314,6 +1386,9 @@
 		}
 		{
 			dependencies: ["074E94714B8207EA"]
+			icon: {
+				id: "minecraft:cobblestone"
+			}
 			id: "16D4C825B39426E0"
 			tasks: [{
 				count: 4L
@@ -1326,6 +1401,9 @@
 		}
 		{
 			dependencies: ["0C1C387763643F0F"]
+			icon: {
+				id: "ytech:thatch"
+			}
 			id: "41A6AAE22137B870"
 			tasks: [
 				{
@@ -1364,6 +1442,9 @@
 		}
 		{
 			dependencies: ["7711F8332BECF092"]
+			icon: {
+				id: "ytech:brick_mold"
+			}
 			id: "665C8230258D9C9C"
 			tasks: [
 				{
@@ -1389,6 +1470,9 @@
 		}
 		{
 			dependencies: ["665C8230258D9C9C"]
+			icon: {
+				id: "ytech:unfired_brick"
+			}
 			id: "34198BB6A4EF8F52"
 			tasks: [
 				{
@@ -1412,6 +1496,9 @@
 				"34198BB6A4EF8F52"
 				"751AD3579AF3E0FC"
 			]
+			icon: {
+				id: "minecraft:bricks"
+			}
 			id: "7867F32B8E47480E"
 			tasks: [
 				{
@@ -1456,6 +1543,9 @@
 				"7381FBD60A4066DD"
 				"319A617B06FBCBA0"
 			]
+			icon: {
+				id: "minecraft:stone"
+			}
 			id: "614CF46B4DF63777"
 			tasks: [{
 				count: 4L
@@ -1468,6 +1558,9 @@
 		}
 		{
 			dependencies: ["614CF46B4DF63777"]
+			icon: {
+				id: "roots:mortar"
+			}
 			id: "0C93731DECDBEB07"
 			tasks: [
 				{
@@ -1498,6 +1591,9 @@
 		}
 		{
 			dependencies: ["2888D8201D01E60C"]
+			icon: {
+				id: "ytech:copper_saw"
+			}
 			id: "2CB3884AEF86FB31"
 			tasks: [
 				{
@@ -1528,6 +1624,9 @@
 		}
 		{
 			dependencies: ["2CB3884AEF86FB31"]
+			icon: {
+				id: "ytech:copper_rod"
+			}
 			id: "0D79D1A8DD1FF956"
 			tasks: [
 				{
@@ -1651,6 +1750,9 @@
 		}
 		{
 			dependencies: ["0A40F39FA68CB9C5"]
+			icon: {
+				id: "productivemetalworks:ingot_cast"
+			}
 			id: "7FB227245ACAC0D2"
 			tasks: [
 				{
@@ -1681,6 +1783,9 @@
 		}
 		{
 			dependencies: ["517C0380107947E9"]
+			icon: {
+				id: "ytech:iron_plate"
+			}
 			id: "252AC08682C22B4F"
 			tasks: [
 				{
@@ -1747,6 +1852,9 @@
 		}
 		{
 			dependencies: ["252AC08682C22B4F"]
+			icon: {
+				id: "hangglider:hang_glider"
+			}
 			id: "2C9887F600018F3F"
 			tasks: [
 				{
@@ -1770,6 +1878,9 @@
 		}
 		{
 			dependencies: ["55A8CA7B0418DE7F"]
+			icon: {
+				id: "ytech:oak_drying_rack"
+			}
 			id: "4F652787E222C6B3"
 			tasks: [{
 				id: "2783CCF0322FC4B7"
@@ -1781,6 +1892,9 @@
 		}
 		{
 			dependencies: ["4E3B233A9ACE32A9"]
+			icon: {
+				id: "minecraft:paper"
+			}
 			id: "0B0062FFC98C8172"
 			tasks: [
 				{
@@ -1886,6 +2000,9 @@
 				"0B0062FFC98C8172"
 				"30B70139F59DB837"
 			]
+			icon: {
+				id: "minecraft:book"
+			}
 			id: "29723E2F30543F99"
 			tasks: [
 				{
@@ -1943,6 +2060,9 @@
 		}
 		{
 			dependencies: ["29723E2F30543F99"]
+			icon: {
+				id: "minecraft:bookshelf"
+			}
 			id: "7F7498C0CCD08093"
 			optional: true
 			tasks: [{
@@ -2024,6 +2144,9 @@
 		}
 		{
 			dependencies: ["46474D5836E4BDE0"]
+			icon: {
+				id: "ytech:raw_cassiterite"
+			}
 			id: "7982BC67F9B535D5"
 			tasks: [
 				{
@@ -2042,6 +2165,9 @@
 		}
 		{
 			dependencies: ["7982BC67F9B535D5"]
+			icon: {
+				id: "ytech:tin_ingot"
+			}
 			id: "572267FAEB7BE7B5"
 			tasks: [
 				{
@@ -2060,6 +2186,9 @@
 		}
 		{
 			dependencies: ["14B40C274CE4ED64"]
+			icon: {
+				id: "ytech:bronze_plate"
+			}
 			id: "1EA9221653732F88"
 			tasks: [
 				{
@@ -2083,6 +2212,9 @@
 		}
 		{
 			dependencies: ["7CE6C09FF378B953"]
+			icon: {
+				id: "ytech:aqueduct_hydrator"
+			}
 			id: "55CE9502D5EF1CA9"
 			tasks: [
 				{
@@ -2189,6 +2321,9 @@
 		}
 		{
 			dependencies: ["4F652787E222C6B3"]
+			icon: {
+				id: "minecraft:sugar_cane"
+			}
 			id: "4E3B233A9ACE32A9"
 			tasks: [
 				{
@@ -2217,6 +2352,9 @@
 		}
 		{
 			dependencies: ["673AC4FD9FD9BC30"]
+			icon: {
+				id: "everythingcopper:copper_sword"
+			}
 			id: "7FA4F9801B6FE57A"
 			tasks: [
 				{
@@ -2273,6 +2411,9 @@
 		}
 		{
 			dependencies: ["1EA9221653732F88"]
+			icon: {
+				id: "ytech:bronze_sword"
+			}
 			id: "49DEF6A328674ADF"
 			tasks: [
 				{
@@ -2296,6 +2437,9 @@
 		}
 		{
 			dependencies: ["1EA9221653732F88"]
+			icon: {
+				id: "ytech:bronze_chestplate"
+			}
 			id: "3A69C7FA34654D38"
 			tasks: [
 				{
@@ -2324,6 +2468,9 @@
 		}
 		{
 			dependencies: ["252AC08682C22B4F"]
+			icon: {
+				id: "minecraft:iron_sword"
+			}
 			id: "4672B73D3297D869"
 			tasks: [
 				{
@@ -2342,6 +2489,9 @@
 		}
 		{
 			dependencies: ["252AC08682C22B4F"]
+			icon: {
+				id: "minecraft:iron_chestplate"
+			}
 			id: "778C3EB844713790"
 			tasks: [
 				{
@@ -2370,6 +2520,9 @@
 		}
 		{
 			dependencies: ["55A8CA7B0418DE7F"]
+			icon: {
+				id: "ytech:oak_tanning_rack"
+			}
 			id: "7403CA1898CA0F81"
 			tasks: [{
 				id: "2123313BC6629CAF"
@@ -2401,6 +2554,28 @@
 			}]
 			x: 8.0d
 			y: -3.5d
+		}
+		{
+			dependencies: ["29723E2F30543F99"]
+			id: "267AF188354155C9"
+			tasks: [{
+				id: "3BDA0422068FC2EE"
+				item: { count: 1, id: "fieldguide:field_guide" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["29723E2F30543F99"]
+			id: "7822B0DDA2531DE5"
+			tasks: [{
+				id: "49D15FF013B46293"
+				item: { count: 1, id: "solcarrot:food_book" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: -4.5d
 		}
 	]
 }

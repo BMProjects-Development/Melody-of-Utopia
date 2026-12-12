@@ -1082,6 +1082,12 @@
 		}
 		{
 			dependencies: ["547BA909E494C520"]
+			icon: {
+				components: {
+					"sophisticatedstorage:wood_type": "oak"
+				}
+				id: "sophisticatedstorage:barrel"
+			}
 			id: "06A22CF7B11B3026"
 			rewards: [{
 				exclude_from_claim_all: true

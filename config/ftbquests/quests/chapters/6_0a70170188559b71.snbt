@@ -24,6 +24,9 @@
 		{
 			dependencies: ["2D6D76A5F31EB99F"]
 			hide_until_deps_complete: true
+			icon: {
+				id: "functionalstorage:oak_1"
+			}
 			id: "29449C505D4A2CB9"
 			rewards: [{
 				exclude_from_claim_all: true

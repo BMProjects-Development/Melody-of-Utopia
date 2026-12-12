@@ -258,6 +258,9 @@
 		{
 			dependencies: ["3E74B1155E1226F1"]
 			hide_until_deps_complete: true
+			icon: {
+				id: "minecraft:stick"
+			}
 			id: "2330EB194F04A8A2"
 			rewards: [{
 				exclude_from_claim_all: true
