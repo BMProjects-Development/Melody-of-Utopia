@@ -1,6 +1,6 @@
-debugMode = true
+debugMode = false
 # Enables editor button in top left corner
-edit_mode = "CHAT_ONLY"
+edit_mode = "DISABLED"
 # Show a confirmation dialog before hiding the HollowEngine toolbar
 show_toolbar_hide_confirmation = true
 # Font size used by the Hollow IDE code editor
