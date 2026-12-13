@@ -9,6 +9,10 @@
 	#Линия пути к куполу: STANDARD, PIXEL, LITE
 	#Allowed Values: STANDARD, PIXEL, LITE
 	guidePath = "STANDARD"
+	#Allowed Values: CUSTOM, AUTO, LOW, MEDIUM, HIGH, ULTRA
+	preset = "HIGH"
+	#Отражать купол ока в воде, стекле и гладких материалах
+	waterReflections = false
 
 #Облака вместо экранов загрузки. OFF - ванильные экраны
 [loading]
@@ -30,3 +34,43 @@
 	distantIslands = true
 	#Показывать древнюю мегаструктуру на горизонте
 	megastructure = true
+
+#Шейдерная подсветка мобов в данже
+[dungeonHighlight]
+	#Качество: STANDARD, LITE, OFF
+	#Allowed Values: STANDARD, LITE, OFF
+	quality = "STANDARD"
+	#Максимальное расстояние от игрока до моба в блоках
+	# Default: 32
+	# Range: 1 ~ 64
+	range = 32
+	#Показывать подсветку сквозь стены
+	throughWalls = false
+	#Максимальное расстояние от игрока до моба для подсветки сквозь стены
+	# Default: 12
+	# Range: 1 ~ 64
+	throughWallsRange = 12
+	#Количество искр на моба в стандартном режиме
+	# Default: 28
+	# Range: 6 ~ 64
+	count = 28
+	#Размер пикселей узора и искр в стандартном режиме. 1 отключает пикселизацию
+	# Default: 3
+	# Range: 1 ~ 8
+	pixelSnap = 3
+	#Скорость анимации
+	# Default: 1.0
+	# Range: 0.2 ~ 3.0
+	speed = 1.0
+	#Интенсивность радиальной волны и количество огоньков в стандартном режиме
+	# Default: 1.0
+	# Range: 0.2 ~ 2.0
+	threat = 1.0
+	#Яркость кольца
+	# Default: 1.25
+	# Range: 0.0 ~ 2.0
+	ringGlow = 1.25
+	#Базовый размер искр в блоках в стандартном режиме
+	# Default: 0.09
+	# Range: 0.03 ~ 0.22
+	particleSize = 0.09
