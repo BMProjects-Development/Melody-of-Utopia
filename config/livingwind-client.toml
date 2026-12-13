@@ -411,6 +411,10 @@
 	windmillPointsDownwind = false
 	#Client-side shelter overrides: modid:block=BLOCKING or PERMEABLE. Empty uses automatic collision detection. Affects visual wind, audio and client-local shelter sampling.
 	shelterBlockOverrides = []
+	#Choose whether the Wind Pointer points into the wind or downwind.
+	windPointerPointsDownwind = false
+	#Give placed pinwheels a small stable random tilt. Wall mounts retain their upward angle.
+	pinwheelRandomTilt = true
 
 #Developer/testing readouts.
 [debug]
