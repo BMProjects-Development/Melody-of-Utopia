@@ -1,0 +1,11 @@
+StartupEvents.registry('block', event => {
+    event.create('wip_sign_mou', 'cardinal')
+    .soundType('wood')
+    .hardness(0)
+    .resistance(0)
+    .requiresTool(false)
+	.fullBlock(false)
+	.opaque(false)
+	.noCollision()
+	.transparent(true)
+}) 
