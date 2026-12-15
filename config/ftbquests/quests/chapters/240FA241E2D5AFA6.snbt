@@ -64,6 +64,14 @@
 	quests: [
 		{
 			id: "67A39D30E69F5A1B"
+			rewards: [{
+				id: "66BCCD4C33FE9466"
+				item: {
+					count: 1
+					id: "kubejs:wip_sign_mou"
+				}
+				type: "item"
+			}]
 			size: 2.0d
 			tasks: [{
 				id: "09515675C9025ACA"
