@@ -448,7 +448,7 @@
 		liftPerBalloon = 0.12
 		#Allow extra balloons to lift mobs off the ground.
 		allowMobAscent = true
-		#Absolute Y where free and mob-tied balloons pop. Free balloons also pop against a ceiling.
+		#Absolute Y where free and mob-tied balloons pop. Free balloons rest against ceilings below this height.
 		# Default: 320
 		# Range: -2048 ~ 4096
 		releasedBalloonPopY = 320
@@ -464,3 +464,14 @@
 		# Range: 0.0 ~ 32.0
 		minimumPopSpeed = 0.5
 		projectilePopBlacklist = ["minecraft:snowball", "minecraft:ender_pearl", "minecraft:wind_charge", "minecraft:breeze_wind_charge"]
+
+#Immersive Vehicles fixed-wing aircraft.
+[immersiveVehicles]
+	#Apply headwinds and tailwinds to airborne fixed-wing aircraft.
+	enabled = true
+	#Default 1 gives 2% per wind unit. Above 5 rounds to whole steps. Maximum adjustment 30%.
+	# Default: 1.0
+	# Range: 0.0 ~ 15.0
+	windMultiplier = 1.0
+	#Log movement samples and skipped vehicles once every two seconds per vehicle.
+	debugMovement = false
