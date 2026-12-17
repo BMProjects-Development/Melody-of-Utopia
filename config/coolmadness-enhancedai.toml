@@ -324,6 +324,10 @@
 				# Default: 4.0
 				# Range: 0.0 ~ 12.0
 				"Explosion power" = 3.0
+				#Enhanced AI: Creepers.Creeper swell.Angry.Drops multiplier. Multiplier for the items dropped by the Angry Creeper's loot table. Decimal parts are a chance for one more item
+				# Default: 4.0
+				# Range: 0.0 ~ 64.0
+				"Drops multiplier" = 4.0
 
 		[level_1.Creepers."Creeper launch"]
 			#Enhanced AI: Creepers.Creeper launch.Chance. Launching creepers will try ignite and throw themselves at the player. Only creepers in the enhancedai:creeper/can_launch
@@ -1820,6 +1824,10 @@
 				# Default: 4.0
 				# Range: 0.0 ~ 12.0
 				"Explosion power" = 3.0
+				#Enhanced AI: Creepers.Creeper swell.Angry.Drops multiplier. Multiplier for the items dropped by the Angry Creeper's loot table. Decimal parts are a chance for one more item
+				# Default: 4.0
+				# Range: 0.0 ~ 64.0
+				"Drops multiplier" = 4.0
 
 		[level_2.Creepers."Creeper launch"]
 			#Enhanced AI: Creepers.Creeper launch.Chance. Launching creepers will try ignite and throw themselves at the player. Only creepers in the enhancedai:creeper/can_launch
@@ -3316,6 +3324,10 @@
 				# Default: 4.0
 				# Range: 0.0 ~ 12.0
 				"Explosion power" = 3.0
+				#Enhanced AI: Creepers.Creeper swell.Angry.Drops multiplier. Multiplier for the items dropped by the Angry Creeper's loot table. Decimal parts are a chance for one more item
+				# Default: 4.0
+				# Range: 0.0 ~ 64.0
+				"Drops multiplier" = 4.0
 
 		[level_3.Creepers."Creeper launch"]
 			#Enhanced AI: Creepers.Creeper launch.Chance. Launching creepers will try ignite and throw themselves at the player. Only creepers in the enhancedai:creeper/can_launch
@@ -4812,6 +4824,10 @@
 				# Default: 4.0
 				# Range: 0.0 ~ 12.0
 				"Explosion power" = 3.0
+				#Enhanced AI: Creepers.Creeper swell.Angry.Drops multiplier. Multiplier for the items dropped by the Angry Creeper's loot table. Decimal parts are a chance for one more item
+				# Default: 4.0
+				# Range: 0.0 ~ 64.0
+				"Drops multiplier" = 4.0
 
 		[level_4.Creepers."Creeper launch"]
 			#Enhanced AI: Creepers.Creeper launch.Chance. Launching creepers will try ignite and throw themselves at the player. Only creepers in the enhancedai:creeper/can_launch
@@ -6308,6 +6324,10 @@
 				# Default: 4.0
 				# Range: 0.0 ~ 12.0
 				"Explosion power" = 3.0
+				#Enhanced AI: Creepers.Creeper swell.Angry.Drops multiplier. Multiplier for the items dropped by the Angry Creeper's loot table. Decimal parts are a chance for one more item
+				# Default: 4.0
+				# Range: 0.0 ~ 64.0
+				"Drops multiplier" = 4.0
 
 		[level_5.Creepers."Creeper launch"]
 			#Enhanced AI: Creepers.Creeper launch.Chance. Launching creepers will try ignite and throw themselves at the player. Only creepers in the enhancedai:creeper/can_launch
@@ -7470,7 +7490,7 @@
 			#Enhanced AI: Phantoms.Grabbing phantoms.Chance. Chance for a phantom to be able to grab targets. Rolled when the phantom spawns.
 			# Default: 0.75
 			# Range: 0.0 ~ 1.0
-			Chance = 0.10
+			Chance = 0.1
 			#Enhanced AI: Phantoms.Grabbing phantoms.Slow falling duration. Ticks of Slow Falling given to the entities hit and released by the phantom. Set to 0 to disable.
 			# Default: 200
 			# Range: 0 ~ 6000
@@ -7804,6 +7824,10 @@
 				# Default: 4.0
 				# Range: 0.0 ~ 12.0
 				"Explosion power" = 3.25
+				#Enhanced AI: Creepers.Creeper swell.Angry.Drops multiplier. Multiplier for the items dropped by the Angry Creeper's loot table. Decimal parts are a chance for one more item
+				# Default: 4.0
+				# Range: 0.0 ~ 64.0
+				"Drops multiplier" = 4.0
 
 		[level_6.Creepers."Creeper launch"]
 			#Enhanced AI: Creepers.Creeper launch.Chance. Launching creepers will try ignite and throw themselves at the player. Only creepers in the enhancedai:creeper/can_launch
@@ -8966,7 +8990,7 @@
 			#Enhanced AI: Phantoms.Grabbing phantoms.Chance. Chance for a phantom to be able to grab targets. Rolled when the phantom spawns.
 			# Default: 0.75
 			# Range: 0.0 ~ 1.0
-			Chance = 0.20
+			Chance = 0.2
 			#Enhanced AI: Phantoms.Grabbing phantoms.Slow falling duration. Ticks of Slow Falling given to the entities hit and released by the phantom. Set to 0 to disable.
 			# Default: 200
 			# Range: 0 ~ 6000
@@ -9300,6 +9324,10 @@
 				# Default: 4.0
 				# Range: 0.0 ~ 12.0
 				"Explosion power" = 3.5
+				#Enhanced AI: Creepers.Creeper swell.Angry.Drops multiplier. Multiplier for the items dropped by the Angry Creeper's loot table. Decimal parts are a chance for one more item
+				# Default: 4.0
+				# Range: 0.0 ~ 64.0
+				"Drops multiplier" = 4.0
 
 		[level_7.Creepers."Creeper launch"]
 			#Enhanced AI: Creepers.Creeper launch.Chance. Launching creepers will try ignite and throw themselves at the player. Only creepers in the enhancedai:creeper/can_launch
@@ -10105,7 +10133,7 @@
 			#Enhanced AI: Mobs.Lunge at target.Chance. Chance for a mob to be able to lunge. Rolled when the mob spawns.
 			# Default: 0.3
 			# Range: 0.0 ~ 1.0
-			Chance = 0.30
+			Chance = 0.3
 			#Enhanced AI: Mobs.Lunge at target.Min distance. Minimum distance from the target to lunge
 			# Default: 3.0
 			# Range: 0.0 ~ 32.0
@@ -10462,7 +10490,7 @@
 			#Enhanced AI: Phantoms.Grabbing phantoms.Chance. Chance for a phantom to be able to grab targets. Rolled when the phantom spawns.
 			# Default: 0.75
 			# Range: 0.0 ~ 1.0
-			Chance = 0.30
+			Chance = 0.3
 			#Enhanced AI: Phantoms.Grabbing phantoms.Slow falling duration. Ticks of Slow Falling given to the entities hit and released by the phantom. Set to 0 to disable.
 			# Default: 200
 			# Range: 0 ~ 6000

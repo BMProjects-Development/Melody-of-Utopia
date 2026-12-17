@@ -13,6 +13,9 @@
 	preset = "HIGH"
 	#Отражать купол ока в воде, стекле и гладких материалах
 	waterReflections = false
+	#Воздушные потоки в пользовательском профиле графики
+	#Allowed Values: STANDARD, PIXEL, LITE
+	windCurrent = "STANDARD"
 
 #Облака вместо экранов загрузки. OFF - ванильные экраны
 [loading]
