@@ -174,6 +174,22 @@ ServerEvents.recipes(event => {
 		B: '#minecraft:planks',
 		C: 'minecraft:paper'
 	  })
+	  
+	event.remove({output: 'mou_tweaks:anemometer'})	  
+	event.recipes.kubejs.shaped(
+	  Item.of('mou_tweaks:anemometer'), 
+	  [
+	    'CDC',
+		'BAB',
+		'EBE'
+	  ], 
+	  {
+		A: 'minecraft:compass',
+		B: 'minecraft:copper_ingot',
+		C: '#c:rods/lead',
+		D: '#c:hammers',
+		E: '#c:bolts/copper'
+	  }).damageIngredient('#c:hammers', 8);
 	
 	
 })
