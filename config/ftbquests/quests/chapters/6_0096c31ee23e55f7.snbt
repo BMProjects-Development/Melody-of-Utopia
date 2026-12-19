@@ -15,7 +15,7 @@
 			image: "sophisticatedstorage:item/stack_upgrade_omega_tier"
 			rotation: 0.0d
 			width: 10.0d
-			x: 4.0d
+			x: -10.5d
 			y: 7.0d
 		}
 		{
@@ -25,7 +25,7 @@
 			image: "sophisticatedstorage:item/stack_downgrade_tier_3"
 			rotation: 0.0d
 			width: 10.0d
-			x: 4.0d
+			x: -10.5d
 			y: 15.0d
 		}
 		{
@@ -35,8 +35,8 @@
 			image: "sophisticatedbackpacks:item/stack_upgrade_omega_tier"
 			rotation: 0.0d
 			width: 10.0d
-			x: -10.5d
-			y: 6.5d
+			x: 4.0d
+			y: 7.0d
 		}
 		{
 			click_action: "none:"
@@ -45,8 +45,8 @@
 			image: "sophisticatedbackpacks:item/stack_downgrade_tier_1"
 			rotation: 0.0d
 			width: 10.0d
-			x: -10.5d
-			y: 15.5d
+			x: 4.0d
+			y: 15.0d
 		}
 	]
 	order_index: 0

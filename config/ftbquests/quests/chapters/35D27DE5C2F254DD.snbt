@@ -83,7 +83,7 @@
 			rotation: 0.0d
 			width: 5.0d
 			x: 25.0d
-			y: 0.0d
+			y: 0.5d
 		}
 		{
 			click_action: "none:"
@@ -129,6 +129,61 @@
 			x: -4.0d
 			y: -2.0d
 		}
+		{
+			click_action: "none:"
+			dependency: "3210F64B505A808B"
+			height: 4.0d
+			id: "135269CE601681B1"
+			image: "ytech:item/mesh/twine"
+			rotation: 0.0d
+			width: 4.0d
+			x: 6.146904183567123d
+			y: 3.945162231075834d
+		}
+		{
+			click_action: "none:"
+			dependency: "29723E2F30543F99"
+			height: 4.0d
+			id: "4203FCCA03F94DB7"
+			image: "coolskills:item/book"
+			rotation: 0.0d
+			width: 4.0d
+			x: 7.5d
+			y: -4.5d
+		}
+		{
+			click_action: "none:"
+			dependency: "27E220E8F1C252C3"
+			height: 4.0d
+			id: "40DE27C5A5AF4AF6"
+			image: "ytech:item/unfired_clay_bucket"
+			rotation: 0.0d
+			width: 4.0d
+			x: 19.5d
+			y: -3.5d
+		}
+		{
+			click_action: "none:"
+			dependency: "252AC08682C22B4F"
+			height: 5.0d
+			id: "0F5BE95D4234C38C"
+			image: "hangglider:item/hang_glider"
+			rotation: 0.0d
+			width: 5.0d
+			x: 34.5d
+			y: 3.5d
+		}
+		{
+			click_action: "none:"
+			dependency: "3085223ADDD69457"
+			height: 5.0d
+			id: "7549A56454B3DB30"
+			image: "roots:item/rituals/old_grove_supplication"
+			rotation: 0.0d
+			width: 5.0d
+			x: 48.5d
+			y: -0.5d
+		}
 	]
 	order_index: 0
 	quest_links: [ ]
@@ -137,7 +192,7 @@
 			dependencies: ["67A39D30E69F5A1B"]
 			hide_until_deps_complete: true
 			icon: {
-				id: "rocks:cobblestone_splitter"
+				id: "minecraft:stick"
 			}
 			id: "3CC615CC88E197B9"
 			rewards: [{
@@ -160,11 +215,6 @@
 				{
 					id: "24098F95ECC34675"
 					item: { count: 1, id: "minecraft:flint" }
-					type: "item"
-				}
-				{
-					id: "573CD8C2F934E762"
-					item: { count: 1, id: "rocks:cobblestone_splitter" }
 					type: "item"
 				}
 			]
@@ -193,6 +243,15 @@
 		{
 			dependencies: ["7711F8332BECF092"]
 			id: "0CEC9DBAD16BC8F1"
+			rewards: [{
+				id: "666C962C40A7D620"
+				item: {
+					count: 1
+					id: "minecraft:sugar_cane"
+				}
+				random_bonus: 2
+				type: "item"
+			}]
 			tasks: [{
 				id: "4A951FAFABFE5585"
 				item: { count: 1, id: "minecraft:campfire" }
@@ -930,9 +989,15 @@
 			size: 1.0d
 			tasks: [
 				{
-					id: "0508A19B8C0C01BA"
-					item: { count: 1, id: "coolworktables:stump" }
-					type: "item"
+					icon: {
+						id: "coolworktables:stump"
+					}
+					id: "7EC7EDED7DD0EDF1"
+					observation_type: "block"
+					observe_type: 0
+					timer: 0L
+					to_observe: "coolworktables:stump"
+					type: "observation"
 				}
 				{
 					id: "618A55710E8DB64C"
@@ -1327,9 +1392,15 @@
 				type: "item"
 			}]
 			tasks: [{
-				id: "7543B1DA8B12D596"
-				item: { count: 1, id: "ytech:tree_stump" }
-				type: "item"
+				icon: {
+					id: "ytech:tree_stump"
+				}
+				id: "70B265991BE6BA51"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "ytech:tree_stump"
+				type: "observation"
 			}]
 			x: 6.0d
 			y: 0.0d

@@ -1,7 +1,7 @@
 #General settings.
 [general]
 	#Master switch for displaying track titles.
-	enabled = false
+	enabled = true
 	#How long to show the title in POPUP contexts, in seconds, excluding animations.
 	# Default: 6.0
 	# Range: 0.5 ~ 600.0
