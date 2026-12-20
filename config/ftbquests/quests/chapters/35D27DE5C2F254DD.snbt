@@ -989,22 +989,9 @@
 			size: 1.0d
 			tasks: [
 				{
-					disable_toast: true
 					id: "2F33FCC034A87E49"
 					item: { count: 1, id: "coolworktables:stump" }
-					optional_task: true
 					type: "item"
-				}
-				{
-					icon: {
-						id: "coolworktables:stump"
-					}
-					id: "7EC7EDED7DD0EDF1"
-					observation_type: "block"
-					observe_type: 0
-					timer: 0L
-					to_observe: "coolworktables:stump"
-					type: "observation"
 				}
 				{
 					id: "618A55710E8DB64C"
@@ -1398,26 +1385,11 @@
 				random_bonus: 3
 				type: "item"
 			}]
-			tasks: [
-				{
-					disable_toast: true
-					id: "35F50D4714447DA3"
-					item: { count: 1, id: "ytech:tree_stump" }
-					optional_task: true
-					type: "item"
-				}
-				{
-					icon: {
-						id: "ytech:tree_stump"
-					}
-					id: "70B265991BE6BA51"
-					observation_type: "block"
-					observe_type: 0
-					timer: 0L
-					to_observe: "ytech:tree_stump"
-					type: "observation"
-				}
-			]
+			tasks: [{
+				id: "35F50D4714447DA3"
+				item: { count: 1, id: "ytech:tree_stump" }
+				type: "item"
+			}]
 			x: 6.0d
 			y: 0.0d
 		}
