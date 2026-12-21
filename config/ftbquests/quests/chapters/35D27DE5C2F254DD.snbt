@@ -264,9 +264,15 @@
 			dependencies: ["0CEC9DBAD16BC8F1"]
 			id: "751AD3579AF3E0FC"
 			tasks: [{
-				id: "7FC30AC71B8C91E1"
-				item: { count: 1, id: "minecraft:furnace" }
-				type: "item"
+				icon: {
+					id: "minecraft:furnace"
+				}
+				id: "0C0084245368FE7F"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "minecraft:furnace"
+				type: "observation"
 			}]
 			x: 11.0d
 			y: -1.5d
@@ -318,14 +324,26 @@
 			id: "0A40F39FA68CB9C5"
 			tasks: [
 				{
-					id: "0BCE3241EA85FEBB"
-					item: { count: 1, id: "productivemetalworks:black_foundry_controller" }
-					type: "item"
+					icon: {
+						id: "productivemetalworks:black_foundry_controller"
+					}
+					id: "264F782FEB412550"
+					observation_type: "block"
+					observe_type: 0
+					timer: 0L
+					to_observe: "productivemetalworks:black_foundry_controller"
+					type: "observation"
 				}
 				{
-					id: "5DA445398B5D58B7"
-					item: { count: 1, id: "productivemetalworks:black_foundry_tank" }
-					type: "item"
+					icon: {
+						id: "productivemetalworks:black_foundry_tank"
+					}
+					id: "3363D92C2E4AC20D"
+					observation_type: "block"
+					observe_type: 0
+					timer: 0L
+					to_observe: "productivemetalworks:black_foundry_tank"
+					type: "observation"
 				}
 				{
 					id: "67D00E77884A9A2B"
@@ -418,9 +436,15 @@
 			dependencies: ["18AEA608E40CC1C9"]
 			id: "2BB86D1FA9862969"
 			tasks: [{
-				id: "3C16A26598C0B61C"
-				item: { count: 1, id: "refurbished_furniture:workbench" }
-				type: "item"
+				icon: {
+					id: "refurbished_furniture:workbench"
+				}
+				id: "7EE5E1AFA731A09D"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "refurbished_furniture:workbench"
+				type: "observation"
 			}]
 			x: 38.0d
 			y: -1.5d
@@ -433,9 +457,15 @@
 			id: "1BF8E5F91F7D6C2D"
 			tasks: [
 				{
-					id: "3F1378E7E3376E06"
-					item: { count: 1, id: "refurbished_furniture:light_electricity_generator" }
-					type: "item"
+					icon: {
+						id: "refurbished_furniture:light_electricity_generator"
+					}
+					id: "5265160A563CEC7A"
+					observation_type: "block"
+					observe_type: 0
+					timer: 0L
+					to_observe: "refurbished_furniture:light_electricity_generator"
+					type: "observation"
 				}
 				{
 					id: "1A05005171E320F5"
@@ -989,9 +1019,15 @@
 			size: 1.0d
 			tasks: [
 				{
-					id: "2F33FCC034A87E49"
-					item: { count: 1, id: "coolworktables:stump" }
-					type: "item"
+					icon: {
+						id: "coolworktables:stump"
+					}
+					id: "3D44A02097643883"
+					observation_type: "block"
+					observe_type: 0
+					timer: 0L
+					to_observe: "coolworktables:stump"
+					type: "observation"
 				}
 				{
 					id: "618A55710E8DB64C"
@@ -1386,9 +1422,15 @@
 				type: "item"
 			}]
 			tasks: [{
-				id: "35F50D4714447DA3"
-				item: { count: 1, id: "ytech:tree_stump" }
-				type: "item"
+				icon: {
+					id: "ytech:tree_stump"
+				}
+				id: "5D8EBDCBEDF6D742"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "ytech:tree_stump"
+				type: "observation"
 			}]
 			x: 6.0d
 			y: 0.0d
@@ -1579,9 +1621,15 @@
 			dependencies: ["7867F32B8E47480E"]
 			id: "7381FBD60A4066DD"
 			tasks: [{
-				id: "66EF205A481EFAB5"
-				item: { count: 1, id: "ytech:primitive_smelter" }
-				type: "item"
+				icon: {
+					id: "ytech:primitive_smelter"
+				}
+				id: "78C742BBEC56C0EB"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "ytech:primitive_smelter"
+				type: "observation"
 			}]
 			x: 12.5d
 			y: -0.5d
@@ -1628,9 +1676,15 @@
 					type: "item"
 				}
 				{
-					id: "23045D6C3231B20C"
-					item: { count: 1, id: "roots:mortar" }
-					type: "item"
+					icon: {
+						id: "roots:mortar"
+					}
+					id: "62A3B081F36504CA"
+					observation_type: "block"
+					observe_type: 0
+					timer: 0L
+					to_observe: "roots:mortar"
+					type: "observation"
 				}
 			]
 			x: 15.5d
@@ -1722,9 +1776,15 @@
 			dependencies: ["3197C79A9A7FBB3C"]
 			id: "409FB499AEFF44EC"
 			tasks: [{
-				id: "22C22E8CB5607619"
-				item: { count: 1, id: "ytech:primitive_alloy_smelter" }
-				type: "item"
+				icon: {
+					id: "ytech:primitive_alloy_smelter"
+				}
+				id: "1202CE2E3CC3228A"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "ytech:primitive_alloy_smelter"
+				type: "observation"
 			}]
 			x: 23.5d
 			y: -0.5d
@@ -1800,9 +1860,15 @@
 				type: "random"
 			}]
 			tasks: [{
-				id: "73615CF855BC90C5"
-				item: { count: 1, id: "ytech:bronze_anvil" }
-				type: "item"
+				icon: {
+					id: "ytech:bronze_anvil"
+				}
+				id: "72F6C88264DC2FD7"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "ytech:bronze_anvil"
+				type: "observation"
 			}]
 			x: 26.5d
 			y: 0.0d
@@ -1871,9 +1937,15 @@
 			dependencies: ["665C8230258D9C9C"]
 			id: "5E588300FA8B6C01"
 			tasks: [{
-				id: "266BF4CF7846839D"
-				item: { count: 1, id: "ytech:tool_rack" }
-				type: "item"
+				icon: {
+					id: "ytech:tool_rack"
+				}
+				id: "67B6FA81D3A65527"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "ytech:tool_rack"
+				type: "observation"
 			}]
 			x: 8.5d
 			y: 3.0d
@@ -1891,9 +1963,15 @@
 				type: "item"
 			}]
 			tasks: [{
-				id: "1D239B7CC42C062B"
-				item: { count: 1, id: "ytech:wooden_box" }
-				type: "item"
+				icon: {
+					id: "ytech:wooden_box"
+				}
+				id: "72E38DB03C799B4F"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "ytech:wooden_box"
+				type: "observation"
 			}]
 			x: 7.5d
 			y: 1.5d
@@ -2110,9 +2188,15 @@
 			dependencies: ["472CE8C4DBE8417B"]
 			id: "3210F64B505A808B"
 			tasks: [{
-				id: "620E8060AB811F8B"
-				item: { count: 1, id: "ytech:strainer" }
-				type: "item"
+				icon: {
+					id: "ytech:strainer"
+				}
+				id: "163693D477A52F35"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "ytech:strainer"
+				type: "observation"
 			}]
 			x: 7.0d
 			y: 3.0d
