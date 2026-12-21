@@ -1,0 +1,193 @@
+{
+  "_schemaVersion": 7,
+  "_lastMCVersionId": 767,
+  "generalSettings": {
+    "detectATLauncherInstance": true,
+    "detectCurseManifest": true,
+    "detectMultiMCManifest": true,
+    "detectMCUpdaterInstance": true,
+    "detectTechnicPack": true,
+    "detectModrinthPack": true,
+    "detectBiomeData": true,
+    "detectDimensionData": true,
+    "detectWorldData": true,
+    "clientId": "1402935918050152579",
+    "defaultIcon": "logo",
+    "enableJoinRequests": false,
+    "preferredClientLevel": 3,
+    "resetTimeOnInit": false,
+    "autoRegister": false
+  },
+  "biomeSettings": {
+    "fallbackBiomeIcon": "wip",
+    "biomeData": {
+      "default": {
+        "textOverride": "Playing in {biome.name}"
+      }
+    }
+  },
+  "dimensionSettings": {
+    "fallbackDimensionIcon": "wip",
+    "dimensionData": {
+      "default": {
+        "textOverride": "Exploring unknown worlds",
+        "iconOverride": "wip"
+      },
+      "overworld": {
+        "textOverride": "Exploring the Utopia",
+        "iconOverride": "overworld"
+      },
+      "the_nether": {
+        "textOverride": "Exploring the Nether",
+        "iconOverride": "wip"
+      },
+      "the_end": {
+        "textOverride": "Exploring the End",
+        "iconOverride": "wip"
+      },
+      "dungeon": {
+        "textOverride": "Raiding a dungeon",
+        "iconOverride": "dungeon"
+      },
+      "starlight": {
+        "textOverride": "Exploring the Starlight",
+        "iconOverride": "wip"
+      },
+      "afterdark": {
+        "textOverride": "Exploring the Afterdark",
+        "iconOverride": "wip"
+      }
+    }
+  },
+  "serverSettings": {
+    "fallbackServerIcon": "wip",
+    "fallbackServerName": "Minecraft Server",
+    "fallbackServerMotd": "A Minecraft Server",
+    "serverData": {
+      "default": {
+        "textOverride": "Playing on {server.motd.raw}"
+      }
+    },
+    "pingRateInterval": 5,
+    "pingRateUnit": "minutes"
+  },
+  "statusMessages": {
+    "mainMenuData": {
+      "textOverride": "Preparing for an expedition",
+      "iconOverride": "menu"
+    },
+    "loadingData": {
+      "textOverride": "Loading Utopia",
+      "iconOverride": "menu"
+    },
+    "lanData": {
+      "textOverride": "Playing on a LAN Server"
+    },
+    "singleplayerData": {
+      "textOverride": "Playing Singleplayer"
+    },
+    "realmData": {
+      "textOverride": "Playing on {server.motd.raw}"
+    }
+  },
+  "advancedSettings": {
+    "enablePerGui": true,
+    "enablePerItem": false,
+    "enablePerEntity": false,
+    "formatWords": true,
+    "debugMode": false,
+    "verboseMode": false,
+    "refreshRate": 2,
+    "allowPlaceholderPreviews": false,
+    "guiSettings": {
+      "fallbackGuiIcon": "wip",
+      "guiData": {
+        "default": {
+          "textOverride": "In {screen.name}"
+        },
+        "SelectWorldScreen": {
+          "textOverride": "Choosing an expedition",
+          "iconOverride": "menu"
+        },
+        "JoinMultiplayerScreen": {
+          "textOverride": "Joining an expedition",
+          "iconOverride": "menu"
+        }
+      }
+    },
+    "itemMessages": {
+      "default": "Holding {item.message.holding}"
+    },
+    "entitySettings": {
+      "fallbackEntityIcon": "wip",
+      "targetData": {
+        "default": {
+          "textOverride": "Targeting {entity.target.name}"
+        }
+      },
+      "ridingData": {
+        "default": {
+          "textOverride": "Riding {entity.riding.name}"
+        }
+      }
+    },
+    "allowEndpointIcons": false,
+    "serverIconEndpoint": "https://api.mcsrvstat.us/icon/{server.address.short}",
+    "playerSkinEndpoint": "https://mc-heads.net/avatar/{getOrDefault(player.uuid.short, player.name)}",
+    "allowDuplicatePackets": false,
+    "maxConnectionAttempts": 10,
+    "enableClassGraph": false
+  },
+  "accessibilitySettings": {
+    "languageId": "en_us",
+    "stripTranslationColors": false,
+    "stripTranslationFormatting": false,
+    "stripExtraGuiElements": false,
+    "configKeyCode": 96
+  },
+  "displaySettings": {
+    "presenceData": {
+      "enabled": true,
+      "useAsMain": false,
+      "isInstance": false,
+      "activityType": 0,
+      "statusDisplayType": 0,
+      "partyPrivacy": 1,
+      "details": "{getFirst(screen.message, menu.message, dimension.message)}",
+      "detailsUrl": "",
+      "gameState": "",
+      "gameStateUrl": "",
+      "appName": "",
+      "largeImageKey": "{getFirst(menu.icon, dimension.icon)}",
+      "largeImageText": "{getFirst(screen.message, menu.message, dimension.message)}",
+      "largeImageUrl": "",
+      "smallImageKey": "logo",
+      "smallImageText": "Melody of Utopia",
+      "smallImageUrl": "",
+      "startTimestamp": "{data.general.time}",
+      "endTimestamp": "",
+      "buttons": {
+        "discord": {
+          "label": "Join our Discord",
+          "url": "https://discord.gg/9GWKBVw3Ty"
+        },
+        "early_access": {
+          "label": "Get Early Access",
+          "url": "https://boosty.to/barmaxx/posts/16edbd44-3f05-477f-8f97-af755d34915d"
+        }
+      }
+    },
+    "dynamicIcons": {},
+    "dynamicVariables": {
+      "mods": "{general.mods} Mod(s)",
+      "player_info_coordinate": "At {player.position.x}, {player.position.z}",
+      "players": "{server.players.current} / {server.players.max} Players",
+      "player_info_in": "({custom.player_info.health})",
+      "player_info_items": "Items: {item.main_hand.message}",
+      "player_info_out": "As {player.name}",
+      "player_info_health": "Health: {player.health.current}/{player.health.max}",
+      "world_info": "On {world.name}",
+      "pack": "{pack.name}"
+    }
+  }
+}
