@@ -64,14 +64,6 @@
 	quests: [
 		{
 			id: "67A39D30E69F5A1B"
-			rewards: [{
-				id: "66BCCD4C33FE9466"
-				item: {
-					count: 1
-					id: "kubejs:wip_sign_mou"
-				}
-				type: "item"
-			}]
 			size: 2.0d
 			tasks: [{
 				id: "09515675C9025ACA"
@@ -95,7 +87,7 @@
 				type: "checkmark"
 			}]
 			x: 0.0d
-			y: -2.0d
+			y: -2.5d
 		}
 		{
 			dependencies: ["67A39D30E69F5A1B"]
@@ -105,7 +97,25 @@
 				type: "checkmark"
 			}]
 			x: 0.0d
-			y: 2.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["67A39D30E69F5A1B"]
+			id: "1E48592B0C19AC96"
+			rewards: [{
+				id: "1F7769A7310C769A"
+				item: {
+					count: 1
+					id: "kubejs:wip_sign_mou"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "2B675E1C2C21B284"
+				type: "checkmark"
+			}]
+			x: 2.5d
+			y: 0.0d
 		}
 	]
 }

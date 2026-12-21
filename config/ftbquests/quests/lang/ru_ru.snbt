@@ -827,6 +827,8 @@
 	quest.1E05BBAC18DB77D6.quest_subtitle: "Ви-Фи 2.0"
 	quest.1E45A43B280E94AE.quest_desc: ["Пожарьте буйволиный окорок."]
 	quest.1E45A43B280E94AE.quest_subtitle: "Всё гениальное просто!"
+	quest.1E48592B0C19AC96.quest_subtitle: "Версия 0.1!"
+	quest.1E48592B0C19AC96.title: "Это лишь начало"
 	quest.1E9E97BE3833540C.quest_desc: ["Сварите бульон в хлебной миске."]
 	quest.1E9E97BE3833540C.quest_subtitle: "Бульон с чем?"
 	quest.1E9E97BE3833540C.title: "Бульон в хлебной миске"
@@ -3349,6 +3351,7 @@
 	task.29C50B639007B8C4.title: "Очко навыка 3-го уровня"
 	task.2A48B53D9C95787B.title: "Прокачка навыка Атака до 15 уровня"
 	task.2A61C563D75CA7B0.title: "Нажми на меня!"
+	task.2B675E1C2C21B284.title: "Нажми на меня!"
 	task.2B6B8126EAB79E49.title: "Помощь!"
 	task.2CA5AB5EE015E16C.title: "4х Бревно"
 	task.2CBE59C2C6780B3C.title: "Прокачка навыка Атака до 24 уровня"
