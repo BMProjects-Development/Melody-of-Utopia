@@ -6,14 +6,14 @@
 	max_active_gateways = 1
 	#Общий список идентификаторов врат из жемчужин Gateways, например gateways:basic/blaze.
 	#* добавляет в список все конечные врата. Пустой список отключает призыв для уровней без своего списка.
-	pearls = ["*"]
+	pearls = []
 
 	#Список для уровня безумия заменяет общий. Пустой список берёт общее значение pearls.
 	[gateway_invasion.pearls_by_madness]
-		level_1 = []
-		level_2 = []
-		level_3 = []
-		level_4 = []
-		level_5 = []
-		level_6 = []
-		level_7 = []
+		level_1 = ["mou_gateway:birch_ambush", "mou_gateway:moss_patrol", "mou_gateway:small_print", "gateways:basic/slime"]
+		level_2 = ["mou_gateway:ash_patrol", "mou_gateway:desert_volley", "mou_gateway:fen_patrol"]
+		level_3 = ["mou_gateway:bamboo_guard", "mou_gateway:spider_warden", "mou_gateway:three_speed_web", "gateways:basic/enderman"]
+		level_4 = ["mou_gateway:silent_company", "mou_gateway:stone_weight", "mou_gateway:venom_seam", "gateways:basic/blaze"]
+		level_5 = ["mou_gateway:astral_watch", "mou_gateway:forgotten_bastion", "mou_gateway:frost_ambush"]
+		level_6 = ["mou_gateway:draugr_formation", "mou_gateway:peat_march", "mou_gateway:rot_incursion", "mou_gateway:rot_watch"]
+		level_7 = ["mou_gateway:astral_flank", "mou_gateway:crypt_legion", "mou_gateway:night_march"]

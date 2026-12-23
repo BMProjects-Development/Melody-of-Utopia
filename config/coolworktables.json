@@ -3,6 +3,34 @@
     {
       "item": "coolworktables:primitive_hammer",
       "durabilityPerHit": 1
+    },
+    {
+      "item": "ytech:stone_hammer",
+      "durabilityPerHit": 1
+    },
+    {
+      "item": "ytech:tin_hammer",
+      "durabilityPerHit": 1
+    },
+    {
+      "item": "ytech:lead_hammer",
+      "durabilityPerHit": 1
+    },
+    {
+      "item": "ytech:copper_hammer",
+      "durabilityPerHit": 1
+    },
+    {
+      "item": "ytech:golden_hammer",
+      "durabilityPerHit": 1
+    },
+    {
+      "item": "ytech:bronze_hammer",
+      "durabilityPerHit": 1
+    },
+    {
+      "item": "ytech:iron_hammer",
+      "durabilityPerHit": 1
     }
   ],
   "showItemTooltips": true
