@@ -13,6 +13,7 @@ ItemEvents.modification(event => {
         ['hoe', BlockTags.MINEABLE_WITH_HOE],
         ['sword', null]
     ]
+    const additionalYtechToolTypes = ['hammer', 'saw', 'file', 'knife', 'shears', 'spear', 'mortar_and_pestle']
 
     // Material, durability, mining speed, total pickaxe damage
     // null = keep original mining speed
@@ -30,9 +31,9 @@ ItemEvents.modification(event => {
         ['everythingcopper:copper', 140, 4, 4],
 
         // YTech
-        ['ytech:tin',              120,   4.5,  3],
-        ['ytech:lead',             160,   4,    5],
-        ['ytech:bronze',           200,   5.5,  4.5],
+        ['ytech:tin',              160,   4.5,  3],
+        ['ytech:lead',             210,   4,    5],
+        ['ytech:bronze',           280,   5.5,  4.5],
 
         // Roots
         ['roots:living',           220,  5.5,  4.5],
@@ -144,6 +145,24 @@ ItemEvents.modification(event => {
                 )
             }
         })
+
+        if (prefix.startsWith('ytech:')) {
+            event.modify(pickaxeId, item => {
+                item.setTier(tier => {
+                    tier.setIncorrectBlocksForDropsTag('minecraft:incorrect_for_iron_tool')
+                    tier.setUses(durability)
+                })
+            })
+
+            additionalYtechToolTypes.forEach(type => {
+                const id = prefix + '_' + type
+                if (!Item.exists(id)) return
+
+                event.modify(id, item => {
+                    item.setMaxDamage(durability)
+                })
+            })
+        }
     })
 	
 })

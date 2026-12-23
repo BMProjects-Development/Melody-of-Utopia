@@ -14,6 +14,14 @@
 		dependencies: ["295366864C3A8BF1"]
 		hide_until_deps_complete: true
 		id: "1B97D3E5B4631CE2"
+		rewards: [{
+			id: "3D26E2784816C1CE"
+			item: {
+				count: 1
+				id: "kubejs:wip_sign_mou"
+			}
+			type: "item"
+		}]
 		tasks: [{
 			id: "06019775C95AEC84"
 			type: "checkmark"
