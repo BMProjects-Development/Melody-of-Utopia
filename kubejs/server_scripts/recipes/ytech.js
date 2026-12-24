@@ -54,22 +54,61 @@ ServerEvents.recipes(event => {
 	])
 	
 	
+	event.remove({id: 'ytech:tin_pickaxe_head_part_from_mold'})
+	event.recipes.kubejs.shaped(
+	  Item.of('ytech:tin_pickaxe_head_part'),
+	  [
+	    ' AA',
+		' BA',
+		'   '
+	  ],
+	  {
+		A: '#c:plates/tin',
+		B: '#c:hammers'
+	  }).damageIngredient('#c:hammers', 3).id('ytech:tin_pickaxe_head_part');
+
 	event.remove({output: 'ytech:tin_pickaxe'})
 	event.shapeless('ytech:tin_pickaxe', [
 		'#c:rods/wooden',
-		'#ytech:parts/pickaxe_heads/tin'
+		'ytech:tin_pickaxe_head_part'
 	]).id('ytech:tin_pickaxe')
+
+	event.remove({id: 'ytech:tin_axe_head_part_from_mold'})
+	event.recipes.kubejs.shaped(
+	  Item.of('ytech:tin_axe_head_part'),
+	  [
+	    'AA ',
+		'AB ',
+		'   '
+	  ],
+	  {
+		A: '#c:plates/tin',
+		B: '#c:hammers'
+	  }).damageIngredient('#c:hammers', 3).id('ytech:tin_axe_head_part');
 
 	event.remove({output: 'ytech:tin_axe'})
 	event.shapeless('ytech:tin_axe', [
 		'#c:rods/wooden',
-		'#ytech:parts/axe_heads/tin'
+		'ytech:tin_axe_head_part'
 	]).id('ytech:tin_axe')
+
+	event.remove({id: 'ytech:tin_sword_blade_part_from_mold'})
+	event.recipes.kubejs.shaped(
+	  Item.of('ytech:tin_sword_blade_part'),
+	  [
+	    ' BA',
+		' A ',
+		'   '
+	  ],
+	  {
+		A: '#c:plates/tin',
+		B: '#c:hammers'
+	  }).damageIngredient('#c:hammers', 3).id('ytech:tin_sword_blade_part');
 
 	event.remove({output: 'ytech:tin_sword'})
 	event.shapeless('ytech:tin_sword', [
 		'#c:rods/wooden',
-		'#ytech:parts/sword_blades/tin'
+		'ytech:tin_sword_blade_part'
 	]).id('ytech:tin_sword')
 
 	event.remove({output: 'ytech:tin_hammer'})
@@ -98,22 +137,61 @@ ServerEvents.recipes(event => {
 		S: 'minecraft:stick'
 	}).id('ytech:tin_hoe')
 
+	event.remove({id: 'ytech:lead_pickaxe_head_part_from_mold'})
+	event.recipes.kubejs.shaped(
+	  Item.of('ytech:lead_pickaxe_head_part'),
+	  [
+	    ' AA',
+		' BA',
+		'   '
+	  ],
+	  {
+		A: '#c:plates/lead',
+		B: '#c:hammers'
+	  }).damageIngredient('#c:hammers', 3).id('ytech:lead_pickaxe_head_part');
+
 	event.remove({output: 'ytech:lead_pickaxe'})
 	event.shapeless('ytech:lead_pickaxe', [
 		'#c:rods/wooden',
-		'#ytech:parts/pickaxe_heads/lead'
+		'ytech:lead_pickaxe_head_part'
 	]).id('ytech:lead_pickaxe')
+
+	event.remove({id: 'ytech:lead_axe_head_part_from_mold'})
+	event.recipes.kubejs.shaped(
+	  Item.of('ytech:lead_axe_head_part'),
+	  [
+	    'AA ',
+		'AB ',
+		'   '
+	  ],
+	  {
+		A: '#c:plates/lead',
+		B: '#c:hammers'
+	  }).damageIngredient('#c:hammers', 3).id('ytech:lead_axe_head_part');
 
 	event.remove({output: 'ytech:lead_axe'})
 	event.shapeless('ytech:lead_axe', [
 		'#c:rods/wooden',
-		'#ytech:parts/axe_heads/lead'
+		'ytech:lead_axe_head_part'
 	]).id('ytech:lead_axe')
+
+	event.remove({id: 'ytech:lead_sword_blade_part_from_mold'})
+	event.recipes.kubejs.shaped(
+	  Item.of('ytech:lead_sword_blade_part'),
+	  [
+	    ' BA',
+		' A ',
+		'   '
+	  ],
+	  {
+		A: '#c:plates/lead',
+		B: '#c:hammers'
+	  }).damageIngredient('#c:hammers', 3).id('ytech:lead_sword_blade_part');
 
 	event.remove({output: 'ytech:lead_sword'})
 	event.shapeless('ytech:lead_sword', [
 		'#c:rods/wooden',
-		'#ytech:parts/sword_blades/lead'
+		'ytech:lead_sword_blade_part'
 	]).id('ytech:lead_sword')
 
 	event.remove({output: 'ytech:lead_hammer'})
@@ -142,22 +220,61 @@ ServerEvents.recipes(event => {
 		S: 'minecraft:stick'
 	}).id('ytech:lead_hoe')
 
+	event.remove({id: 'ytech:bronze_pickaxe_head_part_from_mold'})
+	event.recipes.kubejs.shaped(
+	  Item.of('ytech:bronze_pickaxe_head_part'),
+	  [
+	    ' AA',
+		' BA',
+		'   '
+	  ],
+	  {
+		A: '#c:plates/bronze',
+		B: '#c:hammers'
+	  }).damageIngredient('#c:hammers', 3).id('ytech:bronze_pickaxe_head_part');
+
 	event.remove({output: 'ytech:bronze_pickaxe'})
 	event.shapeless('ytech:bronze_pickaxe', [
 		'#c:rods/wooden',
-		'#ytech:parts/pickaxe_heads/bronze'
+		'ytech:bronze_pickaxe_head_part'
 	]).id('ytech:bronze_pickaxe')
+
+	event.remove({id: 'ytech:bronze_axe_head_part_from_mold'})
+	event.recipes.kubejs.shaped(
+	  Item.of('ytech:bronze_axe_head_part'),
+	  [
+	    'AA ',
+		'AB ',
+		'   '
+	  ],
+	  {
+		A: '#c:plates/bronze',
+		B: '#c:hammers'
+	  }).damageIngredient('#c:hammers', 3).id('ytech:bronze_axe_head_part');
 
 	event.remove({output: 'ytech:bronze_axe'})
 	event.shapeless('ytech:bronze_axe', [
 		'#c:rods/wooden',
-		'#ytech:parts/axe_heads/bronze'
+		'ytech:bronze_axe_head_part'
 	]).id('ytech:bronze_axe')
+
+	event.remove({id: 'ytech:bronze_sword_blade_part_from_mold'})
+	event.recipes.kubejs.shaped(
+	  Item.of('ytech:bronze_sword_blade_part'),
+	  [
+	    ' BA',
+		' A ',
+		'   '
+	  ],
+	  {
+		A: '#c:plates/bronze',
+		B: '#c:hammers'
+	  }).damageIngredient('#c:hammers', 3).id('ytech:bronze_sword_blade_part');
 
 	event.remove({output: 'ytech:bronze_sword'})
 	event.shapeless('ytech:bronze_sword', [
 		'#c:rods/wooden',
-		'#ytech:parts/sword_blades/bronze'
+		'ytech:bronze_sword_blade_part'
 	]).id('ytech:bronze_sword')
 
 	event.remove({output: 'ytech:bronze_hammer'})

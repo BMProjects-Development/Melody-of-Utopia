@@ -14,14 +14,24 @@
 		dependencies: ["295366864C3A8BF1"]
 		hide_until_deps_complete: true
 		id: "1B97D3E5B4631CE2"
-		rewards: [{
-			id: "3D26E2784816C1CE"
-			item: {
-				count: 1
-				id: "kubejs:wip_sign_mou"
+		rewards: [
+			{
+				id: "3D26E2784816C1CE"
+				item: {
+					count: 1
+					id: "kubejs:wip_sign_mou"
+				}
+				type: "item"
 			}
-			type: "item"
-		}]
+			{
+				auto: "invisible"
+				command: "/tellraw @s {\"translate\":\"quest.mou.updates\",\"color\":\"white\",\"with\":[{\"text\":\"Discord\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://discord.gg/9GWKBVw3Ty\"}},{\"text\":\"Telegram\",\"color\":\"green\",\"underlined\":true,\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://t.me/BMProjects\"}}]}"
+				id: "0D45507A3428DB18"
+				permission_level: 4
+				silent: true
+				type: "command"
+			}
+		]
 		tasks: [{
 			id: "06019775C95AEC84"
 			type: "checkmark"

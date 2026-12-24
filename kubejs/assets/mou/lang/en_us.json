@@ -3,5 +3,6 @@
   "tooltip.mou.collection.quest_reward": "Rewarded for completing quests",
   "tooltip.mou.trophy.master_angler": "The crown of an angler's collection",
   "guide.mou.mou_guide": "MoU Guide",
-  "quest.mou.credits": "This modpack was created by %s with contributions from %s."
+  "quest.mou.credits": "This modpack was created by %s with contributions from %s.",
+  "quest.mou.updates": "Follow Melody of Utopia updates on %s."
 }

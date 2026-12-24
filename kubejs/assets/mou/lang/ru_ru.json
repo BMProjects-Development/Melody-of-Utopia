@@ -3,5 +3,6 @@
   "tooltip.mou.collection.quest_reward": "Награда за выполнение квестов",
   "tooltip.mou.trophy.master_angler": "Вершина рыболовной коллекции",
   "guide.mou.mou_guide": "Навигация по МоУ",
-  "quest.mou.credits": "Сборка создана командой %s при участии %s."
+  "quest.mou.credits": "Сборка создана командой %s при участии %s.",
+  "quest.mou.updates": "Следите за обновлениями Melody of Utopia в %s и %s."
 }
