@@ -829,7 +829,7 @@
 			id: "3085223ADDD69457"
 			tasks: [{
 				id: "7BCBA311EFC6291A"
-				item: { count: 1, id: "roots:primal_grove_stone" }
+				item: { count: 1, id: "roots:animate_grove_stone" }
 				type: "item"
 			}]
 			x: 48.5d

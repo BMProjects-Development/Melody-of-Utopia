@@ -37,3 +37,7 @@
 	show_insert_in_game_message = true
 	#if false, disables the 'press keybind to clear block' message that appears over eligible block entities when targeted
 	show_delete_in_game_message = true
+
+[toasts]
+	#if true, the first time a specific item which has an associated keybind is crafted or acquired, a toast will inform the player of the key binding
+	show_acquired_item_key_binds = true

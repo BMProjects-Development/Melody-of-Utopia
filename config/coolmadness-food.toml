@@ -667,3 +667,14 @@
 	"eternal_starlight:coniceras_tentacles" = 0.1 # голод 1, сытость 0.2
 	"eternal_starlight:grilled_coniceras_tentacles" = 0.45 # голод 3, сытость 3.6
 	"starcatcher:pure_strain" = 0.2 # голод 2, сытость 0.4
+
+	"starcatcher:brassgill" = 0.2 # голод 2, сытость 0.4
+	"starcatcher:coggill" = 0.2 # голод 2, сытость 0.4
+	"starcatcher:cogtopus" = 0.2 # голод 2, сытость 0.4
+	"starcatcher:drive_pike" = 0.2 # голод 2, сытость 0.4
+	"starcatcher:mechanical_brass_snail" = 0.2 # голод 2, сытость 0.4
+	"starcatcher:mechanical_snail" = 0.2 # голод 2, сытость 0.4
+	"starcatcher:meka_agave_bream" = 0.2 # голод 2, сытость 0.4
+	"starcatcher:phillipsfish" = 0.2 # голод 2, сытость 0.4
+	"starcatcher:pipehead" = 0.2 # голод 2, сытость 0.4
+	"starcatcher:valve" = 0.2 # голод 2, сытость 0.4
