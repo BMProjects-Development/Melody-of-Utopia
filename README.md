@@ -1,9 +1,14 @@
 # Melody of Utopia
 
+<img width="1920" height="1080" alt="cover-1920x1080" src="https://github.com/user-attachments/assets/2f1589c3-a210-4569-99b1-4e11a73770c6" />
+<div align="center">
+  
 ![Minecraft](https://img.shields.io/badge/Minecraft-1.21.1-579C45?style=flat-square)
 ![NeoForge](https://img.shields.io/badge/NeoForge-21.1.268+-E58B45?style=flat-square)
 ![Version](https://img.shields.io/badge/Version-0.1-8CAAC8?style=flat-square)
 [![Discord](https://img.shields.io/badge/Discord-Join_our_community-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/9GWKBVw3Ty)
+
+</div>
 
 **A paradise with a dark side.**
 
