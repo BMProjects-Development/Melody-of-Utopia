@@ -46,7 +46,7 @@ Original mods and integrations developed by our team, including the systems buil
 | [CoolWorktables](https://www.curseforge.com/minecraft/mc-mods/coolworktables) | [`1.0.0`](./mods/CoolWorktables-neoforge-1.21.1-1.0.0.jar) |
 | [Display Music](https://www.curseforge.com/minecraft/mc-mods/display-music) | [`1.0.0`](./mods/displaymusic-1.0.0.jar) |
 | [Field Guide: Mastery](https://www.curseforge.com/minecraft/mc-mods/field-guide-mastery) | [`0.1.0`](./mods/fieldguidemastery-0.1.0.jar) |
-| [Melody of Utopia Tweaks](https://github.com/BMProjects-Development/Melody-of-Utopia-Tweaks) (GitHub) | [`1.0.1`](./mods/mou_tweaks-1.0.1.jar) |
+| [Melody of Utopia Tweaks](https://www.curseforge.com/minecraft/mc-mods/melody-of-utopia-tweaks) | [`1.0.1`](./mods/mou_tweaks-1.0.1.jar) |
 | [Satisfying Harvest](https://www.curseforge.com/minecraft/mc-mods/satisfying-harvest) | [`1.0.2`](./mods/satisfyingharvest-neoforge-1.21.1-1.0.2.jar) |
 | [SeasonHud Tweaks](https://www.curseforge.com/minecraft/mc-mods/seasonhud-tweaks) | [`1.1.0-50e4f74d8598`](./mods/seasonhudtweaks-neoforge-1.21.1-1.1.0-50e4f74d8598.jar) |
 
