@@ -1,5 +1,6 @@
 {
   "type": "roots:mortar",
+  "actions": 10,
   "data": {
     "chance_outputs": [
       {
@@ -30,6 +31,5 @@
       "count": 4,
       "id": "mou_tweaks:amethyst_dust"
     }
-  },
-  "times": 10
+  }
 }
