@@ -482,18 +482,11 @@
 				id: "roots:pyre"
 			}
 			id: "245EC0E01AAF5762"
-			tasks: [
-				{
-					id: "6909FC2EB79A9546"
-					item: { count: 1, id: "roots:pyre" }
-					type: "item"
-				}
-				{
-					id: "24324B965B7DD41A"
-					item: { count: 1, id: "roots:fire_starter" }
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "6909FC2EB79A9546"
+				item: { count: 1, id: "roots:pyre" }
+				type: "item"
+			}]
 			x: 40.5d
 			y: 0.0d
 		}
