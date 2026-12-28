@@ -43,3 +43,11 @@ allowPlacedBlocks = false
 #Fields: enabled, research, ranks, attack, defence, mining. Set a bonus to off to disable it.
 #Categories apply first, then tags, then exact entries. Within each group later rules win.
 entryRules = []
+#Discovery milestone percentages. Values are sorted and deduplicated.
+discoveryStages = [10, 25, 50, 75, 90, 100]
+excludedMods = []
+#Disable grants by group: kills, discoveries, trophies, medals, stages.
+disabledAdvancements = []
+trackStructures = true
+trackRecipes = true
+includeIntegrationsInOverall = false

@@ -1485,6 +1485,8 @@
 	[level_1.Phantoms]
 		#Enhanced AI: Phantoms.Enable Grabbing phantoms. Phantoms grab the entities they hit and carry them in the air until the grabbed entity hits them back. Only phantoms in the enhancedai:phantom/grab_targets entity type tag are affected by this feature.
 		"Enable Grabbing phantoms" = false
+		#Enhanced AI: Phantoms.Enable Phasing phantoms. Phantoms fly through blocks like Vexes. Only phantoms in the enhancedai:phantom/phasing entity type tag are affected by this feature.
+		"Enable Phasing phantoms" = true
 
 		[level_1.Phantoms."Grabbing phantoms"]
 			#Enhanced AI: Phantoms.Grabbing phantoms.Chance. Chance for a phantom to be able to grab targets. Rolled when the phantom spawns.
@@ -1497,6 +1499,10 @@
 			"Slow falling duration" = 200
 			#Enhanced AI: Phantoms.Grabbing phantoms.Hang from below. If true, grabbed entities will hang from below the phantom instead of sitting on top
 			"Hang from below" = true
+
+		[level_1.Phantoms."Phasing phantoms"]
+			#Enhanced AI: Phantoms.Phasing phantoms.Ignore line of sight. If true, phasing phantoms can target and keep attacking players they can't see, e.g. players under a roof
+			"Ignore line of sight" = true
 
 [level_2]
 	#Enhanced AI: Enable Animals. 
@@ -2985,6 +2991,8 @@
 	[level_2.Phantoms]
 		#Enhanced AI: Phantoms.Enable Grabbing phantoms. Phantoms grab the entities they hit and carry them in the air until the grabbed entity hits them back. Only phantoms in the enhancedai:phantom/grab_targets entity type tag are affected by this feature.
 		"Enable Grabbing phantoms" = false
+		#Enhanced AI: Phantoms.Enable Phasing phantoms. Phantoms fly through blocks like Vexes. Only phantoms in the enhancedai:phantom/phasing entity type tag are affected by this feature.
+		"Enable Phasing phantoms" = true
 
 		[level_2.Phantoms."Grabbing phantoms"]
 			#Enhanced AI: Phantoms.Grabbing phantoms.Chance. Chance for a phantom to be able to grab targets. Rolled when the phantom spawns.
@@ -2997,6 +3005,10 @@
 			"Slow falling duration" = 200
 			#Enhanced AI: Phantoms.Grabbing phantoms.Hang from below. If true, grabbed entities will hang from below the phantom instead of sitting on top
 			"Hang from below" = true
+
+		[level_2.Phantoms."Phasing phantoms"]
+			#Enhanced AI: Phantoms.Phasing phantoms.Ignore line of sight. If true, phasing phantoms can target and keep attacking players they can't see, e.g. players under a roof
+			"Ignore line of sight" = true
 
 [level_3]
 	#Enhanced AI: Enable Animals. 
@@ -4485,6 +4497,8 @@
 	[level_3.Phantoms]
 		#Enhanced AI: Phantoms.Enable Grabbing phantoms. Phantoms grab the entities they hit and carry them in the air until the grabbed entity hits them back. Only phantoms in the enhancedai:phantom/grab_targets entity type tag are affected by this feature.
 		"Enable Grabbing phantoms" = false
+		#Enhanced AI: Phantoms.Enable Phasing phantoms. Phantoms fly through blocks like Vexes. Only phantoms in the enhancedai:phantom/phasing entity type tag are affected by this feature.
+		"Enable Phasing phantoms" = true
 
 		[level_3.Phantoms."Grabbing phantoms"]
 			#Enhanced AI: Phantoms.Grabbing phantoms.Chance. Chance for a phantom to be able to grab targets. Rolled when the phantom spawns.
@@ -4497,6 +4511,10 @@
 			"Slow falling duration" = 200
 			#Enhanced AI: Phantoms.Grabbing phantoms.Hang from below. If true, grabbed entities will hang from below the phantom instead of sitting on top
 			"Hang from below" = true
+
+		[level_3.Phantoms."Phasing phantoms"]
+			#Enhanced AI: Phantoms.Phasing phantoms.Ignore line of sight. If true, phasing phantoms can target and keep attacking players they can't see, e.g. players under a roof
+			"Ignore line of sight" = true
 
 [level_4]
 	#Enhanced AI: Enable Animals. 
@@ -5985,6 +6003,8 @@
 	[level_4.Phantoms]
 		#Enhanced AI: Phantoms.Enable Grabbing phantoms. Phantoms grab the entities they hit and carry them in the air until the grabbed entity hits them back. Only phantoms in the enhancedai:phantom/grab_targets entity type tag are affected by this feature.
 		"Enable Grabbing phantoms" = false
+		#Enhanced AI: Phantoms.Enable Phasing phantoms. Phantoms fly through blocks like Vexes. Only phantoms in the enhancedai:phantom/phasing entity type tag are affected by this feature.
+		"Enable Phasing phantoms" = true
 
 		[level_4.Phantoms."Grabbing phantoms"]
 			#Enhanced AI: Phantoms.Grabbing phantoms.Chance. Chance for a phantom to be able to grab targets. Rolled when the phantom spawns.
@@ -5997,6 +6017,10 @@
 			"Slow falling duration" = 200
 			#Enhanced AI: Phantoms.Grabbing phantoms.Hang from below. If true, grabbed entities will hang from below the phantom instead of sitting on top
 			"Hang from below" = true
+
+		[level_4.Phantoms."Phasing phantoms"]
+			#Enhanced AI: Phantoms.Phasing phantoms.Ignore line of sight. If true, phasing phantoms can target and keep attacking players they can't see, e.g. players under a roof
+			"Ignore line of sight" = true
 
 [level_5]
 	#Enhanced AI: Enable Animals. 
@@ -7485,6 +7509,8 @@
 	[level_5.Phantoms]
 		#Enhanced AI: Phantoms.Enable Grabbing phantoms. Phantoms grab the entities they hit and carry them in the air until the grabbed entity hits them back. Only phantoms in the enhancedai:phantom/grab_targets entity type tag are affected by this feature.
 		"Enable Grabbing phantoms" = true
+		#Enhanced AI: Phantoms.Enable Phasing phantoms. Phantoms fly through blocks like Vexes. Only phantoms in the enhancedai:phantom/phasing entity type tag are affected by this feature.
+		"Enable Phasing phantoms" = true
 
 		[level_5.Phantoms."Grabbing phantoms"]
 			#Enhanced AI: Phantoms.Grabbing phantoms.Chance. Chance for a phantom to be able to grab targets. Rolled when the phantom spawns.
@@ -7497,6 +7523,10 @@
 			"Slow falling duration" = 200
 			#Enhanced AI: Phantoms.Grabbing phantoms.Hang from below. If true, grabbed entities will hang from below the phantom instead of sitting on top
 			"Hang from below" = true
+
+		[level_5.Phantoms."Phasing phantoms"]
+			#Enhanced AI: Phantoms.Phasing phantoms.Ignore line of sight. If true, phasing phantoms can target and keep attacking players they can't see, e.g. players under a roof
+			"Ignore line of sight" = true
 
 [level_6]
 	#Enhanced AI: Enable Animals. 
@@ -8985,6 +9015,8 @@
 	[level_6.Phantoms]
 		#Enhanced AI: Phantoms.Enable Grabbing phantoms. Phantoms grab the entities they hit and carry them in the air until the grabbed entity hits them back. Only phantoms in the enhancedai:phantom/grab_targets entity type tag are affected by this feature.
 		"Enable Grabbing phantoms" = true
+		#Enhanced AI: Phantoms.Enable Phasing phantoms. Phantoms fly through blocks like Vexes. Only phantoms in the enhancedai:phantom/phasing entity type tag are affected by this feature.
+		"Enable Phasing phantoms" = true
 
 		[level_6.Phantoms."Grabbing phantoms"]
 			#Enhanced AI: Phantoms.Grabbing phantoms.Chance. Chance for a phantom to be able to grab targets. Rolled when the phantom spawns.
@@ -8997,6 +9029,10 @@
 			"Slow falling duration" = 200
 			#Enhanced AI: Phantoms.Grabbing phantoms.Hang from below. If true, grabbed entities will hang from below the phantom instead of sitting on top
 			"Hang from below" = true
+
+		[level_6.Phantoms."Phasing phantoms"]
+			#Enhanced AI: Phantoms.Phasing phantoms.Ignore line of sight. If true, phasing phantoms can target and keep attacking players they can't see, e.g. players under a roof
+			"Ignore line of sight" = true
 
 [level_7]
 	#Enhanced AI: Enable Animals. 
@@ -10485,6 +10521,8 @@
 	[level_7.Phantoms]
 		#Enhanced AI: Phantoms.Enable Grabbing phantoms. Phantoms grab the entities they hit and carry them in the air until the grabbed entity hits them back. Only phantoms in the enhancedai:phantom/grab_targets entity type tag are affected by this feature.
 		"Enable Grabbing phantoms" = true
+		#Enhanced AI: Phantoms.Enable Phasing phantoms. Phantoms fly through blocks like Vexes. Only phantoms in the enhancedai:phantom/phasing entity type tag are affected by this feature.
+		"Enable Phasing phantoms" = true
 
 		[level_7.Phantoms."Grabbing phantoms"]
 			#Enhanced AI: Phantoms.Grabbing phantoms.Chance. Chance for a phantom to be able to grab targets. Rolled when the phantom spawns.
@@ -10497,3 +10535,7 @@
 			"Slow falling duration" = 200
 			#Enhanced AI: Phantoms.Grabbing phantoms.Hang from below. If true, grabbed entities will hang from below the phantom instead of sitting on top
 			"Hang from below" = true
+
+		[level_7.Phantoms."Phasing phantoms"]
+			#Enhanced AI: Phantoms.Phasing phantoms.Ignore line of sight. If true, phasing phantoms can target and keep attacking players they can't see, e.g. players under a roof
+			"Ignore line of sight" = true

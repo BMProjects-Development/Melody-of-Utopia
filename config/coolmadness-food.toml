@@ -678,3 +678,7 @@
 	"starcatcher:phillipsfish" = 0.2 # голод 2, сытость 0.4
 	"starcatcher:pipehead" = 0.2 # голод 2, сытость 0.4
 	"starcatcher:valve" = 0.2 # голод 2, сытость 0.4
+
+	"biomeswevegone:ironwood_glow_cherries" = 0.2 # голод 2, сытость 0.4
+	"biomeswevegone:vetal" = 0.8 # голод 6, сытость 4.2
+	"farm_and_charm:mozzarella" = 0.4 # голод 3, сытость 2.4
